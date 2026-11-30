@@ -1,0 +1,31 @@
+2026-11-18 00:38:32.091 [info] Agent Host process started successfully
+2026-11-18 00:38:32.091 [info] AgentService initialized
+2026-11-18 00:38:32.091 [info] Registering agent provider: copilotcli
+2026-11-18 00:38:32.091 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-18 00:38:32.091 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-18 00:38:32.113 [info] [WebSocketProtocol] Server listening on socket /tmp/vscode-ah-39590e02494f/agHuHz_1-r4EqmCGBO5LYA.sock
+2026-11-18 00:38:32.124 [info] [CommandAutoApprover] Tree-sitter initialized (bash=available, powershell=available)
+2026-11-18 00:38:32.142 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-18 00:38:32.147 [info] [ProtocolServer] Initialize: clientId=77bb762b-3167-4aa3-bd9b-a57641065b3e, protocolVersions=[0.9.0, 0.7.0, 0.6.0, 0.5.2, 0.5.1]
+2026-11-18 00:38:33.231 [info] [AgentService] pruned 0 stale external session row(s) older than 30 days
+2026-11-18 00:38:33.231 [info] [Copilot] Listing discoverable chats...
+2026-11-18 00:38:33.232 [info] [Copilot] Starting CopilotClient...
+2026-11-18 00:38:33.233 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=code-oss
+2026-11-18 00:38:33.238 [info] [Copilot] Resolved CLI path: /usr/lib/code/node_modules.asar.unpacked/@github/copilot-linux-x64/index.js
+2026-11-18 00:38:33.250 [info] [AgentHostAutomationService] Automation migration completed: discovered=0, automations=0, runs=0.
+2026-11-18 00:38:34.176 [info] [Copilot] CopilotClient started successfully
+2026-11-18 00:38:34.178 [info] [Copilot] Listed 0 SDK session(s) for discoverable chats
+2026-11-18 00:38:34.178 [info] [Copilot] Chat discovery: 0 SDK session(s) -> 0 external, 0 adoptable legacy extension-host, 0 suppressed adoptable legacy extension-host, 0 suppressed archived legacy extension-host, 0 already known to Agent Host, 0 without a working directory, 0 with unsupported or missing client name, 0 outside the import window, 0 without repository metadata, 0 failed to classify (adopt legacy extension-host chats: false)
+2026-11-18 00:38:34.191 [info] [Copilot] Auth token updated
+2026-11-18 00:38:34.840 [info] [ProtocolServer] Client disconnected: 77bb762b-3167-4aa3-bd9b-a57641065b3e, subscriptions=1
+2026-11-18 00:38:34.840 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-18 00:38:35.930 [info] [Copilot] Listing models...
+2026-11-18 00:38:36.388 [info] [Copilot] Found 1 models: Auto
+2026-11-18 00:40:27.856 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-18 00:40:27.881 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-18 00:40:27.886 [info] [ProtocolServer] Initialize: clientId=cc73e4df-c361-4051-9fed-1a958109db42, protocolVersions=[0.9.0, 0.7.0, 0.6.0, 0.5.2, 0.5.1]
+2026-11-18 00:41:56.770 [info] [ProtocolServer] Client disconnected: cc73e4df-c361-4051-9fed-1a958109db42, subscriptions=1
+2026-11-18 00:41:56.775 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-18 00:41:56.777 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-18 00:41:56.788 [info] AgentService: shutting down all providers...
+2026-11-18 00:41:56.789 [info] [Copilot] Shutting down...

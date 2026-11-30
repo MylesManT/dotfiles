@@ -1,0 +1,496 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8pjb9ak",
+        "isBase": true,
+        "totalAchievements": 14,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 100 stars",
+          "lockedDisplayName": "100 Stars",
+          "lockedIconId": "100starsLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/6f1f966c0b9a0cc133e5922549c57c60",
+          "name": "100stars",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Collected 100 stars",
+          "unlockedDisplayName": "100 Stars",
+          "unlockedIconId": "100stars.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/d409b5567458644cb91483f4287412c5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all 150 stars",
+          "lockedDisplayName": "150 Stars",
+          "lockedIconId": "150starsLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/3e7e798bb3d01ac8061f7543b98f88f0",
+          "name": "150stars",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Collected all 150 stars",
+          "unlockedDisplayName": "150 Stars",
+          "unlockedIconId": "150stars.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/00108aa9e7058fc70411892f8bcc3dc3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 50 stars",
+          "lockedDisplayName": "50 Stars",
+          "lockedIconId": "50starsLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/c263fc01c0e12373aa5bc9c5910cab8a",
+          "name": "50stars",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected 50 stars",
+          "unlockedDisplayName": "50 Stars",
+          "unlockedIconId": "50stars.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/15a1e6805e9a7aed2ff6ee6dfa1e2bbf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Uncover all main items in the game",
+          "lockedDisplayName": "Excavator",
+          "lockedIconId": "allItemsLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/579d60cdac653270fd81773fdc41411c",
+          "name": "allItems",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Uncovered all main items in the game",
+          "unlockedDisplayName": "Excavator",
+          "unlockedIconId": "allItems.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/74c8ad2bad7f95795cb3c03309125def"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Find all 5 secret items",
+          "lockedDisplayName": "No Stone Left Unturned",
+          "lockedIconId": "allSecretsLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/38138087ab06c4261614b2a9e2215f1b",
+          "name": "allSecrets",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Found all 5 secret items",
+          "unlockedDisplayName": "No Stone Left Unturned",
+          "unlockedIconId": "allSecrets.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/352bedf7b99f3a817b301176819e5bc8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reveal the king of the rabbits!",
+          "lockedDisplayName": "Easter Bunny",
+          "lockedIconId": "bigBunnyLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/f15475f15984ee84599cb2417a648727",
+          "name": "bigBunny",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Revealed the king of the rabbits!",
+          "unlockedDisplayName": "Easter Bunny",
+          "unlockedIconId": "bigBunny.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/00bdbbb9da3f6d28b347ab51db0b2f03"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find your name",
+          "lockedDisplayName": "Joseph",
+          "lockedIconId": "carvingLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/8524acb36d1ae7a57cff3871d954e99c",
+          "name": "carving",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Found your name",
+          "unlockedDisplayName": "Joseph",
+          "unlockedIconId": "carving.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/878e24704c9ab4de25dd26bf6bb6ec2a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Uncover all secrets and discover a priceless treasure",
+          "lockedDisplayName": "Completionist",
+          "lockedIconId": "completionistLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/425dfca15d9b5fe0077973e3792e9db5",
+          "name": "completionist",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Uncovered all secrets and discover a priceless treasure",
+          "unlockedDisplayName": "Completionist",
+          "unlockedIconId": "completionist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/39ef4c0e5a00a17f644322197264949f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find your name again in a familiar place",
+          "lockedDisplayName": "Deja Vu",
+          "lockedIconId": "dejavuLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/09b12817cd3af368811cb3cce467d5ac",
+          "name": "dejaVu",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Found your name again in a familiar place",
+          "unlockedDisplayName": "Deja Vu",
+          "unlockedIconId": "dejavu.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/b9510f611a5db6a0e1e302f716efb90a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the game",
+          "lockedDisplayName": "Hummed of Mystery",
+          "lockedIconId": "endingLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/d223825d9c06abd9b2ce9f23eba6536a",
+          "name": "ending",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Found the game",
+          "unlockedDisplayName": "Hummed of Mystery",
+          "unlockedIconId": "ending.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/32a3871e2046e2decc8c481e0a1976c5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch your first bunny",
+          "lockedDisplayName": "Hare Today",
+          "lockedIconId": "firstBunnyLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/561e527bbe6741525e1614c5c1685fe7",
+          "name": "firstBunny",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Caught your first bunny",
+          "unlockedDisplayName": "Hare Today",
+          "unlockedIconId": "firstBunny.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/ae0d0d537d369290a9e62da50bfc69bc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Dig up your first item",
+          "lockedDisplayName": "Two Worlds",
+          "lockedIconId": "firstItemLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/0a2b836a23fa0853feda097a5e50ef0e",
+          "name": "firstItem",
+          "rarity": {
+            "percent": 76
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Dug up your first item",
+          "unlockedDisplayName": "Two Worlds",
+          "unlockedIconId": "firstItem.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/89016b34ae0f977f4fc94c4bf62ab7de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Activate all of the obsidian rocks and unlock the way",
+          "lockedDisplayName": "The Way Forward",
+          "lockedIconId": "rootsLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/80d94eefe8b506624dbea59db8cada13",
+          "name": "roots",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activated all of the obsidian rocks and unlock the way",
+          "unlockedDisplayName": "The Way Forward",
+          "unlockedIconId": "roots.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/83e52160e1c713fbf4758f734dfc76c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Find a secret item",
+          "lockedDisplayName": "Well Hidden",
+          "lockedIconId": "secretItemLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/a1d97eaab872429c5b13aee93cfa09c1",
+          "name": "secretItem",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Found a secret item",
+          "unlockedDisplayName": "Well Hidden",
+          "unlockedIconId": "secretItem.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/37ef8b7021594b048462b01e5b0161b9/489c2ca47aaa4190b694184b979d3b23/icons/914ec67ff7b9869e7d8fed073dcb05ca"
+        }
+      }
+    ],
+    "namespace": "489c2ca47aaa4190b694184b979d3b23",
+    "platinum_rarity": {
+      "percent": 0.4
+    },
+    "total_achievements": 14,
+    "total_product_xp": 1000
+  },
+  "app_name": "cd98b47155654e1f9a9e84e60d0b49e4",
+  "app_title": "The First Tree",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "cd98b47155654e1f9a9e84e60d0b49e4",
+      "asset_id": "cd98b47155654e1f9a9e84e60d0b49e4",
+      "build_version": "1.0.0.32",
+      "catalog_item_id": "351343f16d5d4a759cbbee4a62d4f07b",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "489c2ca47aaa4190b694184b979d3b23",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567o5Uh67kBnmd1Opk2iqkuNLLx",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2020-08-18T21:24:49.784Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "TheFirstTree"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "489c2ca47aaa4190b694184b979d3b23"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "The First Tree",
+    "developer": "David Wehle, LLC",
+    "developerId": "o-qq7pjsuevjj5zeqyl7pj97dtlvd62h",
+    "endOfSupport": false,
+    "entitlementName": "351343f16d5d4a759cbbee4a62d4f07b",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "351343f16d5d4a759cbbee4a62d4f07b",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "3cef372ae8bfa16b7a713999f46c2fba",
+        "size": 971856,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-03-31T17:12:27.666Z",
+        "url": "https://cdn1.epicgames.com/489c2ca47aaa4190b694184b979d3b23/item/EGS_TheFirstTree_DavidWehle_S1-2560x1440-3cef372ae8bfa16b7a713999f46c2fba.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "4f04f881988fdcf35257acdbfd98727e",
+        "size": 373276,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-03-31T17:12:31.892Z",
+        "url": "https://cdn1.epicgames.com/489c2ca47aaa4190b694184b979d3b23/item/EGS_TheFirstTree_DavidWehle_S2-1200x1600-4f04f881988fdcf35257acdbfd98727e.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2023-09-21T21:47:08.704Z",
+    "mainGameItemList": [],
+    "namespace": "489c2ca47aaa4190b694184b979d3b23",
+    "releaseInfo": [
+      {
+        "appId": "cd98b47155654e1f9a9e84e60d0b49e4",
+        "compatibleApps": [],
+        "dateAdded": "2020-10-19T00:00:00.000Z",
+        "id": "f50611f3679445848d12bbf9e53648a3",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "The First Tree",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

@@ -1,0 +1,2202 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "7plcbc4",
+        "isBase": false,
+        "totalAchievements": 14,
+        "totalXP": 160
+      },
+      {
+        "achievementSetId": "8cokdon",
+        "isBase": true,
+        "totalAchievements": 65,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an expedition involving a Kosh Mech without retreating",
+          "lockedDisplayName": "Knightmare Frames",
+          "lockedIconId": "achievement_expedition_overcome_mech_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/93a2ffe0efcb5d710acb5f7e5221d09e",
+          "name": "achievement_expedition_overcome_mech",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an expedition involving a Kosh Mech without retreating",
+          "unlockedDisplayName": "Knightmare Frames",
+          "unlockedIconId": "achievement_expedition_overcome_mech.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/38bf97fe9aa0db329eb65c8567d8f095"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an expedition involving a Sandworm without retreating",
+          "lockedDisplayName": "May His passing cleanse the world",
+          "lockedIconId": "achievement_expedition_overcome_sandworm_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/cd60d09a3d56fd183b57843d9dc027e5",
+          "name": "achievement_expedition_overcome_sandworm",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an expedition involving a Sandworm without retreating",
+          "unlockedDisplayName": "May His passing cleanse the world",
+          "unlockedIconId": "achievement_expedition_overcome_sandworm.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c0f1f2badf51eb5a1ce3cf246152403d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "First death",
+          "lockedDisplayName": "In space, no one can hear you scream",
+          "lockedIconId": "achievement_first_death_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/81737ed5244865e7665c065c36bfc12d",
+          "name": "achievement_first_death",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "First death",
+          "unlockedDisplayName": "In space, no one can hear you scream",
+          "unlockedIconId": "achievement_first_death.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/05a0eb5b69bb31e08f9eabeea888e513"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_complete_chapter_1_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/d5418a6b7de2c0c444fb2e8aa721a0b1",
+          "name": "achievement_story_complete_chapter_1",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete chapter 1",
+          "unlockedDisplayName": "Chapter I: Echoes",
+          "unlockedIconId": "achievement_story_complete_chapter_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/0d3acf2532f0f6ae9768dc9a7617607e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_complete_chapter_2_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/90f72746a7c21cbd48c7a2bdbd50b458",
+          "name": "achievement_story_complete_chapter_2",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete chapter 2",
+          "unlockedDisplayName": "Chapter II: Fallible Flesh",
+          "unlockedIconId": "achievement_story_complete_chapter_2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/f0e8166fbb2510897fcba7c6d0b5b125"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_complete_chapter_3_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/0357e0d66c94d33b7eb0e353c48316de",
+          "name": "achievement_story_complete_chapter_3",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete chapter 3",
+          "unlockedDisplayName": "Chapter III: The Man Who Sold the World",
+          "unlockedIconId": "achievement_story_complete_chapter_3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/243124536d1e8dbccffd36031eb9d4a2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_complete_chapter_4_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/b20fedc7fcb76fb4a5bc299025056ae2",
+          "name": "achievement_story_complete_chapter_4",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete chapter 4",
+          "unlockedDisplayName": "Chapter IV: Through the Looking Glass",
+          "unlockedIconId": "achievement_story_complete_chapter_4.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/6f5a0b85e90015c130a7172f6a5270bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_complete_chapter_5_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/34e3c31a3635d1b413f492cc0e173cfa",
+          "name": "achievement_story_complete_chapter_5",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete chapter 5",
+          "unlockedDisplayName": "Chapter V: Memories of None",
+          "unlockedIconId": "achievement_story_complete_chapter_5.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/d31ae9e46707d5f9dda11ae669c3c2de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_ending_earth_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/3aef196ad6a8eda5f53eb0fa32623044",
+          "name": "achievement_story_ending_earth",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Choose to Search for Earth",
+          "unlockedDisplayName": "A Rock in the Dark",
+          "unlockedIconId": "achievement_story_ending_earth.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/fcc0e3bda661b27fa8ca3cc988bd00bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_ending_emperor_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/e88cf57085e602fd6cadce3d95e937a8",
+          "name": "achievement_story_ending_emperor",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Choose to Rule harshly for ten centuries",
+          "unlockedDisplayName": "Emperor of Misery",
+          "unlockedIconId": "achievement_story_ending_emperor.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c6bab38abbea72c166e2e7d898adafd5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_ending_rebecca_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/f2064b0060a43c8173c370facb0d4393",
+          "name": "achievement_story_ending_rebecca",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Choose to Spend final days with Rebecca",
+          "unlockedDisplayName": "A Frozen Lady",
+          "unlockedIconId": "achievement_story_ending_rebecca.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/2b96002b4b5f0bfbedea8a7cfd8e4f11"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Learn about the Shutdown with Bowie",
+          "lockedDisplayName": "The Shutdown",
+          "lockedIconId": "achievement_story_event_bowie_ended_1.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/53ae4834053ab6e4438cd229c4a98f34",
+          "name": "achievement_story_event_bowie_ended",
+          "rarity": {
+            "percent": 66
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Learn about the Shutdown with Bowie",
+          "unlockedDisplayName": "The Shutdown",
+          "unlockedIconId": "achievement_story_event_bowie_ended.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/0611805dfded007a4927b71dd18363f2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_landa_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/94a9883436acc5e0834ca6f71239632c",
+          "name": "achievement_story_landa",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find and Kill Doctor Landa",
+          "unlockedDisplayName": "Kill the Doctor",
+          "unlockedIconId": "achievement_story_landa.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/fa76509d23c54f9ba147396d4d8481ee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_meet_cryo_rebecca_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/2df9816187d5009902cc91afbdb7bdad",
+          "name": "achievement_story_meet_cryo_rebecca",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find Rebecca on Lazarus 9",
+          "unlockedDisplayName": "Forsaken",
+          "unlockedIconId": "achievement_story_meet_cryo_rebecca.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/1306ac50d932b36ef2c7a9e8a8dd47ae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_meet_idaho_b_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c696e2208a5aa9b7e17e20b41489880e",
+          "name": "achievement_story_meet_idaho_b",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet Ellys Idaho",
+          "unlockedDisplayName": "Through the mirror",
+          "unlockedIconId": "achievement_story_meet_idaho_b.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/bba0362acbd013b6464abdb59ee4c882"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Meet Mother",
+          "lockedDisplayName": "Mother",
+          "lockedIconId": "achievement_story_meet_mother_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/3b8391d33a93957a9a13d2240f212a06",
+          "name": "achievement_story_meet_mother",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet Mother",
+          "unlockedDisplayName": "Mother",
+          "unlockedIconId": "achievement_story_meet_mother.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c0ae5804191c06557861e05f1338a069"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_meet_oberon_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/5a3c219ca059842bf63b74ec58f25af9",
+          "name": "achievement_story_meet_oberon",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet Oberon on Elyseum",
+          "unlockedDisplayName": "Meet your maker",
+          "unlockedIconId": "achievement_story_meet_oberon.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/99dfb14df56ea3ccac2fbd1a80af72c5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_meet_okonkwo_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/26394e2b585d2c41857c15a6ca87e9de",
+          "name": "achievement_story_meet_okonkwo",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet Admiral Okonkwo",
+          "unlockedDisplayName": "Admiral Okonkwo",
+          "unlockedIconId": "achievement_story_meet_okonkwo.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/15be3719856d79de7e3a3ea7df1195c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_meet_survivalists_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/f275eee83f36893df4ba4e57926301fd",
+          "name": "achievement_story_meet_survivalists",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet the Survivalists",
+          "unlockedDisplayName": "The Survivalists",
+          "unlockedIconId": "achievement_story_meet_survivalists.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c79bda99f59080c736ab20706ed824d2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Meet Tesuo",
+          "lockedDisplayName": "Tetsuo",
+          "lockedIconId": "achievement_story_meet_tetsuo_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/d970d2b47643371f65e6c58c8f104b80",
+          "name": "achievement_story_meet_tetsuo",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet Tesuo",
+          "unlockedDisplayName": "Tetsuo",
+          "unlockedIconId": "achievement_story_meet_tetsuo.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/deaea2da887ac0a759fe44d64611340f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Meet General Vivar",
+          "lockedDisplayName": "General Vivar",
+          "lockedIconId": "achievement_story_meet_vivar_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/2eeb15c226a31e1b7ee09a1e6a1120e6",
+          "name": "achievement_story_meet_vivar",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet General Vivar",
+          "unlockedDisplayName": "General Vivar",
+          "unlockedIconId": "achievement_story_meet_vivar.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/f70b0bade135e5db04da6e2853ec8a15"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Meet Pope Zenon",
+          "lockedDisplayName": "Pope Zenon",
+          "lockedIconId": "achievement_story_meet_zenon_loccked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/6436cad47ab8f46b11e6656293ca50ed",
+          "name": "achievement_story_meet_zenon",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet Pope Zenon",
+          "unlockedDisplayName": "Pope Zenon",
+          "unlockedIconId": "achievement_story_meet_zenon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/db339107bca5447e7abb30b95a4e2ab7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_neon_child_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/4a65e900d5bb694f2788255cb5dd95b2",
+          "name": "achievement_story_neon_child",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet the Neo-N Child",
+          "unlockedDisplayName": "Things persisted in not being what they seemed",
+          "unlockedIconId": "achievement_story_neon_child.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/e8aa0c44423c63f58ae6e855523f3139"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "First awakening dialog played",
+          "lockedDisplayName": "Second Coming",
+          "lockedIconId": "achievement_story_second_awakening_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/ab80830fd5fdfef58240f15e70628434",
+          "name": "achievement_story_second_awakening",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "First awakening dialog played",
+          "unlockedDisplayName": "Second Coming",
+          "unlockedIconId": "achievement_story_second_awakening.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/3135a10cbc9fbb6725be671f375662fa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_see_ganyma_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c3c59a7ed1a14363a4ff46e31a960204",
+          "name": "achievement_story_see_ganyma",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Go back to Ganyma",
+          "unlockedDisplayName": "Back to Ganyma",
+          "unlockedIconId": "achievement_story_see_ganyma.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c27eb5ee75a8c2cb2ddeb62aceac724c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "achievement_story_spare_oberon_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/f3ae35d1e961c5102aad3a91ee25c909",
+          "name": "achievement_story_spare_oberon",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Choose to spare Oberon",
+          "unlockedDisplayName": "Mercy",
+          "unlockedIconId": "achievement_story_spare_oberon.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/42de6aecb6a02cbefdd309acf16ec139"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Takeshi Sung",
+          "lockedDisplayName": "The Impersonator",
+          "lockedIconId": "achievement_unlock_officer_as_1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/28b09a6d9d4b693d949f5fa7fa1ce91f",
+          "name": "achievement_unlock_officer_as_1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Takeshi Sung",
+          "unlockedDisplayName": "The Impersonator",
+          "unlockedIconId": "achievement_unlock_officer_as_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/973f16805b0b5f76f6d66b5a0d5dd750"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Hiro Yoon",
+          "lockedDisplayName": "The Kid",
+          "lockedIconId": "achievement_unlock_officer_as_2_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/9507111182cea26ce7dd753dc8a132f0",
+          "name": "achievement_unlock_officer_as_2",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Hiro Yoon",
+          "unlockedDisplayName": "The Kid",
+          "unlockedIconId": "achievement_unlock_officer_as_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/5c1584346306977230ae3f3597e3cffe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Sister Kalypso",
+          "lockedDisplayName": "The Evangelist",
+          "lockedIconId": "achievement_unlock_officer_church_1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c55d5f3d2193adf668410cea74c2fcca",
+          "name": "achievement_unlock_officer_church_1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Sister Kalypso",
+          "unlockedDisplayName": "The Evangelist",
+          "unlockedIconId": "achievement_unlock_officer_church_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/f6db64baea3ae443274bc40c60bb494b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Brother Korto",
+          "lockedDisplayName": "The Inquisitor",
+          "lockedIconId": "achievement_unlock_officer_church_2_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c36417699eb6e9eb383d10b2d1d0745c",
+          "name": "achievement_unlock_officer_church_2",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Brother Korto",
+          "unlockedDisplayName": "The Inquisitor",
+          "unlockedIconId": "achievement_unlock_officer_church_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/ff6453e260b5a3e3e0daf9883329c411"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Karl P. Opper",
+          "lockedDisplayName": "The Tech Specialist",
+          "lockedIconId": "achievement_unlock_officer_empire_1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/7b94dc08354b8fff173afa0529760727",
+          "name": "achievement_unlock_officer_empire_1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Karl P. Opper",
+          "unlockedDisplayName": "The Tech Specialist",
+          "unlockedIconId": "achievement_unlock_officer_empire_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/8875000980e8f57e0b0e485d2b62ea2e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Kara Moon",
+          "lockedDisplayName": "The Ace Pilot",
+          "lockedIconId": "achievement_unlock_officer_empire_2_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/a195380bd9f1682b5f2b1016819b09f4",
+          "name": "achievement_unlock_officer_empire_2",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Kara Moon",
+          "unlockedDisplayName": "The Ace Pilot",
+          "unlockedIconId": "achievement_unlock_officer_empire_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/791e96aaac7c1aa175fe82a3c8fedfed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Saul Bayardo",
+          "lockedDisplayName": "The Tech Med",
+          "lockedIconId": "achievement_unlock_officer_kb_1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/b258d6f58922dbfaf5c62712f350f7e5",
+          "name": "achievement_unlock_officer_kb_1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Saul Bayardo",
+          "unlockedDisplayName": "The Tech Med",
+          "unlockedIconId": "achievement_unlock_officer_kb_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/795cf1da0bb26d901b3789d13671597a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Joe D. Redd",
+          "lockedDisplayName": "The Mech Soldier",
+          "lockedIconId": "achievement_unlock_officer_kb_2_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/25181a32383264ea7f1854e8ed0b176e",
+          "name": "achievement_unlock_officer_kb_2",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Joe D. Redd",
+          "unlockedDisplayName": "The Mech Soldier",
+          "unlockedIconId": "achievement_unlock_officer_kb_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/242f991f7fb8aceb51f3b46a775829fd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Maximus Akai",
+          "lockedDisplayName": "The lucky charm",
+          "lockedIconId": "achievement_unlock_officer_kickstarter_1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/2ee6bb0631e36232112108ed56f56881",
+          "name": "achievement_unlock_officer_kickstarter_1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Maximus Akai",
+          "unlockedDisplayName": "The lucky charm",
+          "unlockedIconId": "achievement_unlock_officer_kickstarter_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/e3f6feb64a660507c0608a0b6a0f00bb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Unlock T\u016bmatauenga",
+          "lockedDisplayName": "The Blade",
+          "lockedIconId": "achievement_unlock_officer_phalanx_1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/a6d409c7071b58d5970a7e4ea97b2ff3",
+          "name": "achievement_unlock_officer_phalanx_1",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock T\u016bmatauenga",
+          "unlockedDisplayName": "The Blade",
+          "unlockedIconId": "achievement_unlock_officer_phalanx_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/177c5eb4c4ac3c736a407e08c744550f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Unlock Sekhmet",
+          "lockedDisplayName": "The Ghost",
+          "lockedIconId": "achievement_unlock_officer_phalanx_2_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/5dec92b406fcc6c2795874ace2670fda",
+          "name": "achievement_unlock_officer_phalanx_2",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Sekhmet",
+          "unlockedDisplayName": "The Ghost",
+          "unlockedIconId": "achievement_unlock_officer_phalanx_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/bbe1ce4ea29633e2fc0afc059645e1a9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Anton N. Onymus",
+          "lockedDisplayName": "The Anonymous",
+          "lockedIconId": "achievement_unlock_officer_pirate_1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/2d2584751f6986a09a9f8d31756da383",
+          "name": "achievement_unlock_officer_pirate_1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Anton N. Onymus",
+          "unlockedDisplayName": "The Anonymous",
+          "unlockedIconId": "achievement_unlock_officer_pirate_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/de01f857813181f4560ddf86be5f38b7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Mina Silk",
+          "lockedDisplayName": "The Smuggler",
+          "lockedIconId": "achievement_unlock_officer_pirate_2_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/3a52bfffddeea6641159cb2e00638c70",
+          "name": "achievement_unlock_officer_pirate_2",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Mina Silk",
+          "unlockedDisplayName": "The Smuggler",
+          "unlockedIconId": "achievement_unlock_officer_pirate_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/65387ced9f525cb963342be5e530cfbe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Unlock Pragma Kepharel",
+          "lockedDisplayName": "The Extractor",
+          "lockedIconId": "achievement_unlock_officer_pragmah_1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/2df390b2644de174dcba0c01cb456716",
+          "name": "achievement_unlock_officer_pragmah_1",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Pragma Kepharel",
+          "unlockedDisplayName": "The Extractor",
+          "unlockedIconId": "achievement_unlock_officer_pragmah_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/afdfec2b8f64cbf232528d3e1e57bbee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Unlock Pragma Melchizedek",
+          "lockedDisplayName": "The Executioner",
+          "lockedIconId": "achievement_unlock_officer_pragmah_2_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/2987bc15decaff68695a8080b731ec86",
+          "name": "achievement_unlock_officer_pragmah_2",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Pragma Melchizedek",
+          "unlockedDisplayName": "The Executioner",
+          "unlockedIconId": "achievement_unlock_officer_pragmah_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/cee7088f28b10fe4add7e089dc20597f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Makk",
+          "lockedDisplayName": "The Crazy Repairman",
+          "lockedIconId": "achievement_unlock_officer_scrapper_1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/877f475e8c182dfb76d828afbad04d2b",
+          "name": "achievement_unlock_officer_scrapper_1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Makk",
+          "unlockedDisplayName": "The Crazy Repairman",
+          "unlockedIconId": "achievement_unlock_officer_scrapper_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/e0ecbf96daa74bfc4b75d86a14f41655"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Weezz",
+          "lockedDisplayName": "The Weasel",
+          "lockedIconId": "achievement_unlock_officer_scrapper_2_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/d09a225d5245d4d384c8a2593d4eb54e",
+          "name": "achievement_unlock_officer_scrapper_2",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Weezz",
+          "unlockedDisplayName": "The Weasel",
+          "unlockedIconId": "achievement_unlock_officer_scrapper_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/d07485ab1c69f496dac80146198d3d22"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Unlock the Phalanx special Battleship",
+          "lockedDisplayName": "Soldiers of Fortune",
+          "lockedIconId": "achievement_unlock_phalanx_battleship_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/6b831258ca43f219f25f212c2dd3808b",
+          "name": "achievement_unlock_phalanx_battleship",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the Phalanx special Battleship",
+          "unlockedDisplayName": "Soldiers of Fortune",
+          "unlockedIconId": "achievement_unlock_phalanx_battleship.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/734aedc48f4192d4bfb0d9d6fb7ae0f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Unlock the Prag Mah special Battleship",
+          "lockedDisplayName": "Hand of the Emperor",
+          "lockedIconId": "achievement_unlock_pragmah_battleship_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/a6fa1e6c2d32cef38c6388044c8add08",
+          "name": "achievement_unlock_pragmah_battleship",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the Prag Mah special Battleship",
+          "unlockedDisplayName": "Hand of the Emperor",
+          "unlockedIconId": "achievement_unlock_pragmah_battleship.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/7f5612c6e8d48d19634ca81c0cf81168"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with all Battleships, inluding Kronos and Horus Classes",
+          "lockedDisplayName": "Savior",
+          "lockedIconId": "achievement_win_all_chapers_with_all_bs_dlc_included_easy_normal_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/6ebb281b7103e604ebbd48cf28ea81fd",
+          "name": "achievement_win_all_chapers_with_all_bs_dlc_included_easy_normal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with all Battleships, inluding Kronos and Horus Classes",
+          "unlockedDisplayName": "Savior",
+          "unlockedIconId": "achievement_win_all_chapers_with_all_bs_dlc_included_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/714ebd38e71dd230e7c98dc329fb5598"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all chapters in hard difficulty with all Battleships, inluding Kronos and Horus Classes",
+          "lockedDisplayName": "The God of War",
+          "lockedIconId": "achievement_win_all_chapers_with_all_bs_dlc_included_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/9e638befa0882d24bb94599a4ba13cba",
+          "name": "achievement_win_all_chapers_with_all_bs_dlc_included_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with all Battleships, inluding Kronos and Horus Classes",
+          "unlockedDisplayName": "The God of War",
+          "unlockedIconId": "achievement_win_all_chapers_with_all_bs_dlc_included_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/bf78fac4ab244a9a153827b5525ff8d4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with all regular Battleships",
+          "lockedDisplayName": "Liberator",
+          "lockedIconId": "achievement_win_all_chapers_with_all_bs_easy_normal_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/1074f3f9f538b20fc2852bc9f8b66bb4",
+          "name": "achievement_win_all_chapers_with_all_bs_easy_normal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with all regular Battleships",
+          "unlockedDisplayName": "Liberator",
+          "unlockedIconId": "achievement_win_all_chapers_with_all_bs_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/d068ec8b342c28452b2d7463964450fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in hard difficulty with all regular Battleships",
+          "lockedDisplayName": "The Art of War",
+          "lockedIconId": "achievement_win_all_chapers_with_all_bs_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/cc26639efd2e9e281b837d5a41cb1464",
+          "name": "achievement_win_all_chapers_with_all_bs_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with all regular Battleships",
+          "unlockedDisplayName": "The Art of War",
+          "unlockedIconId": "achievement_win_all_chapers_with_all_bs_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/414482e35599b0ab01cacb7419dad47c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with Geno Class Battleship",
+          "lockedDisplayName": "Geno Mastery",
+          "lockedIconId": "achievement_win_all_chapers_with_as_easy_normal_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/6673981e07aa1e60351074e6f670a2ef",
+          "name": "achievement_win_all_chapers_with_as_easy_normal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with Geno Class Battleship",
+          "unlockedDisplayName": "Geno Mastery",
+          "unlockedIconId": "achievement_win_all_chapers_with_as_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/49421f525f29cc95a42f035ffec82501"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in hard difficulty with Geno Class Battleship",
+          "lockedDisplayName": "Geno Supremacy",
+          "lockedIconId": "achievement_win_all_chapers_with_as_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/9f82d44afb6036d8e3cac6bbbef05954",
+          "name": "achievement_win_all_chapers_with_as_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with Geno Class Battleship",
+          "unlockedDisplayName": "Geno Supremacy",
+          "unlockedIconId": "achievement_win_all_chapers_with_as_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/22a53d3c05519a1f22536e75c24dade8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with Jericho Class Battleship",
+          "lockedDisplayName": "Jericho Mastery",
+          "lockedIconId": "achievement_win_all_chapers_with_church_easy_normal_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/322b08aeadc2ecff48ef98a57d996575",
+          "name": "achievement_win_all_chapers_with_church_easy_normal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with Jericho Class Battleship",
+          "unlockedDisplayName": "Jericho Mastery",
+          "unlockedIconId": "achievement_win_all_chapers_with_church_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/902a9dfc8fd568ac87cb48aa73b2f530"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in hard difficulty with Jericho Class Battleship",
+          "lockedDisplayName": "Jericho Supremacy",
+          "lockedIconId": "achievement_win_all_chapers_with_church_easy_normal.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/178ce9204cff5389a1ae75a1bc7172ff",
+          "name": "achievement_win_all_chapers_with_church_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with Jericho Class Battleship",
+          "unlockedDisplayName": "Jericho Supremacy",
+          "unlockedIconId": "achievement_win_all_chapers_with_church_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/bbfc4d74f711ea21f3d4e1b4b2ed02d1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with Hammer Class Battleship",
+          "lockedDisplayName": "Hammer Mastery",
+          "lockedIconId": "achievement_win_all_chapers_with_kb_easy_normal.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/d56fb02a5fba1188bf4c5684c44fc6d5",
+          "name": "achievement_win_all_chapers_with_kb_easy_normal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with Hammer Class Battleship",
+          "unlockedDisplayName": "Hammer Mastery",
+          "unlockedIconId": "achievement_win_all_chapers_with_kb_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/d56fb02a5fba1188bf4c5684c44fc6d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in hard difficulty with Hammer Class Battleship",
+          "lockedDisplayName": "Hammer Supremacy",
+          "lockedIconId": "achievement_win_all_chapers_with_kb_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/36506a2df19778dc4b0941d509e4522e",
+          "name": "achievement_win_all_chapers_with_kb_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with Hammer Class Battleship",
+          "unlockedDisplayName": "Hammer Supremacy",
+          "unlockedIconId": "achievement_win_all_chapers_with_kb_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/dc23128d17ea25e3193637a9487252e6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with Horus Class Battleship",
+          "lockedDisplayName": "Horus Mastery",
+          "lockedIconId": "achievement_win_all_chapers_with_pirate_easy_normal_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/9c5fb0c3297b1cf9e200a4129c575ba3",
+          "name": "achievement_win_all_chapers_with_phalanx_easy_normal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with Horus Class Battleship",
+          "unlockedDisplayName": "Horus Mastery",
+          "unlockedIconId": "achievement_win_all_chapers_with_pragmah_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/86ae28bc2435f9c7ab538eed3be71768"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all chapters in hard difficulty with Horus Class Battleship",
+          "lockedDisplayName": "Horus Supremacy",
+          "lockedIconId": "achievement_win_all_chapers_with_phalanx_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/70578c0acbb8c52125fdc798d718f817",
+          "name": "achievement_win_all_chapers_with_phalanx_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with Horus Class Battleship",
+          "unlockedDisplayName": "Horus Supremacy",
+          "unlockedIconId": "achievement_win_all_chapers_with_phalanx_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/ddce4fca1722bc4a27317696871337aa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with Void Class Battleship",
+          "lockedDisplayName": "Void Mastery",
+          "lockedIconId": "achievement_win_all_chapers_with_pirate_easy_normal_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/4a589e00ed22ab87c8d564d3ac7006ca",
+          "name": "achievement_win_all_chapers_with_pirate_easy_normal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with Void Class Battleship",
+          "unlockedDisplayName": "Void Mastery",
+          "unlockedIconId": "achievement_win_all_chapers_with_pirate_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/9fa5e94560988e860ec495962891f087"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in hard difficulty with Void Class Battleship",
+          "lockedDisplayName": "Void Supremacy",
+          "lockedIconId": "achievement_win_all_chapers_with_pirate_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/808b7c78554035793bfaa8db2767314b",
+          "name": "achievement_win_all_chapers_with_pirate_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with Void Class Battleship",
+          "unlockedDisplayName": "Void Supremacy",
+          "unlockedIconId": "achievement_win_all_chapers_with_pirate_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/e9b6670948841ed3da9362a92c8799bd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with Kronos Class Battleship",
+          "lockedDisplayName": "Kronos Mastery",
+          "lockedIconId": "achievement_win_all_chapers_with_pragmah_easy_normal_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/351d8360f513867b8ad8e8d4764caff8",
+          "name": "achievement_win_all_chapers_with_pragmah_easy_normal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with Kronos Class Battleship",
+          "unlockedDisplayName": "Kronos Mastery",
+          "unlockedIconId": "achievement_win_all_chapers_with_pragmah_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/dc060aa057f6d74c628b636dc004de4b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all chapters in hard difficulty with Kronos Class Battleship",
+          "lockedDisplayName": "Kronos Supremacy",
+          "lockedIconId": "achievement_win_all_chapers_with_pragmah_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/b3af75ce45132657a0e22f3c8feede37",
+          "name": "achievement_win_all_chapers_with_pragmah_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with Kronos Class Battleship",
+          "unlockedDisplayName": "Kronos Supremacy",
+          "unlockedIconId": "achievement_win_all_chapers_with_pragmah_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/c1fb351d590038120475d07580212b3c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with Kaos Class Battleship",
+          "lockedDisplayName": "Kaos Mastery",
+          "lockedIconId": "achievement_win_all_chapers_with_scrapper_easy_normal_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/98111679d33b0236c43759f93f2fcf91",
+          "name": "achievement_win_all_chapers_with_scrapper_easy_normal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with Kaos Class Battleship",
+          "unlockedDisplayName": "Kaos Mastery",
+          "unlockedIconId": "achievement_win_all_chapers_with_scrapper_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/90eac47311b0a4d23e98de6731b3a9ed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in hard difficulty with Kaos Class Battleship",
+          "lockedDisplayName": "Kaos Supremacy",
+          "lockedIconId": "achievement_win_all_chapers_with_scrapper_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/9d9d2d11553788beea4f2d6b84ad960b",
+          "name": "achievement_win_all_chapers_with_scrapper_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with Kaos Class Battleship",
+          "unlockedDisplayName": "Kaos Supremacy",
+          "unlockedIconId": "achievement_win_all_chapers_with_scrapper_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/a35f8938c43f9e4970fb81f5d315416c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in easy or normal difficulty with Excelsior Class Battleship",
+          "lockedDisplayName": "Excelsior Mastery",
+          "lockedIconId": "achievement_win_all_chapers_with_starter_easy_normal_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/bc0681c2b78a3d7765600f748388fb49",
+          "name": "achievement_win_all_chapers_with_starter_easy_normal",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in easy or normal difficulty with Excelsior Class Battleship",
+          "unlockedDisplayName": "Excelsior Mastery",
+          "unlockedIconId": "achievement_win_all_chapers_with_starter_easy_normal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/07dac1d3464e073ed0e77d20dce0161d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all chapters in hard difficulty with Excelsior Class Battleship",
+          "lockedDisplayName": "Excelsior Supremacy",
+          "lockedIconId": "achievement_win_all_chapers_with_starter_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/7a5e37ed319185080ff19079f3d347b8",
+          "name": "achievement_win_all_chapers_with_starter_hard",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all chapters in hard difficulty with Excelsior Class Battleship",
+          "unlockedDisplayName": "Excelsior Supremacy",
+          "unlockedIconId": "achievement_win_all_chapers_with_starter_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/4f046380d15d51644b3b1ef9211dc05d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat sector 1 Boss",
+          "lockedDisplayName": "Jeef Skeejj",
+          "lockedIconId": "achievement_win_boss_sector_1_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/694db00b845e5899a3a451a8cc875d29",
+          "name": "achievement_win_boss_sector_1",
+          "rarity": {
+            "percent": 45
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Beat sector 1 Boss",
+          "unlockedDisplayName": "Jeef Skeejj",
+          "unlockedIconId": "achievement_win_boss_sector_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/cb6d0918cdea04439cb04134f6dd8e3a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat sector 2 Boss",
+          "lockedDisplayName": "Jeef Skagg",
+          "lockedIconId": "achievement_win_boss_sector_2_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/1692188036d3e12aea9dd7271fc61ab8",
+          "name": "achievement_win_boss_sector_2",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Beat sector 2 Boss",
+          "unlockedDisplayName": "Jeef Skagg",
+          "unlockedIconId": "achievement_win_boss_sector_2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/0e7a00e3db3bbf79e46d7fb8d1f46a65"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win an expedition while losing all commandos",
+          "lockedDisplayName": "Survivor",
+          "lockedIconId": "achievement_win_expedition_all_commandos_dead_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/2840685116429712b23c7eda46871e3c",
+          "name": "achievement_win_expedition_all_commandos_dead",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win an expedition while losing all commandos",
+          "unlockedDisplayName": "Survivor",
+          "unlockedIconId": "achievement_win_expedition_all_commandos_dead.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/eea6ecbf99413bc8242d2368a5ef2df8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win an expedition with a predicament without any commando loss",
+          "lockedDisplayName": "Plan for the worst",
+          "lockedIconId": "achievement_win_expedition_with_monster_noloss_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/9d864c8f9c33b8dbd8cf73212aae295f",
+          "name": "achievement_win_expedition_with_monster_noloss",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win an expedition with a predicament without any commando loss",
+          "unlockedDisplayName": "Plan for the worst",
+          "unlockedIconId": "achievement_win_expedition_with_monster_noloss.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/419a7466ec085e63999b6004edfb961c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win an expedition without any commando loss",
+          "lockedDisplayName": "Careful planning",
+          "lockedIconId": "achievement_win_expedition_without_monster_noloss_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/795dabf81eee7f20db267e14bcbcd770",
+          "name": "achievement_win_expedition_without_monster_noloss",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win an expedition without any commando loss",
+          "unlockedDisplayName": "Careful planning",
+          "unlockedIconId": "achievement_win_expedition_without_monster_noloss.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/a4a9d404dcfc6ea598f6c0809b579e98"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a run in hard difficulty",
+          "lockedDisplayName": "The greatest admiral of all time",
+          "lockedIconId": "achievement_win_run_hard_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/43933cdbf0ec1dd0cad86bae0c0f08b6",
+          "name": "achievement_win_run_hard",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run in hard difficulty",
+          "unlockedDisplayName": "The greatest admiral of all time",
+          "unlockedIconId": "achievement_win_run_hard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/7559ba2ff7d5fc6ff2765bde46c5696a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a run with the Geno Class Battleship",
+          "lockedDisplayName": "Geno Rule",
+          "lockedIconId": "achievement_win_run_with_as_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/37db5b05f3dbbb50f1d9a94c60d11a26",
+          "name": "achievement_win_run_with_as",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run with the Geno Class Battleship",
+          "unlockedDisplayName": "Geno Rule",
+          "unlockedIconId": "achievement_win_run_with_as.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/a5a17343e983bbe54561025b8bc3cfd0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a run with the Jericho Class Battleship",
+          "lockedDisplayName": "Jericho Rule",
+          "lockedIconId": "achievement_win_run_with_church_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/9ae3313927c09534d6617bcd42c04f99",
+          "name": "achievement_win_run_with_church",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run with the Jericho Class Battleship",
+          "unlockedDisplayName": "Jericho Rule",
+          "unlockedIconId": "achievement_win_run_with_church.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/75f3ca3e16e3c95ccb9537c2539036ee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a run with the Hammer Class Battleship",
+          "lockedDisplayName": "Hammer Rule",
+          "lockedIconId": "achievement_win_run_with_kb_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/4c29fc2d6842b5a82f848fc35175b41f",
+          "name": "achievement_win_run_with_kb",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run with the Hammer Class Battleship",
+          "unlockedDisplayName": "Hammer Rule",
+          "unlockedIconId": "achievement_win_run_with_kb.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/258d3a1b49fd00f598ea298cda8a5e8d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish a run with the Horus Class Battleship",
+          "lockedDisplayName": "Horus Rule",
+          "lockedIconId": "achievement_win_run_with_phalanx_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/be71c70b97316ed244543862f9f32bb8",
+          "name": "achievement_win_run_with_phalanx",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run with the Horus Class Battleship",
+          "unlockedDisplayName": "Horus Rule",
+          "unlockedIconId": "achievement_win_run_with_phalanx.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/1e773d536fec48ddaf35b9a761e7dadd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a run with the Void Class Battleship",
+          "lockedDisplayName": "Void Rule",
+          "lockedIconId": "achievement_win_run_with_pirate_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/3d79377e3b27362956dce37114ab75d1",
+          "name": "achievement_win_run_with_pirate",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run with the Void Class Battleship",
+          "unlockedDisplayName": "Void Rule",
+          "unlockedIconId": "achievement_win_run_with_pirate.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/7b4addc2d38943dbe805980a6856b7ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish a run with the Kronos Class Battleship",
+          "lockedDisplayName": "Kronos Rule",
+          "lockedIconId": "achievement_win_run_with_pragmah_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/7597cb90daa226b0310226978d573539",
+          "name": "achievement_win_run_with_pragmah",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run with the Kronos Class Battleship",
+          "unlockedDisplayName": "Kronos Rule",
+          "unlockedIconId": "achievement_win_run_with_pragmah.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/f844626e2455bde9e01f4b913ca5da5e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a run with the Kaos Class Battleship",
+          "lockedDisplayName": "Kaos Rule",
+          "lockedIconId": "achievement_win_run_with_scrapper_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/f886eaaef34222b0da2cd7c4714855bc",
+          "name": "achievement_win_run_with_scrapper",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run with the Kaos Class Battleship",
+          "unlockedDisplayName": "Kaos Rule",
+          "unlockedIconId": "achievement_win_run_with_scrapper.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/4ea7b73c07e3782a38ab81ab3393c505"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a run with the Excelsior Class Battleship",
+          "lockedDisplayName": "Excelsior Rule",
+          "lockedIconId": "achievement_win_run_with_starter_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/846a1ccfb9144a1cbdb4f8ffd151494d",
+          "name": "achievement_win_run_with_starter",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run with the Excelsior Class Battleship",
+          "unlockedDisplayName": "Excelsior Rule",
+          "unlockedIconId": "achievement_win_run_with_starter.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1c5b6c3b9d5e42cbbf305ca7b2da9df5/0a4fc789eb0143c29296de79df5387ab/icons/9f0585e7302e76f365da26778c77ac16"
+        }
+      }
+    ],
+    "namespace": "0a4fc789eb0143c29296de79df5387ab",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 79,
+    "total_product_xp": 1160
+  },
+  "app_name": "18fafa2d70d64831ab500a9d65ba9ab8",
+  "app_title": "Crying Suns",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "18fafa2d70d64831ab500a9d65ba9ab8",
+      "asset_id": "18fafa2d70d64831ab500a9d65ba9ab8",
+      "build_version": "3.0.1.20-WIN64",
+      "catalog_item_id": "5039810677ba47b4bf63dec4db6fb6a9",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "0a4fc789eb0143c29296de79df5387ab",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567Ix6YVCuT9rkMpl6LKPaJkOIs",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2020-06-30T15:50:20.468Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudExcludeList": {
+        "type": "STRING",
+        "value": "backup_*"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Alt Shift/Crying Suns/saves/save0/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/unity.Alt Shift.Crying Suns/saves/save0/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "CryingSuns"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "0a4fc789eb0143c29296de79df5387ab"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Crying Suns",
+    "developer": "Alt Shift",
+    "developerId": "o-c3x59pq4j3hwgbhzr6ymj8xprur9wl",
+    "endOfSupport": false,
+    "entitlementName": "5039810677ba47b4bf63dec4db6fb6a9",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "5039810677ba47b4bf63dec4db6fb6a9",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "fe76927669c4b3d6e03da9d614693a9c",
+        "size": 527448,
+        "type": "DieselGameBox",
+        "uploadedDate": "2020-10-06T22:48:42.952Z",
+        "url": "https://cdn1.epicgames.com/0a4fc789eb0143c29296de79df5387ab/item/EGS_CryingSunsisatacticalroguelite_AltShift_S1-2560x1440-fe76927669c4b3d6e03da9d614693a9c.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "cade755556a8d2b988626591b9464449",
+        "size": 361774,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2020-10-06T22:48:45.798Z",
+        "url": "https://cdn1.epicgames.com/0a4fc789eb0143c29296de79df5387ab/item/EGS_CryingSunsisatacticalroguelite_AltShift_S2-1200x1600-cade755556a8d2b988626591b9464449.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-07-30T13:37:47.326Z",
+    "mainGameItemList": [],
+    "namespace": "0a4fc789eb0143c29296de79df5387ab",
+    "releaseInfo": [
+      {
+        "appId": "18fafa2d70d64831ab500a9d65ba9ab8",
+        "dateAdded": "2020-06-30T00:00:00.000Z",
+        "id": "934d22ccb93d4a2da2aa78194026be23",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "status": "ACTIVE",
+    "title": "Crying Suns",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

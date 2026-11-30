@@ -1,0 +1,958 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "7gko43",
+        "isBase": true,
+        "totalAchievements": 31,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 180,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your luchador mask is in the mail",
+          "lockedDisplayName": "Hero of Mexico",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_0",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Your luchador mask is in the mail",
+          "unlockedDisplayName": "Hero of Mexico",
+          "unlockedIconId": "Guac_TROP000_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/1bab696bed21018a260404ab09d0f8ea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become a Luchador",
+          "lockedDisplayName": "Viva La Resurrecci\u00f3n",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_1",
+          "rarity": {
+            "percent": 71
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Become a Luchador",
+          "unlockedDisplayName": "Viva La Resurrecci\u00f3n",
+          "unlockedIconId": "Guac_TROP001_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/bb92c69b4ce73d7fb9fb89572436b66b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve a 125 Hit Combo\tEx\u00e9cution",
+          "lockedDisplayName": "Combo Nerd",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_10",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Achieve a 125 Hit Combo\tEx\u00e9cution",
+          "unlockedDisplayName": "Combo Nerd",
+          "unlockedIconId": "Guac_TROP010_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/27f6ad84845c3c9be5fad1a22b5a9078"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become a Chicken",
+          "lockedDisplayName": "Pollo Power",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_11",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Become a Chicken",
+          "unlockedDisplayName": "Pollo Power",
+          "unlockedIconId": "Guac_TROP011_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c1c01b5d7b8bfd9ba036d6e06591080d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Break Uay Chivo's fake statue in the Tule Tree",
+          "lockedDisplayName": "Last Straw",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_12",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Break Uay Chivo's fake statue in the Tule Tree",
+          "unlockedDisplayName": "Last Straw",
+          "unlockedIconId": "Guac_TROP012_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/f109667b3d700d158540a8de66b9b592"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Start a New Game on Save Slot #2",
+          "lockedDisplayName": "Next-gen!!",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_13",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Start a New Game on Save Slot #2",
+          "unlockedDisplayName": "Next-gen!!",
+          "unlockedIconId": "Guac_TROP013_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/934978dca9c3f8cd46364d201dde000a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the first Combo Chicken Challenge",
+          "lockedDisplayName": "Do or Do Not",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_14",
+          "rarity": {
+            "percent": 42
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the first Combo Chicken Challenge",
+          "unlockedDisplayName": "Do or Do Not",
+          "unlockedIconId": "Guac_TROP014_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/39c5bdbf26c1ee9d7c9e8faf728d09ab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat El Trio de la Muerte",
+          "lockedDisplayName": "No Encore!",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_15",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat El Trio de la Muerte",
+          "unlockedDisplayName": "No Encore!",
+          "unlockedIconId": "Guac_TROP015_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/d146bd128d3b34ba3dfb5396f4609c2d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat an enemy using the Pollo Bomb",
+          "lockedDisplayName": "Cock of the Walk",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_16",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat an enemy using the Pollo Bomb",
+          "unlockedDisplayName": "Cock of the Walk",
+          "unlockedIconId": "Guac_TROP016_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/21b7724053f8ad332b61c417a88f9595"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat a Skeleton Luchador",
+          "lockedDisplayName": "Main Event",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_17",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat a Skeleton Luchador",
+          "unlockedDisplayName": "Main Event",
+          "unlockedIconId": "Guac_TROP017_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/6c540bca6d6835b078ece87ca2c507b0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 20 Enemies in a single INTENSO sequence",
+          "lockedDisplayName": "That was INTENSE",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_18",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 20 Enemies in a single INTENSO sequence",
+          "unlockedDisplayName": "That was INTENSE",
+          "unlockedIconId": "Guac_TROP018_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/7c672a403a2a6db6a9ade47c5d08033a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete All Side Quests",
+          "lockedDisplayName": "Lore Master",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_19",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete All Side Quests",
+          "unlockedDisplayName": "Lore Master",
+          "unlockedIconId": "Guac_TROP019_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/4f917ae94532deb3788d3c16ee067162"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill the Alebrije",
+          "lockedDisplayName": "That's one big Gato Frito",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_2",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill the Alebrije",
+          "unlockedDisplayName": "That's one big Gato Frito",
+          "unlockedIconId": "Guac_TROP002_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/f0d9bed47b4d54ab0b6d8c0d7d7bb846"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase 20 Upgrades from the Shop",
+          "lockedDisplayName": "I Have The Power",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_20",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase 20 Upgrades from the Shop",
+          "unlockedDisplayName": "I Have The Power",
+          "unlockedIconId": "Guac_TROP020_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c3a1d3f242ca2af4286ef5320d66633e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find an orb",
+          "lockedDisplayName": "Got to catch them all",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_21",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find an orb",
+          "unlockedDisplayName": "Got to catch them all",
+          "unlockedIconId": "Guac_TROP021_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/2c38a15329f6b91682c09eeb6a1a473b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Combo Chicken quest",
+          "lockedDisplayName": "Poncho'd Out",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_22",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Combo Chicken quest",
+          "unlockedDisplayName": "Poncho'd Out",
+          "unlockedIconId": "Guac_TROP022_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/fe9c844115855b53307241d887fd9682"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn a Bronze Medal in all Infierno challenges",
+          "lockedDisplayName": "Heavyweight",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_23",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn a Bronze Medal in all Infierno challenges",
+          "unlockedDisplayName": "Heavyweight",
+          "unlockedIconId": "Guac_TROP023_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/7dea3304a262859de3b04d5d3b9ebf5c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve a 200 Hit Combo",
+          "lockedDisplayName": "The Never Ending Combo",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_24",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Achieve a 200 Hit Combo",
+          "unlockedDisplayName": "The Never Ending Combo",
+          "unlockedIconId": "Guac_TROP024_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/6a09b302418a6a22926c38b4da42608d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 110,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the game on Hard mode",
+          "lockedDisplayName": "That was Hard Mode?",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_25",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Defeat the game on Hard mode",
+          "unlockedDisplayName": "That was Hard Mode?",
+          "unlockedIconId": "Guac_TROP025_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/9d02f3945cec7eab651571ba1cd2435e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 110,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve 100% completion in all areas",
+          "lockedDisplayName": "Who put these here???",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_26",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Achieve 100% completion in all areas",
+          "unlockedDisplayName": "Who put these here???",
+          "unlockedIconId": "Guac_TROP026_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/7911201c6c46e0a95abdd5762f2c2937"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 110,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/babab5c5b33cb335b11613fa5fbbdcea",
+          "name": "EAwards_27",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Access the alternative ending (collect all orbs)",
+          "unlockedDisplayName": "El Savior",
+          "unlockedIconId": "Guac_TROP027_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/84d223c0214c833b306f083d788ad2af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 110,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn a Gold Medal in all Infierno challenges",
+          "lockedDisplayName": "World Champion",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_28",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Earn a Gold Medal in all Infierno challenges",
+          "unlockedDisplayName": "World Champion",
+          "unlockedIconId": "Guac_TROP028_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/860139d26a4320569421c9e8a1ce00a5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Calaca with full health in Diablo's Suit",
+          "lockedDisplayName": "The Devil wears Revenge!",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_29",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Calaca with full health in Diablo's Suit",
+          "unlockedDisplayName": "The Devil wears Revenge!",
+          "unlockedIconId": "Guac_TROP029_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/5af8093f8b2efc307dafa78a23d09fd6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Redeem X'tabay",
+          "lockedDisplayName": "X'tabay-Bye",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_3",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Redeem X'tabay",
+          "unlockedDisplayName": "X'tabay-Bye",
+          "unlockedIconId": "Guac_TROP003_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/03402da084c1d7b42780122e4eb98f6b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Calaca",
+          "lockedDisplayName": "Boom-Shack-Calaca",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_30",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat Calaca",
+          "unlockedDisplayName": "Boom-Shack-Calaca",
+          "unlockedIconId": "Guac_TROP030_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/66ec2b49ea1b28063cecd72cc49d31af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Flame Face",
+          "lockedDisplayName": "Snuffed Out",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_4",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Flame Face",
+          "unlockedDisplayName": "Snuffed Out",
+          "unlockedIconId": "Guac_TROP004_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/dddf451940cd28279b65efbc715bf96c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Jaguar Javier",
+          "lockedDisplayName": "Licking his Wounds",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_5",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Jaguar Javier",
+          "unlockedDisplayName": "Licking his Wounds",
+          "unlockedIconId": "Guac_TROP005_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/9898a2fbaed98f0a37a4a1db073e08cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Uay Chivo's INTENSO training",
+          "lockedDisplayName": "Power Within",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_6",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Uay Chivo's INTENSO training",
+          "unlockedDisplayName": "Power Within",
+          "unlockedIconId": "Guac_TROP006_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/ae8a3ca4358bed9f040fd969c352af10"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat a Chupacabra using only Slam",
+          "lockedDisplayName": "I swat you",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_7",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat a Chupacabra using only Slam",
+          "unlockedDisplayName": "I swat you",
+          "unlockedIconId": "Guac_TROP007_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/1edaa0989d7d50fe700725617e971ae9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat an arena without taking any damage",
+          "lockedDisplayName": "Flawless",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_8",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat an arena without taking any damage",
+          "unlockedDisplayName": "Flawless",
+          "unlockedIconId": "Guac_TROP008_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/a78751f1a849222a59a399d97703e0e7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find 100% of the hidden items in a single area",
+          "lockedDisplayName": "Nooks and Crannies",
+          "lockedIconId": "Guac_TROPLCK_result.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/c5378abc569932d9ed84b8f4cdd3096c",
+          "name": "EAwards_9",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find 100% of the hidden items in a single area",
+          "unlockedDisplayName": "Nooks and Crannies",
+          "unlockedIconId": "Guac_TROP009_result.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7041a1ca4ed543459b95d78887047bd9/f5d9b93771214e4cbd60506539d1cfc6/icons/ce51d84324c96abcf9fe847d105d1bf2"
+        }
+      }
+    ],
+    "namespace": "f5d9b93771214e4cbd60506539d1cfc6",
+    "platinum_rarity": {
+      "percent": 0.4
+    },
+    "total_achievements": 31,
+    "total_product_xp": 1000
+  },
+  "app_name": "25b902f42cf04b17bc8a3db2f7292d58",
+  "app_title": "Guacamelee! Super Turbo Championship Edition",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "25b902f42cf04b17bc8a3db2f7292d58",
+      "asset_id": "25b902f42cf04b17bc8a3db2f7292d58",
+      "build_version": "GuacSTCE_29-06-2023_16-43-23+66",
+      "catalog_item_id": "e00cb149a07646d4a02b259a6f295381",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "d9c22674031847daa8ecb223439c1b93"
+      },
+      "namespace": "f5d9b93771214e4cbd60506539d1cfc6",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567gT0AkAFBGJQNQ0mgEqf7sQdf",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-12-20T15:17:54.723Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{UserDir}/GuacameleeSTCE_EGS/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/GuacameleeSTCE_EGS/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "GuacameleeSTCE"
+      }
+    },
+    "description": "Guacamelee! is a Metroidvania-style action-platformer set in a magical Mexican-inspired world. The game draws its inspiration from traditional Mexican culture and folklore, and features many interesting and unique characters.",
+    "developer": "Drinkbox Studios Inc.",
+    "developerId": "o-bpuchurz6ebbygak6r2cksb2yk6dxt",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2023-01-31T19:47:51.561Z",
+        "description": "DevGeneralAudience",
+        "developer": "Drinkbox Studios Inc.",
+        "developerId": "o-bpuchurz6ebbygak6r2cksb2yk6dxt",
+        "endOfSupport": false,
+        "entitlementName": "af761f8a0bb44a2da181086909ef6ffd",
+        "entitlementType": "AUDIENCE",
+        "id": "af761f8a0bb44a2da181086909ef6ffd",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-07-31T13:26:50.438Z",
+        "mainGameItem": {
+          "id": "e00cb149a07646d4a02b259a6f295381",
+          "namespace": "f5d9b93771214e4cbd60506539d1cfc6",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "e00cb149a07646d4a02b259a6f295381",
+            "namespace": "f5d9b93771214e4cbd60506539d1cfc6",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "f5d9b93771214e4cbd60506539d1cfc6",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "DevGeneralAudience",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "e00cb149a07646d4a02b259a6f295381",
+    "entitlementType": "EXECUTABLE",
+    "id": "e00cb149a07646d4a02b259a6f295381",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Guacamelee STCE Offer",
+        "height": 1440,
+        "md5": "ae9fe68d8ab64001ad8e9c85880c9d09",
+        "size": 829558,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-01-31T19:56:55.539Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/7041a1ca4ed543459b95d78887047bd9/guacamelee-stce-n4u61.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Guacamelee STCE Offer",
+        "height": 1600,
+        "md5": "0a04aadb7461b6276ee111858f71d873",
+        "size": 451777,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-01-30T21:30:10.786Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/7041a1ca4ed543459b95d78887047bd9/guacamelee-stce-1a1x9.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-07-31T13:26:50.438Z",
+    "mainGameItemList": [],
+    "namespace": "f5d9b93771214e4cbd60506539d1cfc6",
+    "releaseInfo": [
+      {
+        "appId": "25b902f42cf04b17bc8a3db2f7292d58",
+        "id": "1fb20551b1544433b4176a9e8dd736d1",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Guacamelee! Super Turbo Championship Edition",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

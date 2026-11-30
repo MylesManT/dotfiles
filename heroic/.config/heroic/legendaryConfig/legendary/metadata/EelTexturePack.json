@@ -1,0 +1,2461 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8fdh3of",
+        "isBase": true,
+        "totalAchievements": 82,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Help save Johanka from the most grievous charge of heresy!",
+          "lockedDisplayName": "Angel of Mercy",
+          "lockedIconId": "TROP081.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/24cb6c49968338fcee76a5d2e04253ce",
+          "name": "ASoulSaved",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You saved Johanka for the most grievous charge of heresy. Now she can live happily with Matthias.",
+          "unlockedDisplayName": "Angel of Mercy",
+          "unlockedIconId": "TROP081-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/2b820962a978ac107266ae98f32b628f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Theresa's story.",
+          "lockedDisplayName": "Woman's Lot",
+          "lockedIconId": "TROP074.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/3ba4aa168b3dee44110c8c5c73068a69",
+          "name": "AWomansLot",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You played Theresa's story out to the bitter end.",
+          "unlockedDisplayName": "Woman's Lot",
+          "unlockedIconId": "TROP074-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/0b9ca3251e9a6dfef74988d74508e602"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become addicted to alcohol.",
+          "lockedDisplayName": "Alcoholic",
+          "lockedIconId": "TROP001.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/f065b081661c01bcc69cbdb418e638ea",
+          "name": "Alcoholic",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've become addicted to alcohol.",
+          "unlockedDisplayName": "Alcoholic",
+          "unlockedIconId": "TROP001.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/0536098023aa9977d88701ae80036ef8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Starve for three days.",
+          "lockedDisplayName": "Anorectic",
+          "lockedIconId": "TROP004.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/18d3107c4e84bc85d93d57089cd09a19",
+          "name": "Anorectic",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've starved for three days.",
+          "unlockedDisplayName": "Anorectic",
+          "unlockedIconId": "TROP004-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/f6cc972125fccf6d084d820db5d3f530"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Join Sir Radzig's garrison.",
+          "lockedDisplayName": "Awakening",
+          "lockedIconId": "TROP029.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/5257a302b069df25d7dd1d9f9b77af96",
+          "name": "Awakening",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've joined Sir Radzig's garrison.",
+          "unlockedDisplayName": "Awakening",
+          "unlockedIconId": "TROP029-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/9ad566d006cb929a3472cc99de971cd1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Shirk your morning chores!",
+          "lockedDisplayName": "Bad Girl",
+          "lockedIconId": "TROP075.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/1d43e5736246b49d7b80389d89d4fb3b",
+          "name": "BadGirl",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You didn't do a single thing your father asked.",
+          "unlockedDisplayName": "Bad Girl",
+          "unlockedIconId": "TROP075-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/01417c146c5f0811658c27d368a95d19"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Dance with the Devil.",
+          "lockedDisplayName": "Bad Trip",
+          "lockedIconId": "TROP048.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/aa4c344be0b05eb5328b46debe316501",
+          "name": "BadTrip",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've danced with Satan himself.",
+          "unlockedDisplayName": "Bad Trip",
+          "unlockedIconId": "TROP048-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/a231980e0827aad56d5fd9888bb6bac4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Ensure the renewal of Pribyslavitz.",
+          "lockedDisplayName": "Bailiff",
+          "lockedIconId": "TROP053.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/7fa325ee0175ee4fcf3b8b930c752a59",
+          "name": "Bailiff",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've ensured the renewal of Pribyslavitz.",
+          "unlockedDisplayName": "Bailiff",
+          "unlockedIconId": "TROP053-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/e8ca731eacb64c32f67677221429c0bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level up Speech to maximum.",
+          "lockedDisplayName": "Bard",
+          "lockedIconId": "TROP009.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/f446ab075cc3646ac707f3c69ac64682",
+          "name": "Bard",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've reached the maximum Speech level.",
+          "unlockedDisplayName": "Bard",
+          "unlockedIconId": "TROP009-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4283a3e37f29ca78e4b4928d4ce30622"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Find out who your real father is.",
+          "lockedDisplayName": "Bastard",
+          "lockedIconId": "TROP034.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/3ee9b2983e8cf7bf308474c8d2a239ba",
+          "name": "Bastard",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You found out who your real father is.",
+          "unlockedDisplayName": "Bastard",
+          "unlockedIconId": "TROP034-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/5b24955bcb5623d5828d84526dcc9166"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the first quest.",
+          "lockedDisplayName": "Blacksmith's Son",
+          "lockedIconId": "TROP027.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/817847da1384b80a0a4d5b370a6a6bd1",
+          "name": "BlacksmithsSon",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've completed the first quest.",
+          "unlockedDisplayName": "Blacksmith's Son",
+          "unlockedIconId": "TROP027-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/85c56faf04bf81466bd5558671a33075"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Read twenty books.",
+          "lockedDisplayName": "Bookworm",
+          "lockedIconId": "TROP005.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/fd3446d78925fd722ae992c4c1e4662d",
+          "name": "Bookworm",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've read twenty books.",
+          "unlockedDisplayName": "Bookworm",
+          "unlockedIconId": "TROP005-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/aec4d700a9344b8b9096c19b1bc849c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Save Lord Capon from the Cumans.",
+          "lockedDisplayName": "Buddy",
+          "lockedIconId": "TROP030.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/e816cf51c5149b29081c70e36827d109",
+          "name": "Buddy",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You saved Lord Capon from the Cumans.",
+          "unlockedDisplayName": "Buddy",
+          "unlockedIconId": "TROP030-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/77ba6eac0544e849e9c354b7f07bf7be"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Court Lady Stephanie.",
+          "lockedDisplayName": "Casanova",
+          "lockedIconId": "TROP042.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/d19f41dfec73106841b35342dcaac3a9",
+          "name": "Casanova",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You seduced your Lord's lady wife.",
+          "unlockedDisplayName": "Casanova",
+          "unlockedIconId": "TROP042-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/59d0883d33f6b23069a97b33e1341452"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Save Theresa from the Cumans.",
+          "lockedDisplayName": "Cavalier",
+          "lockedIconId": "TROP028.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/8876f0e24cc1572b67e04fd6c724ce39",
+          "name": "Cavalier",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You saved Theresa from the Cumans.",
+          "unlockedDisplayName": "Cavalier",
+          "unlockedIconId": "TROP028-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/8cd8e9fa585d8a2d4ff40d990d97ddba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Persuade Kuno to attack the mill right away.",
+          "lockedDisplayName": "Chivalrous Soul",
+          "lockedIconId": "TROP066.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/72f08554a4248e5d39cfe486d2306a8d",
+          "name": "Chivalrous",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You ensured a timely raid on the mill to rescue the girls there, even at the cost of a risky fight.",
+          "unlockedDisplayName": "Chivalrous Soul",
+          "unlockedIconId": "TROP066-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/16387415c25e33e874034b2f0749e1a8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Ensure eternal salvation for the wretched charcoal-burner, Lev.",
+          "lockedDisplayName": "Christian Burial",
+          "lockedIconId": "TROP063.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/b875dd00095a7f0c1e44623038fa0c7e",
+          "name": "ChristianBurial",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've buried Lev in hallowed ground.",
+          "unlockedDisplayName": "Christian Burial",
+          "unlockedIconId": "TROP063-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/a4aad2ecb3e521cc1650d0a2a56d9196"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Report to the Inquisitor all the wrongdoing going on in the province.",
+          "lockedDisplayName": "Cleric's pet",
+          "lockedIconId": "TROP082.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/a33eca7c4b2d3071565d2398b74da98b",
+          "name": "ClergyBoy",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You did your Christian duty and reported to the Inquisitor all the wrongdoing in the province.",
+          "unlockedDisplayName": "Cleric's pet",
+          "unlockedIconId": "TROP082-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/6a6474d5673c3642de7aa0f58f33b3b8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all quests.",
+          "lockedDisplayName": "Completionist",
+          "lockedIconId": "TROP011.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/32690057f41df35801bba6344a2386a0",
+          "name": "Completionist",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've completed all quests.",
+          "unlockedDisplayName": "Completionist",
+          "unlockedIconId": "TROP011-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/ffd34665644dfc073a513f13fadc0eec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Conquer the enemy camp in Vranik.",
+          "lockedDisplayName": "Conqueror",
+          "lockedIconId": "TROP035.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/67d230c8a43b4389a4827c0fb0422f9e",
+          "name": "Conqueror",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "The Vranik encampment has been conquered.",
+          "unlockedDisplayName": "Conqueror",
+          "unlockedIconId": "TROP035-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/5522a0b75193c2a36ecd9e4af11550a2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend three days in prison.",
+          "lockedDisplayName": "Convict",
+          "lockedIconId": "TROP024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/3b63b5f65b2b39009d21ca6c9315ee53",
+          "name": "Convict",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've spent three days in prison.",
+          "unlockedDisplayName": "Convict",
+          "unlockedIconId": "TROP024-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/66d03754c0a448142600376958273fed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 10,000 herbs.",
+          "lockedDisplayName": "David Horak",
+          "lockedIconId": "TROP025.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/3cef35b3e1ae792ab41a2ded60b78364",
+          "name": "DavidHorak",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've collected 10,000 herbs.",
+          "unlockedDisplayName": "David Horak",
+          "unlockedIconId": "TROP025-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/7c1c1a3c856867d92a2149cce77e1214"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Cause Henry a mortal wound!",
+          "lockedDisplayName": "Death by splinter",
+          "lockedIconId": "TROP073.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/b3c01bbb080ad09600a0f38fa7f13d76",
+          "name": "DieByTheSplinter",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Henry suffered a mortal splinter wound during swordplay with you.",
+          "unlockedDisplayName": "Death by splinter",
+          "unlockedIconId": "TROP073-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/8be23198fe097f07ac1b3452a14a5015"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Brew fifteen types of potion",
+          "lockedDisplayName": "Edward Kelly",
+          "lockedIconId": "TROP006.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/78863d5ad23cd783e2d33a9547525207",
+          "name": "EdwardKelly",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've brewed fifteen types of potion.",
+          "unlockedDisplayName": "Edward Kelly",
+          "unlockedIconId": "TROP006-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/972f3b014f4ad9dc7039c2532c1726a7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Sabotage all three executions.",
+          "lockedDisplayName": "Spoilsport",
+          "lockedIconId": "TROP047.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4bb14206da5132ff407936124b68c0e8",
+          "name": "EnoughRope",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You sabotaged all three planned executions.",
+          "unlockedDisplayName": "Spoilsport",
+          "unlockedIconId": "TROP047-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/bcafe7b243ca00585d2ed6030776bf48"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be stuffed to bursting for two days.",
+          "lockedDisplayName": "Fatso",
+          "lockedIconId": "TROP003.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/3e5fcd849026563c0009f3c86e3239ea",
+          "name": "Fatso",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've been full to bursting for two days.",
+          "unlockedDisplayName": "Fatso",
+          "unlockedIconId": "TROP003.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/448fdec6e831810862f63fb0b22d9f84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Carry out 100 combos in combat.",
+          "lockedDisplayName": "Fighter",
+          "lockedIconId": "TROP020.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/898b6c1fd7ec742fbe1a0f9bf17686e3",
+          "name": "Fighter",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've carried out 100 combos.",
+          "unlockedDisplayName": "Fighter",
+          "unlockedIconId": "TROP020-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/48d8ad1e1b39e52813065ec5b06b5e95"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Get jailed in Skalitz.",
+          "lockedDisplayName": "Firestarter",
+          "lockedIconId": "TROP038.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/04f6124fb9fe70057b76f2e500bfd8b0",
+          "name": "Firestarter",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You burned to death in the first quest. Congratulations!",
+          "unlockedDisplayName": "Firestarter",
+          "unlockedIconId": "TROP038-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/a267879f9d70cd984ca8b51459acba45"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Find out about Erik's past.",
+          "lockedDisplayName": "Freud",
+          "lockedIconId": "TROP044.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/5f4c530a09c20fb827114ec4dcc0a3ea",
+          "name": "Freud",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You found out about Erik's past.",
+          "unlockedDisplayName": "Freud",
+          "unlockedIconId": "TROP044-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/c4c930f7291393327fa45ccfd4727a8b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Invite Fritz and Matthew to Pribyslavitz.",
+          "lockedDisplayName": "Friends without benefits",
+          "lockedIconId": "TROP056.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4a0674ef64ede6167defb3323d69a369",
+          "name": "FriendsWithoutBenefits",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fritz and Matthew have moved to Pribyslavitz.",
+          "unlockedDisplayName": "Friends without benefits",
+          "unlockedIconId": "TROP056-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/e04805e12ebaf5995dd44613a5cefdb8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have on your conscience every sin Johanka can think of.",
+          "lockedDisplayName": "Full House Sinner",
+          "lockedIconId": "TROP079.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/f85b7930e93948508a1fc972445c471e",
+          "name": "FullhouseSinner",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You committed every sin Johanka could come up with.",
+          "unlockedDisplayName": "Full House Sinner",
+          "unlockedIconId": "TROP079-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/30926a62c7216819a2438c756b072cb2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 1,000 Groschen in the dice minigame.",
+          "lockedDisplayName": "Gambler",
+          "lockedIconId": "TROP026.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/32c6248daa8778e1252d95a5d69da7b9",
+          "name": "Gambler",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've won 1,000 Groschen at dice.",
+          "unlockedDisplayName": "Gambler",
+          "unlockedIconId": "TROP026-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/322a3662eaac63bfe2d4c8ad7e3321a0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "The Ring of Bacchus made its way back to its original owner.",
+          "lockedDisplayName": "Game Over",
+          "lockedIconId": "TROP070.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/db90af04a2bf1a64ed86dccf62cdbea1",
+          "name": "GameIsOver",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "The Ring of Bacchus made its way back to Kuno.",
+          "unlockedDisplayName": "Game Over",
+          "unlockedIconId": "TROP070-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/d84066d84a2212183a0424a1a0fd8521"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Get back Capon's necklace without permission from anyone.",
+          "lockedDisplayName": "Lord Capon's Ghost",
+          "lockedIconId": "TROP061.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4bc72d7999a3786f6fb709b880403bc8",
+          "name": "GhostOfCapon",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You came, you saw and you took Capon's necklace. Why make an unnecessary fuss?",
+          "unlockedDisplayName": "Lord Capon's Ghost",
+          "unlockedIconId": "TROP061-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/6440b357f180060bb1673aa25b663918"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Save Ginger from the bandits.",
+          "lockedDisplayName": "Ginger in a Pickle",
+          "lockedIconId": "TROP031.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4fd3320a01602319c14bfa53f7afb31d",
+          "name": "Ginger",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You saved Ginger from the bandits.",
+          "unlockedDisplayName": "Ginger in a Pickle",
+          "unlockedIconId": "TROP031-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/a0b25f5730ee368725e50d3e22b3cd81"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Save 2000 Groschen by haggling.",
+          "lockedDisplayName": "Haggler",
+          "lockedIconId": "TROP022.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/fcb143ed62980317c72dc507206cec89",
+          "name": "Haggler",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've saved 2,000 Groschen by haggling.",
+          "unlockedDisplayName": "Haggler",
+          "unlockedIconId": "TROP022-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/bf651c7768d41f4020be9fe3baaae37a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the game in Hardcore Mode.",
+          "lockedDisplayName": "Hardcore Henry",
+          "lockedIconId": "TROP050.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/64cd466e16762c471d5a94f0f3f377a8",
+          "name": "HardcoreHenry",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've finished the game in Hardcore Mode.",
+          "unlockedDisplayName": "Hardcore Henry",
+          "unlockedIconId": "TROP050-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/3ffffdbd23815a500cd2af5da822048d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Bag fifty game animals.",
+          "lockedDisplayName": "Hunter",
+          "lockedIconId": "TROP008.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/49159d07c56023e9d6c0a6a88bad5e8a",
+          "name": "Hunter",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've bagged fifty animals.",
+          "unlockedDisplayName": "Hunter",
+          "unlockedIconId": "TROP008-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/77cb0c191d6bcc7f4cea788347276d8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Dice are most important, the rest will work itself out somehow.",
+          "lockedDisplayName": "I Can Quit Anytime",
+          "lockedIconId": "TROP060.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/8a699ab8037f261e31a3ad6fcec9de3a",
+          "name": "ICanStop",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won the dice tournament in the robber baron's camp",
+          "unlockedDisplayName": "I Can Quit Anytime",
+          "unlockedIconId": "TROP060-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/e6c0de1e51d43b6cdfe5770509812bb2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The punishment fits the crime.",
+          "lockedDisplayName": "Infernal Justice",
+          "lockedIconId": "TROP080.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/17d08f1f594b68b0a8fb761c3f523b2c",
+          "name": "InfernalJustice",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You killed the murderer and threw his body down the same shaft he hid his victims in.",
+          "unlockedDisplayName": "Infernal Justice",
+          "unlockedIconId": "TROP080-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/5589e4ea2ea23c816dd953e09e620bfb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Don't sleep for two days and nights.",
+          "lockedDisplayName": "Insomniac",
+          "lockedIconId": "TROP002.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/90638018c316e579eeb495b29547902c",
+          "name": "Insomniac",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You haven't slept for two days and nights.",
+          "unlockedDisplayName": "Insomniac",
+          "unlockedIconId": "TROP002.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/43198e1e1ac2e4930e51c0676f4e8c6d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Betray your friends in the Gallows Brothers quest.",
+          "lockedDisplayName": "Judas",
+          "lockedIconId": "TROP043.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/58223879a0ee0996aec28e8ef46a470a",
+          "name": "Judas",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've condemned your friends to death.",
+          "unlockedDisplayName": "Judas",
+          "unlockedIconId": "TROP043-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/ae8da0f6980943c233acd790521a8450"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be popular in every town and village.",
+          "lockedDisplayName": "King Charming",
+          "lockedIconId": "TROP010.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/0f2b94168e17f9954575fabfc6a180f7",
+          "name": "KarelGott",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "People love you everywhere you go.",
+          "unlockedDisplayName": "King Charming",
+          "unlockedIconId": "TROP010-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/9242b023047df82452478f2eb2c3b83e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Die for the first time in Hardcore Mode.",
+          "lockedDisplayName": "Kingdom did not come",
+          "lockedIconId": "TROP052.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/a96fe6c2744a8aedc22d4588683a1bb7",
+          "name": "KingdomDidNotCome",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your path in Hardcore Mode has come to an untimely end. Requiescat in pace.",
+          "unlockedDisplayName": "Kingdom did not come",
+          "unlockedIconId": "TROP052-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/13fcfec26c15ff43543e43b9a741f856"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win the Talmberg horse race.",
+          "lockedDisplayName": "Knightrider",
+          "lockedIconId": "TROP015.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/5556cfc16024bdbbef64014a1a23e267",
+          "name": "Knightrider",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won the Talmberg horse race.",
+          "unlockedDisplayName": "Knightrider",
+          "unlockedIconId": "TROP015-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/5ab03ab23696df89167bd34290f139b4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach maximum level.",
+          "lockedDisplayName": "Level Cap",
+          "lockedIconId": "TROP019.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/e2241ae559a58869e950787346692a85",
+          "name": "LevelCap",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've reached the maximum level.",
+          "unlockedDisplayName": "Level Cap",
+          "unlockedIconId": "TROP019-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/1daef87d16dc86b48e3e184bbcc44bf9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recover Pavel's treasure without being discovered.",
+          "lockedDisplayName": "Like a Ghost",
+          "lockedIconId": "TROP076.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/179f4196080f5513f1fe0ca21e5a9690",
+          "name": "LikeGhost",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You recovered Pavel's treasure without being discovered by the Cumans.",
+          "unlockedDisplayName": "Like a Ghost",
+          "unlockedIconId": "TROP076-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/5e3e4f2302a25b94c7678f309a7fb969"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "You're not the only one playing the Ring of Bacchus game, so watch out for the others!",
+          "lockedDisplayName": "Lost Trinket",
+          "lockedIconId": "TROP071.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/da852801cf6a2eaa9e9f6b35e46c97fb",
+          "name": "LostTrinket",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You were robbed of the Ring of Bacchus. Tough luck!",
+          "unlockedDisplayName": "Lost Trinket",
+          "unlockedIconId": "TROP071-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/1c796ce0fd7324d0006c9f932b6acb33"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become the Talmberg Huntsman.",
+          "lockedDisplayName": "Master Huntsman",
+          "lockedIconId": "TROP045.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/90c3f7937932d1c39ac8777351259814",
+          "name": "MasterHuntsman",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've become the Talmberg Master Huntsman.",
+          "unlockedDisplayName": "Master Huntsman",
+          "unlockedIconId": "TROP045-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/1f8017ccfe94f11620bd108bec0c33fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a complete set of armour from the Rattay tourney.",
+          "lockedDisplayName": "Arena Master",
+          "lockedIconId": "TROP057.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/816f9d4c3eba49a2cbd82cdb719e297e",
+          "name": "MasterOfArena",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Everyone recognises you at first sight as the Rattay tourney champion.",
+          "unlockedDisplayName": "Arena Master",
+          "unlockedIconId": "TROP057-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/f511cd45b1961f2d9224bd34486e50d0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Court Theresa.",
+          "lockedDisplayName": "McLovin",
+          "lockedIconId": "TROP041.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/25578ed0dc05e54b6892fe101701bfe6",
+          "name": "McLovin",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You had a romantic affair with Theresa the millmaid.",
+          "unlockedDisplayName": "McLovin",
+          "unlockedIconId": "TROP041-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/fc265f6231cdb15f88295ff1b2cb87bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Arouse the mercenary's sense of honour.",
+          "lockedDisplayName": "Mercenary's Honor",
+          "lockedIconId": "TROP069.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/3303a8c0d507f858a67e3a12cd8d52db",
+          "name": "MercenarysHonor",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Even men who fight for coin have their honour. You succeeded in reminding Kuno of his.",
+          "unlockedDisplayName": "Mercenary's Honour",
+          "unlockedIconId": "TROP069-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/36e08aa4add54766c8192c15258bde10"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "TROP012.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/22ec243d4298970d1ad75e76f400f680",
+          "name": "Merciful",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You finished the game without killing anyone except Runt, but he had it coming.",
+          "unlockedDisplayName": "Merciful",
+          "unlockedIconId": "TROP012-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/c0b5b77f488a321f53e0ea1e3ffae29f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Become a monk.",
+          "lockedDisplayName": "Monk",
+          "lockedIconId": "TROP033.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/9519bd70fb679714ca1adda0c27508be",
+          "name": "Monk",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've become a monk.",
+          "unlockedDisplayName": "Monk",
+          "unlockedIconId": "TROP033-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4113c0ac640bfe5417bd53d19ecac668"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Grant peaceful rest to the soul of the wretched charcoal-burner, Lev.",
+          "lockedDisplayName": "Not-so-Christian Burial",
+          "lockedIconId": "TROP064.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/e2ed91b72463d5cd65eaa2d9c3529312",
+          "name": "NotSoChristianBurial",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've buried Lev next to his family.",
+          "unlockedDisplayName": "Not-so-Christian Burial",
+          "unlockedIconId": "TROP064-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/31c9e674229e06ef796c822d935546ec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Drink yourself into oblivion with Ambrose!",
+          "lockedDisplayName": "You had one job!",
+          "lockedIconId": "TROP077.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/c5f79d9c182d7396255a59d6d2d9dd9e",
+          "name": "OneJob",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You were supposed to play dice, not hang around the outhouse!",
+          "unlockedDisplayName": "You had one job!",
+          "unlockedIconId": "TROP077-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/70197052cbe906e03d66c47c0d4f9e0e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make 2,000 Groschen a day from Pribyslavitz.",
+          "lockedDisplayName": "Perfectionist",
+          "lockedIconId": "TROP055.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/04241c6d8f7ac5eae2d0a28637dd21bb",
+          "name": "Perfectionist",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've made Pribyslavitz the richest village in the province.",
+          "unlockedDisplayName": "Perfectionist",
+          "unlockedIconId": "TROP055-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/b911db714877fdeae28941ba297b9a3e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all wayside shrines and conciliatory crosses.",
+          "lockedDisplayName": "Pilgrim",
+          "lockedIconId": "TROP017.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/88b87c074428c151804bba111d102106",
+          "name": "Pilgrim",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've found all wayside shrines and conciliatory crosses.",
+          "unlockedDisplayName": "Pilgrim",
+          "unlockedIconId": "TROP017-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/06cfaaf66e1bd3587469dcc99088015a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Keep your word at any cost.",
+          "lockedDisplayName": "Pinky Promis",
+          "lockedIconId": "TROP067.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/2615d62da21e3737fc7ed3239830c5bd",
+          "name": "PinkyPromis",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You promised Jakey you'd let him go, and you kept your word.",
+          "unlockedDisplayName": "Pinky Promis",
+          "unlockedIconId": "TROP067-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/fe8d56e7bc43cae1ba46b82ffc472263"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Heal all the sick in Merhojed.",
+          "lockedDisplayName": "Plague Doctor",
+          "lockedIconId": "TROP040.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/a9335d531bfd8e59b1f791af61b64ee2",
+          "name": "PlagueDoctor",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You healed all the sick in Merhojed.",
+          "unlockedDisplayName": "Plague Doctor",
+          "unlockedIconId": "TROP040-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/e5fa8b03af16c0d391d636a958af8559"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Walk more than 50 Km.",
+          "lockedDisplayName": "Ranger",
+          "lockedIconId": "TROP016.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/057360d9908ac070d439a4ba6bb6fce1",
+          "name": "Ranger",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've walked more than 50 Km.",
+          "unlockedDisplayName": "Ranger",
+          "unlockedIconId": "TROP016-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/09ef604c0ef7d4c00f9c69133f640824"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Think up even more ways to haunt the Ledetchko villagers than the charlatan told you.",
+          "lockedDisplayName": "Ledetchko Revenant",
+          "lockedIconId": "TROP062.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/d7693e8c3ff4bad9b643d029fd19e11f",
+          "name": "RevenantOfLedechko",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've taken your revenant duties very seriously in your haunting of Ledetchko.",
+          "unlockedDisplayName": "Ledetchko Revenant",
+          "unlockedIconId": "TROP062-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/8a3382ddff3009e4a22c6868892ccb9e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the Robber Baron quest.",
+          "lockedDisplayName": "Robber Baron",
+          "lockedIconId": "TROP046.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/cd1ebd13fbb621380aa7d7fe84190a47",
+          "name": "RobberBaron",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You drove Wolflin out of the province.",
+          "unlockedDisplayName": "Robber Baron",
+          "unlockedIconId": "TROP046-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/168603dddb7bee8365b88b6464733a17"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Kill Runt.",
+          "lockedDisplayName": "Runt",
+          "lockedIconId": "TROP032.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/9316f4c9af051551ba5f14077b304dd1",
+          "name": "Runt",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You killed Runt.",
+          "unlockedDisplayName": "Runt",
+          "unlockedIconId": "TROP032-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/1b183d2c27b31231a29f00d56d35fd7e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Rescue all the survivors.",
+          "lockedDisplayName": "Saviour",
+          "lockedIconId": "TROP072.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/60127261fb08b43a5daa12ac6205877b",
+          "name": "Saviour",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "All the survivors have been rescued.",
+          "unlockedDisplayName": "Saviour",
+          "unlockedIconId": "TROP072-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/d5887606b7e3eebe30a58683649bfc3c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hoard 5,000 Groschen.",
+          "lockedDisplayName": "Scrooge",
+          "lockedIconId": "TROP023.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/281cb28527222f9384bf42c47854f786",
+          "name": "Scrooge",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've saved up 5,000 Groschen.",
+          "unlockedDisplayName": "Scrooge",
+          "unlockedIconId": "TROP023-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/048bb668a219380e6f1f6bc3b67a790f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 200 people.",
+          "lockedDisplayName": "Serial Killer",
+          "lockedIconId": "TROP013.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/fabc42ea90a4ff8b3e9fe952e776a1cc",
+          "name": "SerialKiller",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've killed 200 people.",
+          "unlockedDisplayName": "Serial Killer",
+          "unlockedIconId": "TROP013-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/97baf2e0bcbaedd5165dcdb23d50e4a7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Get drunk with Father Godwin.",
+          "lockedDisplayName": "Sinner",
+          "lockedIconId": "TROP039.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/1077e4423dfdd243d8f56b6db11d8650",
+          "name": "Sinner",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got drunk with the parish priest.",
+          "unlockedDisplayName": "Sinner",
+          "unlockedIconId": "TROP039-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4acefec344c28c82fe58492366d77c77"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 50 enemies with headshots.",
+          "lockedDisplayName": "Sniper",
+          "lockedIconId": "TROP021.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/36c56913896d3d68bcb71b57b130475d",
+          "name": "Sniper",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've killed 50 enemies with headshots.",
+          "unlockedDisplayName": "Sniper",
+          "unlockedIconId": "TROP021-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/913012c8ec592ee5de085b655400be5d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill twenty enemies by stealth",
+          "lockedDisplayName": "Stealth Killer",
+          "lockedIconId": "TROP007.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/87838525afe0bba96211d744f45b1da7",
+          "name": "StealthKiller",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've killed twenty enemies by stealth.",
+          "unlockedDisplayName": "Stealth Killer",
+          "unlockedIconId": "TROP007-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4379c5e01a2ea63a936794bc118b0d6b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete all Optional Objectives in Siege quest",
+          "lockedDisplayName": "Talmberger",
+          "lockedIconId": "TROP036.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/2bbe8c2ac07d177fa90bdc875c2e853f",
+          "name": "TalmbergPreparation",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You did everything you could in the siege of Talmberg.",
+          "unlockedDisplayName": "Talmberger",
+          "unlockedIconId": "TROP036-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/111d8d1f63fed9f07b6d13bc502eef39"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the main story line.",
+          "lockedDisplayName": "The End",
+          "lockedIconId": "TROP037.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4ee2a72b5f7468c9250ff3ba0c9a1dbe",
+          "name": "TheEnd",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You finished the main story line.",
+          "unlockedDisplayName": "The End",
+          "unlockedIconId": "TROP037-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/4568155f30e7f0b6fdba0f168e70feab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Steal things with a total value of 30,000 Groschen.",
+          "lockedDisplayName": "Thief",
+          "lockedIconId": "TROP018.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/91ab5487dfdf3eb5a34fddaaba51fbec",
+          "name": "Thief",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've stolen things with a total value of 30,000 Groschen.",
+          "unlockedDisplayName": "Thief",
+          "unlockedIconId": "TROP018-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/5c976aa4ce29b716b2a133660bd8a421"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the game in Hardcore Mode with all negative perks.",
+          "lockedDisplayName": "'Tis but a scratch",
+          "lockedIconId": "TROP051.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/973db175ae8975e87e97ffe953507e9f",
+          "name": "TisButAScratch",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've finished the game in Hardcore Mode with all negative perks.",
+          "unlockedDisplayName": "'Tis but a scratch",
+          "unlockedIconId": "TROP051-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/7dc726f34e08f5ae1a8c779f89c7e3cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Leave Jakey to consider the error of his ways.",
+          "lockedDisplayName": "Torturer",
+          "lockedIconId": "TROP068.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/1f3925921c1ff98208cba3eef651e77c",
+          "name": "Torture",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You left Jakey tied to the tree to consider the error of his ways.",
+          "unlockedDisplayName": "Torturer",
+          "unlockedIconId": "TROP068-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/bfffabbfb3753b29115daec5f6d9591e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Track down the raiders who attacked the farm.",
+          "lockedDisplayName": "Tracker",
+          "lockedIconId": "TROP065.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/d4c3ea7312dbad26ecc675a034918edd",
+          "name": "Tracker",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You tracked down the raiders who attacked the farm.",
+          "unlockedDisplayName": "Tracker",
+          "unlockedIconId": "TROP065-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/e2ed2f8bb5aa488b897c7b7b066e10ea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover all locations on the map.",
+          "lockedDisplayName": "Traveller",
+          "lockedIconId": "TROP014.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/a3bdb515f6c813a7bb7a68f1395fb292",
+          "name": "Traveller",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've discovered all the locations on the map.",
+          "unlockedDisplayName": "Traveller",
+          "unlockedIconId": "TROP014-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/fe6e7dc2b381ffb2507ace6d2eadbc16"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Renew the whole of Pribyslavitz without being able to read.",
+          "lockedDisplayName": "Trial-And-Error",
+          "lockedIconId": "TROP054.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/ab359c09581ace745bb852d92f6f76a8",
+          "name": "TrialAndError",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've renewed the whole of Pribyslavitz without being able to read.",
+          "unlockedDisplayName": "Trial-And-Error",
+          "unlockedIconId": "TROP054-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/6118bd2bd5d66af7856f64f1458cf55d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Capon will succeed, even though you sent him off with a nasty rash.",
+          "lockedDisplayName": "True Friend",
+          "lockedIconId": "TROP058.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/17f07bf5e2a568c61d81fcdc46a49b54",
+          "name": "TrueFriend",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your trust in Lord Capon is indisputable. Or you're an idiot.",
+          "unlockedDisplayName": "True Friend",
+          "unlockedIconId": "TROP058-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/2396a15b8f2862aa3456ff0cd92baaa7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Stay celibate and complete the entire game as a virgin.",
+          "lockedDisplayName": "Virgin",
+          "lockedIconId": "TROP049.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/8571988c620b56802581d9abac4b0c8e",
+          "name": "Virgin",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You finished the game as a virgin.",
+          "unlockedDisplayName": "Virgin",
+          "unlockedIconId": "TROP049-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/a61ed9ac183569a1d8b6e76c61aee38d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "See what Henslin has in his braies without being observed.",
+          "lockedDisplayName": "Voyeur",
+          "lockedIconId": "TROP078.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/fa5899c01201dd6b190e29df589fac43",
+          "name": "Voyeur",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You decided to see what Henslin had in his braies without being observed.",
+          "unlockedDisplayName": "Voyeur",
+          "unlockedIconId": "TROP078-Copy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/f19e4f94155a67a5186d7397c9a7c3ed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Everything has to go according to Sir Hans' plan.",
+          "lockedDisplayName": "Wingman",
+          "lockedIconId": "TROP059.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/3de050abed2cce2de4e1754b6fb1b79b",
+          "name": "Wingman",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've been of invaluable assistance to the great lover, Sir Hans Capon.",
+          "unlockedDisplayName": "Wingman",
+          "unlockedIconId": "TROP059-Copy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/88801317bf794eaba96d893fa7d0c5c3/ca4058f18b0a4a9e9e2ccc28f7f33000/icons/f314823bf1c438cc4b8eac190d75f84b"
+        }
+      }
+    ],
+    "namespace": "ca4058f18b0a4a9e9e2ccc28f7f33000",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 82,
+    "total_product_xp": 1000
+  },
+  "app_name": "EelTexturePack",
+  "app_title": "HD Texture Pack",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "EelTexturePack",
+      "asset_id": "EelTexturePack",
+      "build_version": "1.9.4.404-502",
+      "catalog_item_id": "fcf595321e8e4b9c8bbdc140059a5913",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "1109cfa9eb9940ed9020f171e78fc150"
+      },
+      "namespace": "ca4058f18b0a4a9e9e2ccc28f7f33000",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-04-04T20:44:40.210Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "HDTexturePack"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "ca4058f18b0a4a9e9e2ccc28f7f33000"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      }
+    },
+    "description": "HD Texture Pack",
+    "developer": "Warhorse Studios",
+    "developerId": "o-7kqff8eeke8qqkxqr45uhpjgzh2zy3",
+    "endOfSupport": false,
+    "entitlementName": "fcf595321e8e4b9c8bbdc140059a5913",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "fcf595321e8e4b9c8bbdc140059a5913",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Kingdom Come: Deliverance HD Texture Pack Offer",
+        "height": 1440,
+        "md5": "75fbe30145f9aacbd059d00032c05383",
+        "size": 855203,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-12-17T17:27:21.841Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/88801317bf794eaba96d893fa7d0c5c3/kingdom-come-deliverance-e6ttp.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Kingdom Come: Deliverance HD Texture Pack Offer",
+        "height": 1600,
+        "md5": "1e0ff7eab02e143ce659359004633ed8",
+        "size": 460207,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-12-17T17:27:22.446Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/88801317bf794eaba96d893fa7d0c5c3/kingdom-come-deliverance-1qj2q.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-09-18T00:53:17.648Z",
+    "mainGameItem": {
+      "ageGatings": {},
+      "applicationId": "",
+      "categories": [
+        {
+          "path": "public"
+        },
+        {
+          "path": "games"
+        },
+        {
+          "path": "applications"
+        }
+      ],
+      "creationDate": "2024-04-04T20:44:40.218Z",
+      "customAttributes": {
+        "CanRunOffline": {
+          "type": "STRING",
+          "value": "false"
+        },
+        "CanSkipKoreanIdVerification": {
+          "type": "STRING",
+          "value": "true"
+        },
+        "CloudSaveFolder": {
+          "type": "STRING",
+          "value": "{UserSavedGames}/KingdomCome/"
+        },
+        "FolderName": {
+          "type": "STRING",
+          "value": "KingdomComeDeliverance"
+        },
+        "MaxSizeMB": {
+          "type": "STRING",
+          "value": "8000"
+        },
+        "MonitorPresence": {
+          "type": "STRING",
+          "value": "true"
+        },
+        "PresenceId": {
+          "type": "STRING",
+          "value": "ca4058f18b0a4a9e9e2ccc28f7f33000"
+        },
+        "RequirementsJson": {
+          "type": "STRING",
+          "value": "[]"
+        }
+      },
+      "description": "Kingdom Come: Deliverance",
+      "developer": "Warhorse Studios",
+      "developerId": "o-7kqff8eeke8qqkxqr45uhpjgzh2zy3",
+      "endOfSupport": false,
+      "entitlementName": "8f328dced20e41d29b6f1fceed8f2164",
+      "entitlementType": "EXECUTABLE",
+      "eulaIds": [
+        "egstore"
+      ],
+      "id": "8f328dced20e41d29b6f1fceed8f2164",
+      "itemType": "DURABLE",
+      "keyImages": [
+        {
+          "alt": "Kingdom Come: Deliverance Offer",
+          "height": 1440,
+          "md5": "49f178cfb62a3aa6958cc32c834bea89",
+          "size": 1124229,
+          "type": "DieselGameBox",
+          "uploadedDate": "2026-02-10T13:26:40.169Z",
+          "url": "https://cdn1.epicgames.com/spt-assets/88801317bf794eaba96d893fa7d0c5c3/kingdom-come-deliverance-18n42.jpg",
+          "width": 2560
+        },
+        {
+          "alt": "Download Kingdom Come: Deliverance Offer",
+          "height": 1600,
+          "md5": "1e3eeb0a7b0724de354ddf9d37aaa1c7",
+          "size": 575152,
+          "type": "DieselGameBoxTall",
+          "uploadedDate": "2026-02-10T13:26:48.293Z",
+          "url": "https://cdn1.epicgames.com/spt-assets/88801317bf794eaba96d893fa7d0c5c3/kingdom-come-deliverance-fehxv.jpg",
+          "width": 1200
+        }
+      ],
+      "lastModifiedDate": "2026-02-13T16:00:18.752Z",
+      "longDescription": "Kingdom Come: Deliverance",
+      "mainGameItemList": [],
+      "namespace": "ca4058f18b0a4a9e9e2ccc28f7f33000",
+      "releaseInfo": [
+        {
+          "appId": "Eel",
+          "id": "c56169ef3aea4c98b6780ce6cf767f39",
+          "platform": [
+            "Windows"
+          ]
+        }
+      ],
+      "selfRefundable": true,
+      "status": "ACTIVE",
+      "title": "Kingdom Come Deliverance",
+      "unsearchable": false
+    },
+    "mainGameItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "games"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2024-04-04T20:44:40.218Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "false"
+          },
+          "CanSkipKoreanIdVerification": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "CloudSaveFolder": {
+            "type": "STRING",
+            "value": "{UserSavedGames}/KingdomCome/"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "KingdomComeDeliverance"
+          },
+          "MaxSizeMB": {
+            "type": "STRING",
+            "value": "8000"
+          },
+          "MonitorPresence": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "PresenceId": {
+            "type": "STRING",
+            "value": "ca4058f18b0a4a9e9e2ccc28f7f33000"
+          },
+          "RequirementsJson": {
+            "type": "STRING",
+            "value": "[]"
+          }
+        },
+        "description": "Kingdom Come: Deliverance",
+        "developer": "Warhorse Studios",
+        "developerId": "o-7kqff8eeke8qqkxqr45uhpjgzh2zy3",
+        "endOfSupport": false,
+        "entitlementName": "8f328dced20e41d29b6f1fceed8f2164",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "8f328dced20e41d29b6f1fceed8f2164",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Kingdom Come: Deliverance Offer",
+            "height": 1440,
+            "md5": "49f178cfb62a3aa6958cc32c834bea89",
+            "size": 1124229,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-02-10T13:26:40.169Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/88801317bf794eaba96d893fa7d0c5c3/kingdom-come-deliverance-18n42.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Kingdom Come: Deliverance Offer",
+            "height": 1600,
+            "md5": "1e3eeb0a7b0724de354ddf9d37aaa1c7",
+            "size": 575152,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-02-10T13:26:48.293Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/88801317bf794eaba96d893fa7d0c5c3/kingdom-come-deliverance-fehxv.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-13T16:00:18.752Z",
+        "longDescription": "Kingdom Come: Deliverance",
+        "mainGameItemList": [],
+        "namespace": "ca4058f18b0a4a9e9e2ccc28f7f33000",
+        "releaseInfo": [
+          {
+            "appId": "Eel",
+            "id": "c56169ef3aea4c98b6780ce6cf767f39",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "selfRefundable": true,
+        "status": "ACTIVE",
+        "title": "Kingdom Come Deliverance",
+        "unsearchable": false
+      }
+    ],
+    "namespace": "ca4058f18b0a4a9e9e2ccc28f7f33000",
+    "releaseInfo": [
+      {
+        "appId": "EelTexturePack",
+        "id": "d91cdb3e89fc462282faaf676f57c3a8",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "status": "ACTIVE",
+    "title": "HD Texture Pack",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

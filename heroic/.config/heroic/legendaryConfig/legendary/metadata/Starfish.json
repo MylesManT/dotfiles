@@ -1,0 +1,185 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "Starfish",
+  "app_title": "Outer Wilds",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "Starfish",
+      "asset_id": "Starfish",
+      "build_version": "1.1.16.1388b",
+      "catalog_item_id": "601d0668cef146bd8eef75d43c6bbb0b",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "update_type": "PATCH"
+      },
+      "namespace": "starfish",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2018-11-29T17:59:13.042Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudExcludeList": {
+        "type": "STRING",
+        "value": "graphics.owsett"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{appdata}/../locallow/Mobius Digital/Outer Wilds/Saves/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "OuterWilds"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceID": {
+        "type": "STRING",
+        "value": "starfish"
+      }
+    },
+    "description": "Outer Wilds",
+    "developer": "Annapurna Interactive",
+    "developerId": "o-bmeb3ztlbxkjc8vvpydava38yvmxlm",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          },
+          {
+            "path": "addons/durable"
+          }
+        ],
+        "creationDate": "2025-06-24T20:00:04.456Z",
+        "description": "Outer Wilds - Echoes of the Eye",
+        "developer": "Annapurna Interactive",
+        "developerId": "o-bmeb3ztlbxkjc8vvpydava38yvmxlm",
+        "endOfSupport": false,
+        "entitlementName": "c1c2d06bb0b24b7cb820e8e03ae5c3d2",
+        "entitlementType": "EXECUTABLE",
+        "id": "c1c2d06bb0b24b7cb820e8e03ae5c3d2",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Outer Wilds - Echoes of the Eye-87133",
+            "height": 1440,
+            "md5": "1e8dd4dc3c0db902ff689686928633d2",
+            "size": 363716,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-07-27T23:20:13.188Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_OuterWildsEchoesoftheEye_MobiusDigital_Expansion_S1_2560x1440-1e8dd4dc3c0db902ff689686928633d2",
+            "width": 2560
+          },
+          {
+            "alt": "Outer Wilds - Echoes of the Eye-109718",
+            "height": 1600,
+            "md5": "b551982d5c45eadd90f50381d94a6720",
+            "size": 224227,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-07-27T23:20:15.465Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_OuterWildsEchoesoftheEye_MobiusDigital_Expansion_S2_1200x1600-b551982d5c45eadd90f50381d94a6720",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-06-24T20:00:04.456Z",
+        "mainGameItem": {
+          "id": "601d0668cef146bd8eef75d43c6bbb0b",
+          "namespace": "starfish",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "601d0668cef146bd8eef75d43c6bbb0b",
+            "namespace": "starfish",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "starfish",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Outer Wilds - Echoes of the Eye",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "601d0668cef146bd8eef75d43c6bbb0b",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "601d0668cef146bd8eef75d43c6bbb0b",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "21cc536ba20ca2ddbff1a147046642fe",
+        "size": 368233,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-04-02T15:40:13.238Z",
+        "url": "https://cdn1.epicgames.com/item/starfish/OW_Epic_LandscapeStorefront_2560x1440-21cc536ba20ca2ddbff1a147046642fe_2560x1440-21cc536ba20ca2ddbff1a147046642fe",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "99dad6c305834ce163cabb944d909304",
+        "size": 275921,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-04-02T15:40:16.758Z",
+        "url": "https://cdn1.epicgames.com/item/starfish/OW_Epic_PortraitStorefront_1200x1600-99dad6c305834ce163cabb944d909304_1200x1600-99dad6c305834ce163cabb944d909304",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-06-24T20:00:04.599Z",
+    "mainGameItemList": [],
+    "namespace": "starfish",
+    "releaseInfo": [
+      {
+        "appId": "Starfish",
+        "compatibleApps": [],
+        "dateAdded": "2018-12-06T00:00:00.000Z",
+        "id": "f491631acff5452098128ea5d8fca912",
+        "platform": [
+          "Windows"
+        ],
+        "releaseNote": "",
+        "versionTitle": ""
+      }
+    ],
+    "selfRefundable": true,
+    "status": "ACTIVE",
+    "title": "Outer Wilds",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "e176ecc84fbc4dd8934664684f44dc71"
+    },
+    "rev": 1
+  }
+}

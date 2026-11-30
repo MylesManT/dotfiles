@@ -1,0 +1,329 @@
+2026-11-18 00:36:57.462 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-18 00:36:57.489 [warning] Creation of workbench contribution 'workbench.contrib.agentHostChatDebug' took 33ms.
+2026-11-18 00:36:57.940 [info] [AgentHost:remote] Initializing (remoteAuthority=ssh-remote+myles@192.168.2.31)
+2026-11-18 00:36:57.941 [info] [AgentHost:remote] Connecting to remote agent host...
+2026-11-18 00:36:57.951 [info] [ChatModelSelection] event=initialize surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view" configuredModel=undefined rememberedModel=undefined availableModels="copilot/auto" selection="apply" resultModel="copilot/auto" resultReason="firstAvailable" pendingReference=undefined
+2026-11-18 00:36:58.471 [info] Started local extension host with pid 344260.
+2026-11-18 00:36:58.734 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-18 00:36:58.933 [info] Invoking resolveAuthority(ssh-remote)...
+2026-11-18 00:36:58.933 [info] [LocalProcess0][resolveAuthority(ssh-remote,1)][0ms] obtaining proxy...
+2026-11-18 00:36:58.934 [info] [LocalProcess0][resolveAuthority(ssh-remote,1)][0ms] invoking...
+2026-11-18 00:36:58.966 [error] Cannot get canonical URI because no extension is installed to resolve ssh-remote: Error: Cannot get canonical URI because no extension is installed to resolve ssh-remote
+    at HAt._getCanonicalURI (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:3878)
+2026-11-18 00:36:59.087 [error] [LocalProcess0][resolveAuthority(ssh-remote,1)][154ms] returned an error {"code":"NoResolverFound","message":"No remote extension installed to resolve ssh-remote."}
+2026-11-18 00:36:59.088 [error] resolveAuthority(ssh-remote) returned an error after 155 ms No remote extension installed to resolve ssh-remote.
+2026-11-18 00:36:59.088 [error] Error received from starting extension host (kind: Remote)
+2026-11-18 00:36:59.089 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.090 [error] [remote-connection][attempt 1] An error occurred in initial connection! Will retry... Error:
+2026-11-18 00:36:59.090 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.094 [error] [remote-connection][attempt 2] An error occurred in initial connection! Will retry... Error:
+2026-11-18 00:36:59.095 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.097 [error] [remote-connection][attempt 3] An error occurred in initial connection! Will retry... Error:
+2026-11-18 00:36:59.097 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.182 [error] [remote-connection][attempt 4] An error occurred in initial connection! Will retry... Error:
+2026-11-18 00:36:59.182 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.186 [error] [remote-connection][attempt 5]  An error occurred in initial connection! It will be treated as a permanent error. Error:
+2026-11-18 00:36:59.186 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.187 [error] Cannot register remote filesystem provider. Error while fetching remote environment. No remote extension installed to resolve ssh-remote.
+2026-11-18 00:36:59.189 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.192 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.200 [warning] [AgentHost:remote] Connect failed No remote extension installed to resolve ssh-remote.
+2026-11-18 00:36:59.204 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.206 [warning] Ignoring the error while validating workspace folder vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy - ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy'
+2026-11-18 00:36:59.207 [error] CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.doWatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:100234)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:99924
+2026-11-18 00:36:59.207 [error] CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.doWatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:100234)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:99924
+2026-11-18 00:36:59.207 [error] CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.exists (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:89696)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1219:24253
+    at async Promise.all (index 0)
+    at async BBe._initWorkspaceFolderSnippets (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1219:24418)
+2026-11-18 00:36:59.208 [error] Failed to resolve files at location: vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.github/agents ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.github/agents'
+2026-11-18 00:36:59.208 [error] Failed to resolve files at location: vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.claude/agents ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.claude/agents'
+2026-11-18 00:36:59.295 [error] No remote extension installed to resolve ssh-remote.: CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.351 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.478 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.479 [warning] Failed to get installed servers from vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.vscode/mcp.json ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.vscode/mcp.json'
+2026-11-18 00:36:59.479 [error] CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.doWatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:100234)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:99924
+2026-11-18 00:36:59.487 [error] Failed to resolve files at location: vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.github/agents ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.github/agents'
+2026-11-18 00:36:59.488 [error] Failed to resolve files at location: vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.claude/agents ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy/.claude/agents'
+2026-11-18 00:36:59.495 [error] CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.doWatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:100234)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:99924
+2026-11-18 00:36:59.496 [error] CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.doWatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:100234)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:99924
+2026-11-18 00:36:59.517 [error] CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.doWatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:100234)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:99924
+2026-11-18 00:36:59.605 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:36:59.640 [warning] Error getting remote process MCP environment No remote extension installed to resolve ssh-remote.
+2026-11-18 00:36:59.641 [error] CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.doWatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:100234)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:99924
+2026-11-18 00:36:59.681 [error] CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.doWatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:100234)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:99924
+2026-11-18 00:36:59.918 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:37:00.654 [error] No remote extension installed to resolve ssh-remote.: CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:37:01.940 [error] CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:37:01.978 [error] ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy': CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.doResolveFile (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:88142)
+    at async fge.resolve (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87987)
+    at async cMt.findWorkspaces (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5537:9654)
+2026-11-18 00:37:03.735 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-18 00:37:11.614 [error] ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy': CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.exists (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:89696)
+    at async Promise.all (index 0)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5615:9780
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3435:9737
+2026-11-18 00:37:13.590 [error] ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy': CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.exists (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:89696)
+    at async Promise.all (index 0)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5615:9780
+    at async Nx.getFileSearchResults (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3435:27938)
+    at async Promise.all (index 0)
+    at async Nx.doFileSearch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3435:27551)
+2026-11-18 00:37:15.235 [error] ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy': CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.exists (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:89696)
+    at async Promise.all (index 0)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5615:9780
+    at async Nx.getFileSearchResults (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3435:27938)
+    at async Promise.all (index 0)
+    at async Nx.doFileSearch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3435:27551)
+2026-11-18 00:37:19.201 [error] No remote extension installed to resolve ssh-remote.: CodeExpectedError: No remote extension installed to resolve ssh-remote.
+    at HAt._resolveAuthorityOnExtensionHosts (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:22621)
+    at async HAt._resolveAuthorityWithLogging (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5621:21866)
+    at async HAt._doResolveExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5631:4968)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:89926
+2026-11-18 00:37:43.615 [error] Error: Unable to resolve resource vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy
+    at vvt.doCreateReferencedObject (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:28484)
+    at vvt.doCreateReferencedObject (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:28447)
+    at async gLe.acquire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:431:3866)
+    at async bvt.createModelReference (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:30349)
+    at async BE.resolve (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1106:32711)
+    at async NX.setInput (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1382:96258)
+    at async FUe.doSetInput (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:36391)
+    at async FUe.doOpenEditor (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:34177)
+    at async FUe.openEditor (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:33125)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1500:76918
+    at async CLe.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:2893:88144)
+2026-11-18 00:37:59.924 [error] Error: Unable to resolve resource vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy
+    at vvt.doCreateReferencedObject (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:28484)
+    at vvt.doCreateReferencedObject (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:28447)
+    at async gLe.acquire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:431:3866)
+    at async bvt.createModelReference (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:30349)
+    at async BE.resolve (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1106:32711)
+    at async NX.setInput (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1382:96258)
+    at async FUe.doSetInput (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:36391)
+    at async FUe.doOpenEditor (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:34177)
+    at async FUe.openEditor (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:33125)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1500:76918
+    at async CLe.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:2893:88144)
+2026-11-18 00:38:06.194 [error] Unable to resolve resource vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy: Error: Unable to resolve resource vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy
+    at vvt.doCreateReferencedObject (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:28484)
+    at vvt.doCreateReferencedObject (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:28447)
+    at async gLe.acquire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:431:3866)
+    at async bvt.createModelReference (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:30349)
+    at async BE.resolve (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1106:32711)
+    at async NX.setInput (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1382:96258)
+    at async FUe.doSetInput (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:36391)
+    at async FUe.doOpenEditor (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:34177)
+    at async FUe.openEditor (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:33125)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1500:76918
+    at async CLe.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:2893:88144)
+2026-11-18 00:38:12.778 [error] ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy': CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.exists (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:89696)
+    at async Promise.all (index 0)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5615:9780
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3435:9737
+2026-11-18 00:38:21.446 [error] ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy': CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.exists (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:89696)
+    at async Promise.all (index 0)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5615:9780
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3435:9737
+2026-11-18 00:38:39.060 [error] ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy': CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.exists (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:89696)
+    at async Promise.all (index 0)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5615:9780
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3435:9737
+2026-11-18 00:39:33.140 [error] ENOPRO: No file system provider found for resource 'vscode-remote://ssh-remote%2Bmyles@192.168.2.31/etc/caddy': CodeExpectedError
+    at fge.withProvider (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:87367)
+    at async fge.exists (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5574:89696)
+    at async Promise.all (index 0)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5615:9780
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3435:9737
+2026-11-18 00:40:27.664 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-18 00:40:27.689 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-11-18 00:40:27.855 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-11-18 00:40:27.888 [info] Started local extension host with pid 346437.
+2026-11-18 00:40:27.904 [info] [AgentHost:renderer] Protocol connection established; clientId=cc73e4df-c361-4051-9fed-1a958109db42
+2026-11-18 00:40:28.442 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-18 00:40:28.794 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-11-18 00:40:28.970 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-11-18 00:40:29.975 [error] [Extension Host] Error: Cannot find module 'source-map-support'
+Require stack:
+- /usr/lib/code/extensions/copilot/dist/extension.js
+- /usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js
+	at node:internal/modules/cjs/loader:1524:15
+	at Module.<anonymous> (node:electron/js2c/utility_init:2:16269)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29582)
+	at wrapResolveFilename (node:internal/modules/cjs/loader:1078:27)
+	at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1102:10)
+	at defaultResolve (node:internal/modules/cjs/loader:1159:20)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:993)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1172:25)
+	at node:internal/modules/cjs/loader:1301:5
+	at Module.<anonymous> (node:electron/js2c/node_init:2:18159)
+	at r._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:864:6673)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29304)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:687:26830)
+	at wrapModuleLoad (node:internal/modules/cjs/loader:262:19)
+	at Module.<anonymous> (node:internal/modules/cjs/loader:1624:12)
+	at Module.require (/usr/lib/code/extensions/copilot/dist/extension.js:273:36345)
+	at require (node:internal/modules/helpers:153:16)
+	at Object.kns [as configureDevPackages] (/usr/lib/code/extensions/copilot/dist/extension.js:6983:1385)
+	at OCn (/usr/lib/code/extensions/copilot/dist/extension.js:1079:8323)
+	at Tns (/usr/lib/code/extensions/copilot/dist/extension.js:6983:1536)
+	at dc._callActivateOptional (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:18738)
+	at dc._callActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:18448)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:16422
+	at async Ub._activate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:16021)
+	at async Ub._waitForDepsThenActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:15963)
+	at async Ub._initialize (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:15330)
+2026-11-18 00:40:30.178 [error] Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+	at node:internal/modules/cjs/loader:1524:15
+	at Module.<anonymous> (node:electron/js2c/utility_init:2:16269)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29582)
+	at wrapResolveFilename (node:internal/modules/cjs/loader:1078:27)
+	at defaultResolve (node:internal/modules/cjs/loader:1159:20)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:993)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1172:25)
+	at require.resolve (node:internal/modules/helpers:171:31)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:2258)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at ModuleLoader.resolveSync (node:internal/modules/esm/loader:747:16)
+	at #resolve (node:internal/modules/esm/loader:683:17)
+	at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:603:35)
+	at node:internal/modules/esm/loader:632:32
+	at TracingChannel.tracePromise (node:diagnostics_channel:362:14)
+	at ModuleLoader.import (node:internal/modules/esm/loader:628:21)
+	at defaultImportModuleDynamicallyForScript (node:internal/modules/esm/utils:239:31)
+	at importModuleDynamicallyCallback (node:internal/modules/esm/utils:263:12)
+	at MZ.getPackage (/usr/lib/code/extensions/copilot/dist/extension.js:2791:15460)
+2026-11-18 00:40:30.684 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:40:30.684 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:40:31.107 [info] [perf] Render performance baseline is 43ms
+2026-11-18 00:40:33.443 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-18 00:40:36.764 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.138/commands/latest.txt
+2026-11-18 00:40:36.764 [error] [Extension Host] Response status: 404, status text: 
+2026-11-18 00:40:36.857 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.138/commands/core.json
+2026-11-18 00:40:36.857 [error] [Extension Host] Response status: 404, status text: 
+2026-11-18 00:40:45.025 [error] [Extension Host] (node:346437) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)

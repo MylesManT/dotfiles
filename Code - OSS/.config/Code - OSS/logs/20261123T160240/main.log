@@ -1,0 +1,51 @@
+2026-11-23 17:02:40.726 [info] StorageMainService: creating application shared storage
+2026-11-23 17:02:40.731 [info] [shared storage] Creating shared storage database at '/home/myles/.vscode-oss-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-11-23 17:02:40.731 [info] [shared storage] Initializing fallback application storage (path: /home/myles/.config/Code - OSS/User/globalStorage/state.vscdb)
+2026-11-23 17:02:40.763 [info] [shared storage] Fallback application storage initialized with 94 items
+2026-11-23 17:02:40.765 [info] update#setState disabled
+2026-11-23 17:02:40.765 [info] update#ctor - updates are disabled as there is no update URL
+2026-11-23 17:02:41.736 [info] AgentHostProcessManager: agent host started
+2026-11-23 17:02:42.378 [error] [AgentHost:stderr] (node:92465) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+
+2026-11-23 17:02:43.091 [error] Error: Error while decrypting the ciphertext provided to safeStorage.decryptString.
+    at fc.decrypt (file:///usr/lib/code/out/main.js:450:19704)
+    at Object.call (file:///usr/lib/code/out/main.js:437:5575)
+    at Iu.onPromise (file:///usr/lib/code/out/main.js:435:15451)
+    at Iu.onRawMessage (file:///usr/lib/code/out/main.js:435:14874)
+    at il.value (file:///usr/lib/code/out/main.js:435:14140)
+    at b._deliver (file:///usr/lib/code/out/main.js:434:3617)
+    at b._deliverQueue (file:///usr/lib/code/out/main.js:434:3706)
+    at b.fire (file:///usr/lib/code/out/main.js:434:4040)
+    at il.value (file:///usr/lib/code/out/main.js:432:6002)
+    at b._deliver (file:///usr/lib/code/out/main.js:434:3617)
+    at b.fire (file:///usr/lib/code/out/main.js:434:3935)
+    at il.value (file:///usr/lib/code/out/main.js:432:6196)
+    at b._deliver (file:///usr/lib/code/out/main.js:434:3617)
+    at b.fire (file:///usr/lib/code/out/main.js:434:3935)
+    at re (file:///usr/lib/code/out/main.js:432:9599)
+    at IpcMainImpl.t (file:///usr/lib/code/out/main.js:440:11290)
+    at IpcMainImpl.emit (node:events:509:28)
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:117071)
+    at Session.emit (node:events:509:28)
+2026-11-23 17:04:45.030 [error] Error: Error while decrypting the ciphertext provided to safeStorage.decryptString.
+    at fc.decrypt (file:///usr/lib/code/out/main.js:450:19704)
+    at Object.call (file:///usr/lib/code/out/main.js:437:5575)
+    at Iu.onPromise (file:///usr/lib/code/out/main.js:435:15451)
+    at Iu.onRawMessage (file:///usr/lib/code/out/main.js:435:14874)
+    at il.value (file:///usr/lib/code/out/main.js:435:14140)
+    at b._deliver (file:///usr/lib/code/out/main.js:434:3617)
+    at b._deliverQueue (file:///usr/lib/code/out/main.js:434:3706)
+    at b.fire (file:///usr/lib/code/out/main.js:434:4040)
+    at il.value (file:///usr/lib/code/out/main.js:432:6002)
+    at b._deliver (file:///usr/lib/code/out/main.js:434:3617)
+    at b.fire (file:///usr/lib/code/out/main.js:434:3935)
+    at il.value (file:///usr/lib/code/out/main.js:432:6196)
+    at b._deliver (file:///usr/lib/code/out/main.js:434:3617)
+    at b.fire (file:///usr/lib/code/out/main.js:434:3935)
+    at re (file:///usr/lib/code/out/main.js:432:9599)
+    at IpcMainImpl.t (file:///usr/lib/code/out/main.js:440:11290)
+    at IpcMainImpl.emit (node:events:509:28)
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:117071)
+    at Session.emit (node:events:509:28)
+2026-11-23 17:07:33.605 [info] Extension host with pid 92485 exited with code: 0, signal: unknown.

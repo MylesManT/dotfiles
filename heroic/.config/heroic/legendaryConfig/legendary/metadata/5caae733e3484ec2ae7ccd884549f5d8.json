@@ -1,0 +1,940 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "3fpi0f0",
+        "isBase": true,
+        "totalAchievements": 32,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Adam Gray",
+          "lockedDisplayName": "Adam's Mind",
+          "lockedIconId": "adam_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/2c3e5d77460d4660e16e801582990706",
+          "name": "achvAdam_Mind",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Adam Gray",
+          "unlockedDisplayName": "Adam's Mind",
+          "unlockedIconId": "adam_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/1242f367ff7d381b87192149be57e622"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Alex DeSanto",
+          "lockedDisplayName": "Alex's Mind",
+          "lockedIconId": "alex_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/63b066fe6bdda54dd4a8632a6504198c",
+          "name": "achvAlex_Mind",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Alex DeSanto",
+          "unlockedDisplayName": "Alex's Mind",
+          "unlockedIconId": "alex_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/b87ed697d907a80c0fa17f17a56e8d42"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Everything is as it's supposed to be",
+          "lockedDisplayName": "Authority",
+          "lockedIconId": "authority_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/7d5089ba9c6707a153a015747331f84e",
+          "name": "achvAuthority",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Everything is as it's supposed to be",
+          "unlockedDisplayName": "Authority",
+          "unlockedIconId": "authority_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/b1a90c0d3f9cbef23fb5dbb0e9ec071e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Benji Suco",
+          "lockedDisplayName": "Benji's Mind",
+          "lockedIconId": "benji_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/1b0e17f9bf4ac1dcca515a46a6b5a838",
+          "name": "achvBenji_Mind",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Benji Suco",
+          "unlockedDisplayName": "Benji's Mind",
+          "unlockedIconId": "benji_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/4cc5d58353aa9bd26d9dc40caee77ab3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a Mindsurf despite an Impossible warning",
+          "lockedDisplayName": "Big Wave Rider",
+          "lockedIconId": "bigwaverider_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/e62b277687c46d1ad48c0589d6c451c9",
+          "name": "achvBig_Wave_Rider",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete a Mindsurf despite an Impossible warning",
+          "unlockedDisplayName": "Big Wave Rider",
+          "unlockedIconId": "bigwaverider_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/344c20fb6ec5a174f9bc207de375b4d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf the cat",
+          "lockedDisplayName": "Cat Mind",
+          "lockedIconId": "cat_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/2b10077588848b8e7a4cecb6c570da75",
+          "name": "achvCat_Mind",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf the cat",
+          "unlockedDisplayName": "Cat Mind",
+          "unlockedIconId": "cat_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/a18da3bfe61ff82a502d70e02714c90f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a Mindsurf despite a Hard warning",
+          "lockedDisplayName": "Charging",
+          "lockedIconId": "charging_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/c9ecf9297f805884963ddd9960ea9260",
+          "name": "achvCharging",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a Mindsurf despite a Hard warning",
+          "unlockedDisplayName": "Charging",
+          "unlockedIconId": "charging_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/36f6aebd1459162c426e2e4b420aff2a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Make no mistakes during the Deep Dive",
+          "lockedDisplayName": "Deep Dive Expert",
+          "lockedIconId": "deepdive_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/7152018508325d5cd4fe50ffa47dc9ac",
+          "name": "achvDeep_Dive_Expert",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Make no mistakes during the Deep Dive",
+          "unlockedDisplayName": "Deep Dive Expert",
+          "unlockedIconId": "deepdive_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/4d5dba467eeb83dce3d99a3ed0eacb3a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf the dog",
+          "lockedDisplayName": "Dog Mind",
+          "lockedIconId": "coop_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/5a2640dd97597fae6042c5303a7b5b47",
+          "name": "achvDog_Mind",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf the dog",
+          "unlockedDisplayName": "Dog Mind",
+          "unlockedIconId": "coop_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/9f35b53e1563f4f5872305a8b1b70198"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Eliot Cade",
+          "lockedDisplayName": "Eliot's Mind",
+          "lockedIconId": "eliot_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/83d505948560895e3c30a7dcd35aadf6",
+          "name": "achvEliot_Mind",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Eliot Cade",
+          "unlockedDisplayName": "Eliot's Mind",
+          "unlockedIconId": "eliot_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/2036b8719a5da454c1ea1ea9bae62485"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all locations in the woods",
+          "lockedDisplayName": "Explorer",
+          "lockedIconId": "explorer_02.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/61b3fabbb877c9426033147e7b77b7be",
+          "name": "achvExplorer",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find all locations in the woods",
+          "unlockedDisplayName": "Explorer",
+          "unlockedIconId": "explorer_01.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/e609516a1a5aecaa07198b7f4e276bb6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Gabriel Cade",
+          "lockedDisplayName": "Gabe's Mind",
+          "lockedIconId": "gabe_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/3aed81e645e37e92d6640f9735e9c3b7",
+          "name": "achvGabe_Mind",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Gabriel Cade",
+          "unlockedDisplayName": "Gabe's Mind",
+          "unlockedIconId": "gabe_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/86c81ae5c427c9c7a12b80972eda8aec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have all items",
+          "lockedDisplayName": "Horder",
+          "lockedIconId": "horder_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/c70864faf4b15023af1594232aa827d6",
+          "name": "achvHorder",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Have all items",
+          "unlockedDisplayName": "Horder",
+          "unlockedIconId": "horder_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/a0bd1b053828a193e82055f10f04b16b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a search warrant every day",
+          "lockedDisplayName": "Intruder",
+          "lockedIconId": "Intruder_02.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/719ce6573dbe29a0179e0297c2558205",
+          "name": "achvIntruder",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Use a search warrant every day",
+          "unlockedDisplayName": "Intruder",
+          "unlockedIconId": "Intruder_01.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/3634cae28fb723044e3f45deb0bc8941"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Joshua Donovan",
+          "lockedDisplayName": "Josh's Mind",
+          "lockedIconId": "josh_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/4005fc70fdac94b482681c4e3fe99639",
+          "name": "achvJosh_Mind",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Joshua Donovan",
+          "unlockedDisplayName": "Josh's Mind",
+          "unlockedIconId": "josh_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/c242a4eabc6f4f8b00b567966386aca8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Arrest Zachory Suco",
+          "lockedDisplayName": "Just doing your job",
+          "lockedIconId": "yourjob_02.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/6d1ace6881039c8a8f11a1688c37ce0c",
+          "name": "achvJust_doing_your_job",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Arrest Zachory Suco",
+          "unlockedDisplayName": "Just doing your job",
+          "unlockedIconId": "yourjob_01.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/3f748e1b1e29e99716153fe9f0894795"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Officer Kenneth Bartley",
+          "lockedDisplayName": "Kenneth's Mind",
+          "lockedIconId": "kenneth_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/02ae41d8d93b406f5909773d6b6e1943",
+          "name": "achvKenneth_Mind",
+          "rarity": {
+            "percent": 45
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Officer Kenneth Bartley",
+          "unlockedDisplayName": "Kenneth's Mind",
+          "unlockedIconId": "kenneth_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/aa93614ca4e397630b6a9e33cba41786"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Show the twig to three suspects",
+          "lockedDisplayName": "Look at my twig",
+          "lockedIconId": "twig_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/b4ac16141380d31ebcb748dd43b5f99c",
+          "name": "achvLook_at_my_twig",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Show the twig to three suspects",
+          "unlockedDisplayName": "Look at my twig",
+          "unlockedIconId": "twig_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/4613dc22adc95a596411448389c3be12"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fully upgrade all of your Mindbullets",
+          "lockedDisplayName": "Marksman",
+          "lockedIconId": "marksman_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/2f78d93d65c15d1096b104c6f8ff78ca",
+          "name": "achvMarksman",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fully upgrade all of your Mindbullets",
+          "unlockedDisplayName": "Marksman",
+          "unlockedIconId": "marksman_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/9fe0c2a9ceee06031aa0dfd50643d545"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch the killer",
+          "lockedDisplayName": "Mindcop",
+          "lockedIconId": "mindcop_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/000968b621dd03eb3d39c859da984132",
+          "name": "achvMindcop",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Catch the killer",
+          "unlockedDisplayName": "Mindcop",
+          "unlockedIconId": "mindcop_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/fdc7028c350c02ea5801b4b8ce33f843"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit all doors in the Sea of Thought",
+          "lockedDisplayName": "Nosy",
+          "lockedIconId": "nosy_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/5b98e25ffb037a128aec15675b925c02",
+          "name": "achvNosy",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Visit all doors in the Sea of Thought",
+          "unlockedDisplayName": "Nosy",
+          "unlockedIconId": "nosy_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/22f8012f4e7fad8d29f9403590b1f3a4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Olivia Belcourt",
+          "lockedDisplayName": "Olivia's Mind",
+          "lockedIconId": "olivia_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/ae4cc5ba2547fccb0eefb5c63d7d78d1",
+          "name": "achvOlivia_Mind",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Olivia Belcourt",
+          "unlockedDisplayName": "Olivia's Mind",
+          "unlockedIconId": "olivia_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/85e43fab29a33d61794a55070de2d1db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Paul Goodman",
+          "lockedDisplayName": "Paul's Mind",
+          "lockedIconId": "paul_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/e339751e4d8f577ac4281f97c5596b26",
+          "name": "achvPaul_Mind",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Paul Goodman",
+          "unlockedDisplayName": "Paul's Mind",
+          "unlockedIconId": "paul_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/f73714f9e58b394b7fdf15e287f8e23d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Don't give Linda any tasks for the entire game",
+          "lockedDisplayName": "Pleasant Partner",
+          "lockedIconId": "pleasantpartner_02.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/91515978924a7986604499fd582e72af",
+          "name": "achvPleasant_Partner",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Don't give Linda any tasks for the entire game",
+          "unlockedDisplayName": "Pleasant Partner",
+          "unlockedIconId": "pleasantpartner_01.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/05cfc3e905fb21048443ecfc82c1d2a9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "policeboy_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/ed312c99f54b3398ca649206331326aa",
+          "name": "achvPolice_Boy",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play through Police Boy",
+          "unlockedDisplayName": "Police Boy",
+          "unlockedIconId": "policeboy_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/d64f28cf68dbaf6231c58fb1b7459a9b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Reuben Blair",
+          "lockedDisplayName": "Reuben's Mind",
+          "lockedIconId": "reuben_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/1b68b50726ca9c0b9796f0076c47301a",
+          "name": "achvReuben_Mind",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Reuben Blair",
+          "unlockedDisplayName": "Reuben's Mind",
+          "unlockedIconId": "reuben_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/ad502e023965a68f4cb5ed996798ca6e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get the Ejection Counter high enough to trigger Auto Complete",
+          "lockedDisplayName": "Rippable",
+          "lockedIconId": "rippable_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/96b61a800139b0dc062b04fc0805cd35",
+          "name": "achvRippable",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get the Ejection Counter high enough to trigger Auto Complete",
+          "unlockedDisplayName": "Rippable",
+          "unlockedIconId": "rippable_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/a70e2a457b557377ae2493ce40bb21f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Robin Goodman",
+          "lockedDisplayName": "Robin's Mind",
+          "lockedIconId": "robin_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/3480d0f727e07946bdfd64ad620aa214",
+          "name": "achvRobin_Mind",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Robin Goodman",
+          "unlockedDisplayName": "Robin's Mind",
+          "unlockedIconId": "robin_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/8627298d3a32b9b8ab792317edb8392d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Sean Shining",
+          "lockedDisplayName": "Sean's Mind",
+          "lockedIconId": "sean_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/53fce4fa5e9c880f54fc1e99f687b608",
+          "name": "achvSean_Mind",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Sean Shining",
+          "unlockedDisplayName": "Sean's Mind",
+          "unlockedIconId": "sean_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/c2cb037d18b7733638fefa388f19d77d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have all topics",
+          "lockedDisplayName": "Smooth Operator",
+          "lockedIconId": "smoothtalker_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/b5d5c3cbd139c4ecbd053762c6c5a8b2",
+          "name": "achvSmooth_Operator",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Have all topics",
+          "unlockedDisplayName": "Smooth Operator",
+          "unlockedIconId": "smoothtalker_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/5ec11b0df788558cf179f90bf375c4c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get to the end without catching the killer",
+          "lockedDisplayName": "This doesn't feel right",
+          "lockedIconId": "feelright_02.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/f44cf69d09993815cdf3d8e8e0bf9dd7",
+          "name": "achvThis_doesnt_feel_right",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get to the end without catching the killer",
+          "unlockedDisplayName": "This doesn't feel right",
+          "unlockedIconId": "feelright_01.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/caf993780dd19d5dfaebe136136ef03d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mindsurf Zachory Suco",
+          "lockedDisplayName": "Zach's Mind",
+          "lockedIconId": "zach_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/d85cff37f89e8c240fb4173dc54a907b",
+          "name": "achvZach_Mind",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mindsurf Zachory Suco",
+          "unlockedDisplayName": "Zach's Mind",
+          "unlockedIconId": "zach_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/984cdc148ea6423e866ca6e04a1b429f/f20a4eda0f2d486ea73cab8af1224e31/icons/fb70a2c70fac902b69f41ddea7f0f929"
+        }
+      }
+    ],
+    "namespace": "f20a4eda0f2d486ea73cab8af1224e31",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 32,
+    "total_product_xp": 1000
+  },
+  "app_name": "5caae733e3484ec2ae7ccd884549f5d8",
+  "app_title": "Mindcop",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "5caae733e3484ec2ae7ccd884549f5d8",
+      "asset_id": "5caae733e3484ec2ae7ccd884549f5d8",
+      "build_version": "v1.3.6",
+      "catalog_item_id": "6e8f9bdd22cb483d85f6083e74e75771",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "8e9bc522157c4942af019b5266397874"
+      },
+      "namespace": "f20a4eda0f2d486ea73cab8af1224e31",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567hgfua30uK711BCtvPgPvZqBI",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-08-27T11:21:51.616Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "Mindcop6ic2P"
+      }
+    },
+    "description": "Mindcop is a non-linear \u201ewhodunnit\u201c detective game. It mixes a story driven adventure with real-time match-3 puzzle. As the infamous Mindcop, you can dive into the minds of your suspects to uncover their secrets and unravel their lies.\u200b",
+    "developer": "Plug In Digital SAS",
+    "developerId": "o-yw5ga5z854qs64ld82qey3dz2d7z32",
+    "endOfSupport": false,
+    "entitlementName": "6e8f9bdd22cb483d85f6083e74e75771",
+    "entitlementType": "EXECUTABLE",
+    "id": "6e8f9bdd22cb483d85f6083e74e75771",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Mindcop Offer",
+        "height": 1440,
+        "md5": "b1d356f3f5a180edc292a7889374085a",
+        "size": 978003,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-10-28T11:14:15.912Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/984cdc148ea6423e866ca6e04a1b429f/mindcop-xtxcj.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Mindcop Offer",
+        "height": 1600,
+        "md5": "0f63244056523ca67dad362a4fda22a1",
+        "size": 424683,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-10-28T11:14:16.134Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/984cdc148ea6423e866ca6e04a1b429f/mindcop-1p0z1.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-08-27T11:21:51.616Z",
+    "mainGameItemList": [],
+    "namespace": "f20a4eda0f2d486ea73cab8af1224e31",
+    "releaseInfo": [
+      {
+        "appId": "5caae733e3484ec2ae7ccd884549f5d8",
+        "id": "2e418758b91a4fb189c0337af189d593",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Mindcop",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "c90f11418c7e4f5598267341f2a14f91"
+    },
+    "rev": 1
+  }
+}

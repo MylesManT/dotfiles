@@ -1,0 +1,116 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "3a6c378b8df54a6e950902d1f27b9942",
+  "app_title": "Backbone Words DLC",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "3a6c378b8df54a6e950902d1f27b9942",
+      "asset_id": "3a6c378b8df54a6e950902d1f27b9942",
+      "build_version": "1.0.1",
+      "catalog_item_id": "f416b5e441624623ae9ce1b514168290",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "09d8b60b834a47d48fb0aba85a6d6a2e",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2021-05-27T22:45:47.899Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "BackboneWords"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "09d8b60b834a47d48fb0aba85a6d6a2e"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Backbone Words DLC",
+    "developer": "Raw Fury",
+    "developerId": "o-fay4ghw9hhamujs53rfhy83ffexb7k",
+    "endOfSupport": false,
+    "entitlementName": "f416b5e441624623ae9ce1b514168290",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "f416b5e441624623ae9ce1b514168290",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "b8c2d8213b9cf02aaceccac8c7a5201a",
+        "size": 859184,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-06-07T21:15:44.434Z",
+        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_BackboneWordsDLC_EggNut_DigitalExtras_S1_2560x1440-b8c2d8213b9cf02aaceccac8c7a5201a",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "953c8fdf99cf4988bf8423901a4a2923",
+        "size": 505596,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-06-07T21:15:49.613Z",
+        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_BackboneWordsDLC_EggNut_DigitalExtras_S2_1200x1600-953c8fdf99cf4988bf8423901a4a2923",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2023-08-28T14:03:29.136Z",
+    "mainGameItemList": [],
+    "namespace": "09d8b60b834a47d48fb0aba85a6d6a2e",
+    "releaseInfo": [
+      {
+        "appId": "3a6c378b8df54a6e950902d1f27b9942",
+        "id": "641f6da5fa3841bf8630269fe9a7da32",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Backbone Words DLC",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

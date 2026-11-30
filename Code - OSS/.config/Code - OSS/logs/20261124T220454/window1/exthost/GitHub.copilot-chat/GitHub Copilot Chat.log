@@ -1,0 +1,71 @@
+2026-11-24 23:04:58.858 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-11-24 23:04:58.858 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-11-24 23:04:58.858 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-11-24 23:04:58.858 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-11-24 23:04:58.858 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-11-24 23:04:58.858 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-24 23:04:58.858 [info] [CopilotCLIModels] Skipping model fetch since there is no Copilot token source
+2026-11-24 23:04:58.858 [info] BYOK: registered 9 provider(s): ollama, anthropic, gemini, xai, openai, openrouter, azure, customoai, customendpoint
+2026-11-24 23:04:58.858 [info] BYOK: fetching known models list
+2026-11-24 23:04:58.858 [info] Using the Electron fetcher.
+2026-11-24 23:04:58.858 [info] activationBlocker from 'languageModelAccess' took for 86ms
+2026-11-24 23:04:58.858 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] [CopilotCLISDK] Failed to initialize logger: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] Failed to initialize Copilot CLI Session Manager: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.858 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-24 23:04:58.858 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-11-24 23:04:58.858 [info] [CopilotCLI] MCP server started. Lock file: /home/myles/.copilot/ide/5d7aa8fc-2c7d-4bed-b83f-dac96be9a07d.lock
+2026-11-24 23:04:58.858 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-Lwokdl/mcp.sock#%2Fmcp
+2026-11-24 23:04:58.858 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.946 [info] ConversationFeature: BYOK models available
+2026-11-24 23:04:58.946 [info] ConversationFeature: Activating contributions
+2026-11-24 23:04:58.946 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-11-24 23:04:58.965 [warning] Unable to fetch remote agents because user is not signed in.
+2026-11-24 23:04:58.965 [info] activationBlocker from 'conversationFeature' took for 602ms
+2026-11-24 23:04:58.971 [warning] GitHub login failed
+2026-11-24 23:04:58.973 [info] [context keys] Setting context key: github.copilot.interactiveSession.gitHubLoginFailed
+2026-11-24 23:04:58.983 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.992 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-24 23:04:58.997 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.997 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-24 23:04:59.049 [warning] GitHub login failed
+2026-11-24 23:04:59.081 [warning] GitHub login failed
+2026-11-24 23:04:59.126 [warning] GitHub login failed
+2026-11-24 23:04:59.134 [warning] GitHub login failed
+2026-11-24 23:05:07.144 [warning] GitHub login failed

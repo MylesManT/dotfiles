@@ -1,0 +1,120 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "573b2b742fa04eda83ea73cb17d7abc0",
+  "app_title": "The Big Con",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "573b2b742fa04eda83ea73cb17d7abc0",
+      "asset_id": "573b2b742fa04eda83ea73cb17d7abc0",
+      "build_version": "TBC_DRM_1.8.391",
+      "catalog_item_id": "8b82a5255a63451aade45964ccb040f4",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "update_type": "MAJOR"
+      },
+      "namespace": "a1f2a672b08f45d28bb6b65eef6ffe41",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2021-07-26T17:26:33.924Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "TheBigCon"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "a1f2a672b08f45d28bb6b65eef6ffe41"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "The Big Con",
+    "developer": "Mighty Yell Studios",
+    "developerId": "o-gxeeg4eewqq3kyqdwjawaa4w3gntrz",
+    "endOfSupport": false,
+    "entitlementName": "8b82a5255a63451aade45964ccb040f4",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "8b82a5255a63451aade45964ccb040f4",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "The Big Con Offer",
+        "height": 1440,
+        "md5": "8c3850c178d4b517b4893ffbd88cb158",
+        "size": 2902629,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-10-30T16:25:19.337Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/678a066ee1ae4ef4872eccea24833726/the-big-con-5rg4e.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download The Big Con Offer",
+        "height": 1600,
+        "md5": "8437634fb323e6a5b16e6df549418d3c",
+        "size": 1468913,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-10-30T16:25:12.669Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/678a066ee1ae4ef4872eccea24833726/the-big-con-ajdu3.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-10-30T22:41:22.471Z",
+    "mainGameItemList": [],
+    "namespace": "a1f2a672b08f45d28bb6b65eef6ffe41",
+    "releaseInfo": [
+      {
+        "appId": "573b2b742fa04eda83ea73cb17d7abc0",
+        "id": "a485bf91cf79406aabb591e0f9886b19",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "The Big Con",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

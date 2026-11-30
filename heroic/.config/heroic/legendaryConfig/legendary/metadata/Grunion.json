@@ -1,0 +1,118 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "Grunion",
+  "app_title": "Horizon Zero Dawn Complete Edition",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "Grunion",
+      "asset_id": "Grunion",
+      "build_version": "7517962_global",
+      "catalog_item_id": "dabdf6248ea741db932b70a137e8eae5",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "3328b08ac1c14540aa265a1a85c07839",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567pdxahsNFsuvE6B8IOPAlISdC",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2019-12-10T02:43:19.836Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "HorizonZeroDawn"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "3328b08ac1c14540aa265a1a85c07839"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Horizon Zero Dawn Complete Edition",
+    "developer": "Sony Interactive Entertainment",
+    "developerId": "o-sby9x4c2zlm5mb2z5r9ajue9pcqfs5",
+    "endOfSupport": false,
+    "entitlementName": "dabdf6248ea741db932b70a137e8eae5",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "dabdf6248ea741db932b70a137e8eae5",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1600,
+        "md5": "d4b1057afd47f9256d8da71f2f187be4",
+        "size": 131235,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2020-08-06T15:44:25.092Z",
+        "url": "https://cdn1.epicgames.com/3328b08ac1c14540aa265a1a85c07839/item/hzd_tall-1200x1600-d4b1057afd47f9256d8da71f2f187be4.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1440,
+        "md5": "9632b6a63bf6497e0d50bec6bf37895c",
+        "size": 293728,
+        "type": "DieselGameBox",
+        "uploadedDate": "2020-08-06T15:44:37.182Z",
+        "url": "https://cdn1.epicgames.com/3328b08ac1c14540aa265a1a85c07839/item/hzd_wide-2560x1440-9632b6a63bf6497e0d50bec6bf37895c.jpg",
+        "width": 2560
+      }
+    ],
+    "lastModifiedDate": "2024-10-31T14:57:14.688Z",
+    "mainGameItemList": [],
+    "namespace": "3328b08ac1c14540aa265a1a85c07839",
+    "releaseInfo": [
+      {
+        "appId": "Grunion",
+        "id": "63f6a2a3bffe4317b3e5a51bf7e8f401",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "status": "ACTIVE",
+    "title": "Horizon Zero Dawn Complete Edition",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

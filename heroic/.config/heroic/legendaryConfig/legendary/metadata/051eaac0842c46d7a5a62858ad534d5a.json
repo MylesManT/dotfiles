@@ -1,0 +1,428 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8g22406",
+        "isBase": true,
+        "totalAchievements": 12,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cleared all 52 dungeons",
+          "lockedDisplayName": "Dungeon Master",
+          "lockedIconId": "dungeon_master_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/b8cb480bcf145dfd95e23652996523e8",
+          "name": "com.thegentlebros.catquest.dungeon_03",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Cleared all 52 dungeons",
+          "unlockedDisplayName": "Dungeon Master",
+          "unlockedIconId": "dungeon_master.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/f97ae8323de4ad3f849a59076f64fbf5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtained all 66 armors and weapons",
+          "lockedDisplayName": "Fashionista Lion",
+          "lockedIconId": "fashionista_lion_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/6e4d28caecd11796f1351c2a20c2ca97",
+          "name": "com.thegentlebros.catquest.equipment_01",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Obtained all 66 armors and weapons",
+          "unlockedDisplayName": "Fashionista Lion",
+          "unlockedIconId": "fashionista_lion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/2675f0d75ba4083129c1435ad18bd342"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reached level 99",
+          "lockedDisplayName": "Super Catventurer",
+          "lockedIconId": "super_catventurer_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/55c4d2f0d859fee72306aadcf4e14ec7",
+          "name": "com.thegentlebros.catquest.level_03",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Reached level 99",
+          "unlockedDisplayName": "Super Catventurer",
+          "unlockedIconId": "super_catventurer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/e3cdeeb1653f842291a867dadc951ec9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed the main quest",
+          "lockedDisplayName": "Felingard Loremaster",
+          "lockedIconId": "dragon_hero_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/0dd2a000240d727158fdc94df2d3dae2",
+          "name": "com.thegentlebros.catquest.mainquest_02",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Completed the main quest",
+          "unlockedDisplayName": "Felingard Loremaster",
+          "unlockedIconId": "dragon_hero.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/ea68035154adb94d528f8a51533aab26"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Mew Game with the Furry Armored modifier",
+          "lockedDisplayName": "Furry Armored",
+          "lockedIconId": "furry_armored_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/025b093747b75628a3071622ea63118c",
+          "name": "com.thegentlebros.catquest.mew_00",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat Mew Game with the Furry Armored modifier",
+          "unlockedDisplayName": "Furry Armored",
+          "unlockedIconId": "furry_armored.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/2ac0bcd7bef6269e2c67b52ec7a86dea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Mew Game with the Level One modifier",
+          "lockedDisplayName": "Level One",
+          "lockedIconId": "level_one_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/246eefc151852891a8cbd88114711f5d",
+          "name": "com.thegentlebros.catquest.mew_01",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat Mew Game with the Level One modifier",
+          "unlockedDisplayName": "Level One",
+          "unlockedIconId": "level_one.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/27ae97a5f37c0fe1c11578aad49e360e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Mew Game with the Naked Cat modifier",
+          "lockedDisplayName": "Naked Cat",
+          "lockedIconId": "naked_cat_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/f6895270ace8a546320320a3b7583669",
+          "name": "com.thegentlebros.catquest.mew_02",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat Mew Game with the Naked Cat modifier",
+          "unlockedDisplayName": "Naked Cat",
+          "unlockedIconId": "naked_cat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/04278c6d82838384e78a471cd1aef1de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Mew Game with the Nine Lives modifier",
+          "lockedDisplayName": "Nine Lives",
+          "lockedIconId": "nine_lives_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/2b08694c614a37ec0d96cf0f36267e7f",
+          "name": "com.thegentlebros.catquest.mew_03",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat Mew Game with the Nine Lives modifier",
+          "unlockedDisplayName": "Nine Lives",
+          "unlockedIconId": "nine_lives.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/6312f8d7e81127b8dbd8c13396bed429"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Mew Game with the Stronger Enemies modifier",
+          "lockedDisplayName": "Stronger Enemies",
+          "lockedIconId": "stronger_enemies_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/8175fb3ff06a3cffc052e1193e04cf7b",
+          "name": "com.thegentlebros.catquest.mew_04",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat Mew Game with the Stronger Enemies modifier",
+          "unlockedDisplayName": "Stronger Enemies",
+          "unlockedIconId": "stronger_enemies.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/e2f46aeecdb3a98054072470800d5436"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain the complete Old Master Set",
+          "lockedDisplayName": "The Old Master",
+          "lockedIconId": "old_master_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/ea28a2cebdbb3f4f79b5d796756c344a",
+          "name": "com.thegentlebros.catquest.mew_05",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Obtain the complete Old Master Set",
+          "unlockedDisplayName": "The Old Master",
+          "unlockedIconId": "old_master.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/58217d1871d9772a4f2cf7d7c78fc928"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed all 62 side quests",
+          "lockedDisplayName": "Saviour of the Cats",
+          "lockedIconId": "saviour_of_cats_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/2d14aeb69f0d2c6dc76d9179533d9842",
+          "name": "com.thegentlebros.catquest.sidequest_03",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Completed all 62 side quests",
+          "unlockedDisplayName": "Saviour of the Cats",
+          "unlockedIconId": "saviour_of_cats.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/54f299a1300149ed0cb64eb990f2d7d4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtained all seven skills",
+          "lockedDisplayName": "Power of the Arcane",
+          "lockedIconId": "power_of_arcane_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/464da7e86a5fb6299555a5c4c7616974",
+          "name": "com.thegentlebros.catquest.skill_01",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Obtained all seven skills",
+          "unlockedDisplayName": "Power of the Arcane",
+          "unlockedIconId": "power_of_arcane.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/370dbdf8c5e44dc09eac477fd43e8aee/c986e75258a146fba03a920dba852ca9/icons/1ee106dce94de84470f7ca19afbd442b"
+        }
+      }
+    ],
+    "namespace": "c986e75258a146fba03a920dba852ca9",
+    "platinum_rarity": {
+      "percent": 0.5
+    },
+    "total_achievements": 12,
+    "total_product_xp": 1000
+  },
+  "app_name": "051eaac0842c46d7a5a62858ad534d5a",
+  "app_title": "Cat Quest",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "051eaac0842c46d7a5a62858ad534d5a",
+      "asset_id": "051eaac0842c46d7a5a62858ad534d5a",
+      "build_version": "1.4.1",
+      "catalog_item_id": "18d3c0e34d85461e90474b3a69afea1e",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "22e5d216e0e649f497be38fac472d939",
+        "update_type": "PATCH"
+      },
+      "namespace": "c986e75258a146fba03a920dba852ca9",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-06-21T12:59:47.554Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/The Gentlebros Pte_ Ltd_/Cat Quest/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{AppData}/com.thegentlebros.catquest/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "CatQuest"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "8000"
+      }
+    },
+    "description": "The multi award-winning Action RPG. Cat Quest's loot-fuelled cat-venture is as beautifully crafted, as its combat and magic are ultra-satisfying. Universally adored by critics - it'll have you purring for joy!",
+    "developer": "Kepler Interactive",
+    "developerId": "o-yrjx9sk66ym9ktjnjml6qzsyjhczdz",
+    "endOfSupport": false,
+    "entitlementName": "18d3c0e34d85461e90474b3a69afea1e",
+    "entitlementType": "EXECUTABLE",
+    "id": "18d3c0e34d85461e90474b3a69afea1e",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Cat Quest Offer",
+        "height": 1440,
+        "md5": "c8faf8069675ca7a37ff4fda4e9f301b",
+        "size": 694664,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-10-05T15:05:52.813Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/370dbdf8c5e44dc09eac477fd43e8aee/cat-quest-17l5f.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Cat Quest Offer",
+        "height": 1600,
+        "md5": "b2a0e44f9317171d83b67fe2f1cdeffb",
+        "size": 539023,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-10-05T15:05:52.542Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/370dbdf8c5e44dc09eac477fd43e8aee/cat-quest-k2mga.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2024-12-13T15:39:48.371Z",
+    "mainGameItemList": [],
+    "namespace": "c986e75258a146fba03a920dba852ca9",
+    "releaseInfo": [
+      {
+        "appId": "051eaac0842c46d7a5a62858ad534d5a",
+        "id": "5158de6f1e0c46c1bedc8187e66b1d67",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Cat Quest",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

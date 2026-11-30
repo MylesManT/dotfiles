@@ -1,0 +1,2220 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "dc07bhh",
+        "isBase": true,
+        "totalAchievements": 46,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the hidden objective in The Ashes of Sker Hotel",
+          "lockedDisplayName": "Ashes to Ashes",
+          "lockedIconId": "ashes_to_ashes_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/c6a22173e2f2e3408a70c5c4df07d3a6",
+          "name": "ashes_to_ashes",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the hidden objective in The Ashes of Sker Hotel",
+          "unlockedDisplayName": "Ashes to Ashes",
+          "unlockedIconId": "ashes_to_ashes.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/f74522645809d7bb0b5fc196dca2915b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Isaac",
+          "lockedDisplayName": "Bad Reception",
+          "lockedIconId": "bad_reception_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/350d0e6723560e5cd2fc960c356c7ccc",
+          "name": "bad_reception",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Isaac",
+          "unlockedDisplayName": "Bad Reception",
+          "unlockedIconId": "bad_reception.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/abcbd63f455f9fd6381854c1d357bb2a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all lore notes in Sewers of the Dead",
+          "lockedDisplayName": "Book of the Dead",
+          "lockedIconId": "book_of_the_dead_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/5daf166350919e15f44cad346c52d597",
+          "name": "book_of_the_dead",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all lore notes in Sewers of the Dead",
+          "unlockedDisplayName": "Book of the Dead",
+          "unlockedIconId": "book_of_the_dead.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/a998634e3e0ac96b922038a431a3e743"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Elisabeth and Thomas",
+          "lockedDisplayName": "Deadly Lovers",
+          "lockedIconId": "deadly_lovers_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/8ac011858686ced8721f9404a5d5201b",
+          "name": "deadly_lovers",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Elisabeth and Thomas",
+          "unlockedDisplayName": "Deadly Lovers",
+          "unlockedIconId": "deadly_lovers.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/3f27aff62eab031bd6d3557672a782d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Deadly Lover's Fortress on Nightmare Difficulty",
+          "lockedDisplayName": "Deadly Lover's Nightmare",
+          "lockedIconId": "deadly_lovers_nightmare_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/76c767c216f467942c66f8f8d2e07d13",
+          "name": "deadly_lovers_nightmare",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Deadly Lover's Fortress on Nightmare Difficulty",
+          "unlockedDisplayName": "Deadly Lover's Nightmare",
+          "unlockedIconId": "deadly_lovers_nightmare.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/5b8435db768c8cb0e0f814c278335bc8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit every location in the Deadly Lover's Fortress",
+          "lockedDisplayName": "Dungeon Crawler",
+          "lockedIconId": "dungeon_crawler_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/9d16a74c714ad53b427fd41ba3dbb80a",
+          "name": "dungeon_crawler",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visit every location in the Deadly Lover's Fortress",
+          "unlockedDisplayName": "Dungeon Crawler",
+          "unlockedIconId": "dungeon_crawler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/d476eecbab08f14775d56e583c5e28c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escort the Quiet One in under 2 minutes",
+          "lockedDisplayName": "Fast Food",
+          "lockedIconId": "fast_food_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/57268b6b2b39b37780d0c2c491596354",
+          "name": "fast_food",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escort the Quiet One in under 2 minutes",
+          "unlockedDisplayName": "Fast Food",
+          "unlockedIconId": "fast_food.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/f6bf401e72d4d0f9e2d2e7eabfd4fab2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all lore notes in The Ashes of Sker Hotel",
+          "lockedDisplayName": "Guest Book",
+          "lockedIconId": "guest_book_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/d6491f9e04895f5fc84fc2f2c83cdb33",
+          "name": "guest_book",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all lore notes in The Ashes of Sker Hotel",
+          "unlockedDisplayName": "Guest Book",
+          "unlockedIconId": "guest_book.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/07f0b684a04c4a0b131fe01d203d7b83"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Cursed Lands of Lavernock on Hard Difficulty",
+          "lockedDisplayName": "Hard Times at Lavernock",
+          "lockedIconId": "hard_times_at_lavernock_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/b6d36bc2e8bcf2e5d30335dd63c32597",
+          "name": "hard_times_at_lavernock",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Cursed Lands of Lavernock on Hard Difficulty",
+          "unlockedDisplayName": "Hard Times at Lavernock",
+          "unlockedIconId": "hard_times_at_lavernock.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/7afc3ed2448b4b875b5754bd9e3de23b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Deadly Lover's Fortress on Hard Difficulty",
+          "lockedDisplayName": "Hard to Love",
+          "lockedIconId": "hard_to_love_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/6608e2b467ef176e52a7e028b5cad28a",
+          "name": "hard_to_love",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Deadly Lover's Fortress on Hard Difficulty",
+          "unlockedDisplayName": "Hard to Love",
+          "unlockedIconId": "hard_to_love.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/d252d69076632ae699f9ef37ea252251"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Sewers of the Dead on Hard Difficulty",
+          "lockedDisplayName": "Hardcore Sewer Rat",
+          "lockedIconId": "hardcore_sewer_rat_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/b344004ec0216cd27803406ca2b32a06",
+          "name": "hardcore_sewer_rat",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Sewers of the Dead on Hard Difficulty",
+          "unlockedDisplayName": "Hardcore Sewer Rat",
+          "unlockedIconId": "hardcore_sewer_rat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/d50c92d12a6a1ad89d739023a9f792d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The Ashes of Sker Hotel on Hard Difficulty",
+          "lockedDisplayName": "Hotel of Hard Knocks",
+          "lockedIconId": "hotel_of_hard_knocks_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/0fc46735cb12dac87a32132e569f87be",
+          "name": "hotel_of_hard_knocks",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete The Ashes of Sker Hotel on Hard Difficulty",
+          "unlockedDisplayName": "Hotel of Hard Knocks",
+          "unlockedIconId": "hotel_of_hard_knocks.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/03de8ac222671ab8a32369ddcb870690"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The Ashes of Sker Hotel under 25 minutes",
+          "lockedDisplayName": "Inn and Out",
+          "lockedIconId": "inn_and_out_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/0d7f0ae063b7f5465377b93fb78d6799",
+          "name": "inn_and_out",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete The Ashes of Sker Hotel under 25 minutes",
+          "unlockedDisplayName": "Inn and Out",
+          "unlockedIconId": "inn_and_out.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/43c163db621aa14afcee82f073a1ae8b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escort the Lamb to slaughter in under 2 minutes",
+          "lockedDisplayName": "Lamb-baah-ghini",
+          "lockedIconId": "lamb-baah-ghini_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/38b08000556bb6811f6182ca2a63d78e",
+          "name": "lamb-baah-ghini",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escort the Lamb to slaughter in under 2 minutes",
+          "unlockedDisplayName": "Lamb-baah-ghini",
+          "unlockedIconId": "lamb-baah-ghini.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/c7f4e12610ed5e203bbbe87b06e27e52"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Abraham",
+          "lockedDisplayName": "Last Rites",
+          "lockedIconId": "last_rites_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/12b46286d3b3bd6a389b2d41edb1ecb6",
+          "name": "last_rites",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Abraham",
+          "unlockedDisplayName": "Last Rites",
+          "unlockedIconId": "last_rites.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/2fd7d0134bee95901582e5744c42c182"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit every location in the Cursed Lands of Lavernock",
+          "lockedDisplayName": "Lavernock Rambler",
+          "lockedIconId": "lavernock_rambler_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/6742666fbfcb6438c357783d6bec31d0",
+          "name": "lavernock_rambler",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visit every location in the Cursed Lands of Lavernock",
+          "unlockedDisplayName": "Lavernock Rambler",
+          "unlockedIconId": "lavernock_rambler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/e9266d770e99065e7e5d5c93c47e53a6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive a Dark Round without receiving damage",
+          "lockedDisplayName": "Dark Side",
+          "lockedIconId": "lights_out_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/f5a19b26aedff13d8e08990010b790f1",
+          "name": "lights_out",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive a Dark Round without receiving damage",
+          "unlockedDisplayName": "Dark Side",
+          "unlockedIconId": "lights_out.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/8122a9a7e6120b87d0a31f5d2ef5b1a9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete \"Gates of the Damned Part I\" without receiving damage",
+          "lockedDisplayName": "Live, Laugh, Love",
+          "lockedIconId": "live_laugh_love_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/cc8720e262625746c341e2fc369a9c44",
+          "name": "live_laugh_love",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete \"Gates of the Damned Part I\" without receiving damage",
+          "unlockedDisplayName": "Live, Laugh, Love",
+          "unlockedIconId": "live_laugh_love.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/18ae832b102653dfedcaf7fda91cb4ec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all lore notes in Deadly Lover's Fortress",
+          "lockedDisplayName": "Love Letters",
+          "lockedIconId": "love_letters_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/a29387f93e0a2130eb6c9f3ec4ce3bb3",
+          "name": "love_letters",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all lore notes in Deadly Lover's Fortress",
+          "unlockedDisplayName": "Love Letters",
+          "unlockedIconId": "love_letters.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/b91789698710013bda81d2eebd5153de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all the dolls in Lavernock",
+          "lockedDisplayName": "Maids of Lavernock",
+          "lockedIconId": "maids_of_lavernock_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/2e1be2f5f7844bb41358ff05e6532642",
+          "name": "maids_of_lavernock",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all the dolls in Lavernock",
+          "unlockedDisplayName": "Maids of Lavernock",
+          "unlockedIconId": "maids_of_lavernock.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/dfd772cffd219e3bf7ccc7c5605640d3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all the dolls in Sker Hotel",
+          "lockedDisplayName": "Maids of Sker",
+          "lockedIconId": "maids_of_sker_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/ab1878cbc3a9e201226eae6be41d6993",
+          "name": "maids_of_sker",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all the dolls in Sker Hotel",
+          "unlockedDisplayName": "Maids of Sker",
+          "unlockedIconId": "maids_of_sker.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/4424620abb0d6288e81ba193ab874294"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all the dolls in Sewers of the Dead",
+          "lockedDisplayName": "Maids of the Dead",
+          "lockedIconId": "maids_of_the_dead_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/d2ddc3b0c3cb786b3d63f6464e0baff8",
+          "name": "maids_of_the_dead",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all the dolls in Sewers of the Dead",
+          "unlockedDisplayName": "Maids of the Dead",
+          "unlockedIconId": "maids_of_the_dead.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/68a16b8db64d93274c612a3ffd80f1bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all the dolls in Deadly Lover's Fortress",
+          "lockedDisplayName": "Maids of the Fortress",
+          "lockedIconId": "maids_of_the_fortress_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/60b48ff2f67659c7818c0a09f1d885c2",
+          "name": "maids_of_the_fortress",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all the dolls in Deadly Lover's Fortress",
+          "unlockedDisplayName": "Maids of the Fortress",
+          "unlockedIconId": "maids_of_the_fortress.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/fc6295cd874aa64ee9477035f20c82e1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a Miracle to Legendary",
+          "lockedDisplayName": "Miracle Man",
+          "lockedIconId": "miracle_man_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/9e070aac89ec5c0d9d5aae997fa5d12b",
+          "name": "miracle_man",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a Miracle to Legendary",
+          "unlockedDisplayName": "Miracle Man",
+          "unlockedIconId": "miracle_man.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/15376037a338aa8e398c8ed96d9fc1b0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Cursed Lands of Lavernock on Nightmare Difficulty",
+          "lockedDisplayName": "Nightmare in the Lands of Lavernock",
+          "lockedIconId": "nightmare_in_the_lands_of_lavernock_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/b3d07d8cb2dd8312f7b4e896ec7260dd",
+          "name": "nightmare_in_the_lands_of_lavernock",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Cursed Lands of Lavernock on Nightmare Difficulty",
+          "unlockedDisplayName": "Nightmare in the Lands of Lavernock",
+          "unlockedIconId": "nightmare_in_the_lands_of_lavernock.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/02c14ee66f2d6e14c141375117e17a90"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The Ashes of Sker Hotel on Nightmare Difficulty",
+          "lockedDisplayName": "Nightmare of Sker Hotel",
+          "lockedIconId": "nightmare_of_sker_hotel_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/66f1cd4ba686047bc2c82905849ef413",
+          "name": "nightmare_of_sker_hotel",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete The Ashes of Sker Hotel on Nightmare Difficulty",
+          "unlockedDisplayName": "Nightmare of Sker Hotel",
+          "unlockedIconId": "nightmare_of_sker_hotel.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/8516de81da8542d561ff70fed786b93d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Deadly Lover's Fortress under 35 minutes",
+          "lockedDisplayName": "One Night Stand",
+          "lockedIconId": "one_night_stand_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/2ea33e729b961b6405819aec6d2cb15b",
+          "name": "one_night_stand",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Deadly Lover's Fortress under 35 minutes",
+          "unlockedDisplayName": "One Night Stand",
+          "unlockedIconId": "one_night_stand.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/ebb5bd730790b612006c2893434707df"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have all the perks activated at once",
+          "lockedDisplayName": "Perkalicious",
+          "lockedIconId": "perkalicious_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/26af8f515da9ad431473d242f3cde7be",
+          "name": "perkalicious",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have all the perks activated at once",
+          "unlockedDisplayName": "Perkalicious",
+          "unlockedIconId": "perkalicious.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/3bb5d1b1b9aaa8a149cac1583dfb40a7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the radio tower objective without receiving damage",
+          "lockedDisplayName": "Radio Silence",
+          "lockedIconId": "radio_silence_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/197ee6a73b1577c8b18fc90aeae0489a",
+          "name": "radio_silence",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the radio tower objective without receiving damage",
+          "unlockedDisplayName": "Radio Silence",
+          "unlockedIconId": "radio_silence.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/91385ad5743fe1765e94749302f6a283"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all lore notes in Cursed Lands of Lavernock",
+          "lockedDisplayName": "Ramblings of a Madman",
+          "lockedIconId": "ramblings_of_a_madman_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/e65d580a7c157a65e6c1c024f023f1a5",
+          "name": "ramblings_of_a_madman",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all lore notes in Cursed Lands of Lavernock",
+          "unlockedDisplayName": "Ramblings of a Madman",
+          "unlockedIconId": "ramblings_of_a_madman.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/1f592c00f5e153bca2a81ce9d75976f0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Sewers of the Dead under 35 minutes",
+          "lockedDisplayName": "Rat Race",
+          "lockedIconId": "rat_race_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/4c169a20f7ef2bed3919a66be0d57c74",
+          "name": "rat_race",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Sewers of the Dead under 35 minutes",
+          "unlockedDisplayName": "Rat Race",
+          "unlockedIconId": "rat_race.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/eb1cd3e3413e55f6bf0997e2aaca64ec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all levels including the Hidden objectives on Nightmare",
+          "lockedDisplayName": "Ritual of the Nightmare",
+          "lockedIconId": "ritual_of_the_nightmare_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/9c2ef43b946becf09b480ef0504137e0",
+          "name": "ritual_of_the_nightmare",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all levels including the Hidden objectives on Nightmare",
+          "unlockedDisplayName": "Ritual of the Nightmare",
+          "unlockedIconId": "ritual_of_the_nightmare.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/02d00d618554ca52e34661047c22c805"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit every location in The Ashes of Sker Hotel",
+          "lockedDisplayName": "Room Service",
+          "lockedIconId": "room_service_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/d501fe9e6d43a4e83bae7ed0cbf56034",
+          "name": "room_service",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visit every location in The Ashes of Sker Hotel",
+          "unlockedDisplayName": "Room Service",
+          "unlockedIconId": "room_service.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/6a76c5ff3971866ac3fed1ccf2ef1377"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive Round 50",
+          "lockedDisplayName": "Round Robin",
+          "lockedIconId": "round_robin_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/0993daa80a057c2bbb7b571f0db5b890",
+          "name": "round_robin",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive Round 50",
+          "unlockedDisplayName": "Round Robin",
+          "unlockedIconId": "round_robin.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/a8817d24126c091ff84a55303927b535"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive Round 35",
+          "lockedDisplayName": "Rounded Experience",
+          "lockedIconId": "rounded_experience_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/2fe05680bc3ac81025b52778b63b0f88",
+          "name": "rounded_experience",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive Round 35",
+          "unlockedDisplayName": "Rounded Experience",
+          "unlockedIconId": "rounded_experience.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/a9cf5c70274ad34537285ca034e723ea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Cursed Lands of Lavernock under 30 minutes",
+          "lockedDisplayName": "Run Forest! Run!",
+          "lockedIconId": "run_forest_run_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/15c739112dac907edbc3f6e6a631a4df",
+          "name": "run_forest_run",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Cursed Lands of Lavernock under 30 minutes",
+          "unlockedDisplayName": "Run Forest! Run!",
+          "unlockedIconId": "run_forest_run.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/c198ebb9aace712fb5d405b5a1985023"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the hidden objective in Deadly Lover's Fortress",
+          "lockedDisplayName": "Secret Lover",
+          "lockedIconId": "secret_lover_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/3fe8796da1dcea19f2b08fb97d460cb5",
+          "name": "secret_lover",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the hidden objective in Deadly Lover's Fortress",
+          "unlockedDisplayName": "Secret Lover",
+          "unlockedIconId": "secret_lover.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/9c6cf932dbaaaefa1df365541ef81d1b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit every location in the Sewers of the Dead",
+          "lockedDisplayName": "Sewer Rat",
+          "lockedIconId": "sewer_rat_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/ca9d66c6c793ece6ee31901b6be7ac45",
+          "name": "sewer_rat",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visit every location in the Sewers of the Dead",
+          "unlockedDisplayName": "Sewer Rat",
+          "unlockedIconId": "sewer_rat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/7987f112ece59ab23300ec6aab50b7ae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Sewers of the Dead on Nightmare Difficulty",
+          "lockedDisplayName": "Sewers of Nightmare",
+          "lockedIconId": "sewers_of_nightmare_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/88303ff4f5af838bb4ccd7c897d2786e",
+          "name": "sewers_of_nightmare",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Sewers of the Dead on Nightmare Difficulty",
+          "unlockedDisplayName": "Sewers of Nightmare",
+          "unlockedIconId": "sewers_of_nightmare.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/e992487f73b5bc037c69ad550754b32d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive Round 20",
+          "lockedDisplayName": "Short Round",
+          "lockedIconId": "short_round_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/5afbe2eac58297a728a6e2b899d89278",
+          "name": "short_round",
+          "rarity": {
+            "percent": 42
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive Round 20",
+          "unlockedDisplayName": "Short Round",
+          "unlockedIconId": "short_round.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/b1c4c037e1c12fc86695bfad61edc2ca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the hidden objective in Cursed Lands of Lavernock",
+          "lockedDisplayName": "Silence of the Lamb",
+          "lockedIconId": "silence_of_the_lamb_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/02cbc8493a0f5938994a652dd1cd63b0",
+          "name": "silence_of_the_lamb",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the hidden objective in Cursed Lands of Lavernock",
+          "unlockedDisplayName": "Silence of the Lamb",
+          "unlockedIconId": "silence_of_the_lamb.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/95ed6258e0730effe04c316390101eda"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the \"Weird Science\" objective in under 4 minutes",
+          "lockedDisplayName": "Speed Dating",
+          "lockedIconId": "speed_dating_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/203e7c987f619039bf4189c67e0d680f",
+          "name": "speed_dating",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the \"Weird Science\" objective in under 4 minutes",
+          "unlockedDisplayName": "Speed Dating",
+          "unlockedIconId": "speed_dating.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/9639003102bfed2144d64eb8c3ea4eef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat The Stranger",
+          "lockedDisplayName": "Stranger Thing",
+          "lockedIconId": "stranger_thing_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/513e80032542cbba132e50c08e332d8a",
+          "name": "stranger_thing",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat The Stranger",
+          "unlockedDisplayName": "Stranger Thing",
+          "unlockedIconId": "stranger_thing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/0325b2cb829a66acb2699e9757549bf6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Rank a gun to max level",
+          "lockedDisplayName": "That\u2019s Rank",
+          "lockedIconId": "thats_rank_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/9d230d005e6e08aeeb01dba2cc1b09ce",
+          "name": "thats_rank",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Rank a gun to max level",
+          "unlockedDisplayName": "That\u2019s Rank",
+          "unlockedIconId": "thats_rank.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/56efb041822be4752df0f7fff96160ce"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escort all Lambs in under 5 minutes",
+          "lockedDisplayName": "The Lambyrinth",
+          "lockedIconId": "the_lambyrinth_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/3cf70dcd709c49bd8283a78730033e42",
+          "name": "the_lambyrinth",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escort all Lambs in under 5 minutes",
+          "unlockedDisplayName": "The Lambyrinth",
+          "unlockedIconId": "the_lambyrinth.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/41bebbe538c84564b897bbc3b37fd890"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the hidden objective in Sewers of the Dead",
+          "lockedDisplayName": "What's Dead Should Stay Dead",
+          "lockedIconId": "whats_dead_should_stay_dead_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/3bb3ec2b8e5bdb5b332e9e7490251c77",
+          "name": "whats_dead_should_stay_dead",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the hidden objective in Sewers of the Dead",
+          "unlockedDisplayName": "What's Dead Should Stay Dead",
+          "unlockedIconId": "whats_dead_should_stay_dead.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/43d96f4437e34c87b7eff08831d1b1de/156c17659ff0468bb533eba104a1f19f/icons/99f8e3bd1d20c97a6d5868a85890bcc8"
+        }
+      }
+    ],
+    "namespace": "156c17659ff0468bb533eba104a1f19f",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 46,
+    "total_product_xp": 1000
+  },
+  "app_name": "769ea5b5827142b684706d3f4677ade7",
+  "app_title": "Sker Ritual",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "769ea5b5827142b684706d3f4677ade7",
+      "asset_id": "769ea5b5827142b684706d3f4677ade7",
+      "build_version": "1.0.24",
+      "catalog_item_id": "febec539139a4ee9836609b73e573e3d",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "cd686f63dcef4330bdf8f0e4cd35f03a",
+        "update_type": "PATCH"
+      },
+      "namespace": "156c17659ff0468bb533eba104a1f19f",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi45678zHD4NJwQ306f28hnChjtkLT",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-09-15T09:34:57.250Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "SkerRitual"
+      }
+    },
+    "description": "Sker Ritual",
+    "developer": "Skybound Game Studios, Inc.",
+    "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-20T10:48:07.207Z",
+        "description": "Stranger Danger",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "7599e626889846e9a34140b5afa626c6",
+        "entitlementType": "EXECUTABLE",
+        "id": "7599e626889846e9a34140b5afa626c6",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Stranger Danger Offer",
+            "height": 1440,
+            "md5": "bb1287cccaeb1aeab44bb6e34afea5af",
+            "size": 972802,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T13:45:57.031Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1rlcl.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Stranger Danger Offer",
+            "height": 1600,
+            "md5": "1b975c73af74aec26f7a2d1365dd6ae5",
+            "size": 1885062,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T13:45:57.728Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-7rio5.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.705Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Stranger Danger",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-14T16:24:01.770Z",
+        "description": "Goon Brenn",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "292c720114f64e6fb235a3cb9c6cada8",
+        "entitlementType": "EXECUTABLE",
+        "id": "292c720114f64e6fb235a3cb9c6cada8",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Goon Brenn Offer",
+            "height": 1440,
+            "md5": "ffd9ddbedbb8099b12976561436300b9",
+            "size": 997441,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T13:02:48.405Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-12cor.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Goon Brenn Offer",
+            "height": 1600,
+            "md5": "d38d6f765084b752a5aa1c68fac7d1ff",
+            "size": 1740222,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T13:02:47.935Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-3y4bx.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.707Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Goon Brenn",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-20T10:51:55.891Z",
+        "description": "Bloody Night",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "925e2ccb8cb94e318db19d2a4ee4a358",
+        "entitlementType": "EXECUTABLE",
+        "id": "925e2ccb8cb94e318db19d2a4ee4a358",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Bloody Night Offer",
+            "height": 1440,
+            "md5": "db7cb308f6c4b8cba8fafd2a52326a6b",
+            "size": 1180781,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T14:24:15.448Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-5ltgs.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Bloody Night Offer",
+            "height": 1600,
+            "md5": "7b8f5c6f3927f45594f9c514764a7079",
+            "size": 2121296,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T14:24:13.363Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-19fa0.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.719Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Bloody Night",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-20T10:52:53.772Z",
+        "description": "Murder Express",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "d1bc3cb884194207b06620d5f28d2aa0",
+        "entitlementType": "EXECUTABLE",
+        "id": "d1bc3cb884194207b06620d5f28d2aa0",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Murder Express Offer",
+            "height": 1440,
+            "md5": "1e5e09a5f30329c57944dc399f9e5d00",
+            "size": 1084888,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T14:45:59.585Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-e02rc.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Murder Express Offer",
+            "height": 1600,
+            "md5": "7909bed6b6181481011260caf5e0af71",
+            "size": 1725932,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T14:45:59.984Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-12pah.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.719Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Murder Express",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-20T10:50:05.099Z",
+        "description": "Smuggler's Fortune",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "af8f720b106d4173bb2a2f5e7b4de6a4",
+        "entitlementType": "EXECUTABLE",
+        "id": "af8f720b106d4173bb2a2f5e7b4de6a4",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Smuggler's Fortune Offer",
+            "height": 1440,
+            "md5": "3299bf6e701c9610f493642e3ca641f0",
+            "size": 1507687,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T14:07:54.570Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1u1cj.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Smuggler's Fortune Offer",
+            "height": 1600,
+            "md5": "768b88f53274e630b81f3b9362a74aa1",
+            "size": 2043803,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T14:07:55.203Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-11qvq.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.720Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Smuggler's Fortune",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-20T10:47:05.551Z",
+        "description": "The Quiet Ones",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "b93dafcc25a141a998dc38b4c005afe1",
+        "entitlementType": "EXECUTABLE",
+        "id": "b93dafcc25a141a998dc38b4c005afe1",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual The Quiet Ones Offer",
+            "height": 1440,
+            "md5": "381224e6e0aedc519a3ffd808a6cfac1",
+            "size": 1154093,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T13:41:09.400Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1bfrw.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual The Quiet Ones Offer",
+            "height": 1600,
+            "md5": "413c57afa39220f51c516ebf136805e2",
+            "size": 2208178,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T13:41:09.262Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-7mzj6.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.729Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "The Quiet Ones",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-14T16:16:31.960Z",
+        "description": "Draigs Terror",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "63f35ae353e24d0fbb298b4f3be01e21",
+        "entitlementType": "EXECUTABLE",
+        "id": "63f35ae353e24d0fbb298b4f3be01e21",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Draigs Terror Offer",
+            "height": 1440,
+            "md5": "ad2d0a0b900db00c818a78b40409c2e9",
+            "size": 1064602,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T12:48:46.533Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-nw5k2.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Draigs Terror Offer",
+            "height": 1600,
+            "md5": "3fd1eb82e96b6d02009819056442627f",
+            "size": 1943841,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T12:48:48.405Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-14pna.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.706Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Draigs Terror",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-06-10T15:47:05.702Z",
+        "description": "Skerville Slasher",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "b735476a1b924cbfa6cae3510fa920a1",
+        "entitlementType": "EXECUTABLE",
+        "id": "b735476a1b924cbfa6cae3510fa920a1",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Skerville Slasher Offer",
+            "height": 1440,
+            "md5": "fb8fe2310ffa49878c5e9d5361c12717",
+            "size": 1473976,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-06-10T15:48:21.421Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1kvdj.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Skerville Slasher Offer",
+            "height": 1600,
+            "md5": "a0ee1cc40c6d7d37195871e378d9d26d",
+            "size": 2595520,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-06-10T15:48:24.245Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-ia0sc.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.720Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Skerville Slasher",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-20T10:51:07.307Z",
+        "description": "Devil's Sacrifice",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "32c5bfdade2b41878a66cf461a6132a0",
+        "entitlementType": "EXECUTABLE",
+        "id": "32c5bfdade2b41878a66cf461a6132a0",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Devil's Sacrifice Offer",
+            "height": 1440,
+            "md5": "367387ce96bef2fc19dc77d0f8f7df11",
+            "size": 1000291,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T14:12:31.494Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-vpytb.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Devil's Sacrifice Offer",
+            "height": 1600,
+            "md5": "9ceedfd3eee1830da1e919859a93a866",
+            "size": 1520646,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T14:12:31.969Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-lhycy.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.725Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Devil's Sacrifice",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-20T10:54:22.107Z",
+        "description": "Headless Wanderer",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "def8f88d4e8644f28b37e1152cca7b30",
+        "entitlementType": "EXECUTABLE",
+        "id": "def8f88d4e8644f28b37e1152cca7b30",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Headless Wanderer Offer",
+            "height": 1440,
+            "md5": "7be5edca4ba435841466b8d74d452426",
+            "size": 968660,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T14:32:39.816Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-14yda.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Headless Wanderer Offer",
+            "height": 1600,
+            "md5": "3db4c803bf060c92ace7febc0d3f7e40",
+            "size": 1452716,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T14:32:40.413Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-m9h0t.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.713Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Headless Wanderer",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-20T10:49:05.515Z",
+        "description": "Siren's Song",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "c4d075288d2f4e4a854ee248f35d2f48",
+        "entitlementType": "EXECUTABLE",
+        "id": "c4d075288d2f4e4a854ee248f35d2f48",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Siren's Song Offer",
+            "height": 1440,
+            "md5": "b4774142bf0c35c970c71001720f4992",
+            "size": 1062080,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T13:58:51.844Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-h3v8l.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Siren's Song Offer",
+            "height": 1600,
+            "md5": "e0f2f1d0ad3971c1c1653f0caed3bad6",
+            "size": 1529479,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T13:58:52.212Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-15425.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.721Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Siren's Song",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-03-14T16:21:20.801Z",
+        "description": "Friends in the Darkness",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "dfd1487b062941d8b6b49a67870e2fcb",
+        "entitlementType": "EXECUTABLE",
+        "id": "dfd1487b062941d8b6b49a67870e2fcb",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Friends in the Darkness Offer",
+            "height": 1440,
+            "md5": "64436922ba31a39792fe7258167cdd0d",
+            "size": 1226938,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-20T12:49:27.641Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1dg3x.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Friends in the Darkness Offer",
+            "height": 1600,
+            "md5": "9b920251ed01790585ab77db09685a99",
+            "size": 1844339,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-20T12:49:28.165Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-sufwp.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.732Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Friends in the Darkness",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-07-10T10:12:50.384Z",
+        "description": "Dead by Nightfall",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "29a37b6453af49c495c794b680a68fca",
+        "entitlementType": "EXECUTABLE",
+        "id": "29a37b6453af49c495c794b680a68fca",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Dead by Nightfall Offer",
+            "height": 1440,
+            "md5": "f1792beae2a3df99dab26d3de543d966",
+            "size": 2090812,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-07-10T10:14:43.347Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1npzh.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Dead by Nightfall Offer",
+            "height": 1600,
+            "md5": "f2ec176732f8213d57c3cf01bca60518",
+            "size": 1769791,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-07-10T10:14:45.383Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1hgnr.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.726Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Dead by Nightfall",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-08-29T09:23:37.642Z",
+        "description": "Invasion of the Brain Eaters",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "f9ce2b9dbdac462bab74ec0ee43c171a",
+        "entitlementType": "EXECUTABLE",
+        "id": "f9ce2b9dbdac462bab74ec0ee43c171a",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Invasion of the Brain Eaters Offer",
+            "height": 1440,
+            "md5": "f93ad31f5f69d53fe4c79fc719a1afda",
+            "size": 863121,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-08-29T10:03:05.589Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-in03b.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Invasion of the Brain Eaters Offer",
+            "height": 1600,
+            "md5": "94783c7e807cde53dc6994277593aa0a",
+            "size": 1654646,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-08-29T10:03:05.390Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1byg3.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.729Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Invasion of the Brain Eaters",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-09-29T09:00:23.017Z",
+        "description": "Hazard Levels",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "9c352a2a68564ca6b50b76cd577800a4",
+        "entitlementType": "EXECUTABLE",
+        "id": "9c352a2a68564ca6b50b76cd577800a4",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Hazard Levels Offer",
+            "height": 1440,
+            "md5": "dd69842d63e40ba78bca8c04b8c0e816",
+            "size": 789034,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-09-12T14:09:43.025Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1q5bv.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Hazard Levels Offer",
+            "height": 1600,
+            "md5": "3197c4226be243f7ef4f5ad2c435abee",
+            "size": 481069,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-09-12T14:09:41.967Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1b622.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-26T12:55:26.728Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Hazard Levels",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-10-28T12:45:11.590Z",
+        "description": "Shrunken Head DLC",
+        "developer": "Skybound Game Studios, Inc.",
+        "developerId": "o-rqvssgn2hhj58wv5bc6eueqswz2un4",
+        "endOfSupport": false,
+        "entitlementName": "7609e062f22c4262ab647ade73e78d25",
+        "entitlementType": "EXECUTABLE",
+        "id": "7609e062f22c4262ab647ade73e78d25",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sker Ritual Shrunken Head DLC Offer",
+            "height": 1440,
+            "md5": "4e6cbc3eead13b40233cf608f60eaa38",
+            "size": 852739,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-10-22T16:31:45.537Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1vj2z.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sker Ritual Shrunken Head DLC Offer",
+            "height": 1600,
+            "md5": "1fb651c367bbb3b8a0a1c3d113e9f67c",
+            "size": 2544267,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-10-22T16:32:00.178Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-1qd35.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-10-28T12:45:11.590Z",
+        "mainGameItem": {
+          "id": "febec539139a4ee9836609b73e573e3d",
+          "namespace": "156c17659ff0468bb533eba104a1f19f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "febec539139a4ee9836609b73e573e3d",
+            "namespace": "156c17659ff0468bb533eba104a1f19f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "156c17659ff0468bb533eba104a1f19f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Shrunken Head DLC",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "febec539139a4ee9836609b73e573e3d",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "febec539139a4ee9836609b73e573e3d",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Sker Ritual Offer",
+        "height": 1440,
+        "md5": "7549e3af7a6c5581beca49ca16b25d55",
+        "size": 3079868,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-08-07T22:14:45.154Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-9v3pt.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Sker Ritual Offer",
+        "height": 1600,
+        "md5": "94b1b4f68235b137cb10cd5172e83793",
+        "size": 1192655,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-08-07T22:14:44.577Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/43d96f4437e34c87b7eff08831d1b1de/sker-ritual-19z8p.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-10-28T12:45:11.863Z",
+    "mainGameItemList": [],
+    "namespace": "156c17659ff0468bb533eba104a1f19f",
+    "releaseInfo": [
+      {
+        "appId": "769ea5b5827142b684706d3f4677ade7",
+        "id": "ed79b76f1bb34fee99c672b10ac3f72e",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Sker Ritual",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "5913a609c36547c2ae21ddd74c854afa"
+    },
+    "rev": 1
+  }
+}

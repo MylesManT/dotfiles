@@ -1,0 +1,27 @@
+[1]
+Active=0
+Tabs=[{"Orientation":"Horizontal","Widgets":[{"Columns":110,"Command":"","Lines":23,"SessionRestoreId":1,"WorkingDirectory":""}]}]
+
+[Number]
+NumberOfSessions=1
+NumberOfWindows=1
+
+[Session1]
+BadgeColor=#ffff0000
+BadgeEnabled=false
+BadgeFontFamily=Arial
+BadgeFontSize=12
+BadgeText=Badge text
+Encoding=Locale
+LocalTab=%d : %n
+Profile[$e]=
+RemoteTab=(%u) %H
+SessionGuid={b122960e-ee25-42c7-95f8-8dd876982de7}
+TabActivityColor=
+TabColor=
+WorkingDir[$e]=
+
+[WindowProperties1]
+ClassName=Konsole::MainWindow
+MenuBar=Disabled
+ObjectName=MainWindow#1

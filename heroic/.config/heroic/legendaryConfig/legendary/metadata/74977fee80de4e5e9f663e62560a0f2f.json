@@ -1,0 +1,1452 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "b36c5kb",
+        "isBase": true,
+        "totalAchievements": 51,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed the game on Casual difficulty or higher.",
+          "lockedDisplayName": "Rookie",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/aeb7ea005564fd0078ca51f9789f3204",
+          "name": "ACHIEVEMENT_01",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the game on Casual difficulty or higher.",
+          "unlockedDisplayName": "Rookie",
+          "unlockedIconId": "ACH_001.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/cea8bdc2d39328815d080f300f1e33e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed the game on Survival difficulty or higher.",
+          "lockedDisplayName": "Survivor",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/ebc57b1c55604762899a580e8bea4220",
+          "name": "ACHIEVEMENT_02",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the game on Survival difficulty or higher.",
+          "unlockedDisplayName": "Survivor",
+          "unlockedIconId": "ACH_002.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/d8036a726f883455fb403facd44a0bd7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed the game on Nightmare difficulty or higher.",
+          "lockedDisplayName": "Against All Odds",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/3dfdea56696eb91065dda21679e262c0",
+          "name": "ACHIEVEMENT_03",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the game on Nightmare difficulty or higher.",
+          "unlockedDisplayName": "Against All Odds",
+          "unlockedIconId": "ACH_003.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/23c7de4e3204c00661c8c4d4c08e8a40"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/4c5821609c0b3b73dfe5896f9ba1dd2b",
+          "name": "ACHIEVEMENT_04",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed the game in Classic Mode.",
+          "unlockedDisplayName": "You Asked For It... Again",
+          "unlockedIconId": "ACH_004.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/18d877a9fec3844a0fb73182806bc0cf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/aedf7dcc3562d2aae73749aebfb38543",
+          "name": "ACHIEVEMENT_05",
+          "rarity": {
+            "percent": 64
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Took the plunge back into STEM.",
+          "unlockedDisplayName": "Welcome to Union",
+          "unlockedIconId": "ACH_005.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/e789cfc9e9ca0846f5a5ee4c9183bab2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/c1b9feb46a915cfeaed71724961bb8cb",
+          "name": "ACHIEVEMENT_06",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Saw a chilling vision.",
+          "unlockedDisplayName": "Taken",
+          "unlockedIconId": "ACH_006.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/a2b13b1190e9fdaeba385f6b76bc201f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/41b1c932a331df3c670ca45f12b88898",
+          "name": "ACHIEVEMENT_07",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Guardian outside City Hall.",
+          "unlockedDisplayName": "Not Running This Time",
+          "unlockedIconId": "ACH_007.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/4b8a304ea5d6da3f4b7b06243250d042"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/16c03eab1616aa70a20d8ca99a2fd26d",
+          "name": "ACHIEVEMENT_08",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Found a potential ally in The Marrow.",
+          "unlockedDisplayName": "The Team Psychologist",
+          "unlockedIconId": "ACH_008.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/93513ddc3b9de427b3b58fd498152668"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/b3224602ea6961246b998d6cc65c3f06",
+          "name": "ACHIEVEMENT_09",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Shut down a bloody performance.",
+          "unlockedDisplayName": "Premature Finale",
+          "unlockedIconId": "ACH_009.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/01c5a60e2474f3e1fca99be8f45bd711"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/66629a07904de67e7648815e59a280c1",
+          "name": "ACHIEVEMENT_10",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survived an ordeal with the help of a new friend.",
+          "unlockedDisplayName": "Another Ally",
+          "unlockedIconId": "ACH_010.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/e0dc001d4773f384968be77441144ec7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/e3170b05458057af1a5dfa70a754dcb8",
+          "name": "ACHIEVEMENT_11",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Provided a Harbinger sweet release.",
+          "unlockedDisplayName": "Crossing to the Other Side",
+          "unlockedIconId": "ACH_011.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/aea2a6262297557265c38bf2f3a0dc05"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/946832b6f7f266d9b4d839cd4fef3fb9",
+          "name": "ACHIEVEMENT_12",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Came to terms with your past and present.",
+          "unlockedDisplayName": "Spiritual Awakening",
+          "unlockedIconId": "ACH_012.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/a69dbe85a93f5bc018884c2e02eb7eef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/1144a50d7f12f631f0ae57c4088edb0f",
+          "name": "ACHIEVEMENT_13",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Made it inside the enemy's stronghold.",
+          "unlockedDisplayName": "Fire Walk With Me",
+          "unlockedIconId": "ACH_013.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/f70f28e41f4c64ae1c3822e3d24689b2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/728e434a29cd828525836b9fe549fabf",
+          "name": "ACHIEVEMENT_14",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your trauma is no more.",
+          "unlockedDisplayName": "Overcome the Past",
+          "unlockedIconId": "ACH_014.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/3c0029f019dddc7581335fdb50750c01"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/7088ac92e4b4dc931abf86fd07175eb8",
+          "name": "ACHIEVEMENT_15",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reached the very end of the world.",
+          "unlockedDisplayName": "Everything Comes Crumbling Down",
+          "unlockedIconId": "ACH_015.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/a3ec32e4eed365f5a00e9e454d37582f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/87776dfbf6aa3ea8c66c8ee1326bef41",
+          "name": "ACHIEVEMENT_16",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Did what needed to be done to save your daughter.",
+          "unlockedDisplayName": "Unfortunate Consequence",
+          "unlockedIconId": "ACH_016.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/406694e572988073f3f1f45e829482a2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed the \"Rogue Signal\" side mission.",
+          "lockedDisplayName": "Backup Ain't Coming",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/1f0ed891f46db8bc3b09ce4d1abaec0f",
+          "name": "ACHIEVEMENT_17",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the \"Rogue Signal\" side mission.",
+          "unlockedDisplayName": "Backup Ain't Coming",
+          "unlockedIconId": "ACH_017.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/4bfe3f45974b90d3f62f58f4124b4d48"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed the \"The Last Step\" side mission.",
+          "lockedDisplayName": "Sykes Out",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/724f72eef837dab6fa42c808021e5cbe",
+          "name": "ACHIEVEMENT_18",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the \"The Last Step\" side mission.",
+          "unlockedDisplayName": "Sykes Out",
+          "unlockedIconId": "ACH_018.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/13d6d551531ff74a709e4e9f38ff5224"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Experienced every traumatic encounter and made peace with your inner demons.",
+          "lockedDisplayName": "Finally Free",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/30f7c62330aacd22d4b721bf34f12798",
+          "name": "ACHIEVEMENT_19",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Experienced every traumatic encounter and made peace with your inner demons.",
+          "unlockedDisplayName": "Finally Free",
+          "unlockedIconId": "ACH_019.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/ea9fbb63ce6694f46a60e83c4e17b148"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Used your first Red Gel.",
+          "lockedDisplayName": "You Got Red in You",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/13227723156342c0a7c64f67a9b3bc82",
+          "name": "ACHIEVEMENT_20",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Used your first Red Gel.",
+          "unlockedDisplayName": "You Got Red in You",
+          "unlockedIconId": "ACH_020.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/0f221cff37d957b014a914b36c450a9b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completely upgraded all abilities.",
+          "lockedDisplayName": "Stick it in My Veins",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/cfb06f7fd43c12d76d4d0f248a899711",
+          "name": "ACHIEVEMENT_21",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completely upgraded all abilities.",
+          "unlockedDisplayName": "Stick it in My Veins",
+          "unlockedIconId": "ACH_021.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/d7a2c130ed028cfa05e08c0e0c685ff5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Used your first High-Grade Weapon Parts.",
+          "lockedDisplayName": "Making Things a Little Easier",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/dc4bf1cc820f0479acb0c1e58841fb67",
+          "name": "ACHIEVEMENT_22",
+          "rarity": {
+            "percent": 34
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Used your first High-Grade Weapon Parts.",
+          "unlockedDisplayName": "Making Things a Little Easier",
+          "unlockedIconId": "ACH_022.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/a62fb07b2b42e538d58251a519587ec2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgraded a weapon to Level 3.",
+          "lockedDisplayName": "Now You're Playing with Power",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/a856597810741a1bf827c83bd67ed13c",
+          "name": "ACHIEVEMENT_23",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgraded a weapon to Level 3.",
+          "unlockedDisplayName": "Now You're Playing with Power",
+          "unlockedIconId": "ACH_023.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/7c88e5bd375af0261ef232aa5e9c85b2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgraded one of your Warden Crossbow bolts to max level.",
+          "lockedDisplayName": "A Little Extra Kick to it",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/8f8d2f0bd69d5674c8473b6f9dbb38c2",
+          "name": "ACHIEVEMENT_24",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgraded one of your Warden Crossbow bolts to max level.",
+          "unlockedDisplayName": "A Little Extra Kick to it",
+          "unlockedIconId": "ACH_024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/86f72e6d304df2aa813b84b09c0639bb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completely upgraded all weapons.",
+          "lockedDisplayName": "They Never Even Stood A Chance",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/c45775721c380bd5543b5e3b34330f01",
+          "name": "ACHIEVEMENT_25",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completely upgraded all weapons.",
+          "unlockedDisplayName": "They Never Even Stood A Chance",
+          "unlockedIconId": "ACH_025.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/57bc8b55b33f44901924d44b873a631b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Crafted something for the first time.",
+          "lockedDisplayName": "DIY",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/2c42c5b4aba8b93e9bef94ed6e2dd05d",
+          "name": "ACHIEVEMENT_26",
+          "rarity": {
+            "percent": 53
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Crafted something for the first time.",
+          "unlockedDisplayName": "DIY",
+          "unlockedIconId": "ACH_026.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/d7de16d9d10f5f557f8cd8224e714d54"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Crafted every type of item at least once.",
+          "lockedDisplayName": "Handyman",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/831526ff08b484169f9bd978ff3f8ead",
+          "name": "ACHIEVEMENT_27",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Crafted every type of item at least once.",
+          "unlockedDisplayName": "Handyman",
+          "unlockedIconId": "ACH_027.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/3426168264131e469998b0c644300bac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Observed all Residual Memories.",
+          "lockedDisplayName": "Echoes Within STEM",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/4ccb2eaf5f6815513e3e26abbaa04b07",
+          "name": "ACHIEVEMENT_28",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Observed all Residual Memories.",
+          "unlockedDisplayName": "Echoes Within STEM",
+          "unlockedIconId": "ACH_028.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/41e15876f5ddd86d8ce538f378128a5b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collected 20 files.",
+          "lockedDisplayName": "Doing Some Detecting",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/62d657d8c6cf847a97bfa1e131f698e6",
+          "name": "ACHIEVEMENT_29",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected 20 files.",
+          "unlockedDisplayName": "Doing Some Detecting",
+          "unlockedIconId": "ACH_029.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/abed2da5e3300ba157ecf987d7b20dde"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collected all files.",
+          "lockedDisplayName": "Diligent Reader",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/534c04f16f87e1702538c4ad0f7a5e5f",
+          "name": "ACHIEVEMENT_30",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all files.",
+          "unlockedDisplayName": "Diligent Reader",
+          "unlockedIconId": "ACH_030.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/b4fb23a0583dafd6fdea7ffd1c8ac535"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Opened 16 lockers.",
+          "lockedDisplayName": "Half the Stash",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/8b061d0875f59f9024685a7bc9e4622f",
+          "name": "ACHIEVEMENT_31",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Opened 16 lockers.",
+          "unlockedDisplayName": "Half the Stash",
+          "unlockedIconId": "ACH_031.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/40ffd624513cee2bab14d9e59dfeb1b9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Opened all lockers.",
+          "lockedDisplayName": "Locksmith",
+          "lockedIconId": "LockedIcon.jpeg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/a53c00504e2de72c77900e60dd94b6c1",
+          "name": "ACHIEVEMENT_32",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Opened all lockers.",
+          "unlockedDisplayName": "Locksmith",
+          "unlockedIconId": "Locksmith.jpeg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/7426f32ea9ef97751e27ba1cfc7ff744"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Acquired the Warden Crossbow.",
+          "lockedDisplayName": "Good to See You Again",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/d9d475024c38ad153c15b8047d25ccab",
+          "name": "ACHIEVEMENT_33",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Acquired the Warden Crossbow.",
+          "unlockedDisplayName": "Good to See You Again",
+          "unlockedIconId": "ACH_033.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/17300a735a5e2a9aef249bbfa3eff26f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Talked to Kidman about all of the photographic slides.",
+          "lockedDisplayName": "Chatting With Kidman",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/d8fed444bc85d67362f012dd1a363c20",
+          "name": "ACHIEVEMENT_34",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Talked to Kidman about all of the photographic slides.",
+          "unlockedDisplayName": "Chatting With Kidman",
+          "unlockedIconId": "ACH_034.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/b919911d6311bf5a1bc49373d669f8af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Acquired all standard weapons.",
+          "lockedDisplayName": "Powerhouse",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/fc520c7979e4bd951d940497dff464fb",
+          "name": "ACHIEVEMENT_35",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Acquired all standard weapons.",
+          "unlockedDisplayName": "Powerhouse",
+          "unlockedIconId": "ACH_035.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/d5ceb44ec4a2dba12139601933419723"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collected all of the Mysterious Objects.",
+          "lockedDisplayName": "All in the Family",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/5b96b1ec6cb3fb63f517a98c54722520",
+          "name": "ACHIEVEMENT_36",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all of the Mysterious Objects.",
+          "unlockedDisplayName": "All in the Family",
+          "unlockedIconId": "ACH_036.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/8ffd67e9cf00095fc3905589ca9904b2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Used every Coffee Maker at least once.",
+          "lockedDisplayName": "Caffeine Addict",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/d4c8d22dee0fc5af79a076b6b5fc461a",
+          "name": "ACHIEVEMENT_37",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Used every Coffee Maker at least once.",
+          "unlockedDisplayName": "Caffeine Addict",
+          "unlockedIconId": "ACH_037.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/5e4fc9121477b9d8ae4c4b1af4b8d1aa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Killed 30 enemies.",
+          "lockedDisplayName": "Thinning Them Out",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/e1a6586c53a5380fad04d2cd7091ce73",
+          "name": "ACHIEVEMENT_38",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed 30 enemies.",
+          "unlockedDisplayName": "Thinning Them Out",
+          "unlockedIconId": "ACH_038.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/f58d058dad4dfb0b5ac60cdd5c311086"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Killed 60 enemies.",
+          "lockedDisplayName": "Clearing a Path",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/8bb263cf32ec39db99adf9c941d59e6b",
+          "name": "ACHIEVEMENT_39",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed 60 enemies.",
+          "unlockedDisplayName": "Clearing a Path",
+          "unlockedIconId": "ACH_039.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/85bc4171142aa2f05b37ce818761d7c0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Killed 3 enemies using upgraded Smoke Bolts.",
+          "lockedDisplayName": "Smoke Assassin",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/0c635716fdc682192cfe0fcf75032a23",
+          "name": "ACHIEVEMENT_40",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed 3 enemies using upgraded Smoke Bolts.",
+          "unlockedDisplayName": "Smoke Assassin",
+          "unlockedIconId": "ACH_040.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/ed74a753eeb66504b97e525b4cdf6392"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stunned an enemy standing in water using a Shock Bolt.",
+          "lockedDisplayName": "Shock Therapy",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/09deee8f43ac1d103aeb4b9a2eaecade",
+          "name": "ACHIEVEMENT_41",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stunned an enemy standing in water using a Shock Bolt.",
+          "unlockedDisplayName": "Shock Therapy",
+          "unlockedIconId": "ACH_041.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/78813321c45fd162f01f34510ba02741"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Killed an enemy using an Ambush.",
+          "lockedDisplayName": "Wait For It...",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/b0b31ce14007c6da6f1fc625aad20d92",
+          "name": "ACHIEVEMENT_42",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed an enemy using an Ambush.",
+          "unlockedDisplayName": "Wait For It...",
+          "unlockedIconId": "ACH_042.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/491e35ec8f2884d7590fd5bee6f35318"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Killed 2 or more enemies at once using oil on the ground.",
+          "lockedDisplayName": "Kick, Shoot, Burn",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/8868aad851c26399ce04920d815e9359",
+          "name": "ACHIEVEMENT_43",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed 2 or more enemies at once using oil on the ground.",
+          "unlockedDisplayName": "Kick, Shoot, Burn",
+          "unlockedIconId": "ACH_043.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/74927aab5caf520878d544a997a96583"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stomped and killed 15 fallen enemies.",
+          "lockedDisplayName": "Bootable Offense",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/b1f487ceb9f7d8419c828c0c89957a6e",
+          "name": "ACHIEVEMENT_44",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stomped and killed 15 fallen enemies.",
+          "unlockedDisplayName": "Bootable Offense",
+          "unlockedIconId": "ACH_044.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/83151e3ba069fc1ec77dc09b73034d8c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Killed 10 enemies using Sneak Kills.",
+          "lockedDisplayName": "I Am The Night",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/3fee62d0065656e75887d66f999640ac",
+          "name": "ACHIEVEMENT_45",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed 10 enemies using Sneak Kills.",
+          "unlockedDisplayName": "I Am The Night",
+          "unlockedIconId": "ACH_045.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/f50c6620892738f76a333776bf4d2f4a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Avoided unnecessary bloodshed outside City Hall. (Ch. 5)",
+          "lockedDisplayName": "Sometimes Fighting Isn't the Answer",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/c24041fb8349bb03c471431880daae80",
+          "name": "ACHIEVEMENT_46",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Avoided unnecessary bloodshed outside City Hall. (Ch. 5)",
+          "unlockedDisplayName": "Sometimes Fighting Isn't the Answer",
+          "unlockedIconId": "ACH_046.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/0d78358f04ee1bd452822e1516441039"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Killed 2 or more enemies at once using a hanging lamp. (Ch. 9)",
+          "lockedDisplayName": "Death From Above",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/00b1f65ef769e231b73965268837db4e",
+          "name": "ACHIEVEMENT_47",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed 2 or more enemies at once using a hanging lamp. (Ch. 9)",
+          "unlockedDisplayName": "Death From Above",
+          "unlockedIconId": "ACH_047.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/3e46fa19577470b598869af773170382"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stopped a true believer from playing with his favorite toy. (Ch. 11)",
+          "lockedDisplayName": "No More Playing With Fire",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/4e7e3dd5bf153485bd7903dfcf5ef076",
+          "name": "ACHIEVEMENT_48",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stopped a true believer from playing with his favorite toy. (Ch. 11)",
+          "unlockedDisplayName": "No More Playing With Fire",
+          "unlockedIconId": "ACH_048.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/1b967cf918b3bc10100c5e31a8b4b202"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reminisced about every moment from your past. (Ch. 12)",
+          "lockedDisplayName": "Melancholy Memories",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/a4d9d1aa0b16964667e8b05e84029e05",
+          "name": "ACHIEVEMENT_49",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reminisced about every moment from your past. (Ch. 12)",
+          "unlockedDisplayName": "Melancholy Memories",
+          "unlockedIconId": "ACH_049.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/3ebbb830a6e6efb6a1fc752857e300a5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Brought your own equipment to the barbecue this time. (Ch. 14)",
+          "lockedDisplayName": "I'll Take You Down Myself",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/1b3e91d9b3b79500264a4e0a93baa5f5",
+          "name": "ACHIEVEMENT_50",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Brought your own equipment to the barbecue this time. (Ch. 14)",
+          "unlockedDisplayName": "I'll Take You Down Myself",
+          "unlockedIconId": "ACH_050.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/f8cd5e8d1e72930b3ea8d3b663995158"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/44a7a5b5646eca67ed837fca38a383d8",
+          "name": "ACHIEVEMENT_51",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Opted for a cinematic experience.",
+          "unlockedDisplayName": "That Cinematic Feel...",
+          "unlockedIconId": "ACH_051.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5d467be44eca4b83ae10e9654a9e3725/5891aa5c4c6f4aabbf555a679e02cfb9/icons/17e04946c6ad00572dc3dee486eb10b1"
+        }
+      }
+    ],
+    "namespace": "5891aa5c4c6f4aabbf555a679e02cfb9",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 51,
+    "total_product_xp": 1000
+  },
+  "app_name": "74977fee80de4e5e9f663e62560a0f2f",
+  "app_title": "The Evil Within 2",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "74977fee80de4e5e9f663e62560a0f2f",
+      "asset_id": "74977fee80de4e5e9f663e62560a0f2f",
+      "build_version": "0.0.0.5",
+      "catalog_item_id": "2d77a2b3303349bca51291fcf0e29cd2",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "5891aa5c4c6f4aabbf555a679e02cfb9",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567eUNBDSA7jntrYbmmE2TIvZ0V",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-03-08T00:34:28.791Z",
+    "customAttributes": {
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{UserSavedGames}/TangoGameworks/The Evil Within 2 (Epic)"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "TheEvilWithin2"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "5891aa5c4c6f4aabbf555a679e02cfb9"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "The Evil Within 2",
+    "developer": "Bethesda Softworks LLC",
+    "developerId": "o-bthbhn6wd7fzj73v5p4436ucn3k37u",
+    "endOfSupport": false,
+    "entitlementName": "2d77a2b3303349bca51291fcf0e29cd2",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "(egstore && dishonored)"
+    ],
+    "id": "2d77a2b3303349bca51291fcf0e29cd2",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "c87f377e1990d84a98db5fb4836af9a9",
+        "size": 834289,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-07-26T10:54:52.139Z",
+        "url": "https://cdn1.epicgames.com/item/5891aa5c4c6f4aabbf555a679e02cfb9/EGS_TheEvilWithin2_TangoGameworks_S1_2560x1440-c87f377e1990d84a98db5fb4836af9a9",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "17d620c62723c63398e8d040eb04af7b",
+        "size": 446466,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-07-26T10:54:55.278Z",
+        "url": "https://cdn1.epicgames.com/item/5891aa5c4c6f4aabbf555a679e02cfb9/EGS_TheEvilWithin2_TangoGameworks_S2_1200x1600-17d620c62723c63398e8d040eb04af7b",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2023-10-23T19:01:57.022Z",
+    "mainGameItemList": [],
+    "namespace": "5891aa5c4c6f4aabbf555a679e02cfb9",
+    "releaseInfo": [
+      {
+        "appId": "74977fee80de4e5e9f663e62560a0f2f",
+        "id": "c4d34613695d4703ab2db252811294ea",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "The Evil Within 2",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

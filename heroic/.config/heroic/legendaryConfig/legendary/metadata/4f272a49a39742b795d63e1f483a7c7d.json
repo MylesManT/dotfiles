@@ -1,0 +1,864 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "c2jc46f",
+        "isBase": true,
+        "totalAchievements": 28,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all tasks in the game",
+          "lockedDisplayName": "Deal with it!",
+          "lockedIconId": "ACHIEVEMENT_10_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/295c3cba24984d88e8b8987ed43f5fd7",
+          "name": "ACHIEVEMENT_10",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete all tasks in the game",
+          "unlockedDisplayName": "Deal with it!",
+          "unlockedIconId": "ACHIEVEMENT_10_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/40973c9db237559101d674ce805556fd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all tasks with a Gold rating",
+          "lockedDisplayName": "Gold rush",
+          "lockedIconId": "ACHIEVEMENT_11_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/9359fa123dbf4b89b7d70be316d7810c/icons/c5e144b1ca6fbf14b22fbe9dd7cfe1cc",
+          "name": "ACHIEVEMENT_11",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete all tasks with a Gold rating",
+          "unlockedDisplayName": "Gold rush",
+          "unlockedIconId": "ACHIEVEMENT_11_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/9359fa123dbf4b89b7d70be316d7810c/icons/aab3dd0b590dc8dac3334d63aa1cd42f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase all items for the kitty in one walkthrough",
+          "lockedDisplayName": "Cat-o-holic",
+          "lockedIconId": "ACHIEVEMENT_12_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/a265945dc101494eb818f17bf0e1edbf",
+          "name": "ACHIEVEMENT_12",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase all items for the kitty in one walkthrough",
+          "unlockedDisplayName": "Cat-o-holic",
+          "unlockedIconId": "ACHIEVEMENT_12_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/056a4f17fbe675dcf30fc4bfbfbba36c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase all items for the kitty in one playthrough",
+          "lockedDisplayName": "To see it all, to learn it all",
+          "lockedIconId": "ACHIEVEMENT_14_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/2e8fefe6886fadcce50fedd8d233a377",
+          "name": "ACHIEVEMENT_14",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase all nodes at the shop in one walkthrough",
+          "unlockedDisplayName": "To see it all, to learn it all",
+          "unlockedIconId": "ACHIEVEMENT_14_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/6dcb944eef82185ef6dc3a8cdb92aaf8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase all PC upgrades in one walkthrough",
+          "lockedDisplayName": "Evolution complete",
+          "lockedIconId": "ACHIEVEMENT_15_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/96b35eb76d64ee4a1ab38e5cdb88e8a9",
+          "name": "ACHIEVEMENT_15",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase all PC upgrades in one walkthrough",
+          "unlockedDisplayName": "Evolution complete",
+          "unlockedIconId": "ACHIEVEMENT_15_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/0463e766343add190c9784edb62d8e37"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase all interior items in one walkthrough",
+          "lockedDisplayName": "The hoarder",
+          "lockedIconId": "ACHIEVEMENT_17_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/73f9aead8966290f8e179d8069b40c99",
+          "name": "ACHIEVEMENT_17",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase all interior items in one walkthrough",
+          "unlockedDisplayName": "The hoarder",
+          "unlockedIconId": "ACHIEVEMENT_17_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/af47d0a3622faac91d8619510ea1b597"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Read all personal mail",
+          "lockedDisplayName": "README reader",
+          "lockedIconId": "ACHIEVEMENT_18_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/478a445ff9625f5c129bd63dd741980d",
+          "name": "ACHIEVEMENT_18",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Read all personal mail",
+          "unlockedDisplayName": "README reader",
+          "unlockedIconId": "ACHIEVEMENT_18_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/68b8c95e49d85d41c5e501dff0a63217"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACHIEVEMENT_19_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/41006d63cbdf518a3b0f850c1973a024",
+          "name": "ACHIEVEMENT_19",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Are you a cheater?",
+          "unlockedDisplayName": "The Scrooge",
+          "unlockedIconId": "ACHIEVEMENT_19_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/f49e27d0adb9c7bbedaa4db599766dd5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Join a startup",
+          "lockedDisplayName": "We need more gold",
+          "lockedIconId": "ACHIEVEMENT_2_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/bc69e6a8c5041cd1a0a6850f9ad4b25b",
+          "name": "ACHIEVEMENT_2",
+          "rarity": {
+            "percent": 61
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Join a startup",
+          "unlockedDisplayName": "We need more gold",
+          "unlockedIconId": "ACHIEVEMENT_2_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/7e8338e0fac98c9f5013cafac94b058a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a bank loan",
+          "lockedDisplayName": "Best deal on the market",
+          "lockedIconId": "ACHIEVEMENT_21_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/872ee81070aa1cff377aa4f9a1199f6b",
+          "name": "ACHIEVEMENT_21",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a bank loan",
+          "unlockedDisplayName": "Best deal on the market",
+          "unlockedIconId": "ACHIEVEMENT_21_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/9006139300fb72f85f20820015d9e9db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACHIEVEMENT_22_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/7e2c3c1885e3a046d28d609d22b5cd89",
+          "name": "ACHIEVEMENT_22",
+          "rarity": {
+            "percent": 46
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Press this one more time!",
+          "unlockedDisplayName": "One more!",
+          "unlockedIconId": "ACHIEVEMENT_22_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/8f4d76a54aa937a8a7bf77bf226341c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "UPS is a cool thing",
+          "lockedDisplayName": "Elements will destroy you!",
+          "lockedIconId": "ACHIEVEMENT_23_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/24098b100a4c481a9cbf6861b0c570f8",
+          "name": "ACHIEVEMENT_23",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "UPS is a cool thing",
+          "unlockedDisplayName": "Elements will destroy you!",
+          "unlockedIconId": "ACHIEVEMENT_23_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/5767013ee490861a1cabb43635a04400"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy clothes for a cat",
+          "lockedDisplayName": "Cosplay",
+          "lockedIconId": "ACHIEVEMENT_24_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/08b1a1ed869d7d522db67562af27cab2",
+          "name": "ACHIEVEMENT_24",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy clothes for a cat",
+          "unlockedDisplayName": "Cosplay",
+          "unlockedIconId": "ACHIEVEMENT_24_unlocked.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/e7519a865445633dacf1f7a9318a481b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy a node",
+          "lockedDisplayName": "Evolution in progress...",
+          "lockedIconId": "ACHIEVEMENT_25_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/44172af7ce9492715e2c87504a377d99",
+          "name": "ACHIEVEMENT_25",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy a node",
+          "unlockedDisplayName": "Evolution in progress...",
+          "unlockedIconId": "ACHIEVEMENT_25_unlocked.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/784f8c33996a065be278b144d016ab00"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy an interior",
+          "lockedDisplayName": "Beauty and harmony",
+          "lockedIconId": "ACHIEVEMENT_26_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/182e7cf9ad1d06d0168dabb8afd0cd6a",
+          "name": "ACHIEVEMENT_26",
+          "rarity": {
+            "percent": 49
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy an interior",
+          "unlockedDisplayName": "Beauty and harmony",
+          "unlockedIconId": "ACHIEVEMENT_26_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/fecd1adebf3c6e3353785a399a36c707"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy a PC upgrade",
+          "lockedDisplayName": "More FPS for the FPS god!",
+          "lockedIconId": "ACHIEVEMENT_27_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/728c6d866190dfe5db823485da115169",
+          "name": "ACHIEVEMENT_27",
+          "rarity": {
+            "percent": 51
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy a PC upgrade",
+          "unlockedDisplayName": "More FPS for the FPS god!",
+          "unlockedIconId": "ACHIEVEMENT_27_unlocked.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/9b598cbfcae396be980bd58eaed92b0d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a level",
+          "lockedDisplayName": "First.. Bit?",
+          "lockedIconId": "ACHIEVEMENT_3_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/9748af2bfe658b6440721b34f0e16947",
+          "name": "ACHIEVEMENT_3",
+          "rarity": {
+            "percent": 94
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a level",
+          "unlockedDisplayName": "First.. Bit?",
+          "unlockedIconId": "ACHIEVEMENT_3_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/93f47618e5470145ba65972566551725"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACHIEVEMENT_30_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/071415b1656bcff00bef14d12ff7ffb0",
+          "name": "ACHIEVEMENT_30",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Better than developer",
+          "unlockedDisplayName": "Overmind",
+          "unlockedIconId": "ACHIEVEMENT_30_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/a5ba243eaa6d0f50b8e6a70830b0ef26"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all tasks with real RL",
+          "lockedDisplayName": "Data scientist",
+          "lockedIconId": "ACHIEVEMENT_31_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/7d2740aacc350763de8da70fbf434415",
+          "name": "ACHIEVEMENT_31",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all tasks with real RL",
+          "unlockedDisplayName": "Data scientist",
+          "unlockedIconId": "ACHIEVEMENT_31_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/489c1188991fa11874c6d20e803c0b19"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACHIEVEMENT_32_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/722d74a2485a99a77b76a583c27179d4",
+          "name": "ACHIEVEMENT_32",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pong",
+          "unlockedDisplayName": "Ping",
+          "unlockedIconId": "ACHIEVEMENT_32_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/0e8f620893854b55d3134ec17e50374e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a task with unlocked trashcan without it",
+          "lockedDisplayName": "Error: Stack Overflow",
+          "lockedIconId": "ACHIEVEMENT_33_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/9359fa123dbf4b89b7d70be316d7810c/icons/d2d9a7dfb8dbe7a7dd60f3e49cf1858e",
+          "name": "ACHIEVEMENT_33",
+          "rarity": {
+            "percent": 67
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a task with unlocked trashcan without it",
+          "unlockedDisplayName": "Error: Stack Overflow",
+          "unlockedIconId": "ACHIEVEMENT_33_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/9359fa123dbf4b89b7d70be316d7810c/icons/eb2171ef22b7750aa997db6bfdb399f1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a task with not fully trained node",
+          "lockedDisplayName": "RNG is my best friend now",
+          "lockedIconId": "ACHIEVEMENT_34_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/40fb8b81e8785fbc95ca8361b3cdcca3",
+          "name": "ACHIEVEMENT_34",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a task with not fully trained node",
+          "unlockedDisplayName": "RNG is my best friend now",
+          "unlockedIconId": "ACHIEVEMENT_34_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/578429647188c58cd308d701232b545c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get through the 'Ancient TImes' epoch",
+          "lockedDisplayName": "The dawn of civilization",
+          "lockedIconId": "ACHIEVEMENT_4_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/3d6e713ee56246c5f424a639297af992",
+          "name": "ACHIEVEMENT_4",
+          "rarity": {
+            "percent": 54
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get through the 'Ancient TImes' epoch",
+          "unlockedDisplayName": "The dawn of civilization",
+          "unlockedIconId": "ACHIEVEMENT_4_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/5bfadc271331c1e4387dc0696268b6e6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get through the 'First Steps' epoch",
+          "lockedDisplayName": "Step by step",
+          "lockedIconId": "ACHIEVEMENT_5_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/66a2b3373c9ac5c8b5ee1b16c778f3e3",
+          "name": "ACHIEVEMENT_5",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get through the 'First Steps' epoch",
+          "unlockedDisplayName": "Step by step",
+          "unlockedIconId": "ACHIEVEMENT_5_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/0d48c8f9d81b5e37fb3c132ed90e808a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get through the 'First Victories' epoch",
+          "lockedDisplayName": "One small step for a man...",
+          "lockedIconId": "ACHIEVEMENT_6_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/92e3035b4627c8e24b31b913e8e3ddb1",
+          "name": "ACHIEVEMENT_6",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get through the 'First Victories' epoch",
+          "unlockedDisplayName": "One small step for a man...",
+          "unlockedIconId": "ACHIEVEMENT_6_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/33b922ab7ea46452af10bf171c7c650f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get through the 'Neural Networks' epoch",
+          "lockedDisplayName": "Is this Skynet?",
+          "lockedIconId": "ACHIEVEMENT_7_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/d98c1cae9e6aebbc790dd3890aabc86c",
+          "name": "ACHIEVEMENT_7",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get through the 'Neural Networks' epoch",
+          "unlockedDisplayName": "Is this Skynet?",
+          "unlockedIconId": "ACHIEVEMENT_7_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/fef99e3df3a4beaa7e1d8086d5aaecf6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get through the 'Deep Neural Nets' epoch",
+          "lockedDisplayName": "Cybergeek 2047",
+          "lockedIconId": "ACHIEVEMENT_8_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/a7792143041534a2fc856ec141305747",
+          "name": "ACHIEVEMENT_8",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get through the 'Deep Neural Nets' epoch",
+          "unlockedDisplayName": "Cybergeek 2047",
+          "unlockedIconId": "ACHIEVEMENT_8_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/dfd184c69880a07d0aec1fb8bce3e4d8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish all the tasks on the main trunk",
+          "lockedDisplayName": "Magna cum laude",
+          "lockedIconId": "ACHIEVEMENT_9_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/3aac8eb96a9bd32fcdb726312d89382d",
+          "name": "ACHIEVEMENT_9",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish all the tasks on the main trunk",
+          "unlockedDisplayName": "Magna cum laude",
+          "unlockedIconId": "ACHIEVEMENT_9_unlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/59033de6e3994c75b19db2cb07d9b681/9359fa123dbf4b89b7d70be316d7810c/icons/744592114fc86eb52af2eab554354e9a"
+        }
+      }
+    ],
+    "namespace": "9359fa123dbf4b89b7d70be316d7810c",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 28,
+    "total_product_xp": 1000
+  },
+  "app_name": "4f272a49a39742b795d63e1f483a7c7d",
+  "app_title": "while True: learn()",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "4f272a49a39742b795d63e1f483a7c7d",
+      "asset_id": "4f272a49a39742b795d63e1f483a7c7d",
+      "build_version": "1.7.101.win64",
+      "catalog_item_id": "76f901df21d84b11bb482518aad6869f",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "9359fa123dbf4b89b7d70be316d7810c",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-07-04T09:23:40.386Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{InstallDir}/Saves/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{InstallDir}/wtl.app/Saves/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "whileTrueLearn"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "9359fa123dbf4b89b7d70be316d7810c"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "You\u2019re a machine learning specialist who makes neural networks but your cat seems to be better at it. Now you must solve puzzles to build a cat-to-human translation system. Earn a fortune, buy kickass cat outfits and learn how machine learning really works!",
+    "developer": "Luden.io",
+    "developerId": "o-8rm6bp8gfgek7t6xdh7wkgvguac4jm",
+    "endOfSupport": false,
+    "entitlementName": "76f901df21d84b11bb482518aad6869f",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "76f901df21d84b11bb482518aad6869f",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "82ec741d970d9f66fa4aa5129313f73b",
+        "size": 904753,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-06-10T03:03:56.695Z",
+        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_whileTruelearn_Ludenio_S1_2560x1440-82ec741d970d9f66fa4aa5129313f73b",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "f1259b2f801db59d751dd5e5076b6330",
+        "size": 526612,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-06-10T03:03:59.371Z",
+        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_whileTruelearn_Ludenio_S2_1200x1600-f1259b2f801db59d751dd5e5076b6330",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2024-07-10T09:13:57.750Z",
+    "mainGameItemList": [],
+    "namespace": "9359fa123dbf4b89b7d70be316d7810c",
+    "releaseInfo": [
+      {
+        "appId": "4f272a49a39742b795d63e1f483a7c7d",
+        "id": "35b72c4e4c0d4d0393d642f3262ce1c4",
+        "platform": [
+          "Mac",
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "while True: learn()",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

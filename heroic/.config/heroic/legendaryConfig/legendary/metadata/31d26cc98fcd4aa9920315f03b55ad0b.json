@@ -1,0 +1,2316 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "6ogkf44",
+        "isBase": true,
+        "totalAchievements": 78,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Successfully convert a survivor during the Blackout event",
+          "lockedDisplayName": "Ambusher",
+          "lockedIconId": "Ambusher.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/ba70aa4afbd3e4352b2d335170536a05",
+          "name": "ACH_AMBUSHER",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Successfully convert a survivor during the Blackout event",
+          "unlockedDisplayName": "Ambusher",
+          "unlockedIconId": "Ambusher_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/adad659b15fe94a6cba0fbe58eea8934"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Knock down 10 survivors as a traitor",
+          "lockedDisplayName": "Assassin",
+          "lockedIconId": "Assassin.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/57a64cb05b55a69ee6bf22008cd46d8f",
+          "name": "ACH_ASSASSIN",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Knock down 10 survivors as a traitor",
+          "unlockedDisplayName": "Assassin",
+          "unlockedIconId": "Assassin_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/89ea0f3492d8a246408ca9d95c274724"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a Rosary to protect against a conversion",
+          "lockedDisplayName": "Begone, Devil",
+          "lockedIconId": "BegoneDevil.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/3e5adfbe98abbfcf1b5794738731afb9",
+          "name": "ACH_BEGONE_DEVIL",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use a Rosary to protect against a conversion",
+          "unlockedDisplayName": "Begone, Devil",
+          "unlockedIconId": "BegoneDevil_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/79dd8408823c332f5f2a74236a832a7e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Craft 20 items in one game",
+          "lockedDisplayName": "Blacksmith",
+          "lockedIconId": "Blacksmith.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f713ca508831a816b42bf888cafc52d6",
+          "name": "ACH_BLACKSMITH",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Craft 20 items in one game",
+          "unlockedDisplayName": "Blacksmith",
+          "unlockedIconId": "Blacksmith_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/a898dda9a2f5fca42f3b51e1d4f54fad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive to the end and escape without using any healing items",
+          "lockedDisplayName": "Tis' but a Flesh Wound",
+          "lockedIconId": "TisButAFleshWound.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/e33ae7c059a143a363b263f22be11b2d",
+          "name": "ACH_BLACK_KNIGHT",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive to the end and escape without using any healing items",
+          "unlockedDisplayName": "Tis' but a Flesh Wound",
+          "unlockedIconId": "TisButAFleshWound_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/83747f0602411c801af2b423b0f18ad5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stay outside for the entire duration of blizzard events for one game",
+          "lockedDisplayName": "Testing Physical Limits",
+          "lockedIconId": "TestingPhysicalLimits.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/95864324e125c50c37599868b0b57932",
+          "name": "ACH_BLIZZARD_BEAST",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stay outside for the entire duration of blizzard events for one game",
+          "unlockedDisplayName": "Testing Physical Limits",
+          "unlockedIconId": "TestingPhysicalLimits_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/7dcdd1ed5d2002ed384e9ef9eab91a90"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 5 bonus objectives",
+          "lockedDisplayName": "Well Done",
+          "lockedIconId": "WellDone.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/0686b2309a603908d47c3a76521d6cad",
+          "name": "ACH_BONUS_OBJ_1",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 bonus objectives",
+          "unlockedDisplayName": "Well Done",
+          "unlockedIconId": "WellDone_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/4f1b09494e0fae645b3f65e50ebc89c4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 10 bonus objectives",
+          "lockedDisplayName": "Gold Star",
+          "lockedIconId": "GoldStar.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/adb83cad7ed4f75c36d904808c13fdb7",
+          "name": "ACH_BONUS_OBJ_2",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 10 bonus objectives",
+          "unlockedDisplayName": "Gold Star",
+          "unlockedIconId": "GoldStar_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/96f513e9e778993c889f9f17afc31d30"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 25 bonus objectives",
+          "lockedDisplayName": "OverAchiever",
+          "lockedIconId": "OverAchiever.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8b3f4ee57cc96789b0ff4b62fb288520",
+          "name": "ACH_BONUS_OBJ_3",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 25 bonus objectives",
+          "unlockedDisplayName": "OverAchiever",
+          "unlockedIconId": "OverAchiever_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/21d9c345bd5a6c8f4daf6fc08745643b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the traitor team goal without opening a single traitor cache",
+          "lockedDisplayName": "What's in the Box?",
+          "lockedIconId": "WhatsInTheBox.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/d6b57ca15fd490317eee635cadc4d8ef",
+          "name": "ACH_BRAD_PITT",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the traitor team goal without opening a single traitor cache",
+          "unlockedDisplayName": "What's in the Box?",
+          "unlockedIconId": "WhatsInTheBox_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f73bae19bf67d39e7c757597f81151d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sabotage 3 bunkers in a single game",
+          "lockedDisplayName": "Bunker Buster",
+          "lockedIconId": "BunkerBuster.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/64834e8ceee58a9f2db734fe344c61ba",
+          "name": "ACH_BUNKER_BUSTER",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sabotage 3 bunkers in a single game",
+          "unlockedDisplayName": "Bunker Buster",
+          "unlockedIconId": "BunkerBuster_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/9a88422dba53666717b7c88c7cc7a81f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Call the rescue from the cabin radio",
+          "lockedDisplayName": "Is There Anybody Out There?",
+          "lockedIconId": "IsAnybodyOutThere.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/6b7b3b9764d4a4960784acebe13bcb23",
+          "name": "ACH_CALL_FOR_RESCUE",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Call the rescue from the cabin radio",
+          "unlockedDisplayName": "Is There Anybody Out There?",
+          "unlockedIconId": "IsAnybodyOutThere_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/669a10dcc2288afedf6a95ec54a4bee0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Kill two traitors in a game as a survivor",
+          "lockedDisplayName": "Vigilante Justice",
+          "lockedIconId": "VigilanteJustice.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/88a172d0e79320f5367bdfd31bf97477",
+          "name": "ACH_CHARLES_BRONSON",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill two traitors in a game as a survivor",
+          "unlockedDisplayName": "Vigilante Justice",
+          "unlockedIconId": "VigilanteJustice_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f026fbb1dc1b45dc6267b8c41180906e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cook 30 items in one game",
+          "lockedDisplayName": "Exquisite Chef",
+          "lockedIconId": "ExquisiteChef.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/e36cf7cdbcdbfdb32b547c6438f1f4b2",
+          "name": "ACH_CHEF",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cook 30 items in one game",
+          "unlockedDisplayName": "Exquisite Chef",
+          "unlockedIconId": "ExquisiteChef_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/0adf40fd3ffdd0af8723b78c6ff21426"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Operate a coop console 25 times",
+          "lockedDisplayName": "Cooperation is Key",
+          "lockedIconId": "CooperationIsKey.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/21a1c1ef694212f71ed7e9b2aa0a0310",
+          "name": "ACH_COOP_CONSOLE",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Operate a coop console 25 times",
+          "unlockedDisplayName": "Cooperation is Key",
+          "unlockedIconId": "CooperationIsKey_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f0f66f0e79dc4636865d8dd2d1636248"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Craft 20 poisoned pot pies",
+          "lockedDisplayName": "Dark Chef",
+          "lockedIconId": "DarkChef.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/e27ce63aaa535df3c8d22db024f43282",
+          "name": "ACH_DARK_CHEF",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Craft 20 poisoned pot pies",
+          "unlockedDisplayName": "Dark Chef",
+          "unlockedIconId": "DarkChef_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/76a07c61945a6d18f631ed1568c9e339"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a round with the traitors as the Yeti",
+          "lockedDisplayName": "Gone to the Dark Side",
+          "lockedIconId": "GoneToTheDarkSide.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/38cb1cb5e0ce780f465692912e27800d",
+          "name": "ACH_DARK_SIDE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a round with the traitors as the Yeti",
+          "unlockedDisplayName": "Gone to the Dark Side",
+          "unlockedIconId": "GoneToTheDarkSide_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/368e498c79f8b9bffa237f1556016602"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "As a traitor, hit the 'repair' button on 10 survivor objectives",
+          "lockedDisplayName": "The Deceit is Real",
+          "lockedIconId": "TheDeceitIsReal.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/1bf829baff4506dadb8f7ed69e16702d",
+          "name": "ACH_DECEIT",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As a traitor, hit the 'repair' button on 10 survivor objectives",
+          "unlockedDisplayName": "The Deceit is Real",
+          "unlockedIconId": "TheDeceitIsReal_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/38555a42768c0af4147db030f5afea61"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "As a survivor, kill a traitor, swap clothes with them, then kill the other traitor",
+          "lockedDisplayName": "Double Agent",
+          "lockedIconId": "DoubleAgent.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/68a0320670f5ec4cedf379ed3f561de3",
+          "name": "ACH_DOUBLE_AGENT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As a survivor, kill a traitor, swap clothes with them, then kill the other traitor",
+          "unlockedDisplayName": "Double Agent",
+          "unlockedIconId": "DoubleAgent_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/53baa0f3cfbfb436b8a173d2d78fcbdb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Double cross (kill) the other traitor when playing as traitor",
+          "lockedDisplayName": "Super Traitor",
+          "lockedIconId": "SuperTraitor.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/bc1a3cbcf55c0b916c3189e958bfd706",
+          "name": "ACH_DOUBLE_CROSS",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Double cross (kill) the other traitor when playing as traitor",
+          "unlockedDisplayName": "Super Traitor",
+          "unlockedIconId": "SuperTraitor_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f39b93099c9ff7997cf533821fc9d4bc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive to the end of a round as the Yeti",
+          "lockedDisplayName": "The Elusive Cryptid",
+          "lockedIconId": "TheElusiveCryptid.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/42e7be9c5e0d26857ac1196dd97294c3",
+          "name": "ACH_ELUSIVE_CRYPTID",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive to the end of a round as the Yeti",
+          "unlockedDisplayName": "The Elusive Cryptid",
+          "unlockedIconId": "TheElusiveCryptid_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8da5121b416f0aeede78b9e9981020d1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on the ground vehicle",
+          "lockedDisplayName": "Jumping on the Bandwagon",
+          "lockedIconId": "JumpingOnTheBandwagon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/2c39d9fad7fad86097ae7e751fc17a9a",
+          "name": "ACH_ESCAPE_ARGO",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on the ground vehicle",
+          "unlockedDisplayName": "Jumping on the Bandwagon",
+          "unlockedIconId": "JumpingOnTheBandwagon_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/989c6c48074e7f35977661cd77f0ea04"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on the escape pod",
+          "lockedDisplayName": "Leaving on a Jet Plane",
+          "lockedIconId": "LeavingOnAJetPlane.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/da25255eefe2c81e05982df68f88b626",
+          "name": "ACH_ESCAPE_FULTON",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on the escape pod",
+          "unlockedDisplayName": "Leaving on a Jet Plane",
+          "unlockedIconId": "LeavingOnAJetPlane_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/3b4ead7baad442fec41df863daf1cd7b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on a helicopter",
+          "lockedDisplayName": "Get to Da Choppa",
+          "lockedIconId": "GetToDaChoppa.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8050d6ddc28354a8f651c194dbf53ebf",
+          "name": "ACH_ESCAPE_HELI",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on a helicopter",
+          "unlockedDisplayName": "Get to Da Choppa",
+          "unlockedIconId": "GetToDaChoppa_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/88b2848700ece3b2ad5e7d1511039cdd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on the submarine",
+          "lockedDisplayName": "Red October",
+          "lockedIconId": "RedOctober.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/a48ef2d01c70813130669052f2e36aa4",
+          "name": "ACH_ESCAPE_SUB",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on the submarine",
+          "unlockedDisplayName": "Red October",
+          "unlockedIconId": "RedOctober_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f372dc4b120c4af3e04b178c2b38266a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on the VTOL",
+          "lockedDisplayName": "Verticality",
+          "lockedIconId": "Verticality.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/4d8a19d019741a8fc06c030575ff60c3",
+          "name": "ACH_ESCAPE_VTOL",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on the VTOL",
+          "unlockedDisplayName": "Verticality",
+          "unlockedIconId": "Verticality_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/06bde51d67e2c0625153eef2ab10bd9c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on a vehicle by yourself",
+          "lockedDisplayName": "One is the Loneliest Number",
+          "lockedIconId": "OneIsTheLoneliestNumber.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/7cd8753b9a4e8484a57ae41d2215faa7",
+          "name": "ACH_ESCAPE_WITH_1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on a vehicle by yourself",
+          "unlockedDisplayName": "One is the Loneliest Number",
+          "unlockedIconId": "OneIsTheLoneliestNumber_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/4f6279a0c0f03143b8c8c725c73ab688"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on a vehicle with one other survivor",
+          "lockedDisplayName": "Dynamic Duo",
+          "lockedIconId": "DynamicDuo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/2315b264aecfba64a75036134facd424",
+          "name": "ACH_ESCAPE_WITH_2",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on a vehicle with one other survivor",
+          "unlockedDisplayName": "Dynamic Duo",
+          "unlockedIconId": "DynamicDuo_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/fef0a8504f4c1857fbcdd4f9291297e6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on a vehicle with two other survivors",
+          "lockedDisplayName": "Third Wheel",
+          "lockedIconId": "ThirdWheel.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/de4c9dff540b5ce9d8b154a9ba2a9917",
+          "name": "ACH_ESCAPE_WITH_3",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on a vehicle with two other survivors",
+          "unlockedDisplayName": "Third Wheel",
+          "unlockedIconId": "ThirdWheel_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/5604acb38290703afcbe60de3da097e7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on a vehicle with three other survivors",
+          "lockedDisplayName": "The More the Merrier",
+          "lockedIconId": "TheMoreTheMerrier.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8044380f59fdac491a235c21ea0bcfea",
+          "name": "ACH_ESCAPE_WITH_4",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on a vehicle with three other survivors",
+          "unlockedDisplayName": "The More the Merrier",
+          "unlockedIconId": "TheMoreTheMerrier_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/ba1d8e01a0d9c5cca1259e433150ecf0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on a vehicle with four other survivors",
+          "lockedDisplayName": "The Fallen Will Be Remembered",
+          "lockedIconId": "TheFallenWillBeRemembered.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/b5121b509d8e611ba5b9228ce47c9780",
+          "name": "ACH_ESCAPE_WITH_5",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on a vehicle with four other survivors",
+          "unlockedDisplayName": "The Fallen Will Be Remembered",
+          "unlockedIconId": "TheFallenWillBeRemembered_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f97ef8ef5d96c19f70e6ecc30f9f1866"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on a vehicle with five other survivors",
+          "lockedDisplayName": "No One Left Behind",
+          "lockedIconId": "NoOneLeftBehind.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/5e65558ecc867106e622c65cf364351e",
+          "name": "ACH_ESCAPE_WITH_6",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on a vehicle with five other survivors",
+          "unlockedDisplayName": "No One Left Behind",
+          "unlockedIconId": "NoOneLeftBehind_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/111f17ab5601520439abb772777ed841"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Explore the entire map in one game",
+          "lockedDisplayName": "Brave New World",
+          "lockedIconId": "BraveNewWorld.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/806ef553db202101fe59da8e4b078953",
+          "name": "ACH_EXPLORE_MAP",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Explore the entire map in one game",
+          "unlockedDisplayName": "Brave New World",
+          "unlockedIconId": "BraveNewWorld_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/28fa9784898dd51958045130f4d630d3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape within the last minute of the round",
+          "lockedDisplayName": "Better Late than Never",
+          "lockedIconId": "BetterLateThanNever.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/d871db1bec8305640903942909d3ad93",
+          "name": "ACH_FINAL_COUNTDOWN",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape within the last minute of the round",
+          "unlockedDisplayName": "Better Late than Never",
+          "unlockedIconId": "BetterLateThanNever_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/4317dea7943211942341d18de2dcbb76"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get ambushed by wolves in bunkers twice in one game",
+          "lockedDisplayName": "Fool Me Once...",
+          "lockedIconId": "FoolMeOnce.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/42d8f95d04a0eb004be373e2effe6b10",
+          "name": "ACH_FOOL_ME_ONCE",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get ambushed by wolves in bunkers twice in one game",
+          "unlockedDisplayName": "Fool Me Once...",
+          "unlockedIconId": "FoolMeOnce_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/865986cb28fe0f1ca76bdd65fbcc628b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use the truth serum 3 times on a player while playing as a survivor",
+          "lockedDisplayName": "The Truth Shall Set You Free",
+          "lockedIconId": "FreeTruth.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/79f0ecb63361a5352015ced28ce70daf",
+          "name": "ACH_FREE_TRUTH",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use the truth serum 3 times on a player while playing as a survivor",
+          "unlockedDisplayName": "The Truth Shall Set You Free",
+          "unlockedIconId": "FreeTruth_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/a3e1349cc903ec6c6067c3f6668c63a1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Harvest 200 berries",
+          "lockedDisplayName": "Gatherer",
+          "lockedIconId": "Gatherer.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/a2c3d508c5ed7572e58265c66adb611f",
+          "name": "ACH_GATHERER",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Harvest 200 berries",
+          "unlockedDisplayName": "Gatherer",
+          "unlockedIconId": "Gatherer_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/1b93632452a2f1a98ba5ea6b1e318edc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Break a survivor's Rosary",
+          "lockedDisplayName": "Where Is Your God Now?",
+          "lockedIconId": "WhereIsYourGodNow.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8f9613dfa16e0ab9d5cb9c460ef2dba4",
+          "name": "ACH_GOD_WHERE_YOU_AT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Break a survivor's Rosary",
+          "unlockedDisplayName": "Where Is Your God Now?",
+          "unlockedIconId": "WhereIsYourGodNow_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/01df9f0e3e00de94917a106c03c0dd98"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take down a wild animal during the Witching Hour event",
+          "lockedDisplayName": "The Greatest Hunt",
+          "lockedIconId": "TheGreatestHunt.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/5c50e298ff45a8e3a21808975529772d",
+          "name": "ACH_GREATEST_HUNT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take down a wild animal during the Witching Hour event",
+          "unlockedDisplayName": "The Greatest Hunt",
+          "unlockedIconId": "TheGreatestHunt_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f516bb41fececc9d92400e2108ffa16b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Craft 20 firearms",
+          "lockedDisplayName": "Gunsmith",
+          "lockedIconId": "Gunsmith.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8801adafe2e582aa5ec99c3014cbec89",
+          "name": "ACH_GUNSMITH",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Craft 20 firearms",
+          "unlockedDisplayName": "Gunsmith",
+          "unlockedIconId": "Gunsmith_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/86aa710e9cbe7d3aa61de75bddf4c0db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "As a Traitor, have no Survivors living without directly killing any of them",
+          "lockedDisplayName": "Hands-Off Killer",
+          "lockedIconId": "HandsOffKiller.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/82d76466eccf7a20cb24268d10d84ff4",
+          "name": "ACH_HANDS_OFF",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As a Traitor, have no Survivors living without directly killing any of them",
+          "unlockedDisplayName": "Hands-Off Killer",
+          "unlockedIconId": "HandsOffKiller_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/51e0a6db5628e0611f4a25af69d79fc4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Eat 100 roots",
+          "lockedDisplayName": "Health Freak",
+          "lockedIconId": "HealthFreak.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/89b5c7800321518117f5ebd07507ff99",
+          "name": "ACH_HEALTH_FREAK",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eat 100 roots",
+          "unlockedDisplayName": "Health Freak",
+          "unlockedIconId": "HealthFreak_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/5d3043e5bf3f18d4a062b26943d86fe1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Convert 3 survivors in a single round as the Whisperer",
+          "lockedDisplayName": "Hive Mind",
+          "lockedIconId": "HiveMind.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/1db1c43aeaa0d9f94f3ce6b7dc04f51f",
+          "name": "ACH_HIVE_MIND",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Convert 3 survivors in a single round as the Whisperer",
+          "unlockedDisplayName": "Hive Mind",
+          "unlockedIconId": "HiveMind_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/12381eb07e5da53fff24667ecfc3fc3d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 50 animals",
+          "lockedDisplayName": "Hunter",
+          "lockedIconId": "Hunter.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f5512077e2263b7749745a803d948a41",
+          "name": "ACH_HUNTER",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 50 animals",
+          "unlockedDisplayName": "Hunter",
+          "unlockedIconId": "Hunter_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/79eb9bad569b87a650f5e424748d53a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Damage a player by throwing a first aid kit at them",
+          "lockedDisplayName": "Hypocritic Oaf",
+          "lockedIconId": "HypocraticOaf.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/63f6e53b7da92a93a7102db9fb11dede",
+          "name": "ACH_HYPOCRITIC_OAF",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Damage a player by throwing a first aid kit at them",
+          "unlockedDisplayName": "Hypocritic Oaf",
+          "unlockedIconId": "HypocraticOaf_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/1783862dd62fc50b7da5e503289c534c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Remove the poison effect using a first aid kit 5 times",
+          "lockedDisplayName": "Immune!",
+          "lockedIconId": "Immune.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/0460fd5f780a78763e6991d2b25e5e12",
+          "name": "ACH_IMMUNE",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Remove the poison effect using a first aid kit 5 times",
+          "unlockedDisplayName": "Immune!",
+          "unlockedIconId": "Immune_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/1174cc3a6b5dc655d247d11889f79297"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be the only one left alive",
+          "lockedDisplayName": "Last One Standing",
+          "lockedIconId": "LastOneStanding.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/44b10f515236530006d6b694f4a20827",
+          "name": "ACH_I_STAND_ALONE",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Be the only one left alive",
+          "unlockedDisplayName": "Last One Standing",
+          "unlockedIconId": "LastOneStanding_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/569676261f462046fb53ca46f8f7bc49"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be the last survivor to board an escape",
+          "lockedDisplayName": "Women and Children First",
+          "lockedIconId": "WomenAndChildrenFirst.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/a57b6a76d01cb18dac3ff47c71fd8512",
+          "name": "ACH_LAST_SURVIVOR",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Be the last survivor to board an escape",
+          "unlockedDisplayName": "Women and Children First",
+          "unlockedIconId": "WomenAndChildrenFirst_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/fc8a09be98b4b72569a8bb0f456888ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 3 wolves with your bare hands in a single game",
+          "lockedDisplayName": "The Grey",
+          "lockedIconId": "TheGrey.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/7a0ac2901363b069df7f1e895bcdf3ca",
+          "name": "ACH_LIAM_NEESON",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 3 wolves with your bare hands in a single game",
+          "unlockedDisplayName": "The Grey",
+          "unlockedIconId": "TheGrey_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/493ac3377b17060d4c14f355422384b7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a flashbang during the Blackout event",
+          "lockedDisplayName": "Light in the Dark",
+          "lockedIconId": "LightInTheDark.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/421238295fec6d1bd1c7262cf359585e",
+          "name": "ACH_LIGHT_IN_THE_DARK",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use a flashbang during the Blackout event",
+          "unlockedDisplayName": "Light in the Dark",
+          "unlockedIconId": "LightInTheDark_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/babef04af6926e02e2d43c8808f600b8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "As a survivor, hit the 'repair' button on both objectives, and call for the rescue",
+          "lockedDisplayName": "Little Red Hen",
+          "lockedIconId": "LittleRedHen.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/80c013973e90718c8b9d7e6da4ae524a",
+          "name": "ACH_LITTLE_RED_HEN",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As a survivor, hit the 'repair' button on both objectives, and call for the rescue",
+          "unlockedDisplayName": "Little Red Hen",
+          "unlockedIconId": "LittleRedHen_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/28e98223b75f83150d4a688f9aea66ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Chop down 100 trees",
+          "lockedDisplayName": "Lumberjack",
+          "lockedIconId": "Lumberjack.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/058fcc40c7c67cc077afa04e2687a9ea",
+          "name": "ACH_LUMBERJACK",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Chop down 100 trees",
+          "unlockedDisplayName": "Lumberjack",
+          "unlockedIconId": "Lumberjack_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/0e75344daab4ce46fdbe75d06b2ecc60"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Swap clothes with 20 corpses",
+          "lockedDisplayName": "Master of Disguise",
+          "lockedIconId": "MasterOfDisguise.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f5735e0f3cb6335b9acb1cd8179f59af",
+          "name": "ACH_MASTER_OF_DISGUISE",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Swap clothes with 20 corpses",
+          "unlockedDisplayName": "Master of Disguise",
+          "unlockedIconId": "MasterOfDisguise_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/45f5ed4349c85156766cdaff58540747"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy 75 rocks",
+          "lockedDisplayName": "Miner",
+          "lockedIconId": "Miner.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/15a0f649abe25d671f07d4504f0214e3",
+          "name": "ACH_MINER",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroy 75 rocks",
+          "unlockedDisplayName": "Miner",
+          "unlockedIconId": "Miner_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/854a9d18b7b7b6c4e1b94fc8c75930ee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Do not kill any animals for one game",
+          "lockedDisplayName": "Meat is Murder",
+          "lockedIconId": "MeatIsMurder.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/2c8c28cf75d17c3778620a8eb886e139",
+          "name": "ACH_NO_ANIMAL_KILLS",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Do not kill any animals for one game",
+          "unlockedDisplayName": "Meat is Murder",
+          "unlockedIconId": "MeatIsMurder_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/3cb9b9181cac026e48eb8ae1a9d3f33a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Do not pick up a portable radio for one game",
+          "lockedDisplayName": "Radio Silence",
+          "lockedIconId": "RadioSilence.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8c2bbee441fb7dddc7cc6aa71408ef8e",
+          "name": "ACH_NO_RADIO",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Do not pick up a portable radio for one game",
+          "unlockedDisplayName": "Radio Silence",
+          "unlockedIconId": "RadioSilence_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/4c3d4d02c54e3df4773497d07a727f55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Do not pick up or craft any ranged weapons for one game",
+          "lockedDisplayName": "Close Quarters",
+          "lockedIconId": "CloseQuarters.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/2e3309c975f69e351bcf5e5ef5ed2066",
+          "name": "ACH_NO_RANGED",
+          "rarity": {
+            "percent": 39
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Do not pick up or craft any ranged weapons for one game",
+          "unlockedDisplayName": "Close Quarters",
+          "unlockedIconId": "CloseQuarters_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/3d03a4ed2dc9ea922ef7028afab956b3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be the only one to escape in a game",
+          "lockedDisplayName": "Tell Our Story",
+          "lockedIconId": "TellOurStory.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/bed072aa007d282b00b70da30b7a2591",
+          "name": "ACH_ONLY_ESCAPEE",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Be the only one to escape in a game",
+          "unlockedDisplayName": "Tell Our Story",
+          "unlockedIconId": "TellOurStory_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/01fd4af78fddde13b2e80feb4c738fbd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play 10 games without killing anyone",
+          "lockedDisplayName": "Pacifist",
+          "lockedIconId": "Pacifist.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/039e9197e16ad90ba8e4f5925421b02d",
+          "name": "ACH_PACIFIST",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play 10 games without killing anyone",
+          "unlockedDisplayName": "Pacifist",
+          "unlockedIconId": "Pacifist_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/70e7cda3f7e9cac834f9522d3b856cf5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a round with the survivors as the Yeti",
+          "lockedDisplayName": "Picking a Side",
+          "lockedIconId": "PickingASide.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/21575b9357ca0b1d7feecec9a6dc2dff",
+          "name": "ACH_PICKING_SIDE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a round with the survivors as the Yeti",
+          "unlockedDisplayName": "Picking a Side",
+          "unlockedIconId": "PickingASide_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/bc3861717e1c27aec8ea1f7ac3c1f918"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Poison 10 interactable objects",
+          "lockedDisplayName": "Poisoner",
+          "lockedIconId": "Poisoner.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/b776748b32a2b872a3b74f87f207847b",
+          "name": "ACH_POISONER",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Poison 10 interactable objects",
+          "unlockedDisplayName": "Poisoner",
+          "unlockedIconId": "Poisoner_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8fda65f4fd7177864b995a691cd0ef48"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Convert 3 survivors in a single round as the Demon",
+          "lockedDisplayName": "The Possessed",
+          "lockedIconId": "ThePossessed.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/d4cf40b1f46d2db8bd7bededc4220a7f",
+          "name": "ACH_POSSESSED",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Convert 3 survivors in a single round as the Demon",
+          "unlockedDisplayName": "The Possessed",
+          "unlockedIconId": "ThePossessed_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/aad34dad7685fa8ed97dcbb1c1926748"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Escape during a Practice Mode game.",
+          "lockedDisplayName": "Practice Makes Perfect",
+          "lockedIconId": "PracticeMakesPerfect.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/0c531ff921bfc7efbba1a34bb677d9d8",
+          "name": "ACH_PRACTICE_ESCAPE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape during a Practice Mode game.",
+          "unlockedDisplayName": "Practice Makes Perfect",
+          "unlockedIconId": "PracticeMakesPerfect_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/3fe70941f2cdc7cc48e1cd673d372e25"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Spend 30 minutes in a Practice Mode game without completing any objectives.",
+          "lockedDisplayName": "Take a Hike",
+          "lockedIconId": "TakeAHike.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8b30c06ee9784bf4f9e3b75cfa53f7d1",
+          "name": "ACH_PRACTICE_HIKE",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend 30 minutes in a Practice Mode game without completing any objectives.",
+          "unlockedDisplayName": "Take a Hike",
+          "unlockedIconId": "TakeAHike_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/cbec15a0ba8a43e8713dc375fcc84cff"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Open the Truth Serum Lab and Armory in a Practice Mode game.",
+          "lockedDisplayName": "Unlock and Load",
+          "lockedIconId": "UnlockAndLoad.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/4693722f7befbbc13ea34c71d1cc899d",
+          "name": "ACH_PRACTICE_OPENED_BUNKERS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Open the Truth Serum Lab and Armory in a Practice Mode game.",
+          "unlockedDisplayName": "Unlock and Load",
+          "unlockedIconId": "UnlockAndLoad_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/8547c02c7c8b6539d325e985aa02de7a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Sabotage both the first and second objective in a Practice Mode game.",
+          "lockedDisplayName": "Breaking New Ground",
+          "lockedIconId": "BreakingNewGround.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/ee81937ca4677ad91575e943b36b5f27",
+          "name": "ACH_PRACTICE_SABOTAGE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sabotage both the first and second objective in a Practice Mode game.",
+          "unlockedDisplayName": "Breaking New Ground",
+          "unlockedIconId": "BreakingNewGround_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/08be768a18b220959a4d7c0b82301cc7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use the truth serum 3 times on a player while playing as a traitor",
+          "lockedDisplayName": "Psychological Warfare",
+          "lockedIconId": "TruthSerum.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/e0b538d02e896f5b6692411cfe88a815",
+          "name": "ACH_PSYCHO_WAR",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use the truth serum 3 times on a player while playing as a traitor",
+          "unlockedDisplayName": "Psychological Warfare",
+          "unlockedIconId": "TruthSerum_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/9c9f2ba927c46775d138eaec92a2d197"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill an animal with a thrown item",
+          "lockedDisplayName": "Home Run",
+          "lockedIconId": "HomeRun.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/917b967b6757873c6335a6f3a9b55acb",
+          "name": "ACH_RANDY_JOHNSON",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill an animal with a thrown item",
+          "unlockedDisplayName": "Home Run",
+          "unlockedIconId": "HomeRun_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/1653b47eb42a08082a18e9a9cbdb42f7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Conduct 10 sabotage actions",
+          "lockedDisplayName": "Saboteur",
+          "lockedIconId": "Saboteur.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/705697054a3beaa2d7eed02ca8b31426",
+          "name": "ACH_SABOTEUR",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Conduct 10 sabotage actions",
+          "unlockedDisplayName": "Saboteur",
+          "unlockedIconId": "Saboteur_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/89699821135e6961458af69a2faa86f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape on the second vehicle called from the cabin radio",
+          "lockedDisplayName": "You Go First",
+          "lockedIconId": "YouGoFirst.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/585e4b364a56cf0d18e1bd4500d38a84",
+          "name": "ACH_SECOND_ESCAPE",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape on the second vehicle called from the cabin radio",
+          "unlockedDisplayName": "You Go First",
+          "unlockedIconId": "YouGoFirst_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/65250f609174aa082d03678ce1ee2457"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape within 15 minutes from the start of the game",
+          "lockedDisplayName": "Tight Schedule",
+          "lockedIconId": "TightSchedule.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/dcc0e6dc195c101bf120828482154c34",
+          "name": "ACH_SPEED_HANDLE",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape within 15 minutes from the start of the game",
+          "unlockedDisplayName": "Tight Schedule",
+          "unlockedIconId": "TightSchedule_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/b3c10fe2ee68aa9ff49f9eb764381da2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be the only survivor alive at the end of a round that has not been converted",
+          "lockedDisplayName": "On the Straight and Narrow Path",
+          "lockedIconId": "OnTheStraightAndNarrow.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/44137d5fe458bbb6fc4ad9b2ded9f7b8",
+          "name": "ACH_STRAIGHT_NARROW_PATH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Be the only survivor alive at the end of a round that has not been converted",
+          "unlockedDisplayName": "On the Straight and Narrow Path",
+          "unlockedIconId": "OnTheStraightAndNarrow_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/05a8ebdcf2cc05572ba5d329a271bf18"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape as a survivor",
+          "lockedDisplayName": "I'm a Survivor",
+          "lockedIconId": "ImASurvivor.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/b17c2a51ae7d279615cc0d7a9cbf7fcb",
+          "name": "ACH_SURVIVOR",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape as a survivor",
+          "unlockedDisplayName": "I'm a Survivor",
+          "unlockedIconId": "ImASurvivor_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/65280f85ba14aa328a14889f6135c604"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill a survivor as a traitor",
+          "lockedDisplayName": "Et tu, Brute?",
+          "lockedIconId": "EtTuBrute.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/18228110c06fd24bdc5cca92926694a7",
+          "name": "ACH_TRAITOR",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill a survivor as a traitor",
+          "unlockedDisplayName": "Et tu, Brute?",
+          "unlockedIconId": "EtTuBrute_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/3ded88506d863167399c88092c1a4071"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use 10 traitor airdrop abilities",
+          "lockedDisplayName": "Clandestine",
+          "lockedIconId": "Clandestine.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/c03abacffe44ac948163ade1423c36b2",
+          "name": "ACH_TRAITOR_ABILITIES",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use 10 traitor airdrop abilities",
+          "unlockedDisplayName": "Clandestine",
+          "unlockedIconId": "Clandestine_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/b7baa9817ad1cd72663811959513d4cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Open 10 traitor caches",
+          "lockedDisplayName": "Clear Your Cache",
+          "lockedIconId": "ClearYourCache.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/f20131cab7f0c71b238c8fb7c312c1f2",
+          "name": "ACH_TRAITOR_CRATES",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Open 10 traitor caches",
+          "unlockedDisplayName": "Clear Your Cache",
+          "unlockedIconId": "ClearYourCache_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/fc4cb64111156c85102b4ccd33f07fb3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Help open the truth serum bunker 10 times",
+          "lockedDisplayName": "In Pursuit of Truth",
+          "lockedIconId": "TruthialPursuit.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/0b6703be70927a4b674a591992a8e3c9",
+          "name": "ACH_TRUTH_IAL_PURSUIT",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Help open the truth serum bunker 10 times",
+          "unlockedDisplayName": "In Pursuit of Truth",
+          "unlockedIconId": "TruthialPursuit_on.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/1db2777b06134deff0f11f93a9d71bc9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Practice Mode",
+          "lockedDisplayName": "Baby Steps",
+          "lockedIconId": "BabySteps.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/cb4ae1410b6818088069891f9f620cc9",
+          "name": "ACH_TUTORIAL_COMPLETE",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Practice Mode",
+          "unlockedDisplayName": "Baby Steps",
+          "unlockedIconId": "BabySteps_on.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8b114e51c13344978e0b8693dea6bb74/788e00e07a364c4ab1a42708b6ea6e17/icons/7e8c9c1c4646e420c3f90936bf15d583"
+        }
+      }
+    ],
+    "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 78,
+    "total_product_xp": 1000
+  },
+  "app_name": "31d26cc98fcd4aa9920315f03b55ad0b",
+  "app_title": "Project Winter",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "31d26cc98fcd4aa9920315f03b55ad0b",
+      "asset_id": "31d26cc98fcd4aa9920315f03b55ad0b",
+      "build_version": "WINT_v2.1.84_EPIC",
+      "catalog_item_id": "728eac3293f34dc686a292a4e6f7d925",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "a02ddde3a9c640188c779ecadc5dd7ec"
+      },
+      "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567to9NOGhNlvSF7C8uUH7fWr3m",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-02-18T15:15:47.449Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "ProjectWinternf31D"
+      }
+    },
+    "description": "Project Winter",
+    "developer": "Other Ocean Interactive",
+    "developerId": "o-n6nlxccdm655mnvxdmxek4c5pbwm6c",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-06-18T16:23:17.508Z",
+        "description": "ARTIFACT_BUNDLE_2_ConsumableAudience",
+        "developer": "Other Ocean Interactive",
+        "developerId": "o-n6nlxccdm655mnvxdmxek4c5pbwm6c",
+        "endOfSupport": false,
+        "entitlementName": "41fe7fde81064c39a0fdbdb7ef510780",
+        "entitlementType": "AUDIENCE",
+        "id": "41fe7fde81064c39a0fdbdb7ef510780",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2025-09-19T14:30:00.000Z",
+        "mainGameItem": {
+          "id": "728eac3293f34dc686a292a4e6f7d925",
+          "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "728eac3293f34dc686a292a4e6f7d925",
+            "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "ARTIFACT_BUNDLE_2_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-09-10T17:48:53.994Z",
+        "customAttributes": {},
+        "description": "Blackout",
+        "developer": "Other Ocean Interactive",
+        "developerId": "o-n6nlxccdm655mnvxdmxek4c5pbwm6c",
+        "endOfSupport": false,
+        "entitlementName": "306da4ac6b16465db60be78bdff0316a",
+        "entitlementType": "EXECUTABLE",
+        "id": "306da4ac6b16465db60be78bdff0316a",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Project Winter Blackout Offer",
+            "height": 1440,
+            "md5": "5608a6148a0478ebfdec3334f5a0c3e1",
+            "size": 2728875,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-08-20T15:57:57.106Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/8b114e51c13344978e0b8693dea6bb74/project-winter-10dkd.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Project Winter Blackout Offer",
+            "height": 1600,
+            "md5": "c8f2f7b693538ae331aeb8f3192cb6df",
+            "size": 1564091,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-08-20T15:57:56.978Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/8b114e51c13344978e0b8693dea6bb74/project-winter-1hzfi.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-09-10T17:48:53.994Z",
+        "mainGameItem": {
+          "id": "728eac3293f34dc686a292a4e6f7d925",
+          "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "728eac3293f34dc686a292a4e6f7d925",
+            "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Blackout",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-06-17T20:26:22.363Z",
+        "description": "ARTIFACT_BUNDLE_1_ConsumableAudience",
+        "developer": "Other Ocean Interactive",
+        "developerId": "o-n6nlxccdm655mnvxdmxek4c5pbwm6c",
+        "endOfSupport": false,
+        "entitlementName": "9d880ab8b6f2407f957eeb17a9d83d31",
+        "entitlementType": "AUDIENCE",
+        "id": "9d880ab8b6f2407f957eeb17a9d83d31",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2025-09-19T14:30:00.000Z",
+        "mainGameItem": {
+          "id": "728eac3293f34dc686a292a4e6f7d925",
+          "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "728eac3293f34dc686a292a4e6f7d925",
+            "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "ARTIFACT_BUNDLE_1_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-06-18T16:25:33.254Z",
+        "description": "ARTIFACT_BUNDLE_3_ConsumableAudience",
+        "developer": "Other Ocean Interactive",
+        "developerId": "o-n6nlxccdm655mnvxdmxek4c5pbwm6c",
+        "endOfSupport": false,
+        "entitlementName": "1c4d321045dd4202902094fb4bd462b3",
+        "entitlementType": "AUDIENCE",
+        "id": "1c4d321045dd4202902094fb4bd462b3",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2025-09-19T14:30:00.000Z",
+        "mainGameItem": {
+          "id": "728eac3293f34dc686a292a4e6f7d925",
+          "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "728eac3293f34dc686a292a4e6f7d925",
+            "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "ARTIFACT_BUNDLE_3_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "728eac3293f34dc686a292a4e6f7d925",
+    "entitlementType": "EXECUTABLE",
+    "id": "728eac3293f34dc686a292a4e6f7d925",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Project Winter Offer",
+        "height": 1440,
+        "md5": "e356b98b895614fc12df3b087e130a4b",
+        "size": 1188861,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-08-20T15:57:18.481Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/8b114e51c13344978e0b8693dea6bb74/project-winter-1kokt.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Project Winter Offer",
+        "height": 1600,
+        "md5": "adc7a3d145cc9b202249e0ffd0f3d06e",
+        "size": 1554221,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-08-20T15:57:18.168Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/8b114e51c13344978e0b8693dea6bb74/project-winter-1xh1h.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-11-03T18:30:50.484Z",
+    "mainGameItemList": [],
+    "namespace": "788e00e07a364c4ab1a42708b6ea6e17",
+    "releaseInfo": [
+      {
+        "appId": "31d26cc98fcd4aa9920315f03b55ad0b",
+        "id": "4519e31c2607474a8682d288dce41dd4",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Project Winter",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "2636fb9e10ca41618724c888d46ee086"
+    },
+    "rev": 1
+  }
+}

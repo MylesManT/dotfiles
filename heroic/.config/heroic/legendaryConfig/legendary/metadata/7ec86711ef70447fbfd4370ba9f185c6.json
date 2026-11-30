@@ -1,0 +1,798 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "6khecfa",
+        "isBase": true,
+        "totalAchievements": 26,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Collected All Coins in a Single Hardcore Level",
+          "lockedDisplayName": "Silver Fox! Ding, Ding, Ding!",
+          "lockedIconId": "Felix_achievement_locked_AllCollectablesInOneHardcore.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/74e7036e81cc69a5cc99f213941eddac",
+          "name": "AllCollectablesInOneHardcore",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Collected All Coins in a Single Hardcore Level",
+          "unlockedDisplayName": "Silver Fox! Ding, Ding, Ding!",
+          "unlockedIconId": "Felix_achievement_unlocked_AllCollectablesInOneHardcore.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/39204a2fa0142ffb838be4649fbd2234"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All the Time Trials",
+          "lockedDisplayName": "Tick Tock Totally Awesome Masterfulness",
+          "lockedIconId": "Felix_achievement_locked_AllTimeTrialLevels.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/a740a0146f08fc1909470f58c44ee3ae",
+          "name": "AllTimeTrialLevels",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "You Completed All the Time Trials",
+          "unlockedDisplayName": "Tick Tock Totally Awesome Masterfulness",
+          "unlockedIconId": "Felix_achievement_unlocked_AllTimeTrialLevels.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/6f472a079354621281a914d252307939"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Main Campaign Levels in Chapter One",
+          "lockedDisplayName": "Your First Chapter of Death! It's So Cute",
+          "lockedIconId": "Felix_achievement_locked_Chapter1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/497007c34ce5238e1feeefc30920ef17",
+          "name": "Chapter1",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Main Campaign Levels in Chapter One",
+          "unlockedDisplayName": "Your First Chapter of Death! It's So Cute",
+          "unlockedIconId": "Felix_achievement_unlocked_Chapter1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/a89641e72b64b13fc5e38a2361dee2cb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Main Campaign Levels in Chapter Two",
+          "lockedDisplayName": "Two Chapters, TWO CHAPTERS!",
+          "lockedIconId": "Felix_achievement_locked_Chapter2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/fa69b356e728fe4164f0e961f82179ee",
+          "name": "Chapter2",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Main Campaign Levels in Chapter Two",
+          "unlockedDisplayName": "Two Chapters, TWO CHAPTERS!",
+          "unlockedIconId": "Felix_achievement_unlocked_Chapter2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/59b0cbf5085f5588d9ac9852dbf7bde1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Main Campaign Levels in Chapter Three",
+          "lockedDisplayName": "One, Two and Three Chapters Done!",
+          "lockedIconId": "Felix_achievement_locked_Chapter3.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/c1eb3c6b8650ab15e6589aae219974c8",
+          "name": "Chapter3",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Main Campaign Levels in Chapter Three",
+          "unlockedDisplayName": "One, Two and Three Chapters Done!",
+          "unlockedIconId": "Felix_achievement_unlocked_Chapter3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/a0f2df578e1b8b030afc6fa6f710874c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Main Campaign Levels in Chapter Four",
+          "lockedDisplayName": "Four Chapters and Some Funerals",
+          "lockedIconId": "Felix_achievement_locked_Chapter4.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/ca60379d88e4dd30cfb9a288d89dff04",
+          "name": "Chapter4",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Main Campaign Levels in Chapter Four",
+          "unlockedDisplayName": "Four Chapters and Some Funerals",
+          "unlockedIconId": "Felix_achievement_unlocked_Chapter4.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/0c6cb65b4c95044322f5ed0cfad9ed50"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Main Campaign Levels in Chapter Five",
+          "lockedDisplayName": "Five for Live! How Romantic of You.",
+          "lockedIconId": "Felix_achievement_locked_Chapter5.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/e0c8a2d1eccfe4fbbf84ff01dffcf017",
+          "name": "Chapter5",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Main Campaign Levels in Chapter Five",
+          "unlockedDisplayName": "Five for Live! How Romantic of You.",
+          "unlockedIconId": "Felix_achievement_unlocked_Chapter5.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/70236e61249ab61f73dc3c6f22a8babd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Collected All Trophies/Achievements Listed",
+          "lockedDisplayName": "You Did Everything, EVERYTHING! Wow.",
+          "lockedIconId": "Felix_achievement_locked_CollectAllTrophiesAchievements.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/a3c4f2863fcbe1ca375e64519f38ff06",
+          "name": "CollectAllTrophiesAchievements",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "You Collected All Trophies/Achievements Listed",
+          "unlockedDisplayName": "You Did Everything, EVERYTHING! Wow.",
+          "unlockedIconId": "Felix_achievement_unlocked_CollectAllTrophiesAchievements.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/19b159ac1e99f75af6d3ed5f2219741a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Main Campaign Levels",
+          "lockedDisplayName": "You Got the Full Story Now",
+          "lockedIconId": "Felix_achievement_locked_CompleteMainStory.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/644a3a0d2425ed71ec31bcdd33003785",
+          "name": "CompleteMainStory",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Main Campaign Levels",
+          "unlockedDisplayName": "You Got the Full Story Now",
+          "unlockedIconId": "Felix_achievement_unlocked_CompleteMainStory.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/8aa1d60155064195d9b81530cdf173d1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Found All Silver Coins in All the Hardcore Levels",
+          "lockedDisplayName": "Ding Ding Ding Silver Hall of Fame",
+          "lockedIconId": "Felix_achievement_locked_FindAllAchievementCollectables.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/b4097fe8f7e7002e9be3559075673810",
+          "name": "FindAllAchievementCollectables",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "You Found All Silver Coins in All the Hardcore Levels",
+          "unlockedDisplayName": "Ding Ding Ding Silver Hall of Fame",
+          "unlockedIconId": "Felix_achievement_unlocked_FindAllAchievementCollectables.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/a3ca1b285be669d7421615bf7359d3f0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Hardcore Levels in Chapter One",
+          "lockedDisplayName": "Hardcore Chapter One Hunting Done",
+          "lockedIconId": "Felix_achievement_locked_HCChapter1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/c799cf5cfbcdc1c48d7a0bdcd1e5177b",
+          "name": "HCChapter1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Hardcore Levels in Chapter One",
+          "unlockedDisplayName": "Hardcore Chapter One Hunting Done",
+          "unlockedIconId": "Felix_achievement_unlocked_HCChapter1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/36b98eb8235326ec9df1a25017e70bd9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Hardcore Levels in Chapter Two",
+          "lockedDisplayName": "Hardcore Chapter Two Mic Drop",
+          "lockedIconId": "Felix_achievement_locked_HCChapter2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/d0d9dea435b3adf5c49da374ac34dcdb",
+          "name": "HCChapter2",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Hardcore Levels in Chapter Two",
+          "unlockedDisplayName": "Hardcore Chapter Two Mic Drop",
+          "unlockedIconId": "Felix_achievement_unlocked_HCChapter2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/b01b8a6f32770cab5ce4969234699b81"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Hardcore Levels in Chapter Three",
+          "lockedDisplayName": "Hardcore Chapter Three Well Done",
+          "lockedIconId": "Felix_achievement_locked_HCChapter3.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/8e52a7ee93940283e0ca8f5bc2470937",
+          "name": "HCChapter3",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Hardcore Levels in Chapter Three",
+          "unlockedDisplayName": "Hardcore Chapter Three Well Done",
+          "unlockedIconId": "Felix_achievement_unlocked_HCChapter3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/1b62ad9f7a3ad73653b9e382d8805a95"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Hardcore Levels in Chapter Four",
+          "lockedDisplayName": "Hardcore Chapter Four Has Fallen",
+          "lockedIconId": "Felix_achievement_locked_HCChapter4.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/2726161e50acbbd6c412ae91aeb85628",
+          "name": "HCChapter4",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Hardcore Levels in Chapter Four",
+          "unlockedDisplayName": "Hardcore Chapter Four Has Fallen",
+          "unlockedIconId": "Felix_achievement_unlocked_HCChapter4.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/50565e62fb9f8d4cd2bf5b6a372fa7e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed All Hardcore Levels in Chapter Five",
+          "lockedDisplayName": "Hardcore Chapter Five on Fire",
+          "lockedIconId": "Felix_achievement_locked_HCChapter5.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/2a240adcc9d1117f303ef38a025a6529",
+          "name": "HCChapter5",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed All Hardcore Levels in Chapter Five",
+          "unlockedDisplayName": "Hardcore Chapter Five on Fire",
+          "unlockedIconId": "Felix_achievement_unlocked_HCChapter5.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/785380222ed96bb9515b347ee39d9e1c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed a Hardcore Level in 40 Seconds or Less",
+          "lockedDisplayName": "Gone Wild in 40 Seconds",
+          "lockedIconId": "Felix_achievement_locked_OneHCLevelUnder40.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/8b24a3b70d3b326a8bb3726b3e69f684",
+          "name": "OneHCLevelUnder40",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed a Hardcore Level in 40 Seconds or Less",
+          "unlockedDisplayName": "Gone Wild in 40 Seconds",
+          "unlockedIconId": "Felix_achievement_unlocked_OneHCLevelUnder40.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/24933fb424fb4d1c69e56c44ad0e4d97"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed Your First Hardcore Level",
+          "lockedDisplayName": "What a Hardcore Experience!",
+          "lockedIconId": "Felix_achievement_locked_OneHardcore.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/52f66dea1da0080201941d3f881f8c2c",
+          "name": "OneHardcore",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed Your First Hardcore Level",
+          "unlockedDisplayName": "What a Hardcore Experience!",
+          "unlockedIconId": "Felix_achievement_unlocked_OneHardcore.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/0f1366567496b84ea170182a9e6289de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed a Standard Level in 16 Seconds or Less",
+          "lockedDisplayName": "Gone in 16 Seconds",
+          "lockedIconId": "Felix_achievement_locked_OneLevelUnder16.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/4092c25b1b55368201db7e62f5b64608",
+          "name": "OneLevelUnder16",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed a Standard Level in 16 Seconds or Less",
+          "unlockedDisplayName": "Gone in 16 Seconds",
+          "unlockedIconId": "Felix_achievement_unlocked_OneLevelUnder16.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/94d999fcccb5dd6a35e127bba0dd7176"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed a Level Without Getting Caught in the Sun",
+          "lockedDisplayName": "The Pale Dancer Needs No Sun!",
+          "lockedIconId": "Felix_achievement_locked_OneLevelWithoutSun.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/22b30a530b05a4de74f87a4949f2b87f",
+          "name": "OneLevelWithoutSun",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed a Level Without Getting Caught in the Sun",
+          "unlockedDisplayName": "The Pale Dancer Needs No Sun!",
+          "unlockedIconId": "Felix_achievement_unlocked_OneLevelWithoutSun.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/788eb6f21940702784e645d50d054e5b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed Your First Time Trial Level",
+          "lockedDisplayName": "Tick Tock Time Trial Down",
+          "lockedIconId": "Felix_achievement_locked_TimedHardcore.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/086a15cdca2a8009974286911bcc4b1d",
+          "name": "TimedHardcore",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed Your First Time Trial Level",
+          "unlockedDisplayName": "Tick Tock Time Trial Down",
+          "unlockedIconId": "Felix_achievement_unlocked_TimedHardcore.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/fccd9cfa5817e5da6cc00d533528dea0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Got Four Skulls in Each of 10 Levels",
+          "lockedDisplayName": "10 Perfect Achiever Overperformed Levels",
+          "lockedIconId": "Felix_achievement_locked_TopScore10Levels.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/210762d1f4554220f2c4a05aecc81b30",
+          "name": "TopScore10Levels",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Got Four Skulls in Each of 10 Levels",
+          "unlockedDisplayName": "10 Perfect Achiever Overperformed Levels",
+          "unlockedIconId": "Felix_achievement_unlocked_TopScore10Levels.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/9fa5e2ff147c438f38ca709958602970"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Got Four Skulls in Each of 15 Levels",
+          "lockedDisplayName": "15 Perfect Achiever Overperformed Levels",
+          "lockedIconId": "Felix_achievement_locked_TopScore15Levels.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/4c90ccdd1562bf6ef2ced67be88fc7f9",
+          "name": "TopScore15Levels",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Got Four Skulls in Each of 15 Levels",
+          "unlockedDisplayName": "15 Perfect Achiever Overperformed Levels",
+          "unlockedIconId": "Felix_achievement_unlocked_TopScore15Levels.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/cf553d5d1969d0dff49d09915d90118c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Got Four Skulls in Each of 20 Levels",
+          "lockedDisplayName": "20 Perfect Achiever Overperformed Levels",
+          "lockedIconId": "Felix_achievement_locked_TopScore20Levels.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/1c8cb34836da8fcad0da7a92b69a2a31",
+          "name": "TopScore20Levels",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You Got Four Skulls in Each of 20 Levels",
+          "unlockedDisplayName": "20 Perfect Achiever Overperformed Levels",
+          "unlockedIconId": "Felix_achievement_unlocked_TopScore20Levels.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/506f03d6dc636a91ba6b3d41b1086398"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Got Four Skulls in Each of 5 Levels",
+          "lockedDisplayName": "Five Perfect Achiever Overperformed Levels",
+          "lockedIconId": "Felix_achievement_locked_TopScore5Levels.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/60fca5fcf3da70b191ad15e3bba6d8a6",
+          "name": "TopScore5Levels",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Got Four Skulls in Each of 5 Levels",
+          "unlockedDisplayName": "Five Perfect Achiever Overperformed Levels",
+          "unlockedIconId": "Felix_achievement_unlocked_TopScore5Levels.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/6a8dc00f3aa936734ad9e3bbfc0fd86a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Got ALL Skulls in Each of the Main Campaign Levels",
+          "lockedDisplayName": "All Perfect Achiever Overperformer Levels",
+          "lockedIconId": "Felix_achievement_locked_TopScoreInAllLevels.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/fd7700149b72719b4d28f0eaa1b40cb0",
+          "name": "TopScoreInAllLevels",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "You Got ALL Skulls in Each of the Main Campaign Levels",
+          "unlockedDisplayName": "All Perfect Achiever Overperformer Levels",
+          "unlockedIconId": "Felix_achievement_unlocked_TopScoreInAllLevels.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/d9dc990617534f5d91259b39eb7ac1d3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You Completed the Tutorial Stage",
+          "lockedDisplayName": "The Tutorial! You Can Do Anything Now!",
+          "lockedIconId": "Felix_achievement_locked_Tutorial.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/a7a783038063a8cb3ccc1a7d6435cb6e",
+          "name": "Tutorial",
+          "rarity": {
+            "percent": 93
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You Completed the Tutorial Stage",
+          "unlockedDisplayName": "The Tutorial! You Can Do Anything Now!",
+          "unlockedIconId": "Felix_achievement_unlocked_Tutorial.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/582d7a7c91264ee2b68f93e666870a1b/77882e466fc140cdb20ea0c72fca9f93/icons/b4e4c258b9526b5b4ba6b8b47408fef6"
+        }
+      }
+    ],
+    "namespace": "77882e466fc140cdb20ea0c72fca9f93",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 26,
+    "total_product_xp": 1000
+  },
+  "app_name": "7ec86711ef70447fbfd4370ba9f185c6",
+  "app_title": "Felix The Reaper",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "7ec86711ef70447fbfd4370ba9f185c6",
+      "asset_id": "7ec86711ef70447fbfd4370ba9f185c6",
+      "build_version": "0.1.4",
+      "catalog_item_id": "8226917a74314cf083721ff439fd3107",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "f9520dc2f3eb48f38d1dc1b5dc2ec345",
+        "update_type": "PATCH"
+      },
+      "namespace": "77882e466fc140cdb20ea0c72fca9f93",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567YSHXAryzbILyC4Aci5YHQwCS",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-10-27T06:40:29.464Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "*.dat"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/Daedalic Entertainment GmbH/Felix The Reaper/Data/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/Daedalic Entertainment GmbH/Felix The Reaper/Data/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "FelixtheReaper"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "3"
+      }
+    },
+    "description": "Felix The Reaper",
+    "developer": "Daedalic Entertainment",
+    "developerId": "o-d2ygr9bjcjfebgt8842wvvbmswympz",
+    "endOfSupport": false,
+    "entitlementName": "8226917a74314cf083721ff439fd3107",
+    "entitlementType": "EXECUTABLE",
+    "id": "8226917a74314cf083721ff439fd3107",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Felix the Reaper Offer",
+        "height": 1440,
+        "md5": "f15eec3b35efb068eaf2cd540600a175",
+        "size": 1061985,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-09-12T15:11:25.209Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/582d7a7c91264ee2b68f93e666870a1b/felix-the-reaper-1o4va.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Felix the Reaper Offer",
+        "height": 1600,
+        "md5": "093bb85fa653211dedb88e16559d7368",
+        "size": 2342888,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-09-12T15:11:24.297Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/582d7a7c91264ee2b68f93e666870a1b/felix-the-reaper-1w390.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-10-27T06:40:29.464Z",
+    "mainGameItemList": [],
+    "namespace": "77882e466fc140cdb20ea0c72fca9f93",
+    "releaseInfo": [
+      {
+        "appId": "7ec86711ef70447fbfd4370ba9f185c6",
+        "id": "73ee5ade99814bcfa91ed8fdf3e76571",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Felix The Reaper",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

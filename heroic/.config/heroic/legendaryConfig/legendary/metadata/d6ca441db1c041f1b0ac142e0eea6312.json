@@ -1,0 +1,196 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "d6ca441db1c041f1b0ac142e0eea6312",
+  "app_title": "Cozy Grove",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "d6ca441db1c041f1b0ac142e0eea6312",
+      "asset_id": "d6ca441db1c041f1b0ac142e0eea6312",
+      "build_version": "v5.3.0_247",
+      "catalog_item_id": "9d8631e6a6704ac582c1cb7a278c6e76",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "768ec2d3b5114ac4a800631b12ee3f31",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567EhH2uxpVyVKCFGJGeebjThDr",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-03-03T22:21:38.922Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "cg_save.sf, cg_save_2.sf, cg_save_3.sf"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Spry Fox/Cozy Grove/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "CozyGrove"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "768ec2d3b5114ac4a800631b12ee3f31"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Cozy Grove",
+    "developer": "Spry Fox Inc",
+    "developerId": "o-mrnk9y5t36yhfk7ux8bfmxsjz485c8",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-03T22:21:38.931Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "HeliumDLC01",
+        "developer": "Spry Fox Inc",
+        "developerId": "o-mrnk9y5t36yhfk7ux8bfmxsjz485c8",
+        "endOfSupport": false,
+        "entitlementName": "e937fadea8cf4e0d85730a1d7bdfa605",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "e937fadea8cf4e0d85730a1d7bdfa605",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Cozy Gove Cozy Grove - New Neighbears DLC Offer",
+            "height": 1440,
+            "md5": "2000fe2993202e2a6403ab49a2279b37",
+            "size": 4020284,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-03-31T22:20:29.079Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b041d8bbc84d4c679a2669bef228adcc/cozy-gove-1uh5s.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Cozy Gove Cozy Grove - New Neighbears DLC Offer",
+            "height": 1600,
+            "md5": "4e2a9ebba8db338852948575fc82ab45",
+            "size": 2663995,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-03-31T22:20:31.850Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b041d8bbc84d4c679a2669bef228adcc/cozy-gove-ghyny.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-10-07T13:16:48.850Z",
+        "mainGameItem": {
+          "id": "9d8631e6a6704ac582c1cb7a278c6e76",
+          "namespace": "768ec2d3b5114ac4a800631b12ee3f31",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "9d8631e6a6704ac582c1cb7a278c6e76",
+            "namespace": "768ec2d3b5114ac4a800631b12ee3f31",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "768ec2d3b5114ac4a800631b12ee3f31",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "HeliumDLC01",
+        "unsearchable": true
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "9d8631e6a6704ac582c1cb7a278c6e76",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "9d8631e6a6704ac582c1cb7a278c6e76",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1600,
+        "md5": "6b8cbe5523543a3d16aa1d0aef8f188d",
+        "size": 197057,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-04-07T18:55:29.569Z",
+        "url": "https://cdn1.epicgames.com/768ec2d3b5114ac4a800631b12ee3f31/item/CG.2-1200x1600-1200x1600-6b8cbe5523543a3d16aa1d0aef8f188d.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1440,
+        "md5": "570add3e55ecf729bd4f3a221ca7927a",
+        "size": 292641,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-04-07T18:55:32.789Z",
+        "url": "https://cdn1.epicgames.com/768ec2d3b5114ac4a800631b12ee3f31/item/CG-2560x1440-2560x1440-570add3e55ecf729bd4f3a221ca7927a.jpg",
+        "width": 2560
+      }
+    ],
+    "lastModifiedDate": "2026-10-07T13:16:48.664Z",
+    "mainGameItemList": [],
+    "namespace": "768ec2d3b5114ac4a800631b12ee3f31",
+    "releaseInfo": [
+      {
+        "appId": "d6ca441db1c041f1b0ac142e0eea6312",
+        "id": "f120379832774d1b8eff8a9f214eda20",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Cozy Grove",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

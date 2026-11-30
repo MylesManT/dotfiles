@@ -1,0 +1,105 @@
+2026-11-18 00:25:22.789 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-18 00:25:22.813 [warning] Creation of workbench contribution 'workbench.contrib.agentHostChatDebug' took 26ms.
+2026-11-18 00:25:22.845 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-11-18 00:25:23.228 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-11-18 00:25:23.246 [info] Started local extension host with pid 336377.
+2026-11-18 00:25:23.687 [info] [AgentHost:renderer] Protocol connection established; clientId=2db04f08-7435-4a48-8505-f53415d72be4
+2026-11-18 00:25:23.763 [error] Error: Unable to resolve resource sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile
+    at vvt.doCreateReferencedObject (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:28484)
+    at vvt.doCreateReferencedObject (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:28447)
+    at async gLe.acquire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:431:3866)
+    at async bvt.createModelReference (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1992:30349)
+    at async Uw.doResolveAsText (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:2843:20572)
+    at async rte.setInput (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4279:92179)
+    at async FUe.doSetInput (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:36391)
+    at async FUe.doOpenEditor (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:34177)
+    at async FUe.openEditor (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1387:33125)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1500:76918
+2026-11-18 00:25:24.115 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-18 00:25:25.295 [error] [Extension Host] Error: Cannot find module 'source-map-support'
+Require stack:
+- /usr/lib/code/extensions/copilot/dist/extension.js
+- /usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js
+	at node:internal/modules/cjs/loader:1524:15
+	at Module.<anonymous> (node:electron/js2c/utility_init:2:16269)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29582)
+	at wrapResolveFilename (node:internal/modules/cjs/loader:1078:27)
+	at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1102:10)
+	at defaultResolve (node:internal/modules/cjs/loader:1159:20)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:993)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1172:25)
+	at node:internal/modules/cjs/loader:1301:5
+	at Module.<anonymous> (node:electron/js2c/node_init:2:18159)
+	at r._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:864:6673)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29304)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:687:26830)
+	at wrapModuleLoad (node:internal/modules/cjs/loader:262:19)
+	at Module.<anonymous> (node:internal/modules/cjs/loader:1624:12)
+	at Module.require (/usr/lib/code/extensions/copilot/dist/extension.js:273:36345)
+	at require (node:internal/modules/helpers:153:16)
+	at Object.kns [as configureDevPackages] (/usr/lib/code/extensions/copilot/dist/extension.js:6983:1385)
+	at OCn (/usr/lib/code/extensions/copilot/dist/extension.js:1079:8323)
+	at Tns (/usr/lib/code/extensions/copilot/dist/extension.js:6983:1536)
+	at dc._callActivateOptional (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:18738)
+	at dc._callActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:18448)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:16422
+	at async Ub._activate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:16021)
+	at async Ub._waitForDepsThenActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:15963)
+	at async Ub._initialize (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:15330)
+2026-11-18 00:25:25.429 [error] [text file model] handleSaveError(0) - exit - resulted in a save error: CodeExpectedError: ENOPRO: No file system provider found for resource 'sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile' sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile
+2026-11-18 00:25:25.493 [error] Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+	at node:internal/modules/cjs/loader:1524:15
+	at Module.<anonymous> (node:electron/js2c/utility_init:2:16269)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29582)
+	at wrapResolveFilename (node:internal/modules/cjs/loader:1078:27)
+	at defaultResolve (node:internal/modules/cjs/loader:1159:20)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:993)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1172:25)
+	at require.resolve (node:internal/modules/helpers:171:31)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:2258)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at ModuleLoader.resolveSync (node:internal/modules/esm/loader:747:16)
+	at #resolve (node:internal/modules/esm/loader:683:17)
+	at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:603:35)
+	at node:internal/modules/esm/loader:632:32
+	at TracingChannel.tracePromise (node:diagnostics_channel:362:14)
+	at ModuleLoader.import (node:internal/modules/esm/loader:628:21)
+	at defaultImportModuleDynamicallyForScript (node:internal/modules/esm/utils:239:31)
+	at importModuleDynamicallyCallback (node:internal/modules/esm/utils:263:12)
+	at MZ.getPackage (/usr/lib/code/extensions/copilot/dist/extension.js:2791:15460)
+2026-11-18 00:25:25.916 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:25:25.917 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:25:27.215 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-11-18 00:25:27.219 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-11-18 00:25:27.509 [info] [perf] Render performance baseline is 32ms
+2026-11-18 00:25:29.115 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-18 00:25:40.342 [error] [Extension Host] (node:336377) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-11-18 00:27:58.091 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.138/commands/latest.txt
+2026-11-18 00:27:58.094 [error] [Extension Host] Response status: 404, status text: 
+2026-11-18 00:27:58.312 [error] [Extension Host] Failed to fetch remote embeddings cache from https://embeddings.vscode-cdn.net/text-3-small/v1.138/commands/core.json
+2026-11-18 00:27:58.313 [error] [Extension Host] Response status: 404, status text: 
+2026-11-18 00:32:25.618 [warning] [lifecycle] onBeforeShutdown is taking a long time, pending operations: veto.backups
+2026-11-18 00:32:26.022 [error] [text file model] handleSaveError(0) - exit - resulted in a save error: Error: Unable to write file 'sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile' (Error: Connection changed. Reopen the file on the current server.) sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile
+2026-11-18 00:32:26.024 [info] [lifecycle]: Shutdown was prevented by final veto (id: veto.backups)

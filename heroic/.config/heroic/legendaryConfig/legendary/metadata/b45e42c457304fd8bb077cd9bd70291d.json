@@ -1,0 +1,1037 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "3bnhlh6",
+        "isBase": true,
+        "totalAchievements": 35,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Witness every scene through Amy's eyes",
+          "lockedDisplayName": "Inside Out",
+          "lockedIconId": "Amy_InsideOut_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/1ea8666d76056934d12ccd469923a42b",
+          "name": "AMY_ALL_PEEPHOLE_SCENES",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Witness every scene through Amy's eyes",
+          "unlockedDisplayName": "Inside Out",
+          "unlockedIconId": "Amy_InsideOut.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/ac35759d4a3719632f32c11d2bd5126a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Begin again through new eyes",
+          "lockedDisplayName": "Fresh Perspective",
+          "lockedIconId": "Amy_FreshPerspective_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/dd419ba4cc9a281daf71f6f82da011a0",
+          "name": "AMY_BEGIN_AMYS_STORY",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Begin again through new eyes",
+          "unlockedDisplayName": "Fresh Perspective",
+          "unlockedIconId": "Amy_FreshPerspective.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/bf4d8fbf84fde495dae952cf7e9c4585"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Step into familiar halls",
+          "lockedDisplayName": "Welcome Home",
+          "lockedIconId": "Amy_WelcomeHome_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/3ede848b014674e61c82690619aae6ac",
+          "name": "AMY_BEGIN_HOUSE",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Step into familiar halls",
+          "unlockedDisplayName": "Welcome Home",
+          "unlockedIconId": "Amy_WelcomeHome.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/e407aa46a24012c3fd4188ebef31880a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Call for help a bit too early",
+          "lockedDisplayName": "Prank Call",
+          "lockedIconId": "Amy_PrankCall_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/304544c56fcb958901a662182f593604",
+          "name": "AMY_CALL_911",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Call for help a bit too early",
+          "unlockedDisplayName": "Prank Call",
+          "unlockedIconId": "Amy_PrankCall.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/0bbd80cb011305ca16b89bc985944a28"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Finish the game for good",
+          "lockedDisplayName": "Perfect",
+          "lockedIconId": "Perfect_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/0629b71d2db54b85156ddfcf9d559877",
+          "name": "AMY_COMPLETE_GAME",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Finish the game for good",
+          "unlockedDisplayName": "Perfect",
+          "unlockedIconId": "Perfect.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/c65f7700227b59b67fcc4e30efe091df"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the seance from Amy's perspective",
+          "lockedDisplayName": "Diverging Paths",
+          "lockedIconId": "Amy_DivergingPaths_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/b4f41f87f0a111d5fbd5ef3d0b2fe98d",
+          "name": "AMY_COMPLETE_SEANCE",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the seance from Amy's perspective",
+          "unlockedDisplayName": "Diverging Paths",
+          "unlockedIconId": "Amy_DivergingPaths.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/8f1eb5be176808845c4584377d016429"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Bring down the lights",
+          "lockedDisplayName": "Lights Out",
+          "lockedIconId": "Amy_InsideOut_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/1ea8666d76056934d12ccd469923a42b",
+          "name": "AMY_DESTROY_SPOTLIGHT_ENEMY",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Bring down the lights",
+          "unlockedDisplayName": "Lights Out",
+          "unlockedIconId": "Amy_LightsOut.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/edc3e544ae78bb74071e02414932ac43"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Return to the start",
+          "lockedDisplayName": "Really Back",
+          "lockedIconId": "Amy_ReallyBack_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/fcac61780f4497711c5dbf3eab990d49",
+          "name": "AMY_LIBRARY_RETURN",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Return to the start",
+          "unlockedDisplayName": "Really Back",
+          "unlockedIconId": "Amy_ReallyBack.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/5a136b771101611e3672997280b6e952"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Survive without a scratch",
+          "lockedDisplayName": "Stress-Free",
+          "lockedIconId": "Amy_StressFree_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/94a61cb5904e8dc0fdaad5191adab166",
+          "name": "AMY_NO_DAMAGE",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Survive without a scratch",
+          "unlockedDisplayName": "Stress-Free",
+          "unlockedIconId": "Amy_StressFree.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/103cf5404800bc1cbb22375fd274ad98"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Place the first medallion",
+          "lockedDisplayName": "Lunar Seal",
+          "lockedIconId": "Amy_LunarSeal_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/b2647be981afa93d0059d6659d947e67",
+          "name": "AMY_PLACE_MOON_MEDALLION",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Place the first medallion",
+          "unlockedDisplayName": "Lunar Seal",
+          "unlockedIconId": "Amy_LunarSeal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/d6e9200b617cc1756cdd0d9ad4cc574b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Scan every station",
+          "lockedDisplayName": "Tuning In",
+          "lockedIconId": "Amy_TuningIn_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/e66c3a19ac560628071553ca5cfec091",
+          "name": "AMY_RADIO_SCAN",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Scan every station",
+          "unlockedDisplayName": "Tuning In",
+          "unlockedIconId": "Amy_TuningIn.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/6c942bf7df1e7339b5695355af817fba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Escape the school together",
+          "lockedDisplayName": "School's Out",
+          "lockedIconId": "Amy_SchoolsOut_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/0d8a32953d5d0f33cd6dcb08764c07e7",
+          "name": "AMY_RESCUE_VIVIAN",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape the school together",
+          "unlockedDisplayName": "School's Out",
+          "unlockedIconId": "Amy_SchoolsOut.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/0c381868e5446c0f3ff699a049c64007"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Crack the statue poem flawlessly",
+          "lockedDisplayName": "Family Tree",
+          "lockedIconId": "Amy_FamilyTree_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/6aa95cd63a16fcec9d13b140eddb9221",
+          "name": "AMY_STATUE_POEM_FIRST_TRY",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Crack the statue poem flawlessly",
+          "unlockedDisplayName": "Family Tree",
+          "unlockedIconId": "Amy_FamilyTree.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/4d4f24526f067d6d0f43df32672cabba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Hear every voicemail",
+          "lockedDisplayName": "Memory Lane",
+          "lockedIconId": "Amy_MemoryLane_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/88c151babf3b2f09f5e49e8402d8f756",
+          "name": "AMY_VOICEMAIL_ALL",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hear every voicemail",
+          "unlockedDisplayName": "Memory Lane",
+          "unlockedIconId": "Amy_MemoryLane.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/5d433596b382aadebd00b961e35bceb0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Perform perfectly in the final showdown",
+          "lockedDisplayName": "Bravo",
+          "lockedIconId": "Boss_No_Damage_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/4f7cc55df2150bcd2f920b5fb5467877",
+          "name": "BOSS_NO_DAMAGE",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Perform perfectly in the final showdown",
+          "unlockedDisplayName": "Bravo",
+          "unlockedIconId": "Boss_No_Damage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/d39545a30641cf84ddc0db55ced2f3c8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Attempt a rescue call",
+          "lockedDisplayName": "Help Line",
+          "lockedIconId": "Call_911_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/b028e27c6e87815734173c10aacf1ca5",
+          "name": "CALL_911",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Attempt a rescue call",
+          "unlockedDisplayName": "Help Line",
+          "unlockedIconId": "Call_911.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/8816a39b2d7fb16d2560653611da1518"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Repair the stone face",
+          "lockedDisplayName": "Sculptor",
+          "lockedIconId": "Complete_Classrooms_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/d59fc50b36052e99523164c8a653f597",
+          "name": "COMPLETE_CLASSROOMS",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Repair the stone face",
+          "unlockedDisplayName": "Sculptor",
+          "unlockedIconId": "Complete_Classrooms.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/e93165672e272729b9244a4110e5ff82"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Put a close to Vivian's story",
+          "lockedDisplayName": "Goodbye",
+          "lockedIconId": "Complete_Game_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/dc09be9620a951bcc6558d262382d34c",
+          "name": "COMPLETE_GAME",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Put a close to Vivian's story",
+          "unlockedDisplayName": "Goodbye",
+          "unlockedIconId": "Complete_Game.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/cc917a836467caf0ab799b6a11707585"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Ventilate the Webber Building",
+          "lockedDisplayName": "Air Purifier",
+          "lockedIconId": "Complete_Gym_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/bba2daf5264a67f12a690b13a0a35ddd",
+          "name": "COMPLETE_GYM",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Ventilate the Webber Building",
+          "unlockedDisplayName": "Air Purifier",
+          "unlockedIconId": "Complete_Gym.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/550a1d862b2d7b3b18cf12de75746601"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive the library",
+          "lockedDisplayName": "Escape Artist",
+          "lockedIconId": "Complete_Library_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/e245271933f6caeb4331a378e6577c21",
+          "name": "COMPLETE_LIBRARY",
+          "rarity": {
+            "percent": 83
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive the library",
+          "unlockedDisplayName": "Escape Artist",
+          "unlockedIconId": "Complete_Library.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/9719ef9d7bd9d4bb2e03e5403090cbe5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the rose door",
+          "lockedDisplayName": "Thorned Key",
+          "lockedIconId": "Complete_Lockers_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/d9cac825f82ae726a3218d9a235165b4",
+          "name": "COMPLETE_LOCKERS",
+          "rarity": {
+            "percent": 62
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the rose door",
+          "unlockedDisplayName": "Thorned Key",
+          "unlockedIconId": "Complete_Lockers.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/fc3b6d3c58316b4a82aa6e5ce5fcf14f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Unlock Chapter 2",
+          "lockedDisplayName": "One More Thing",
+          "lockedIconId": "Complete_PostCredits_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/3d4c3bafac9561962d26110f53efc784",
+          "name": "COMPLETE_POST_CREDITS",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Chapter 2",
+          "unlockedDisplayName": "One More Thing",
+          "unlockedIconId": "Complete_PostCredits.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/76531ecfebe632231676304a9705e291"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Thoroughly examine the occult collection",
+          "lockedDisplayName": "Curious Observer",
+          "lockedIconId": "Display_Examine_All_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/561572303ca2ae260b15b265df718143",
+          "name": "DISPLAY_EXAMINE_ALL",
+          "rarity": {
+            "percent": 37
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Thoroughly examine the occult collection",
+          "unlockedDisplayName": "Curious Observer",
+          "unlockedIconId": "Display_Examine_All.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/2064046fbf768c2df5be6a0d81059a4a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Avoid the spotlight's stare",
+          "lockedDisplayName": "Flee the Spotlight",
+          "lockedIconId": "Encounter_No_Damage_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/8e2a0cd2154b3146834448274e512d01",
+          "name": "ENCOUNTER_NO_DAMAGE",
+          "rarity": {
+            "percent": 58
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Avoid the spotlight's stare",
+          "unlockedDisplayName": "Flee the Spotlight",
+          "unlockedIconId": "Encounter_No_Damage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/93c8d3f4de433bf86f210cc06917bd81"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "See every elusive specter",
+          "lockedDisplayName": "Ghost Hunter",
+          "lockedIconId": "Find_All_Ghosts_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/c524b897dfbe0c9d854b79dd5bad1055",
+          "name": "FIND_ALL_GHOSTS",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "See every elusive specter",
+          "unlockedDisplayName": "Ghost Hunter",
+          "unlockedIconId": "Find_All_Ghosts.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/4fad123a09d059e1aa9d929ccc87e2d1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Dare to follow the mysterious shadow",
+          "lockedDisplayName": "Brave",
+          "lockedIconId": "Locker_Ghost_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/db94c0ed68bcab33187f15602c054ac0",
+          "name": "FOLLOW_LOCKER_GHOST",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Dare to follow the mysterious shadow",
+          "unlockedDisplayName": "Brave",
+          "unlockedIconId": "Locker_Ghost.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/8f4719e8a4ea4b4161164c6f67b64b0c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Explore the entire game with breath intact",
+          "lockedDisplayName": "Deep Breaths",
+          "lockedIconId": "No_Inhaler_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/a4b4d8370d5dd39edc0f426cacd679e2",
+          "name": "GAME_NO_INHALER",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Explore the entire game with breath intact",
+          "unlockedDisplayName": "Deep Breaths",
+          "unlockedIconId": "No_Inhaler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/f93f64bf7637874a871ca8830f2acd53"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Crack the code on pure instinct",
+          "lockedDisplayName": "Intuition",
+          "lockedIconId": "Guess_Password_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/db9cc939581b7ba398e1c54a2e362f65",
+          "name": "GUESS_PASSWORD",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Crack the code on pure instinct",
+          "unlockedDisplayName": "Intuition",
+          "unlockedIconId": "Guess_Password.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/98f430352de2a18fba38cefb9d2b21eb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Arrive at the seance unprepared",
+          "lockedDisplayName": "Eager Spirit",
+          "lockedIconId": "Find_Amy_Early_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/0e24636335f4b117cdd17a67ef7021b1",
+          "name": "LIBRARY_FIND_AMY_EARLY",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Arrive at the seance unprepared",
+          "unlockedDisplayName": "Eager Spirit",
+          "unlockedIconId": "Find_Amy_Early.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/2d029e70be532edd73125adfe09fba50"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Navigate the classrooms unaided",
+          "lockedDisplayName": "Mental Map",
+          "lockedIconId": "No_Map_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/271cb9cebe3a253cda6b44ef6fc5c890",
+          "name": "NO_MAP",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Navigate the classrooms unaided",
+          "unlockedDisplayName": "Mental Map",
+          "unlockedIconId": "No_Map.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/18312ba5ea69a59d4cf604d4e7a357f4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play a broad sweeping melody",
+          "lockedDisplayName": "Maestro",
+          "lockedIconId": "Piano_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/0b0e75333311b5349699a3bc4467cd4e",
+          "name": "PIANO_PLAY",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play a broad sweeping melody",
+          "unlockedDisplayName": "Maestro",
+          "unlockedIconId": "Piano.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/0b3bcc6f5700a32e95739cf39c9cd598"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Repair the sprinkler while a melody plays",
+          "lockedDisplayName": "Flow to the Music",
+          "lockedIconId": "Pipes_Music_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/fe743fc77d54777d65d8c559b6fc8e27",
+          "name": "PIPES_PUZZLE_MUSIC",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Repair the sprinkler while a melody plays",
+          "unlockedDisplayName": "Flow to the Music",
+          "unlockedIconId": "Pipes_Music.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/219c39070f33a281075e229bbce8bfbf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Decipher the poem flawlessly",
+          "lockedDisplayName": "Read Between the Lines",
+          "lockedIconId": "Puzzle_Box_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/d5f053ed60ddbe54bc40fb1ad466c941",
+          "name": "PUZZLE_BOX_FIRST_TRY",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Decipher the poem flawlessly",
+          "unlockedDisplayName": "Read Between the Lines",
+          "unlockedIconId": "Puzzle_Box.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/3cf39510035db47576cd2b4d2ebd11cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Give the tumbler an extra whirl",
+          "lockedDisplayName": "Bingo Enthusiast",
+          "lockedIconId": "Spin_Tumbler_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/cde78833722fb6d7fdb5852f2d457127",
+          "name": "SPIN_TUMBLER",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Give the tumbler an extra whirl",
+          "unlockedDisplayName": "Bingo Enthusiast",
+          "unlockedIconId": "Spin_Tumbler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/4809a85eb2e072e96cfa2948866431f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take a bow on stage",
+          "lockedDisplayName": "Curtain Call",
+          "lockedIconId": "Stage_Bow_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/786916f1ceedeadd817068643fb4b69b",
+          "name": "STAGE_BOW",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take a bow on stage",
+          "unlockedDisplayName": "Curtain Call",
+          "unlockedIconId": "Stage_Bow.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7440e6952704438cbb2e4f4dff02e00a/61159823352c4467b9f6205c01d8d3ee/icons/f687eafd93dff7f712fb5a27111ede32"
+        }
+      }
+    ],
+    "namespace": "61159823352c4467b9f6205c01d8d3ee",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 35,
+    "total_product_xp": 1000
+  },
+  "app_name": "b45e42c457304fd8bb077cd9bd70291d",
+  "app_title": "Fear the Spotlight",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "b45e42c457304fd8bb077cd9bd70291d",
+      "asset_id": "b45e42c457304fd8bb077cd9bd70291d",
+      "build_version": "1.0.09.win",
+      "catalog_item_id": "a74d03d6c34a4ff7a8504da77d2f9d8e",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "fbbeb1e97e504055b7b27ac1d360b8cf",
+        "update_type": "PATCH"
+      },
+      "namespace": "61159823352c4467b9f6205c01d8d3ee",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-10-15T10:04:18.452Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "game.dat, permanent.dat, game_*.dat"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/CozyGamePals/Fear The Spotlight/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{AppData}/CozyGamePals/Fear The Spotlight/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "FeartheSpotlightvSJK6"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "1000"
+      }
+    },
+    "description": "Fear the Spotlight is an atmospheric third-person horror adventure with a disturbing mystery to unravel. Sneak into school after hours with Vivian and Amy, survive a s\u00e9ance gone wrong, solve tactile puzzles, and, whatever you do, stay out of the spotlight\u2026",
+    "developer": "Blumhouse Games",
+    "developerId": "o-d6tmfe9l4k8jj4yesfuuk9bm5ccjgm",
+    "endOfSupport": false,
+    "entitlementName": "a74d03d6c34a4ff7a8504da77d2f9d8e",
+    "entitlementType": "EXECUTABLE",
+    "id": "a74d03d6c34a4ff7a8504da77d2f9d8e",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Fear the Spotlight Offer",
+        "height": 1440,
+        "md5": "929680e3cc76ba566857f06b3a7dc8a2",
+        "size": 522148,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-10-06T09:49:26.527Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/7440e6952704438cbb2e4f4dff02e00a/fear-the-spotlight-fiq42.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Fear the Spotlight Offer",
+        "height": 1600,
+        "md5": "20d495cb9b3590bedfac65adaee659c3",
+        "size": 513828,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-10-06T09:49:26.423Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/7440e6952704438cbb2e4f4dff02e00a/fear-the-spotlight-lj9pi.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-10-15T10:04:18.452Z",
+    "mainGameItemList": [],
+    "namespace": "61159823352c4467b9f6205c01d8d3ee",
+    "releaseInfo": [
+      {
+        "appId": "b45e42c457304fd8bb077cd9bd70291d",
+        "id": "616a201c9a394f2e96ebd30c3aefb75b",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Fear the Spotlight",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "3d47e524a6dc4af28393bb2b29d50a0a"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,648 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "b6m2mm5",
+        "isBase": true,
+        "totalAchievements": 20,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover all areas of the map.",
+          "lockedDisplayName": "Cartographer",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "COMPLETED_MAP",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Discover all areas of the map.",
+          "unlockedDisplayName": "Cartographer",
+          "unlockedIconId": "aer_ach_COMPLETED_MAP.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/74fc0d975cfe7067e034127959b1a766"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Step into the well.",
+          "lockedDisplayName": "Ripples on the surface",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "DOWN_THE_WELL",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Step into the well.",
+          "unlockedDisplayName": "Ripples on the surface",
+          "unlockedIconId": "aer_ach_DOWN_THE_WELL.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/a52797a5223167f9345be90c6432ef01"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the Archives.",
+          "lockedDisplayName": "Knowledge for Power",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "EAST_FINISHED",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete the Archives.",
+          "unlockedDisplayName": "Knowledge for Power",
+          "unlockedIconId": "aer_ach_EAST_FINISHED.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/6820096c718d4c63f6e3b119e9387fa6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the ancient battlefield.",
+          "lockedDisplayName": "Memorial",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_BATTLEFIELD",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the ancient battlefield.",
+          "unlockedDisplayName": "Memorial",
+          "unlockedIconId": "aer_ach_FOUND_BATTLEFIELD.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/d7da86e505379db4488735108bc1dc19"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the bones of an old beast.",
+          "lockedDisplayName": "In the belly of the beast",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_BIG_SKELETON",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the bones of an old beast.",
+          "unlockedDisplayName": "In the belly of the beast",
+          "unlockedIconId": "aer_ach_FOUND_BIG_SKELETON.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/83a010c219db9f494180518f37fef3c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the giant birdshrine.",
+          "lockedDisplayName": "Condor condo",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_BIRDSHRINE",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the giant birdshrine.",
+          "unlockedDisplayName": "Condor condo",
+          "unlockedIconId": "aer_ach_FOUND_BIRDSHRINE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/6504fa5ee7b8d7731d422745b5399fdc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the Crab Island.",
+          "lockedDisplayName": "An uninvited guest",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_CRAB_ISLAND",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the Crab Island.",
+          "unlockedDisplayName": "An uninvited guest",
+          "unlockedIconId": "aer_ach_FOUND_CRAB_ISLAND.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/cac3736bf56f38a8380c7b7b04914728"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the statue of crane.",
+          "lockedDisplayName": "Wings of Stone",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_CRANE_STATUE",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the statue of crane.",
+          "unlockedDisplayName": "Wings of Stone",
+          "unlockedIconId": "aer_ach_FOUND_CRANE_STATUE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/333a9a9467ca5b330e5334d3f453f7e9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the statue of the deer.",
+          "lockedDisplayName": "Antlers of Stone",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_DEER_STATUE",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the statue of the deer.",
+          "unlockedDisplayName": "Antlers of Stone",
+          "unlockedIconId": "aer_ach_FOUND_DEER_STATUE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/a8b41b9050876d7262370f3085d52248"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find Erin when she's gone.",
+          "lockedDisplayName": "Hide and Seek",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_ERIN",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find Erin when she's gone.",
+          "unlockedDisplayName": "Hide and Seek",
+          "unlockedIconId": "aer_ach_FOUND_ERIN.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/e5b06f8eb10c7955acf4d7caa3a87d09"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the statue of the fox.",
+          "lockedDisplayName": "Tails of Stone",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_FOX_STATUE",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the statue of the fox.",
+          "unlockedDisplayName": "Tails of Stone",
+          "unlockedIconId": "aer_ach_FOUND_FOX_STATUE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/173208d04498a58f528deb1038447a1b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the Ancient Llamba.",
+          "lockedDisplayName": "Baa from the past",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_MAMBA",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the Ancient Llamba.",
+          "unlockedDisplayName": "Baa from the past",
+          "unlockedIconId": "aer_ach_FOUND_MAMBA.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/ebdffe202634a77024d6031014b29a4b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the dwellings of the rift cult.",
+          "lockedDisplayName": "Gaze into the abyss",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_RIFT_CAVE",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the dwellings of the rift cult.",
+          "unlockedDisplayName": "Gaze into the abyss",
+          "unlockedIconId": "aer_ach_FOUND_RIFT_CAVE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/0e6171d54583f823439645b7a1d655ef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the chiseled stone map.",
+          "lockedDisplayName": "Written in stone",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "FOUND_STONE_MAP",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find the chiseled stone map.",
+          "unlockedDisplayName": "Written in stone",
+          "unlockedIconId": "aer_ach_FOUND_STONE_MAP.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/5b5870a246beb17c36b454f961f46214"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Completed the game.",
+          "lockedDisplayName": "Equilibrium",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "GAME_FINISHED",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed the game.",
+          "unlockedDisplayName": "Equilibrium",
+          "unlockedIconId": "aer_ach_GAME_FINISHED.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/7e388803e6a8b44e10eea4a9a0fb2490"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape the collapsing cave.",
+          "lockedDisplayName": "Light at the end of the tunnel",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "INTRO_FINISHED",
+          "rarity": {
+            "percent": 78
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Escape the collapsing cave.",
+          "unlockedDisplayName": "Light at the end of the tunnel",
+          "unlockedIconId": "aer_ach_INTRO_FINISHED.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/1fe2dc937b7e3e1d03dda5fcda0bb394"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get some Lambaby love.",
+          "lockedDisplayName": "Mama?",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "LAMBABY_LOVE",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Get some Lambaby love.",
+          "unlockedDisplayName": "Mama?",
+          "unlockedIconId": "aer_ach_LAMBABY_LOVE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/06155914ffd57b0d233ad110cc066b54"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the Monastery.",
+          "lockedDisplayName": "Mausoleum of Ice",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "NORTH_FINISHED",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete the Monastery.",
+          "unlockedDisplayName": "Mausoleum of Ice",
+          "unlockedIconId": "aer_ach_NORTH_FINISHED.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/46cef1b148a66b29b5ff554a673c3504"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Speak to all of the spirit animals.",
+          "lockedDisplayName": "Talk to all the spirit animals",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "TALK_TO_SPIRIT_ANIMALS",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Speak to all of the spirit animals.",
+          "unlockedDisplayName": "Talk to all the spirit animals",
+          "unlockedIconId": "aer_ach_TALK_TO_SPIRIT_ANIMALS.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/0641c19a6e28f692a4bfd904872901bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the Eventide Sanctuary.",
+          "lockedDisplayName": "People's Haven",
+          "lockedIconId": "aer_ach_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/836682fa4b0cb2bc322461adf3d71074",
+          "name": "WEST_FINISHED",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete the Eventide Sanctuary.",
+          "unlockedDisplayName": "People's Haven",
+          "unlockedIconId": "aer_ach_WEST_FINISHED.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/69e8feefa62141dfac4370865eddaa0d/f3720f53cccb4a20841a392a8ea0457f/icons/042d1579319dd41f3d1d2f340eaa50e4"
+        }
+      }
+    ],
+    "namespace": "f3720f53cccb4a20841a392a8ea0457f",
+    "platinum_rarity": {
+      "percent": 2
+    },
+    "total_achievements": 20,
+    "total_product_xp": 1000
+  },
+  "app_name": "26b63c46de9e4dcc856b3c6b106b6777",
+  "app_title": "AER Memories of Old",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "26b63c46de9e4dcc856b3c6b106b6777",
+      "asset_id": "26b63c46de9e4dcc856b3c6b106b6777",
+      "build_version": "1.0.4.1",
+      "catalog_item_id": "9576e5296aef4c99aec3767280b09bc3",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "f3720f53cccb4a20841a392a8ea0457f",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2020-06-16T12:19:22.909Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "AERMemoriesOfOld"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "f3720f53cccb4a20841a392a8ea0457f"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "AER Memories of Old",
+    "developer": "Daedalic Entertainment",
+    "developerId": "o-d2ygr9bjcjfebgt8842wvvbmswympz",
+    "endOfSupport": false,
+    "entitlementName": "9576e5296aef4c99aec3767280b09bc3",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "9576e5296aef4c99aec3767280b09bc3",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "72330b37a0acda88398b4c73cbbaf4f0",
+        "size": 925978,
+        "type": "DieselGameBox",
+        "uploadedDate": "2020-06-17T21:45:15.059Z",
+        "url": "https://cdn1.epicgames.com/f3720f53cccb4a20841a392a8ea0457f/item/EGS_AERMemoriesofOld_ForgottenKey_S3-2560x1440-72330b37a0acda88398b4c73cbbaf4f0.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "54da10a6ade9e99d9a469d5ee1c4a5e1",
+        "size": 638902,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2020-06-17T21:45:30.738Z",
+        "url": "https://cdn1.epicgames.com/f3720f53cccb4a20841a392a8ea0457f/item/EGS_AERMemoriesofOld_ForgottenKey_S2-1200x1600-54da10a6ade9e99d9a469d5ee1c4a5e1.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2020-06-25T14:50:45.301Z",
+    "mainGameItemList": [],
+    "namespace": "f3720f53cccb4a20841a392a8ea0457f",
+    "releaseInfo": [
+      {
+        "appId": "26b63c46de9e4dcc856b3c6b106b6777",
+        "dateAdded": "2020-06-16T00:00:00.000Z",
+        "id": "2df25911288f41dfa1ce95b566763782",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "status": "ACTIVE",
+    "title": "AER Memories of Old",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

@@ -1,0 +1,819 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "62cgp5i",
+        "isBase": true,
+        "totalAchievements": 27,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get all the achievements.",
+          "lockedDisplayName": "PROJECT \u2018MELANCHOLIA\u2019",
+          "lockedIconId": "PROJECT_\u2018MELANCHOLIA\u2019_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/8d50d34bde2eebecbf4f5d0776bd41fd",
+          "name": "LUTO_ACH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Get all the achievements.",
+          "unlockedDisplayName": "PROJECT \u2018MELANCHOLIA\u2019",
+          "unlockedIconId": "PROJECT_\u2018MELANCHOLIA\u2019_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/cad158ec747b1604c778414b9e1effff"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Walk at your own pace.",
+          "lockedDisplayName": "NO HURRY",
+          "lockedIconId": "NO_HURRY_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/aef312dafc7803439a5333795d7bd1ae",
+          "name": "LUTO_ACH_LVLS_00",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Walk at your own pace.",
+          "unlockedDisplayName": "NO HURRY",
+          "unlockedIconId": "NO_HURRY_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/9be4fbf6c3cca5e1641158be8a8630fc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enjoy the movie.",
+          "lockedDisplayName": "THEY'RE COMING FOR YOU",
+          "lockedIconId": "THEY_RE_COMING_FOR_YOU_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/1f2e22720a436f1f8d0b787611be29a2",
+          "name": "LUTO_ACH_LVLS_01",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enjoy the movie.",
+          "unlockedDisplayName": "THEY'RE COMING FOR YOU",
+          "unlockedIconId": "THEY_RE_COMING_FOR_YOU_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/10772eec4e68be7af2f33c6c5eb83b1c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find what everyone fears.",
+          "lockedDisplayName": "THE REAL HORROR",
+          "lockedIconId": "THE_REAL_HORROR_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/53af619df5150d6abccec3251e3a14ec",
+          "name": "LUTO_ACH_LVLS_02",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find what everyone fears.",
+          "unlockedDisplayName": "THE REAL HORROR",
+          "unlockedIconId": "THE_REAL_HORROR_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/f22fe94dfe40dee75198c514a1bb4446"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the present out of place.",
+          "lockedDisplayName": "D\u00c9J\u00c0 VU",
+          "lockedIconId": "D\u00c9J\u00c0_VU_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/4628b1cb5c47adaa38804ba60dbb0693",
+          "name": "LUTO_ACH_LVLS_03",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find the present out of place.",
+          "unlockedDisplayName": "D\u00c9J\u00c0 VU",
+          "unlockedIconId": "D\u00c9J\u00c0_VU_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/02a33eeed49017fe16ac11ab98835abb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the bloody card.",
+          "lockedDisplayName": "CORAZ\u00d3N = HEART",
+          "lockedIconId": "CORAZ\u00d3N_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/9a0c1c1be5024ae04ec920f0bde087ed",
+          "name": "LUTO_ACH_LVLS_04",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find the bloody card.",
+          "unlockedDisplayName": "CORAZ\u00d3N = HEART",
+          "unlockedIconId": "CORAZ\u00d3N_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/2f3eb389fe19ee7d5d48ace6376e79a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Vanish all floating thoughts.",
+          "lockedDisplayName": "NIGHT THOUGHTS",
+          "lockedIconId": "NIGHT_THOUGHTS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/747e59c81fa7cc06d9478ce351ce12e3",
+          "name": "LUTO_ACH_LVLS_05",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Vanish all floating thoughts.",
+          "unlockedDisplayName": "NIGHT THOUGHTS",
+          "unlockedIconId": "NIGHT_THOUGHTS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/5063174f17997cb13897bfe413b88ae1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play with the light.",
+          "lockedDisplayName": "FLICKERING LIGHT",
+          "lockedIconId": "FLICKERING_LIGHT_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/4347853cd03d7260df1cb409b6e1de23",
+          "name": "LUTO_ACH_LVLS_06",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play with the light.",
+          "unlockedDisplayName": "FLICKERING LIGHT",
+          "unlockedIconId": "FLICKERING_LIGHT_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/1ae84c4cff4e0b99b3e0582353c4c961"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Accumulate 3003 points during the mini-game \u201830/03\u2019.",
+          "lockedDisplayName": "OVERDOSIS",
+          "lockedIconId": "OVERDOSIS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/fdb017b6decf1193519163b0460f794d",
+          "name": "LUTO_ACH_LVLS_07",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Accumulate 3003 points during the mini-game \u201830/03\u2019.",
+          "unlockedDisplayName": "OVERDOSIS",
+          "unlockedIconId": "OVERDOSIS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/ce178c00091212cb57cc252805d6dedd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve victory during the mini-game \u201830/03\u2019.",
+          "lockedDisplayName": "BROKEN HEART",
+          "lockedIconId": "BROKEN_HEART_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/91e13df028c5435da4ca718a6f74fa50",
+          "name": "LUTO_ACH_LVLS_08",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Achieve victory during the mini-game \u201830/03\u2019.",
+          "unlockedDisplayName": "BROKEN HEART",
+          "unlockedIconId": "BROKEN_HEART_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/bdc1c97f6d28876d0ddced25a8f8f0cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Electrocute three spiders at the same time.",
+          "lockedDisplayName": "ELECTROSHOCK",
+          "lockedIconId": "ELECTROSHOCK_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/ab0dcf0e11196b12c71218be808e0718",
+          "name": "LUTO_ACH_LVLS_09",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Electrocute three spiders at the same time.",
+          "unlockedDisplayName": "ELECTROSHOCK",
+          "unlockedIconId": "ELECTROSHOCK_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/6abee902ac7a9888d2dfbafb6f1a4c1e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the memory out of place.",
+          "lockedDisplayName": "THE CHOICE",
+          "lockedIconId": "THE_CHOICE_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/9f2b797e70f44fe9afac5253dfc00744",
+          "name": "LUTO_ACH_LVLS_10",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find the memory out of place.",
+          "unlockedDisplayName": "THE CHOICE",
+          "unlockedIconId": "THE_CHOICE_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/196b3afefb14d7dacb1b83c412c7015e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Tune in the radio for the second time.",
+          "lockedDisplayName": "PLAY IT AGAIN, SAM",
+          "lockedIconId": "PLAY_IT_AGAIN_SAM_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/09fec427cba82463f56933dccc452e10",
+          "name": "LUTO_ACH_LVLS_11",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Tune in the radio for the second time.",
+          "unlockedDisplayName": "PLAY IT AGAIN, SAM",
+          "unlockedIconId": "PLAY_IT_AGAIN_SAM_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/3062e8fd38f9fb2205f9616201e21fcf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the game.",
+          "lockedDisplayName": "LUTO",
+          "lockedIconId": "LUTO_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/962185c7694b3320a2102377e1e62ad5",
+          "name": "LUTO_ACH_LVLS_12",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Finish the game.",
+          "unlockedDisplayName": "LUTO",
+          "unlockedIconId": "LUTO_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/2a6fabe9b172784e62a7d73a7145bd87"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Try to go beyond the permitted limit.",
+          "lockedDisplayName": "OUT OF BOUNDS",
+          "lockedIconId": "OUT_OF_BOUNDS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/4fe637d6dfa9119e51f89dbd3ab7d67c",
+          "name": "LUTO_ACH_LVLS_13",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Try to go beyond the permitted limit.",
+          "unlockedDisplayName": "OUT OF BOUNDS",
+          "unlockedIconId": "OUT_OF_BOUNDS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/b2191a78572f3519602dd657899b9ddd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find a coin.",
+          "lockedDisplayName": "INSERT COIN",
+          "lockedIconId": "INSERT_COIN_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/1a661cade2e1e31bab173702aa80da39",
+          "name": "LUTO_ACH_LVLS_14",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find a coin.",
+          "unlockedDisplayName": "INSERT COIN",
+          "unlockedIconId": "INSERT_COIN_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/83cf6fd8cd05f5dada2f57059298189a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Call a special place.",
+          "lockedDisplayName": "FROM THE ISLANDS",
+          "lockedIconId": "FROM_THE_ISLANDS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/ffda25e349b491f4a0184b8551629de0",
+          "name": "LUTO_ACH_LVLS_15",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Call a special place.",
+          "unlockedDisplayName": "FROM THE ISLANDS",
+          "unlockedIconId": "FROM_THE_ISLANDS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/153e154895ee492d69bae3bcc990cdd3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all the coins.",
+          "lockedDisplayName": "COLLECTOR OF COINS",
+          "lockedIconId": "COLLECTOR_OF_COINS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/501f85bfe10e77c1493494e81991d56e",
+          "name": "LUTO_ACH_OBJS_00",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find all the coins.",
+          "unlockedDisplayName": "COLLECTOR OF COINS",
+          "unlockedIconId": "COLLECTOR_OF_COINS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/4d04b8bd9c4888f4d8ab66c003339051"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all the objects.",
+          "lockedDisplayName": "COLLECTOR OF ITEMS",
+          "lockedIconId": "COLLECTOR_OF_ITEMS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/75303670b9f3a11cefd232800aaed6a0",
+          "name": "LUTO_ACH_OBJS_01",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find all the objects.",
+          "unlockedDisplayName": "COLLECTOR OF ITEMS",
+          "unlockedIconId": "COLLECTOR_OF_ITEMS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/ad43231829294a822b7db04d47096b6a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all the notes.",
+          "lockedDisplayName": "COLLECTOR OF NOTES",
+          "lockedIconId": "COLLECTOR_OF_NOTES_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/ab1fc8e4db2cd9d875fd1d3027fc3013",
+          "name": "LUTO_ACH_OBJS_02",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find all the notes.",
+          "unlockedDisplayName": "COLLECTOR OF NOTES",
+          "unlockedIconId": "COLLECTOR_OF_NOTES_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/5c77aa284181761fddab582910c09872"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all the cards.",
+          "lockedDisplayName": "COLLECTOR OF CARDS",
+          "lockedIconId": "COLLECTOR_OF_CARDS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/63b6e61c1846e7c3dde657f6150efa9c",
+          "name": "LUTO_ACH_OBJS_03",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find all the cards.",
+          "unlockedDisplayName": "COLLECTOR OF CARDS",
+          "unlockedIconId": "COLLECTOR_OF_CARDS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/edc6b50d9967c4113424004fa22787a0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all the drawings.",
+          "lockedDisplayName": "COLLECTOR OF DRAWINGS",
+          "lockedIconId": "COLLECTOR_OF_DRAWINGS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/f47824f83323f98dc548526bcb3df357",
+          "name": "LUTO_ACH_OBJS_04",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find all the drawings.",
+          "unlockedDisplayName": "COLLECTOR OF DRAWINGS",
+          "unlockedIconId": "COLLECTOR_OF_DRAWINGS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/fe1517a8f4c8ee03cc2062804ca4291b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find everything.",
+          "lockedDisplayName": "COLLECTOR OF COLLECTIONS",
+          "lockedIconId": "COLLECTOR_OF_COLLECTIONS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/a9d0a17e795552d850dcfc25b9467591",
+          "name": "LUTO_ACH_OBJS_05",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Find everything.",
+          "unlockedDisplayName": "COLLECTOR OF COLLECTIONS",
+          "unlockedIconId": "COLLECTOR_OF_COLLECTIONS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/3e5da900e36983a18e707ec69ecd8a5c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Release the first light.",
+          "lockedDisplayName": "THE FIRST SHADOW",
+          "lockedIconId": "THE_SHADOWS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/982a8e02b95314224a11020560e892e3",
+          "name": "LUTO_ACH_URRIDO_00",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Release the first light.",
+          "unlockedDisplayName": "THE FIRST SHADOW",
+          "unlockedIconId": "THE_SHADOWS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/300d4fb52f6a835b241160681a009b92"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Release the second light.",
+          "lockedDisplayName": "THE SECOND SHADOW",
+          "lockedIconId": "THE_SHADOWS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/982a8e02b95314224a11020560e892e3",
+          "name": "LUTO_ACH_URRIDO_01",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Release the second light.",
+          "unlockedDisplayName": "THE SECOND SHADOW",
+          "unlockedIconId": "THE_SHADOWS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/300d4fb52f6a835b241160681a009b92"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Release the third light.",
+          "lockedDisplayName": "THE THIRD SHADOW",
+          "lockedIconId": "THE_SHADOWS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/982a8e02b95314224a11020560e892e3",
+          "name": "LUTO_ACH_URRIDO_02",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Release the third light.",
+          "unlockedDisplayName": "THE THIRD SHADOW",
+          "unlockedIconId": "THE_SHADOWS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/300d4fb52f6a835b241160681a009b92"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Release the fourth light.",
+          "lockedDisplayName": "THE FOURTH SHADOW",
+          "lockedIconId": "THE_SHADOWS_incomplete.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/982a8e02b95314224a11020560e892e3",
+          "name": "LUTO_ACH_URRIDO_03",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Release the fourth light.",
+          "unlockedDisplayName": "THE FOURTH SHADOW",
+          "unlockedIconId": "THE_SHADOWS_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eda0432529164b29b8a659d627d660e4/9f3ffc77b7264d63859bfd9bc935c9f8/icons/300d4fb52f6a835b241160681a009b92"
+        }
+      }
+    ],
+    "namespace": "9f3ffc77b7264d63859bfd9bc935c9f8",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 27,
+    "total_product_xp": 1000
+  },
+  "app_name": "fb81c41914b345e3bad3ce9b6db4463b",
+  "app_title": "Luto",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "fb81c41914b345e3bad3ce9b6db4463b",
+      "asset_id": "fb81c41914b345e3bad3ce9b6db4463b",
+      "build_version": "BuildVersion-2.0.02072026",
+      "catalog_item_id": "37b1f7d89d0e4be0971c3614911abf3c",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "86a8c4aa8c194e49bc303bfa2aba7793",
+        "update_type": "MAJOR"
+      },
+      "namespace": "9f3ffc77b7264d63859bfd9bc935c9f8",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567y1WL7Q2p0KIR9gVqIx2YkNPJ",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-03-09T15:06:55.969Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/Luto/Saved/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "LutoF2kGB"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "10"
+      }
+    },
+    "description": "Luto is a psychological horror experience where you take on the role of someone unable to leave their home. Every attempt to escape will lead you deeper into the unknown, where nothing is as it seems and everything will test your senses.",
+    "developer": "Broken Bird Games",
+    "developerId": "o-vy8ts96trv6ffh4xnvnmgb35h3c8z7",
+    "endOfSupport": false,
+    "entitlementName": "37b1f7d89d0e4be0971c3614911abf3c",
+    "entitlementType": "EXECUTABLE",
+    "id": "37b1f7d89d0e4be0971c3614911abf3c",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Luto Offer",
+        "height": 1440,
+        "md5": "0f4c76673e1de754c685606b1a276f2c",
+        "size": 238046,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-06-05T14:57:06.008Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/eda0432529164b29b8a659d627d660e4/luto-nejhh.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Luto Offer",
+        "height": 1600,
+        "md5": "bf9d41278c16c8ed99c75963fe332dbf",
+        "size": 129797,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-06-05T14:57:10.437Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/eda0432529164b29b8a659d627d660e4/luto-1d6gb.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-03-06T19:17:54.708Z",
+    "mainGameItemList": [],
+    "namespace": "9f3ffc77b7264d63859bfd9bc935c9f8",
+    "releaseInfo": [
+      {
+        "appId": "fb81c41914b345e3bad3ce9b6db4463b",
+        "id": "197956671adf40a194bcb77ac0a53a8f",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Luto",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "3e1af76fe1a646be9f540d8048271fbb"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,756 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "9bke6f1",
+        "isBase": true,
+        "totalAchievements": 25,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You awakened your new arm.",
+          "lockedDisplayName": "New arm",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_10_NewArm",
+          "rarity": {
+            "percent": 80
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You awakened your new arm.",
+          "unlockedDisplayName": "New arm",
+          "unlockedIconId": "ACHIEVEMENT_10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/c97ed557818d133d47ea90130c31ad55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach max rank with all your confidants.",
+          "lockedDisplayName": "Bond Lord",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_11_BondLord",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Reach max rank with all your confidants.",
+          "unlockedDisplayName": "Bond Lord",
+          "unlockedIconId": "ACHIEVEMENT_11.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/3daf7bfabb2fd7f8fcdaf5c553f3a6ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach max rank with a Confidant.",
+          "lockedDisplayName": "Their Rock",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_12_TheirRock",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reach max rank with a Confidant.",
+          "unlockedDisplayName": "Their Rock",
+          "unlockedIconId": "ACHIEVEMENT_12.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/5e436f5ff04af163ba36efe5747009d6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You scavenged 10 city items.",
+          "lockedDisplayName": "Expert Scavenger",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_13_ExpertScavenger",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "You scavenged 10 city items.",
+          "unlockedDisplayName": "Expert Scavenger",
+          "unlockedIconId": "ACHIEVEMENT_13.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6e8100781588acb890c795fb220d08d4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You made a promise with Yuna.",
+          "lockedDisplayName": "Yuna's Promise",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_14_PromiseYuna",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You made a promise with Yuna.",
+          "unlockedDisplayName": "Yuna's Promise",
+          "unlockedIconId": "ACHIEVEMENT_14.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/39a1d4f50de33080ce7dba26076bb0c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You made a promise with Min.",
+          "lockedDisplayName": "Min's Promise",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_15_PromiseMin",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You made a promise with Min.",
+          "unlockedDisplayName": "Min's Promise",
+          "unlockedIconId": "ACHIEVEMENT_15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/12a98d924eea7e19521ddcd2ae7ecaa9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You made a promise with Yohan.",
+          "lockedDisplayName": "Yohan's Promise",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_16_PromiseYohan",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You made a promise with Yohan.",
+          "unlockedDisplayName": "Yohan's Promise",
+          "unlockedIconId": "ACHIEVEMENT_16.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/984225f4dcdd1abe7290717a34b3cfd9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You made a promise with Sia.",
+          "lockedDisplayName": "Sia's Promise",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_17_PromiseSia",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You made a promise with Sia.",
+          "unlockedDisplayName": "Sia's Promise",
+          "unlockedIconId": "ACHIEVEMENT_17.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/d81ce1e22453fe9e2c973e5c777662eb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reached max rank with yourself.",
+          "lockedDisplayName": "Find myself",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_18_FindMyself",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reached max rank with yourself.",
+          "unlockedDisplayName": "Find myself",
+          "unlockedIconId": "ACHIEVEMENT_18.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/3c6c657c43f682a1d4d0a7a08e76ee7c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Going out with 1 person only til the end.",
+          "lockedDisplayName": "Romantic",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_19_Romantic",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Going out with 1 person only til the end.",
+          "unlockedDisplayName": "Romantic",
+          "unlockedIconId": "ACHIEVEMENT_19.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/dba232f5fb5457264ed986f2a0315416"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escaped the shelter.",
+          "lockedDisplayName": "Shelter Escape",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_1_ShelterEscape",
+          "rarity": {
+            "percent": 75
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escaped the shelter.",
+          "unlockedDisplayName": "Shelter Escape",
+          "unlockedIconId": "ACHIEVEMENT_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/62120bdc2affeb0e6cf8bebc85cfa116"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Date every dateable character.",
+          "lockedDisplayName": "True Player",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_20_TruePlayer",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Date every dateable character.",
+          "unlockedDisplayName": "True Player",
+          "unlockedIconId": "ACHIEVEMENT_20.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/ec030c6f4916528282ac581e04f97b8a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You went on all of Min's dates.",
+          "lockedDisplayName": "Plushyboy",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_21_PlushyBoy",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You went on all of Min's dates.",
+          "unlockedDisplayName": "Plushyboy",
+          "unlockedIconId": "ACHIEVEMENT_21.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/750f35bf171294e18d29218c3de81eaa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You went on all of Yohan's dates.",
+          "lockedDisplayName": "Dreamboat",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_22_Dreamboat",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You went on all of Yohan's dates.",
+          "unlockedDisplayName": "Dreamboat",
+          "unlockedIconId": "ACHIEVEMENT_22.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/ebbf4ccfff9318144e96ec59603d9450"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You went on all of Chani's dates.",
+          "lockedDisplayName": "Truebro",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_23_TrueBro",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You went on all of Chani's dates.",
+          "unlockedDisplayName": "Truebro",
+          "unlockedIconId": "ACHIEVEMENT_23.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/4b07ea793667c97b617314efae3b7484"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You went on all of Yuna's dates.",
+          "lockedDisplayName": "TentacleMAN",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_24_TentacleMan",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You went on all of Yuna's dates.",
+          "unlockedDisplayName": "TentacleMAN",
+          "unlockedIconId": "ACHIEVEMENT_24.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/f536becb59bb05d1fe595f8677a480b3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You went on all of Sia's dates.",
+          "lockedDisplayName": "LOVEassistant",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_25_LoveAssistant",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You went on all of Sia's dates.",
+          "unlockedDisplayName": "LOVEassistant",
+          "unlockedIconId": "ACHIEVEMENT_25.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/ca4e5c112d12c6bf9a34d652e03344d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The start of a peculiar bond.",
+          "lockedDisplayName": "The First Bond",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_2_FirstBond",
+          "rarity": {
+            "percent": 57
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "The start of a peculiar bond.",
+          "unlockedDisplayName": "The First Bond",
+          "unlockedIconId": "ACHIEVEMENT_2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/4622d42246f29de0c5eeae851d045939"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You explored the city for the first time.",
+          "lockedDisplayName": "Novice Scavenger",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_3_NoviceScavenger",
+          "rarity": {
+            "percent": 46
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You explored the city for the first time.",
+          "unlockedDisplayName": "Novice Scavenger",
+          "unlockedIconId": "ACHIEVEMENT_3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/d9b438d93395def4dda28f0c4fe6993b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You got creative with your hand.",
+          "lockedDisplayName": "Master Craftsman",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_4_MasterCraftsman",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got creative with your hand.",
+          "unlockedDisplayName": "Master Craftsman",
+          "unlockedIconId": "ACHIEVEMENT_4.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/bd4d0a82c9979011db21a4fd3ed39168"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You helped Yuna destroy the first wall.",
+          "lockedDisplayName": "First wall",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_5_FirstWall",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You helped Yuna destroy the first wall.",
+          "unlockedDisplayName": "First wall",
+          "unlockedIconId": "ACHIEVEMENT_5.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/666395ca0155643607afc4c2c89ed10c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Now you know how to give proper piggyback rides.",
+          "lockedDisplayName": "Piggyback Expert",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_6_PiggybackExpert",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Now you know how to give proper piggyback rides.",
+          "unlockedDisplayName": "Piggyback Expert",
+          "unlockedIconId": "ACHIEVEMENT_6.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/d8e196ff4b1b2ed6fd72f117041ec772"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You helped Min break through the second wall.",
+          "lockedDisplayName": "Second wall",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_7_SecondWall",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You helped Min break through the second wall.",
+          "unlockedDisplayName": "Second wall",
+          "unlockedIconId": "ACHIEVEMENT_7.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/b1980e5385878f22a6a3644a392aad97"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You retrieved the Stone.",
+          "lockedDisplayName": "Stone Retriever",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_8_StoneRetriever",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You retrieved the Stone.",
+          "unlockedDisplayName": "Stone Retriever",
+          "unlockedIconId": "ACHIEVEMENT_8.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/77aa98a2dccd91309a7aef85d1e4dd7b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You are a social butterfly.",
+          "lockedDisplayName": "Flawless",
+          "lockedIconId": "empty.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/6946604cec807ac87574a0f000eccd4a",
+          "name": "ACHIEVEMENT_9_Flawless",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You are a social butterfly.",
+          "unlockedDisplayName": "Flawless",
+          "unlockedIconId": "ACHIEVEMENT_9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/63c94a59a4b84942a5ea12a818ad13d0/0bb1bf6df5784815a0c62120f8a82b25/icons/7e2a8a1d8953a3cdba79bb36078b441c"
+        }
+      }
+    ],
+    "namespace": "0bb1bf6df5784815a0c62120f8a82b25",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 25,
+    "total_product_xp": 1000
+  },
+  "app_name": "6ee8fe4d83fe49e49cbb79741616ec3b",
+  "app_title": "Eternights",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "6ee8fe4d83fe49e49cbb79741616ec3b",
+      "asset_id": "6ee8fe4d83fe49e49cbb79741616ec3b",
+      "build_version": "1.10",
+      "catalog_item_id": "13092063f71b4331b488bbe22d0a083e",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "9f4476b05b9148a185d80eff794f502f"
+      },
+      "namespace": "0bb1bf6df5784815a0c62120f8a82b25",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-05-19T18:51:27.802Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "Eternights"
+      }
+    },
+    "description": "Eternights is a dating action game where you try to make the most out of life during the apocalypse. Monday: Go on a date. Tuesday: Clear dungeon. Friday: Freak out! The clock is ticking!!",
+    "developer": "Studio Sai",
+    "developerId": "o-lvb56g8qlk84vsgdalnw26p9pqwmql",
+    "endOfSupport": false,
+    "entitlementName": "13092063f71b4331b488bbe22d0a083e",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "13092063f71b4331b488bbe22d0a083e",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Eternights Offer",
+        "height": 1440,
+        "md5": "228d06ee9eda07e53246ee4a2de5d594",
+        "size": 987558,
+        "type": "DieselGameBox",
+        "uploadedDate": "2022-05-20T11:05:51.596Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/63c94a59a4b84942a5ea12a818ad13d0/eternights-offer-11r8i.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Eternights Offer",
+        "height": 1600,
+        "md5": "94b3f33def985aef1ef1adb53e353c7f",
+        "size": 544535,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-05-20T11:05:51.319Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/63c94a59a4b84942a5ea12a818ad13d0/download-eternights-offer-12511.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-03-10T19:41:26.822Z",
+    "mainGameItemList": [],
+    "namespace": "0bb1bf6df5784815a0c62120f8a82b25",
+    "releaseInfo": [
+      {
+        "appId": "6ee8fe4d83fe49e49cbb79741616ec3b",
+        "compatibleApps": [],
+        "dateAdded": "2023-06-01T17:08:22.410Z",
+        "id": "721b033817ac4c15a5bf106b2602a29b",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Eternights",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

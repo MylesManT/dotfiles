@@ -1,0 +1,2468 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "12mk78j",
+        "isBase": false,
+        "totalAchievements": 65,
+        "totalXP": 1310
+      },
+      {
+        "achievementSetId": "7ljk81h",
+        "isBase": true,
+        "totalAchievements": 19,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use 500 layers in the Livery Designer",
+          "lockedDisplayName": "TSW5: Livery Layer Leader",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/4557151b7c17dd46004a4a7f66caa1db",
+          "name": "ACH_500_LAYERS_USED",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Use 500 layers in the Livery Designer",
+          "unlockedDisplayName": "TSW5: Livery Layer Leader",
+          "unlockedIconId": "EGS_Core_Livery_Layer_Leader.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/0a618ec484e917712213506b7afe2635"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete any set of route tasks",
+          "lockedDisplayName": "TSW5: Taskmaster",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/a43d2e2604d79f4d9e274e57e1544e90",
+          "name": "ACH_COMPLETED_COLLECTIBLE_SETS_1",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete any set of route tasks",
+          "unlockedDisplayName": "TSW5: Taskmaster",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/c4a1660393cc9bfba39eec82eb2bf93d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 1 of your created scenarios",
+          "lockedDisplayName": "TSW5: Quality Assurance",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/1b0d1ecbec700f0e82ecdf96a96b326d",
+          "name": "ACH_CREATED_SCENARIOS_COMPLETED_1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 1 of your created scenarios",
+          "unlockedDisplayName": "TSW5: Quality Assurance",
+          "unlockedIconId": "EGS_Core_Quality_Assurance.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/a9cb4d459e74a5f390a01878aabe39e6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 100 miles within the speed limit.",
+          "lockedDisplayName": "TSW5: Centurion",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/0d079da5211e071d6b4879df1144a44d",
+          "name": "ACH_DISTANCE_DRIVEN_100",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Drive any locomotive for 100 miles within the speed limit.",
+          "unlockedDisplayName": "TSW5: Centurion",
+          "unlockedIconId": "EGS_Core_Centurion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/7ccffd7b95c7e12f14cd82e098cc0a23"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 20 miles within the speed limit",
+          "lockedDisplayName": "TSW5: Score!",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/fce3bb96bb61f24c32dd0ac44d2e5e92",
+          "name": "ACH_DISTANCE_DRIVEN_20",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive any locomotive for 20 miles within the speed limit",
+          "unlockedDisplayName": "TSW5: Score!",
+          "unlockedIconId": "EGS_Core_Score.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/222d81fdaaab31278b94645a3abaf022"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 250 miles within the speed limit.",
+          "lockedDisplayName": "TSW5: Intuition",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/06ba0ec8c7ec24f962f14218c95bb1ad",
+          "name": "ACH_DISTANCE_DRIVEN_250",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Drive any locomotive for 250 miles within the speed limit.",
+          "unlockedDisplayName": "TSW5: Intuition",
+          "unlockedIconId": "EGS_Core_Intuition.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/ede216f6f0c1d7fe011255b5f03b7f46"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 5 miles within speed limit",
+          "lockedDisplayName": "TSW5: Pathfinder",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/a9bf162cc2031ff907cc52c44295e996",
+          "name": "ACH_DISTANCE_DRIVEN_5",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive any locomotive for 5 miles within speed limit",
+          "unlockedDisplayName": "TSW5: Pathfinder",
+          "unlockedIconId": "EGS_Core_Pathfinder.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/efda4c6796cabc6c87d3de7e93a213a2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 50 miles within the speed limit.",
+          "lockedDisplayName": "TSW5: Achieving Gold",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/6fde859ba3c486cbd75258aeda2f8cfb",
+          "name": "ACH_DISTANCE_DRIVEN_50",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Drive any locomotive for 50 miles within the speed limit.",
+          "unlockedDisplayName": "TSW5: Achieving Gold",
+          "unlockedIconId": "EGS_Core_AchievingGold.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/afd645c547fbd49da1d180973e5da472"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 500 miles within the speed limit.",
+          "lockedDisplayName": "TSW5: Proclaimer",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/1f3854efac0ab8a8b8e05884d0ea5d06",
+          "name": "ACH_DISTANCE_DRIVEN_500",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Drive any locomotive for 500 miles within the speed limit.",
+          "unlockedDisplayName": "TSW5: Proclaimer",
+          "unlockedIconId": "EGS_Core_Proclaimer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/0ed4e72b56c6376ea9ba98b9b6cd5b19"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach Driver Level 2",
+          "lockedDisplayName": "TSW5: First Step",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/9ae66d2621ddb5791ef4b28be09a6375",
+          "name": "ACH_DRIVER_LEVEL_2",
+          "rarity": {
+            "percent": 53
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Driver Level 2",
+          "unlockedDisplayName": "TSW5: First Step",
+          "unlockedIconId": "EGS_Core_First_Step.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/854a85705d730e9fbcdd4b3d1b09f85b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete your first scenario in Beginner Mode",
+          "lockedDisplayName": "TSW5: First Success",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/737009329c05477fd53694db043b1765",
+          "name": "ACH_FIRST_BEGINNER_SCENARIO_COMPLETE",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete your first scenario in Beginner Mode",
+          "unlockedDisplayName": "TSW5: First Success",
+          "unlockedIconId": "EGS_Core_First_Success.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/f94889901ce85d7b79680ef8b44dcc1e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete your first scenario in Expert Mode",
+          "lockedDisplayName": "TSW5: Top Link!",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d39b76d3ac5cdfa0ac3dc82dbc35503c",
+          "name": "ACH_FIRST_EXPERT_SCENARIO_COMPLETE",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete your first scenario in Expert Mode",
+          "unlockedDisplayName": "TSW5: Top Link!",
+          "unlockedIconId": "EGS_Core_Top_Link.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/b2d211b7ee7a0e923cba4a8794b3124c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Capture your first photo using the Photo Mode",
+          "lockedDisplayName": "TSW5: Trainspotting",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/feea657b148526c1d33c876a1d89a7eb",
+          "name": "ACH_FIRST_PHOTOMODE_PHOTO",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Capture your first photo using the Photo Mode",
+          "unlockedDisplayName": "TSW5: Trainspotting",
+          "unlockedIconId": "EGS_Core_Trainspotting.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/9528030289980ee9a4fa503e848755cf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete your first scenario in Standard Mode",
+          "lockedDisplayName": "TSW5: Setting the Standard",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/e12858fc34d4da26ad615192020f615c",
+          "name": "ACH_FIRST_STANDARD_SCENARIO_COMPLETE",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete your first scenario in Standard Mode",
+          "unlockedDisplayName": "TSW5: Setting the Standard",
+          "unlockedIconId": "EGS_Core_Setting_The_Standard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/127f63d15876015bc129d2f44a18db30"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create your first reskin in the Livery Designer",
+          "lockedDisplayName": "TSW5: Artist",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/a42bc97f848315f731dbc33566fc6fd5",
+          "name": "ACH_RESKINS_CREATED_1",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Create your first reskin in the Livery Designer",
+          "unlockedDisplayName": "TSW5: Artist",
+          "unlockedIconId": "EGS_Core_Artist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/46872a862a100d52b0137d6848e30799"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create your first scenario in the Scenario Planner",
+          "lockedDisplayName": "TSW5: Cunning Plan",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/739e57c9d3a4dfa6422d0b66da9ac2d8",
+          "name": "ACH_SCENARIOS_CREATED_1",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Create your first scenario in the Scenario Planner",
+          "unlockedDisplayName": "TSW5: Cunning Plan",
+          "unlockedIconId": "EGS_Core_Cunning_Plan.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d644a9c02f7a2362ee826b1c061affd7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a scenario using your own created livery",
+          "lockedDisplayName": "TSW5: Exhibitionist",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d27a20bdf7a93783ab8953684ced7fa1",
+          "name": "ACH_SCENARIO_WITH_LIVERY_COMPLETED_1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a scenario using your own created livery",
+          "unlockedDisplayName": "TSW5: Exhibitionist",
+          "unlockedIconId": "EGS_Core_Exhibitionist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/64c915bc43cb7088749152b5ec9c2cc5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 1 Training Module",
+          "lockedDisplayName": "TSW5: Freshman",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/dd3ae180fcded79b1295a41522b881fc",
+          "name": "ACH_TUTORIALS_COMPLETED_1",
+          "rarity": {
+            "percent": 79
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 1 Training Module",
+          "unlockedDisplayName": "TSW5: Freshman",
+          "unlockedIconId": "EGS_Core_Freshman.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/64cc9bed4ff44f107763c8531787c4fa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 4 Training Modules",
+          "lockedDisplayName": "TSW5: Graduate",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d17d3dfa0e9a15e4a7ceb4a9628c85b2",
+          "name": "ACH_TUTORIALS_COMPLETED_4",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 4 Training Modules",
+          "unlockedDisplayName": "TSW5: Graduate",
+          "unlockedIconId": "EGS_Core_Freshman.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/557f66545b43667c8d28b98122c43a3f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all the route tasks on the Boston - Worcester route",
+          "lockedDisplayName": "BOW: Stocking Stuffer",
+          "lockedIconId": "ND24_Boston_Worcester_Achievements_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/18f0019f3ee99fbd18e9faa189957a01",
+          "name": "BOW_COLLECT_ALL_COLLECTABLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all the route tasks on the Boston - Worcester route",
+          "unlockedDisplayName": "BOW: Stocking Stuffer",
+          "unlockedIconId": "ND24_Boston_Worcester_Achievement_Icons_BOW_Stocking_Stuffer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/432cae21f73a15b6f81fd251f8c04359"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the \"Draft Day\" scenario",
+          "lockedDisplayName": "BOW: Top Pick",
+          "lockedIconId": "ND24_Boston_Worcester_Achievements_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/b0105818145840bb07798c2ea4ad0ced",
+          "name": "BOW_COMPLETE_SCENARIO_DRAFTDAY",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the \"Draft Day\" scenario",
+          "unlockedDisplayName": "BOW: Top Pick",
+          "unlockedIconId": "ND24_Boston_Worcester_Achievement_Icons_BOW_Something_to_smile_about.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/ca6775407b4250ae0f02e5bd8184dd64"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the \"Take me Home from the Ball Game\" scenario",
+          "lockedDisplayName": "BOW: Run Home",
+          "lockedIconId": "ND24_Boston_Worcester_Achievements_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d65d5d70b84827fa13496e97881146d1",
+          "name": "BOW_COMPLETE_SCENARIO_TAKEMEHOME",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the \"Take me Home from the Ball Game\" scenario",
+          "unlockedDisplayName": "BOW: Run Home",
+          "unlockedIconId": "ND24_Boston_Worcester_Achievement_Icons_BOW_Run_Home.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/70c52a2084b9b43c7cecce5e0b326aae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 20 services on the Boston Worcester line",
+          "lockedDisplayName": "BOW: Worcester Wanderer",
+          "lockedIconId": "ND24_Boston_Worcester_Achievements_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/a38a3f5025587971751fc12c8d0383a5",
+          "name": "BOW_COMPLETE_SERVICES_20",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 20 services on the Boston Worcester line",
+          "unlockedDisplayName": "BOW: Worcester Wanderer",
+          "unlockedIconId": "ND24_Boston_Worcester_Achievement_Icons_BOW_Worcester_Wanderer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/b0626b119c4ff78c7c155f18e56f02cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Operate the ICE-T for 100km within the speed limit.",
+          "lockedDisplayName": "FTF: Sweet TFTF: Sweet T",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/b45d2cae0bbdcca1570e17417558f188",
+          "name": "BR411_DISTANCEDRIVEN",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Operate the ICE-T for 100km within the speed limit.",
+          "unlockedDisplayName": "FTF: Sweet T",
+          "unlockedIconId": "Frankfurt_Fulda_Achievements_Sweet.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/96e45841403510899e2f8c6b2fe56d7c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Drive the DB BR 425 for 42 kilometers within the speed limit",
+          "lockedDisplayName": "Seeing the Sights",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/2d9cae8c2127c63f1c06cd0ff8f6f281",
+          "name": "BR425_DISTANCE_DRIVEN",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive the DB BR 425 for 42 kilometers within the speed limit",
+          "unlockedDisplayName": "MKN: Seeing the Sights",
+          "unlockedIconId": "TSW5_Mannheim_Epic_Achievements_Seeing_the_Sights.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/0098763561a3f6c5d9cac7c3ca735b53"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Class 150 Introduction training module",
+          "lockedDisplayName": "CCN: A good start is half the work",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/e441d9e751dff6e01840df0edf243963",
+          "name": "CCC_CLASS150_COMPLETE_TUTORIAL",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Class 150 Introduction training module",
+          "unlockedDisplayName": "CCN: A good start is half the work",
+          "unlockedIconId": "ND24_CardiffCity_Achievements_AGoodStartIsHalfTheWork.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/7a92c788489604d92fe25a364418e437"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all the route tasks on Cardiff City Commuter",
+          "lockedDisplayName": "CCN: Everything comes to those who wait",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/1c4140a368462610d9c2459803dff781",
+          "name": "CCC_COLLECT_ALL_COLLECTABLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all the route tasks on Cardiff City Commuter",
+          "unlockedDisplayName": "CCN: Everything comes to those who wait",
+          "unlockedIconId": "ND24_CardiffCity_Achievements_EverythingComesToThoseWhoWait.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/47ee5955d6bef25032669ae204477800"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all scenarios on Cardiff City Commuter",
+          "lockedDisplayName": "CCN: Success comes to those who work for it",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/4915c00aa5846ed4335f62735d2bd32e",
+          "name": "CCC_COMPLETE_SCENARIOS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all scenarios on Cardiff City Commuter",
+          "unlockedDisplayName": "CCN: Success comes to those who work for it",
+          "unlockedIconId": "ND24_CardiffCity_Achievements_SuccessComesToThoseWhoWorkForTt.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/ffa96acde1ed3683b9713c2b1981c71f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the scenario: Adverse Conditions",
+          "lockedDisplayName": "CCN: Keep your eyes on the line",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/01f4c936f5452fab8291abf4ab2b714c",
+          "name": "CCC_COMPLETE_SCENARIO_ADVERSECONDITIONS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the scenario: Adverse Conditions",
+          "unlockedDisplayName": "CCN: Keep your eyes on the line",
+          "unlockedIconId": "ND24_CardiffCity_Achievements_KeepYourEyesOnTheLine.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/a60436f36787ee5043b150ea3588097c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all route tasks on Cajon Pass",
+          "lockedDisplayName": "CJP: Taco Tuesday!",
+          "lockedIconId": "Cajon_Pass_Achievements_8.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/42f2a013d6ac4c7f2028a72d0f88e317",
+          "name": "CJP_COLLECT_ALL_COLLECTABLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all route tasks on Cajon Pass",
+          "unlockedDisplayName": "CJP: Taco Tuesday!",
+          "unlockedIconId": "Cajon_Pass_Achievements_Taco_Tuesday.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/27adc6a7b3ee7ac9a2bdc1c3f9aad0ea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 5 scenarios on Cajon Pass",
+          "lockedDisplayName": "CJP: San Andreas",
+          "lockedIconId": "Cajon_Pass_Achievements_8.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/014ade6d24bc82ba1376106e0162480b",
+          "name": "CJP_COMPLETE_SCENARIOS",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 scenarios on Cajon Pass",
+          "unlockedDisplayName": "CJP: San Andreas",
+          "unlockedIconId": "Cajon_Pass_Achievements_San_Andreas.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/7f8c15dc8ca929569917eceb08ced5cb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all training modules on Cajon Pass",
+          "lockedDisplayName": "CJP: Passing Grade",
+          "lockedIconId": "Cajon_Pass_Achievements_8.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/31c81f63b3295df2cc052cd82084ded8",
+          "name": "CJP_COMPLETE_TUTORIALS",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all training modules on Cajon Pass",
+          "unlockedDisplayName": "CJP: Passing Grade",
+          "unlockedIconId": "Cajon_Pass_Achievements_Passing_Grade.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/f487bac297f4b785a50e791a203bf3fc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Operate trains for over 100 miles on Cajon Pass within the speed limit",
+          "lockedDisplayName": "CJP: Miles of Smiles",
+          "lockedIconId": "Cajon_Pass_Achievements_8.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/14e6f3ef8ce533e74bd9a84d070701bc",
+          "name": "CJP_DISTANCEDRIVEN_100",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Operate trains for over 100 miles on Cajon Pass within the speed limit",
+          "unlockedDisplayName": "CJP: Miles of Smiles",
+          "unlockedIconId": "Cajon_Pass_Achievements_Miles_of_Smiles.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/8cf51dd3a964a61c45357291f3bf67a7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 10 services on Cajon Pass",
+          "lockedDisplayName": "CJP: Pass Out",
+          "lockedIconId": "Cajon_Pass_Achievements_8.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/23330807b80fc01252fdccc7942ed34c",
+          "name": "CJP_SERVICES_COMPLETED_10",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 10 services on Cajon Pass",
+          "unlockedDisplayName": "CJP: Pass Out",
+          "unlockedIconId": "Cajon_Pass_Achievements_Pass_Out.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/e7986bdc88a576c42ec323addcbf3845"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Drive the Class 350/1 for 100 miles within the speed limit",
+          "lockedDisplayName": "EMK: Desiro-Boy!",
+          "lockedIconId": "WCML_Achievements_7.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/fd695af0a0c2b0ee2718d97ab8a6c0a9",
+          "name": "CLASS3501_DISTANCEDRIVEN",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive the Class 350/1 for 100 miles within the speed limit",
+          "unlockedDisplayName": "EMK: Desiro-Boy!",
+          "unlockedIconId": "WCML_Achievements_Desiro_Boy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/ca57b78f8f5d1b1bdbb4abe32e20af1b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Drive the Class 87/0 for 87 miles within the speed limit",
+          "lockedDisplayName": "PSC: Route Explorer",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/6ce64763ed8151cbd42f391b25187b1f",
+          "name": "CLASS87_DISTANCE_DRIVEN",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive the Class 87/0 for 87 miles within the speed limit",
+          "unlockedDisplayName": "PSC: Route Explorer",
+          "unlockedIconId": "TSW5_Preston_Carlisle_Achievements_EGS_6.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/2509baee1d3bca7cdbfe304ffd06cdc1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Drive the Class 150 for 100 miles",
+          "lockedDisplayName": "CCN: Let the rails open before you",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/5f0e644d83b7e9f7d0b492cba18329a0",
+          "name": "Class150_DISTANCE_DRIVEN",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive the Class 150 for 100 miles",
+          "unlockedDisplayName": "CCN: Let the rails open before you",
+          "unlockedIconId": "ND24_CardiffCity_Achievements_LetTheTailsOpenBeforeYou.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/738f744d264e187fa815e2d6cf965910"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Drive Class 378 for 100 miles within the speed limit",
+          "lockedDisplayName": "NLL: 378 Master",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/1e4e49e3d4a0bb567a00c155643a07a1",
+          "name": "Class370_DISTANCE_DRIVEN",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive Class 378 for 100 miles within the speed limit",
+          "unlockedDisplayName": "NLL: 378 Master",
+          "unlockedIconId": "NLL_378Master.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/f525428381c3dca021604c98228bc4b5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Drive Diesel for 10 miles within the speed limit",
+          "lockedDisplayName": "TWS: Diesel Ten",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/06ae87ef168992262ebe7991faf7796f",
+          "name": "DIESEL_DISTANCE_DRIVEN",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive Diesel for 10 miles within the speed limit",
+          "unlockedDisplayName": "TWS: Diesel Ten",
+          "unlockedIconId": "Diesel_Ten_New.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/abeca20e5246ce01353d4cd730271748"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Class 350/1 Training Module",
+          "lockedDisplayName": "EMK: Give me 350",
+          "lockedIconId": "WCML_Achievements_7.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/b3148545146077f60edefa0fe8ac06e4",
+          "name": "EMK_CLASS3501_COMPLETE_TUTORIAL",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Class 350/1 Training Module",
+          "unlockedDisplayName": "EMK: Give me 350",
+          "unlockedIconId": "WCML_Achievements_About_Tree_Fiddy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/1b7571ca80143a7c92f4019591dd61ed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all the route tasks on WCML Euston - Milton Keynes",
+          "lockedDisplayName": "EMK: Robot Rock",
+          "lockedIconId": "WCML_Achievements_7.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/e6f381dfe6dbe5856d6ee19d78adebd2",
+          "name": "EMK_COLLECT_ALL_COLLECTABLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all the route tasks on WCML Euston - Milton Keynes",
+          "unlockedDisplayName": "EMK: Robot Rock",
+          "unlockedIconId": "WCML_Achievements_Robot_Rock.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/4dc4b33b086cc2ab3e84c90828616924"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Carriage Collector scenario",
+          "lockedDisplayName": "EMK: The Collector",
+          "lockedIconId": "WCML_Achievements_7.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/bd5f439912294949f9534f2395338c5f",
+          "name": "EMK_COMPLETE_SCENARIO",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Carriage Collector scenario",
+          "unlockedDisplayName": "EMK: The Collector",
+          "unlockedIconId": "WCML_Achievements_The_Collector.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/b534dbae4d9ac78a4e257b18f1998422"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 5 scenarios on West Coast Mainline South",
+          "lockedDisplayName": "EMK: You've Never Seen Anything Like It",
+          "lockedIconId": "WCML_Achievements_7.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/c9ca46941cbc831aaa78c5082942f992",
+          "name": "EMK_COMPLETE_SCENARIOS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 scenarios on West Coast Mainline South",
+          "unlockedDisplayName": "EMK: You've Never Seen Anything Like It",
+          "unlockedIconId": "WCML_Achievements_Youve_Never_Seen_Anything_Like_It.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/10a42c4186acc8522754b31a2a3de46d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all the route tasks on Frankfurt Fulda",
+          "lockedDisplayName": "FTF: Got that dog in me",
+          "lockedIconId": "Frankfurt_Fulda_Achievements_8.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/e88be3b77335918c7d63f88dcc8dcdc3",
+          "name": "FTF_COLLECT_ALL_COLLECTABLE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all the route tasks on Frankfurt Fulda",
+          "unlockedDisplayName": "FTF: Got that dog in me",
+          "unlockedIconId": "Frankfurt_Fulda_Achievements_Got_that_dog_in_me.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/5cbdd8138252b0fb12e2774c7672f4b3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Frankfurt Ferry scenario",
+          "lockedDisplayName": "FTF: Sailor",
+          "lockedIconId": "Frankfurt_Fulda_Achievements_8.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/b1f1083be2078428992af3fb281fdda0",
+          "name": "FTF_COMPLETE_SCENARIO",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Frankfurt Ferry scenario",
+          "unlockedDisplayName": "FTF: Sailor",
+          "unlockedIconId": "Frankfurt_Fulda_Achievements_Sailor.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/9d0a98f6089601419af557586b9d3e5b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 5 scenarios on Frankfurt Fulda",
+          "lockedDisplayName": "FTF: True Frankfurter",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/84fadf9bc56864a9225b56bfa13b9b42",
+          "name": "FTF_COMPLETE_SCENARIOS",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 scenarios on Frankfurt Fulda",
+          "unlockedDisplayName": "FTF: True Frankfurter",
+          "unlockedIconId": "Frankfurt_Fulda_Achievements_True_Frankfurter.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/929f5a210be91cdb61b181aa398c841b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all the training modules on Frankfurt Fulda",
+          "lockedDisplayName": "FTF: B\u00fccherwurm",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/941e8de2461ed828b0c7dced4f4e56dd",
+          "name": "FTF_COMPLETE_TUTORIALS",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all the training modules on Frankfurt Fulda",
+          "unlockedDisplayName": "FTF: B\u00fccherwurm",
+          "unlockedIconId": "Frankfurt_Fulda_Achievements_B\u00fccherwurm.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/c7f503ea4e96e910cbd3a672d34825be"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Drive the HSP46  for 46 miles within the speed limit",
+          "lockedDisplayName": "BOW: FortySix",
+          "lockedIconId": "ND24_Boston_Worcester_Achievements_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/4242b3641debed95bd3777a69c3919c8",
+          "name": "HSP46_DISTANCE_DRIVEN",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive the HSP46  for 46 miles within the speed limit",
+          "unlockedDisplayName": "BOW: FortySix",
+          "unlockedIconId": "ND24_Boston_Worcester_Achievement_Icons_BOW_FortySix.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/f93b3ee23542f4cbbd38f66cb1c978c3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 3 services with the NS ICMm3",
+          "lockedDisplayName": "ZGN: King of the Castle",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/150e7a6826b0648ebcd9c7f483e584d1",
+          "name": "ICM_COMPLETE_SERVICES_3",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 3 services with the NS ICMm3",
+          "unlockedDisplayName": "ZGN: King of the Castle",
+          "unlockedIconId": "ZGN_KingOfTheCastle.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/55d02eacaa431b50be330a7918bfa7dc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all route tasks on Mittenwaldbahn",
+          "lockedDisplayName": "MITT: Compulsive Orderliness",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/a75152469eae4f81f2733fcec1e9d087",
+          "name": "MITT_COLLECT_ALL_COLLECTABLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all route tasks on Mittenwaldbahn",
+          "unlockedDisplayName": "MITT: Compulsive Orderliness",
+          "unlockedIconId": "TSW5_Mittenwaldbahn_Epic_Achievements_Compulsive_Orderliness_1024x10244.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/5f63f84e54301a403b12a2e5d18259cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 5 scenarios on Mittenwaldbahn",
+          "lockedDisplayName": "MITT: Mountain Climber",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/be093eff2e6cc90e2d6b0d47e16e14d4",
+          "name": "MITT_COMPLETE_SCENARIOS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 scenarios on Mittenwaldbahn",
+          "unlockedDisplayName": "MITT: Mountain Climber",
+          "unlockedIconId": "TSW5_Mittenwaldbahn_Epic_Achievements_Mountain_Climber_1024x10242.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/31390691589eb2f0c0b2064448920d69"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 15 coupling maneuvers on Mittenwaldbahn",
+          "lockedDisplayName": "MITT: Bumping Around",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/7acefda661ad9458df2ed687a6f44a9c",
+          "name": "MITT_COUPLINGS_COMPLETED_15",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 15 coupling maneuvers on Mittenwaldbahn",
+          "unlockedDisplayName": "MITT: Bumping Around",
+          "unlockedIconId": "TSW5_Mittenwaldbahn_Epic_Achievements_Bumping_Around_1024x10245.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/6fa86eae6f7f0b340b16dc62903188e9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 20 services on Mittenwaldbahn",
+          "lockedDisplayName": "MITT: Rumbling Success",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/fbbc8ef4db996780fdc8967d9184e4c4",
+          "name": "MITT_SERVICES_COMPLETED_20",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 20 services on Mittenwaldbahn",
+          "unlockedDisplayName": "MITT: Rumbling Success",
+          "unlockedIconId": "TSW5_Mittenwaldbahn_Epic_Achievements_Rumbling_Success_1024x10243.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/20c6fbe8fe7a4c080302540841e21193"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all route tasks on the Ludwigsbahn: Mannheim - Kaiserslautern line",
+          "lockedDisplayName": "Completionist",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/6a7cd77ff5cc9d71726d02984fdda5d4",
+          "name": "MKN_COLLECT_ALL_COLLECTABLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all route tasks on the Ludwigsbahn: Mannheim - Kaiserslautern line",
+          "unlockedDisplayName": "Completionist",
+          "unlockedIconId": "TSW5_Mannheim_Epic_Achievements_Completionist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/37b012a8fb0e0805fa9838fdd849d90a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 5 scenarios on the Ludwigsbahn: Mannheim - Kaiserslautern line\t\t\t\t\"",
+          "lockedDisplayName": "Mannheim Master",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/fc1b6257decf438a4763b840f531e443",
+          "name": "MKN_COMPLETE_SCENARIOS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 scenarios on the Ludwigsbahn: Mannheim - Kaiserslautern line\t\t\t\t\"",
+          "unlockedDisplayName": "Mannheim Master",
+          "unlockedIconId": "TSW5_Mannheim_Epic_Achievements_Mannheim_Master.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/0af272322107f0e2d3b71a3018d50ef0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the \"Chemical Courier\" scenario",
+          "lockedDisplayName": "Special Delivery",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/9f4be4b73fc1512293b68426c72f8788",
+          "name": "MKN_COMPLETE_SCENARIO_CHEMICALCOURIER",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the \"Chemical Courier\" scenario",
+          "unlockedDisplayName": "MKN: Special Delivery",
+          "unlockedIconId": "TSW5_Mannheim_Epic_Achievements_Special_Delivery.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d19936ea482bb5b90e13ebcde01b1e48"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 20 services on the Ludwigsbahn: Mannheim - Kaiserslautern line",
+          "lockedDisplayName": "Crossed the Canal",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/f9d69d5051c0ffd7b6b5a308d80034d7",
+          "name": "MKN_COMPLETE_SERVICES_20",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 20 services on the Ludwigsbahn: Mannheim - Kaiserslautern line",
+          "unlockedDisplayName": "Crossed the Canal",
+          "unlockedIconId": "TSW5_Mannheim_Epic_Achievements_Crossed_the_Canal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/4360ca90a61902ed5f6554b157e098b3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Class 378 Training module",
+          "lockedDisplayName": "NLL: 378 Beginner",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/3362fb361cc9e839c7898cb1b8b9fad0",
+          "name": "NLL_CLASS378_COMPLETE_TUTORIAL",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Class 378 Training module",
+          "unlockedDisplayName": "NLL: 378 Beginner",
+          "unlockedIconId": "NLL_378Beginner.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/3c234dd928fadfe56bde591bc420af80"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all route tasks on the London Overground Mildmay line",
+          "lockedDisplayName": "NLL: London Collector",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/13308bf186cc65a4a5b3c94c1b95738e",
+          "name": "NLL_COLLECT_ALL_COLLECTABLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all route tasks on the London Overground Mildmay line",
+          "unlockedDisplayName": "NLL: London Collector",
+          "unlockedIconId": "NLL_LondonCollector.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/c27a9ad586ee82bd1d7ec4b90bc3518a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 5 scenarios on the London Overground Mildmay line",
+          "lockedDisplayName": "NLL: Local Guide",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/4a76dca420e7218849b0589d16752020",
+          "name": "NLL_COMPLETE_SCENARIOS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 scenarios on the London Overground Mildmay line",
+          "unlockedDisplayName": "NLL: Local Guide",
+          "unlockedIconId": "NLL_LocalGuide.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/202be583446b6a5d652ed611e04ebf18"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Christmas Chaos Scenario",
+          "lockedDisplayName": "NLL: Winter Wonder Land",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/2584a72f966b9050fa22cd79583ce137",
+          "name": "NLL_COMPLETE_SCENARIO_CHRISTMASCHAOS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Christmas Chaos Scenario",
+          "unlockedDisplayName": "NLL: Winter Wonder Land",
+          "unlockedIconId": "NLL_WinterWolderLand.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/9c09d237fa9cd85c1e306d703234f8bd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Drive the \u00d6BB 1020 for 102.0 kilometers within the speed limit",
+          "lockedDisplayName": "MITT: After a while, Crocodile",
+          "lockedIconId": "TSW5_Mannheim_Epic_Achievements_Locked_Icon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/267cbee4cebfda350a5c7757543f1949",
+          "name": "OBB1020_DISTANCE_DRIVEN",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive the \u00d6BB 1020 for 102.0 kilometers within the speed limit",
+          "unlockedDisplayName": "MITT: After a while, Crocodile",
+          "unlockedIconId": "TSW5_Mittenwaldbahn_Epic_Achievements_After_a_while_Crocodile_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/715ae89a5e43f7b5599dea9f99c5620f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all route tasks on WCML: Preston - Carlisle",
+          "lockedDisplayName": "PSC: The Collector",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/c50c0c11ecd9f8b8116296ba83619773",
+          "name": "PSC_COLLECT_ALL_COLLECTABLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all route tasks on WCML: Preston - Carlisle",
+          "unlockedDisplayName": "PSC: The Collector",
+          "unlockedIconId": "TSW5_Preston_Carlisle_Achievements_EGS_10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/a755a1e4677bcf026f939f33c10b4e8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 5 scenarios in WCML: Preston - Carlisle",
+          "lockedDisplayName": "PSC: All in the bag",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/ca657b6a73dc732bb4f56d63a24d4471",
+          "name": "PSC_COMPLETE_SCENARIOS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 scenarios in WCML: Preston - Carlisle",
+          "unlockedDisplayName": "PSC: All in the bag",
+          "unlockedIconId": "TSW5_Preston_Carlisle_Achievements_EGS_7.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/8afe265ac00f7f21d6d30eda0c39df2e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 20 services on the WCML: Preston - Carlisle line",
+          "lockedDisplayName": "PSC: Well Travelled",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/b6f27eb403ee95907345338e87e06690",
+          "name": "PSC_COMPLETE_SERVICES_20",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 20 services on the WCML: Preston - Carlisle line",
+          "unlockedDisplayName": "PSC: Well Travelled",
+          "unlockedIconId": "TSW5_Preston_Carlisle_Achievements_EGS_9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d1c5446e4c0d61cb0297f651ec5eaa3d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 15 coupling maneuvers on the WCML: Preston - Carlisle",
+          "lockedDisplayName": "PSC: Coupling Up",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/ca5ae4ef70e7f3f5ace98904197fdb3f",
+          "name": "PSC_COUPLINGS_COMPLETED_15",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 15 coupling maneuvers on the WCML: Preston - Carlisle",
+          "unlockedDisplayName": "PSC: Coupling Up",
+          "unlockedIconId": "TSW5_Preston_Carlisle_Achievements_EGS_8.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/41cd7fdcf20eef2c4c666e5d0c41d730"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Race Way Scenario",
+          "lockedDisplayName": "SBD:I am speed!",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/48846d703c38a62d8a2ce089723088ef",
+          "name": "SBD_COMPLETE_SCENARIO",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Race Way Scenario",
+          "unlockedDisplayName": "SBD:I am speed!",
+          "unlockedIconId": "San_Bernadino_Achievements_I_am_speed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/de26013938e349058d6df6aa0d15d5f5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the F125 Training Module",
+          "lockedDisplayName": "SBD: Spirit of Innovation",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/c5a7fca5dd4d076e0f5c491d8c88dbfe",
+          "name": "SBD_F125_COMPLETE_TUTORIAL",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the F125 Training Module",
+          "unlockedDisplayName": "SBD: Spirit of Innovation",
+          "unlockedIconId": "San_Bernadino_Achievements_Spirit_of_Innovation.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/0c694dbe483fd156d650e0d24a2c6902"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the MP36 Training Module",
+          "lockedDisplayName": "SBD: MPXpress Yourself",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/2de98480ff80665c3c0d10a7e79d6654",
+          "name": "SBD_MP36PH3C_COMPLETE_TUTORIAL",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the MP36 Training Module",
+          "unlockedDisplayName": "SBD: MPXpress Yourself",
+          "unlockedIconId": "San_Bernadino_Achievements_MPXpress_Yourself.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/651eb682a91dfea798202b78b01bde07"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Rotem Cab Car Training Module",
+          "lockedDisplayName": "SBD: Remote Control",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/db71cd4ad0a163f58e4abffe6b2a31a9",
+          "name": "SBD_ROTEMCABCAR_COMPLETE_TUTORIAL",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Rotem Cab Car Training Module",
+          "unlockedDisplayName": "SBD: Remote Control",
+          "unlockedIconId": "San_Bernadino_Achievements_Remote_Control.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/3abd12be6251753adcf64058b41c45be"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 20 services on San Bernardino Line",
+          "lockedDisplayName": "SBD: Metrolink's Awakening",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/c35a1f3c74a762404ad1efa81ab33c50",
+          "name": "SBD_SERVICES_COMPLETED_20",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 20 services on San Bernardino Line",
+          "unlockedDisplayName": "SBD: Metrolink's Awakening",
+          "unlockedIconId": "San_Bernadino_Achievements_Metrolinks_Awakening.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/737b3ea9fd4a4a3055976ee2be8e7269"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 3 services with the SNG 3",
+          "lockedDisplayName": "ZGN: On Your Marks",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/19eb45b19dd89272f6ab0cd2f59facbd",
+          "name": "SNG3_COMPLETE_SERVICES_3",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 3 services with the SNG 3",
+          "unlockedDisplayName": "ZGN: On Your Marks",
+          "unlockedIconId": "ZGN_OnYourMarks.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d33ed8dd3842d902e8927e29b79319b9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the scenario 'Diesel's Dilemma'",
+          "lockedDisplayName": "TAP: Dealing with Difficulties",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/131642c9dd17b51c44a5db5f8a469499",
+          "name": "TAP_COMPLETE_SCENARIO_DIESELSDILEMMA",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the scenario 'Diesel's Dilemma'",
+          "unlockedDisplayName": "TAP: Dealing with Difficulties",
+          "unlockedIconId": "TSW5_Thomas_anniversary_Achievement_Icons_Dealing_with_Difficulties.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/ad488015d1e78115c7d14aaa7e5ac486"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the scenario 'Thomas' Birthday Surprise'",
+          "lockedDisplayName": "TAP: Happy Birthday!",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/300ba37d512c182a11c2146c07c515a7",
+          "name": "TAP_COMPLETE_SCENARIO_THOMASBIRTHDAYSURPRISE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the scenario 'Thomas' Birthday Surprise'",
+          "unlockedDisplayName": "TAP: Happy Birthday!",
+          "unlockedIconId": "TSW5_Thomas_anniversary_Achievement_Icons_Happy_Birthday.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/14ef640ad169112cd312c049c91cb1a2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the scenario 'Thomas' Special Day'",
+          "lockedDisplayName": "TAP: A Day to Remember",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/6a320fc6e521b8de039b9c9f13ed2545",
+          "name": "TAP_COMPLETE_SCENARIO_THOMASSPECIALDAY",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the scenario 'Thomas' Special Day'",
+          "unlockedDisplayName": "TAP: A Day to Remember",
+          "unlockedIconId": "TSW5_Thomas_anniversary_Achievement_Icons_A_Day_to_Remember.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/6d6b10c3b072eef7813bd399116aefbc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Drive Thomas for 10 miles",
+          "lockedDisplayName": "TWS: Thomas Ten",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/adb7437739cfbab9f7de41d0ea334345",
+          "name": "THOMAS_DISTANCE_DRIVEN",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive Thomas for 10 miles",
+          "unlockedDisplayName": "TWS: Thomas Ten",
+          "unlockedIconId": "Thomas_Ten.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/c3f0b43d06a6a6a1c9bbcce917830bfb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete scenario \"The Hunt for the Missing Gifts\"",
+          "lockedDisplayName": "TWS: Search and Rescue",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/2524cf643a794742764e2af27c650558",
+          "name": "TWS_COMPLETE_SCENARIO_HUNTGIFT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete scenario \"The Hunt for the Missing Gifts\"",
+          "unlockedDisplayName": "TWS: Search and Rescue",
+          "unlockedIconId": "Search_and_Rescue.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/968065b0764632095752240b545f8d10"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete scenario \"A Problem to Solve\"",
+          "lockedDisplayName": "TWS: Problem Solver",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/7c321a09f632309c23486c92ca4b5eac",
+          "name": "TWS_COMPLETE_SCENARIO_PROBLEMTOSOLVE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete scenario \"A Problem to Solve\"",
+          "unlockedDisplayName": "TWS: Problem Solver",
+          "unlockedIconId": "Problem_Solver.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/2ae959718b003f9007f73c32c5abdc04"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete scenario \"The Devious Diesel\"",
+          "lockedDisplayName": "TWS: Devious Driver",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/02fe19d4e2c9d943566e57150da73fb4",
+          "name": "TWS_COMPLETE_SCENARIO_THEDEVIOUSDIESEL",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete scenario \"The Devious Diesel\"",
+          "unlockedDisplayName": "TWS: Devious Driver",
+          "unlockedIconId": "Devious_Driver.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/ea4746bb8ec4aa1fee4292c77cec0b91"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Diesel Tutorial",
+          "lockedDisplayName": "TWS: Diesel Mainline Certified!",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/c73582f68f8b52666b8f4c138c5436b1",
+          "name": "TWS_DIESEL_COMPLETE_TUTORIAL",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Diesel Tutorial",
+          "unlockedDisplayName": "TWS: Diesel Mainline Certified!",
+          "unlockedIconId": "Diesel_Mainline_Cert.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/cfa75abda711c76cca59aae4b702538e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete the Thomas Tutorial",
+          "lockedDisplayName": "TWS: Thomas Mainline Certified!",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/15844428caee9f69bdfbee188323102b",
+          "name": "TWS_THOMAS_COMPLETE_TUTORIAL",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Thomas Tutorial",
+          "unlockedDisplayName": "TWS: Thomas Mainline Certified!",
+          "unlockedIconId": "Thomas_Mainline_Cert.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d1ca510f70d5e77645c326762c35316b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete all route tasks on Spoorlijn Zwolle - Groningen",
+          "lockedDisplayName": "ZGN: Going Dutch",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/a1c7f37dd5ae7ee5a7f9ed8e0910ddb1",
+          "name": "ZWG_COLLECT_ALL_COLLECTABLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all route tasks on Spoorlijn Zwolle - Groningen",
+          "unlockedDisplayName": "ZGN: Going Dutch",
+          "unlockedIconId": "ZGN_GoingDutch.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/075c5c41d5269425c0786857a8e96f5e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 5 scenarios on Spoorlijn Zwolle - Groningen",
+          "lockedDisplayName": "ZGN: Gouda Job!",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/735d469839d3b66ee49351cb533e9e4c",
+          "name": "ZWG_COMPLETE_SCENARIOS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 scenarios on Spoorlijn Zwolle - Groningen",
+          "unlockedDisplayName": "ZGN: Gouda Job!",
+          "unlockedIconId": "ZGN_GoudaJob.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/0993a621df0dc0fb08758a08be661dd6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete 20 services on Spoorlijn Zwolle - Groningen",
+          "lockedDisplayName": "ZGN: Zwoll-E",
+          "lockedIconId": "ND24_CORE_Achievements_EGS_Locked_Icon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/d157290a759a68a65f29dcd1edc1aaf2",
+          "name": "ZWG_COMPLETE_SERVICES_20",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 20 services on Spoorlijn Zwolle - Groningen",
+          "unlockedDisplayName": "ZGN: Zwoll-E",
+          "unlockedIconId": "ZGN_ZwollE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9cf3a9c685d419c975493a332c453be/65ebb4f95d5845bba92b300f21235d1a/icons/5ef69e494a90f878d33abf4659c0b430"
+        }
+      }
+    ],
+    "namespace": "65ebb4f95d5845bba92b300f21235d1a",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 84,
+    "total_product_xp": 2310
+  },
+  "app_name": "19ef3873bd3e4a0db73bfc5422acf949",
+  "app_title": "Train Sim World\u00ae 5: Schnellfahrstrecke K\u00f6ln-Aachen",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "19ef3873bd3e4a0db73bfc5422acf949",
+      "asset_id": "19ef3873bd3e4a0db73bfc5422acf949",
+      "build_version": "1.0.2",
+      "catalog_item_id": "daf33ffe2843429ab7debf5f3aa7e2d3",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "c4635a5d81cb4b7bac86736863e25a3c"
+      },
+      "namespace": "65ebb4f95d5845bba92b300f21235d1a",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "addons"
+      }
+    ],
+    "creationDate": "2024-05-24T13:39:53.403Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "KolnAachen"
+      }
+    },
+    "description": "Train Sim World\u00ae 5: Schnellfahrstrecke K\u00f6ln-Aachen",
+    "developer": "Dovetail Games",
+    "developerId": "o-hsu3hatj83tj7fpcykxyf7tn6ypg3e",
+    "endOfSupport": false,
+    "entitlementName": "daf33ffe2843429ab7debf5f3aa7e2d3",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "daf33ffe2843429ab7debf5f3aa7e2d3",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "799ca8b57b88b334b6cb8d358cae3b99",
+        "size": 444838,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-08-21T15:46:30.457Z",
+        "url": "https://cdn1.epicgames.com/item/65ebb4f95d5845bba92b300f21235d1a/EGS_TrainSimWorld5SchnellfahrstreckeKlnAachen_DovetailGames_DLC_S1_2560x1440-799ca8b57b88b334b6cb8d358cae3b99",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "dd7444157fec551300873ace676c5cac",
+        "size": 198628,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-08-21T15:46:35.108Z",
+        "url": "https://cdn1.epicgames.com/item/65ebb4f95d5845bba92b300f21235d1a/EGS_TrainSimWorld5SchnellfahrstreckeKlnAachen_DovetailGames_DLC_S2_1200x1600-dd7444157fec551300873ace676c5cac",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-09-29T13:58:27.359Z",
+    "mainGameItem": {
+      "ageGatings": {},
+      "applicationId": "fghi4567tlOkYw5P8hwPliuHxQUMArtx",
+      "categories": [
+        {
+          "path": "games"
+        },
+        {
+          "path": "applications"
+        }
+      ],
+      "creationDate": "2024-04-19T11:12:25.879Z",
+      "customAttributes": {
+        "CanSkipKoreanIdVerification": {
+          "type": "STRING",
+          "value": "true"
+        },
+        "FolderName": {
+          "type": "STRING",
+          "value": "TrainSimWorld5"
+        },
+        "MonitorPresence": {
+          "type": "STRING",
+          "value": "false"
+        },
+        "PresenceId": {
+          "type": "STRING",
+          "value": "65ebb4f95d5845bba92b300f21235d1a"
+        },
+        "RequirementsJson": {
+          "type": "STRING",
+          "value": "[]"
+        },
+        "UseAccessControl": {
+          "type": "STRING",
+          "value": "false"
+        }
+      },
+      "description": "Train Sim World\u00ae 5",
+      "developer": "Dovetail Games",
+      "developerId": "o-hsu3hatj83tj7fpcykxyf7tn6ypg3e",
+      "endOfSupport": false,
+      "entitlementName": "05c628e914534613ba27b9b9679d0803",
+      "entitlementType": "EXECUTABLE",
+      "eulaIds": [
+        "egstore"
+      ],
+      "id": "05c628e914534613ba27b9b9679d0803",
+      "itemType": "DURABLE",
+      "keyImages": [
+        {
+          "height": 1440,
+          "md5": "7fc00ce9449cb613d5ed1bbb8b4ac99c",
+          "size": 950127,
+          "type": "DieselGameBox",
+          "uploadedDate": "2024-09-13T20:01:32.848Z",
+          "url": "https://cdn1.epicgames.com/item/65ebb4f95d5845bba92b300f21235d1a/ND24-Non-Edition-StoreAsset_2560x14401_2560x1440-7fc00ce9449cb613d5ed1bbb8b4ac99c",
+          "width": 2560
+        },
+        {
+          "height": 1600,
+          "md5": "3c2f56a3da91a7826314dbbd95d115bb",
+          "size": 487847,
+          "type": "DieselGameBoxTall",
+          "uploadedDate": "2024-09-13T20:01:36.635Z",
+          "url": "https://cdn1.epicgames.com/item/65ebb4f95d5845bba92b300f21235d1a/ND24-Non-Edition-StoreAsset_Box_Art_1200x16001_1200x1600-3c2f56a3da91a7826314dbbd95d115bb",
+          "width": 1200
+        }
+      ],
+      "lastModifiedDate": "2025-09-29T14:27:33.776Z",
+      "mainGameItemList": [],
+      "namespace": "65ebb4f95d5845bba92b300f21235d1a",
+      "releaseInfo": [
+        {
+          "appId": "f914e05a4fe94b8f9c10d799a6cd9a7f",
+          "id": "38f609f1e0d54b7aba717ac3a3d52a54",
+          "platform": [
+            "Windows"
+          ]
+        }
+      ],
+      "requiresSecureAccount": false,
+      "status": "ACTIVE",
+      "title": "Train Sim World\u00ae 5",
+      "unsearchable": true
+    },
+    "mainGameItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "fghi4567tlOkYw5P8hwPliuHxQUMArtx",
+        "categories": [
+          {
+            "path": "games"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2024-04-19T11:12:25.879Z",
+        "customAttributes": {
+          "CanSkipKoreanIdVerification": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "TrainSimWorld5"
+          },
+          "MonitorPresence": {
+            "type": "STRING",
+            "value": "false"
+          },
+          "PresenceId": {
+            "type": "STRING",
+            "value": "65ebb4f95d5845bba92b300f21235d1a"
+          },
+          "RequirementsJson": {
+            "type": "STRING",
+            "value": "[]"
+          },
+          "UseAccessControl": {
+            "type": "STRING",
+            "value": "false"
+          }
+        },
+        "description": "Train Sim World\u00ae 5",
+        "developer": "Dovetail Games",
+        "developerId": "o-hsu3hatj83tj7fpcykxyf7tn6ypg3e",
+        "endOfSupport": false,
+        "entitlementName": "05c628e914534613ba27b9b9679d0803",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "05c628e914534613ba27b9b9679d0803",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "7fc00ce9449cb613d5ed1bbb8b4ac99c",
+            "size": 950127,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-09-13T20:01:32.848Z",
+            "url": "https://cdn1.epicgames.com/item/65ebb4f95d5845bba92b300f21235d1a/ND24-Non-Edition-StoreAsset_2560x14401_2560x1440-7fc00ce9449cb613d5ed1bbb8b4ac99c",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "3c2f56a3da91a7826314dbbd95d115bb",
+            "size": 487847,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-09-13T20:01:36.635Z",
+            "url": "https://cdn1.epicgames.com/item/65ebb4f95d5845bba92b300f21235d1a/ND24-Non-Edition-StoreAsset_Box_Art_1200x16001_1200x1600-3c2f56a3da91a7826314dbbd95d115bb",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-09-29T14:27:33.776Z",
+        "mainGameItemList": [],
+        "namespace": "65ebb4f95d5845bba92b300f21235d1a",
+        "releaseInfo": [
+          {
+            "appId": "f914e05a4fe94b8f9c10d799a6cd9a7f",
+            "id": "38f609f1e0d54b7aba717ac3a3d52a54",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Train Sim World\u00ae 5",
+        "unsearchable": true
+      }
+    ],
+    "namespace": "65ebb4f95d5845bba92b300f21235d1a",
+    "releaseInfo": [
+      {
+        "appId": "19ef3873bd3e4a0db73bfc5422acf949",
+        "id": "e4bd693c76b2428ab2e19d875bcc4852",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Train Sim World\u00ae 5: Schnellfahrstrecke K\u00f6ln-Aachen",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

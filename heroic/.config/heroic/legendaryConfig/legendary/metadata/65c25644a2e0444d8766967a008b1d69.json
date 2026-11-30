@@ -1,0 +1,1934 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8mc7p5i",
+        "isBase": false,
+        "totalAchievements": 20,
+        "totalXP": 450
+      },
+      {
+        "achievementSetId": "c9hj5a4",
+        "isBase": true,
+        "totalAchievements": 40,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Use Atrophy on a fishing spot a long way away.",
+          "lockedDisplayName": "Unsustainable Fishing",
+          "lockedIconId": "UnsustainableFishing_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/769f15e5577c4794f32361199b6522cf",
+          "name": "ABILITY_ATROPHY",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Atrophy on a fishing spot a long way away.",
+          "unlockedDisplayName": "Unsustainable Fishing",
+          "unlockedIconId": "UnsustainableFishing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/4cc0ba9b416b442f6ef458f81359421f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Use Mixed Bait to attract 3 different species to a single spot.",
+          "lockedDisplayName": "Mixed Results",
+          "lockedIconId": "MixedResults_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/3ac003ede3205254f6b2d246949ab4b3",
+          "name": "ABILITY_BAIT",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Mixed Bait to attract 3 different species to a single spot.",
+          "unlockedDisplayName": "Mixed Results",
+          "unlockedIconId": "MixedResults.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/2cb4da8ded0cc221f8644a42d60d8b72"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Banish 10 threats.",
+          "lockedDisplayName": "Banisher",
+          "lockedIconId": "Banisher_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/d8f0ae8a6042db1df8f51a9a13d1e06d",
+          "name": "ABILITY_BANISH",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Banish 10 threats.",
+          "unlockedDisplayName": "Banisher",
+          "unlockedIconId": "Banisher.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/20e0389e701009724a6b7a1a19aeeb37"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Hear a Foghorn echo.",
+          "lockedDisplayName": "From the Fog",
+          "lockedIconId": "FromTheFog_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/4d37e7caa3d0ccbd32ba7c08fbf6a962",
+          "name": "ABILITY_FOGHORN",
+          "rarity": {
+            "percent": 52
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hear a Foghorn echo.",
+          "unlockedDisplayName": "From the Fog",
+          "unlockedIconId": "FromTheFog.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/1f63078072fb855f05cf9788c875918b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Keep your Haste burn meter above 50% for 10 seconds.",
+          "lockedDisplayName": "Cruel Heat",
+          "lockedIconId": "CruelHeat_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/e09bc80f2918aa25f3ed79109fa3d26d",
+          "name": "ABILITY_HASTE",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Keep your Haste burn meter above 50% for 10 seconds.",
+          "unlockedDisplayName": "Cruel Heat",
+          "unlockedIconId": "CruelHeat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/459710459e117ec49dd6b22989eb8fd2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Traverse a long distance using Manifest.",
+          "lockedDisplayName": "Dimensional Bypass",
+          "lockedIconId": "DimensionalBypass_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/b5e858bd9950faee2bb3928f1ac1366b",
+          "name": "ABILITY_MANIFEST",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Traverse a long distance using Manifest.",
+          "unlockedDisplayName": "Dimensional Bypass",
+          "unlockedIconId": "DimensionalBypass.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/551b202d063aae5767e0ef9406be3c4a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Spot a fish of each category through your Spyglass.",
+          "lockedDisplayName": "Prey Sighted",
+          "lockedIconId": "PreySighted_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/4ff1254c4425de1abf885021186f5e18",
+          "name": "ABILITY_SPYGLASS",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spot a fish of each category through your Spyglass.",
+          "unlockedDisplayName": "Prey Sighted",
+          "unlockedIconId": "PreySighted.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/8596d0d5e6e2ea316724dad1499aafd4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain all other achievements.",
+          "lockedDisplayName": "From the Depths",
+          "lockedIconId": "FromTheDepths_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/4e7ff552256825c8acd2255b5dc5a252",
+          "name": "ALL_ACHIEVEMENTS",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Obtain all other achievements.",
+          "unlockedDisplayName": "From the Depths",
+          "unlockedIconId": "FromTheDepths.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/6def4a2ad0a026f8d34473d8eb28c828"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch all aberrations.",
+          "lockedDisplayName": "Aberration Attractor",
+          "lockedIconId": "AberrationAttractor_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/26981c642419d0d910fe4406751e840a",
+          "name": "CATCH_ALL_ABERRATIONS",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch all aberrations.",
+          "unlockedDisplayName": "Aberration Attractor",
+          "unlockedIconId": "AberrationAttractor.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/6d3dcbce81834b8ead6d11b2a9c11307"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch all known species of fish.",
+          "lockedDisplayName": "Master Angler",
+          "lockedIconId": "MasterAngler_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/ed13379fb47ca96fb8d65ce514634794",
+          "name": "CATCH_ALL_REGULAR_FISH",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch all known species of fish.",
+          "unlockedDisplayName": "Master Angler",
+          "unlockedIconId": "MasterAngler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/a248cef2a232189102d3fc8c6e59ebc4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch 100 crabs in crab pots.",
+          "lockedDisplayName": "Trapped by These Walls",
+          "lockedIconId": "TrappedByTheseWalls_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/b8738b0714488d82848c4e30f1d2caf9",
+          "name": "CATCH_CRABS_POT_1",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch 100 crabs in crab pots.",
+          "unlockedDisplayName": "Trapped by These Walls",
+          "unlockedIconId": "TrappedByTheseWalls.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/d936cc0d56c3baf82d3d46002242fe12"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch 150 fish in trawl nets.",
+          "lockedDisplayName": "Tangled in This Web",
+          "lockedIconId": "TangledInThisWeb_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/a4f02ae365b39c47c722599b5066a20b",
+          "name": "CATCH_FISH_NET_1",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch 150 fish in trawl nets.",
+          "unlockedDisplayName": "Tangled in This Web",
+          "unlockedIconId": "TangledInThisWeb.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/cf178fa64bb8ac92deafbca487798959"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch 250 fish using rods.",
+          "lockedDisplayName": "Lifted From the Deep",
+          "lockedIconId": "LiftedFromTheDeep_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/e9dc166f0627254aa6714cdd60221002",
+          "name": "CATCH_FISH_ROD_1",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch 250 fish using rods.",
+          "unlockedDisplayName": "Lifted From the Deep",
+          "unlockedIconId": "LiftedFromTheDeep.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/c9290a3f63d6058a38a15e132b390e87"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all side quests. One way or another.",
+          "lockedDisplayName": "Providence",
+          "lockedIconId": "Provedence_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/4326d17845d2bcc286f98f088e46fbfc",
+          "name": "COMPLETE_ALL_SIDE_QUESTS",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all side quests. One way or another.",
+          "unlockedDisplayName": "Providence",
+          "unlockedIconId": "Provedence.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/9f0f21925b1d8da1d556d1bf4ff313dc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deliver the Key.",
+          "lockedDisplayName": "The Key",
+          "lockedIconId": "TheKey_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/8a7e143a70a5f98f8198c0ef80bdb5fb",
+          "name": "COMPLETE_CHAPTER_1",
+          "rarity": {
+            "percent": 50
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deliver the Key.",
+          "unlockedDisplayName": "The Key",
+          "unlockedIconId": "TheKey.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/bfe67f01711590b76b092a19ed2f59be"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Surrender the Music Box.",
+          "lockedDisplayName": "The Secret",
+          "lockedIconId": "TheSecret_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/a7dd6dac3a4f48829d0ea75fe41724c5",
+          "name": "COMPLETE_CHAPTER_2",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Surrender the Music Box.",
+          "unlockedDisplayName": "The Secret",
+          "unlockedIconId": "TheSecret.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/e526363c258cf5bc24f7e19ccb4045ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Entrust the Ring.",
+          "lockedDisplayName": "The Bond",
+          "lockedIconId": "TheBond_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/0dc2cd4acb31a61ae86e6434e29f0aba",
+          "name": "COMPLETE_CHAPTER_3",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Entrust the Ring.",
+          "unlockedDisplayName": "The Bond",
+          "unlockedIconId": "TheBond.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/b962596f791044be5ed14339d5e17de1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Relinquish the Necklace.",
+          "lockedDisplayName": "The Chains",
+          "lockedIconId": "TheChains_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/3b6b9cb8d17bbc4a4e978c12ac385217",
+          "name": "COMPLETE_CHAPTER_4",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Relinquish the Necklace.",
+          "unlockedDisplayName": "The Chains",
+          "unlockedIconId": "TheChains.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/4e0d43ba7d4a4e6be68b6571e3fbb293"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Give up the Pocket Watch.",
+          "lockedDisplayName": "The Moment",
+          "lockedIconId": "TheMoment_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/69a4004ecaea63cf858628d36a65bf12",
+          "name": "COMPLETE_CHAPTER_5",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Give up the Pocket Watch.",
+          "unlockedDisplayName": "The Moment",
+          "unlockedIconId": "TheMoment.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/2650dd46a4394dad9b72b999817350ec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deplete a total of 25 fishing spots.",
+          "lockedDisplayName": "Careless Harvesting",
+          "lockedIconId": "CarelessHarvesting_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/fef7974bc76f5d1029eb121de031209f",
+          "name": "DEPLETE_FISH_SPOTS",
+          "rarity": {
+            "percent": 47
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deplete a total of 25 fishing spots.",
+          "unlockedDisplayName": "Careless Harvesting",
+          "unlockedIconId": "CarelessHarvesting.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/a2c1063d011a8bf7a7866b3fa8c79751"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discard 25 fish.",
+          "lockedDisplayName": "Unwanted",
+          "lockedIconId": "Unwanted_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/1a6491a6f7081edac208d0be70a4d9df",
+          "name": "DISCARD_FISH",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discard 25 fish.",
+          "unlockedDisplayName": "Unwanted",
+          "unlockedIconId": "Unwanted.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/f598a4ee82d2416817fa4a4acd923c76"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit every dock in the game.",
+          "lockedDisplayName": "Safe Havens",
+          "lockedIconId": "SafeHavens_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/46e618fff9d73b36142678275a969c85",
+          "name": "DISCOVER_ALL_DOCKS",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visit every dock in the game.",
+          "unlockedDisplayName": "Safe Havens",
+          "unlockedIconId": "SafeHavens.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/0ce1c96dad3d3c3ee8deaeb7698aea73"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Catch all known species of fish in The Pale Reach.",
+          "lockedDisplayName": "Polar Angler",
+          "lockedIconId": "PolarAngler_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/783759a58ef89e642fe64ea2cb8faadc",
+          "name": "DLC_3_1",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch all known species of fish in The Pale Reach.",
+          "unlockedDisplayName": "Polar Angler",
+          "unlockedIconId": "PolarAngler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/dbdb8a373995fd480122d184a2155ed7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Catch all aberrations in The Pale Reach.",
+          "lockedDisplayName": "Cold Corruptions",
+          "lockedIconId": "ColdCorruptions_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/ca662b70ea906ecb81fecb3b6c3b25b3",
+          "name": "DLC_3_2",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch all aberrations in The Pale Reach.",
+          "unlockedDisplayName": "Cold Corruptions",
+          "unlockedIconId": "ColdCorruptions.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/75ede34eea723fda83eb2f26b457a3b6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Feed the Narwhal.",
+          "lockedDisplayName": "Feeding Time",
+          "lockedIconId": "FeedingTime_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/fdce4e3427339575ac4f4bf9e89cadfc",
+          "name": "DLC_3_3",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Feed the Narwhal.",
+          "unlockedDisplayName": "Feeding Time",
+          "unlockedIconId": "FeedingTime.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/aa963265f00cb7c6337f689a7b88d39f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish the main quest in The Pale Reach.",
+          "lockedDisplayName": "Under The Ice",
+          "lockedIconId": "UnderTheIce_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/00a83665226e54192fa303aa31751abd",
+          "name": "DLC_3_4",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish the main quest in The Pale Reach.",
+          "unlockedDisplayName": "Under The Ice",
+          "unlockedIconId": "UnderTheIce.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/25e8d76c29d129552ec87dd9340d85c4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish all side quests in The Pale Reach.",
+          "lockedDisplayName": "Frozen Favors",
+          "lockedIconId": "FrozenFavors_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/bae607883c2979802e8a60aeaacd2d05",
+          "name": "DLC_3_5",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish all side quests in The Pale Reach.",
+          "unlockedDisplayName": "Frozen Favors",
+          "unlockedIconId": "FrozenFavors.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/5601440bfb32e719007755231daa821e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Equip the Icebreaker.",
+          "lockedDisplayName": "Icebreaker",
+          "lockedIconId": "Icebreaker_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/c2a87e7c0f57cffb592f3cf94e6f78d6",
+          "name": "DLC_3_6",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Equip the Icebreaker.",
+          "unlockedDisplayName": "Icebreaker",
+          "unlockedIconId": "Icebreaker.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/28fa025c9edfa69638d308d1ef0746c0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Have 5 ice blocks in your cargo.",
+          "lockedDisplayName": "Fresh Fish",
+          "lockedIconId": "FreshFish_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/2592f75c70287747afdc76e7ec92c38c",
+          "name": "DLC_3_7",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have 5 ice blocks in your cargo.",
+          "unlockedDisplayName": "Fresh Fish",
+          "unlockedIconId": "FreshFish.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/12745e83e340ee7ae94dbfb7f30cd6c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Catch the Colossal Squid.",
+          "lockedDisplayName": "From The Black Depths",
+          "lockedIconId": "FromTheBlackDepths_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/6784d8fc0af06ce7ece0f770c4c7ec39",
+          "name": "DLC_3_8",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch the Colossal Squid.",
+          "unlockedDisplayName": "From The Black Depths",
+          "unlockedIconId": "FromTheBlackDepths.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/535f14dac5796a48e360f329e7b2cd80"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Catch all known species of fish in The Iron Rig.",
+          "lockedDisplayName": "Ancient Angler",
+          "lockedIconId": "AncientAngler_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/562b1b1f13423d2091883c09f26f6722",
+          "name": "DLC_4_1",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch all known species of fish in The Iron Rig.",
+          "unlockedDisplayName": "Ancient Angler",
+          "unlockedIconId": "AncientAngler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/3a760af66e0f012812fb11e65f796d55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Upgrade all 3 basic abilities.",
+          "lockedDisplayName": "Enhanced Abilities",
+          "lockedIconId": "EnhancedAbilities_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/74f9a27979f8f95fd9fedaca2a75ef52",
+          "name": "DLC_4_10",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade all 3 basic abilities.",
+          "unlockedDisplayName": "Enhanced Abilities",
+          "unlockedIconId": "EnhancedAbilities.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/e62f7d1a50ccee3f177bcfa45049dfc8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Have 5 Dark Splashes in your inventory.",
+          "lockedDisplayName": "Shadowed Splashes",
+          "lockedIconId": "ShadowedSplashes_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/140deead2a2c3bd769fd4851f241f084",
+          "name": "DLC_4_11",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have 5 Dark Splashes in your inventory.",
+          "unlockedDisplayName": "Shadowed Splashes",
+          "unlockedIconId": "ShadowedSplashes.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/dad89a8dd52e8159456ac15e466382ba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Evade that which stalks the disturbed sediment.",
+          "lockedDisplayName": "The Gleaming Goliath",
+          "lockedIconId": "TheGleamingGoliath_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/8bdfd819e5270de6624e7ae268b161b9",
+          "name": "DLC_4_12",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Evade that which stalks the disturbed sediment.",
+          "unlockedDisplayName": "The Gleaming Goliath",
+          "unlockedIconId": "TheGleamingGoliath.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/0ff78c5593b62df8d717c3d469ba508d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Catch all aberrations in The Iron Rig (excluding exotics).",
+          "lockedDisplayName": "Primordial Deviations",
+          "lockedIconId": "PrimordialDeviations_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/eaa18c39c98d75699669c85efc229a61",
+          "name": "DLC_4_2",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch all aberrations in The Iron Rig (excluding exotics).",
+          "unlockedDisplayName": "Primordial Deviations",
+          "unlockedIconId": "PrimordialDeviations.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/454bdbda088ec849fab6a68991991603"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Deliver the missing shipment to the rig.",
+          "lockedDisplayName": "Missing Shipment",
+          "lockedIconId": "MissingShipment_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/4e62c84d6ab6b7d173c1ce05fba362df",
+          "name": "DLC_4_3",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deliver the missing shipment to the rig.",
+          "unlockedDisplayName": "Missing Shipment",
+          "unlockedIconId": "MissingShipment.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/63e206f00889bc780594382db8e17bd2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Override the rig's defenses.",
+          "lockedDisplayName": "The Iron Ruin",
+          "lockedIconId": "TheIronRuin_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/c24f26da5c5cd70cab671d6f6e19d71f",
+          "name": "DLC_4_4",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Override the rig's defenses.",
+          "unlockedDisplayName": "The Iron Ruin",
+          "unlockedIconId": "TheIronRuin.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/904e7e1ab50dc6e601f0d43dcffb20e9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Build all levels of all buildings on the rig.",
+          "lockedDisplayName": "Rig Architect",
+          "lockedIconId": "RigArchitect_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/bfbcff9403da429bf49b0e7ebf5742e5",
+          "name": "DLC_4_5",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Build all levels of all buildings on the rig.",
+          "unlockedDisplayName": "Rig Architect",
+          "unlockedIconId": "RigArchitect.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/85f58e9bfca92362311fc085867a26ee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Equip the Siphon Trawler.",
+          "lockedDisplayName": "Remedial Apparatus",
+          "lockedIconId": "RemedialApparatus_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/0124a3f6c7bfb02753aff36fb5e60dcc",
+          "name": "DLC_4_6",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Equip the Siphon Trawler.",
+          "unlockedDisplayName": "Remedial Apparatus",
+          "unlockedIconId": "RemedialApparatus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/236c22c56cd660ea5fc7a6ecbfc24ff0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Collect a total of 10 Dark Canisters.",
+          "lockedDisplayName": "Dark Custodian",
+          "lockedIconId": "DarkCustodian_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/1499c9f237d2a37193b19ad47b859991",
+          "name": "DLC_4_7",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect a total of 10 Dark Canisters.",
+          "unlockedDisplayName": "Dark Custodian",
+          "unlockedIconId": "DarkCustodian.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/eb58f601e027f3126dceadd712dcb0cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Upgrade to the 5th tier hull.",
+          "lockedDisplayName": "Hull: Industrial",
+          "lockedIconId": "Hull-Industrial_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/437e083bbbd26549d9290dc5ffba603b",
+          "name": "DLC_4_8",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade to the 5th tier hull.",
+          "unlockedDisplayName": "Hull: Industrial",
+          "unlockedIconId": "Hull-Industrial.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/6f872f19b23db123982e57ce88629728"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Catch any exotic aberration.",
+          "lockedDisplayName": "Exotic Exemplar",
+          "lockedIconId": "ExoticExemplar_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/5ebf76b5b4acb33721bda7c12d2741eb",
+          "name": "DLC_4_9",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch any exotic aberration.",
+          "unlockedDisplayName": "Exotic Exemplar",
+          "unlockedIconId": "ExoticExemplar.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/443fe4c658ad7c05d8223c69880d65cb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Find a use for the relics.",
+          "lockedDisplayName": "Unshackled",
+          "lockedIconId": "AnEnd_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/9dec6a92d279f6a114a2e3cb1a0f242e",
+          "name": "ENDING",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find a use for the relics.",
+          "unlockedDisplayName": "Unshackled",
+          "unlockedIconId": "AnEnd.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/48db2fb5fb5b64c4e4f4ea2154a35c3e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Throw it back.",
+          "lockedDisplayName": "Sated",
+          "lockedIconId": "Sated_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/fc23c61a63f6db2921b19f7c026d3d73",
+          "name": "ENDING_ALT",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Throw it back.",
+          "unlockedDisplayName": "Sated",
+          "unlockedIconId": "Sated.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/8422baf85863d585675f3d87b11f0ea2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have a full cargo.",
+          "lockedDisplayName": "Perfect Packing",
+          "lockedIconId": "PerfectPacking_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/b60af638d62dbc0a7c126ce120cc781c",
+          "name": "FULL_CARGO",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have a full cargo.",
+          "unlockedDisplayName": "Perfect Packing",
+          "unlockedIconId": "PerfectPacking.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/ef12509704ffb99cc33c1c5075873254"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Install equipment into every slot on your ship.",
+          "lockedDisplayName": "Feeling Prepared",
+          "lockedIconId": "FeelingPrepared_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/37d84fa750d3b24bd3a68e00858f9a1c",
+          "name": "FULL_EQUIPMENT",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Install equipment into every slot on your ship.",
+          "unlockedDisplayName": "Feeling Prepared",
+          "unlockedIconId": "FeelingPrepared.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/47ce913b0183fbe791f35732d591c9da"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade to the 2nd tier hull.",
+          "lockedDisplayName": "Hull: Improved",
+          "lockedIconId": "HullImproved_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/5d56189fba136ef06275149921402539",
+          "name": "HULL_2",
+          "rarity": {
+            "percent": 39
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade to the 2nd tier hull.",
+          "unlockedDisplayName": "Hull: Improved",
+          "unlockedIconId": "HullImproved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/4920aca201cd00bc215c1f62a9557121"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade to the 3rd tier hull.",
+          "lockedDisplayName": "Hull: Refined",
+          "lockedIconId": "HullRefined_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/4c9950b0e69d865d0077c76ad474da63",
+          "name": "HULL_3",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade to the 3rd tier hull.",
+          "unlockedDisplayName": "Hull: Refined",
+          "unlockedIconId": "HullRefined.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/44bda14c56eb296bd6557e5b916059aa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade to the 4th tier hull.",
+          "lockedDisplayName": "Hull: Advanced",
+          "lockedIconId": "HullAdvanced_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/6831673651a286d05d614f4cdedd8a3d",
+          "name": "HULL_4",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade to the 4th tier hull.",
+          "unlockedDisplayName": "Hull: Advanced",
+          "unlockedIconId": "HullAdvanced.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/28e9d7a7e76cd72a744b943c2f8b2f84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the introduction quest.",
+          "lockedDisplayName": "Introductions",
+          "lockedIconId": "Introductions_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/23e687dc215be904ff493f809e179d16",
+          "name": "INTRODUCTIONS",
+          "rarity": {
+            "percent": 91
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the introduction quest.",
+          "unlockedDisplayName": "Introductions",
+          "unlockedIconId": "Introductions.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/5865967a1fa111e366cef93444f2e0c9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Research all engines.",
+          "lockedDisplayName": "Researcher: Engines",
+          "lockedIconId": "ResearcherEngines_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/82b94b02348aa7552d0d6767f67487db",
+          "name": "RESEARCH_ENGINES",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Research all engines.",
+          "unlockedDisplayName": "Researcher: Engines",
+          "unlockedIconId": "ResearcherEngines.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/10417f13ab3ebc59f8f90c9e97c7c8b9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Research all nets.",
+          "lockedDisplayName": "Researcher: Nets",
+          "lockedIconId": "ResearcherNets_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/44c49d10ffaa21aff8a81602acc83b7e",
+          "name": "RESEARCH_NETS",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Research all nets.",
+          "unlockedDisplayName": "Researcher: Nets",
+          "unlockedIconId": "ResearcherNets.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/c0b08533b514c4c973a8b95ed428f69a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Research all pots.",
+          "lockedDisplayName": "Researcher: Pots",
+          "lockedIconId": "ResearcherPots_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/2f14c6709bdecd9af0c5dc5d4768649e",
+          "name": "RESEARCH_POTS",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Research all pots.",
+          "unlockedDisplayName": "Researcher: Pots",
+          "unlockedIconId": "ResearcherPots.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/9b7487dd199efe2d2e971e51ffb35c0f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Research all rods.",
+          "lockedDisplayName": "Researcher: Rods",
+          "lockedIconId": "ResearcherRods_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/111f9d9dbd10b4a69b44dd3ee2721a39",
+          "name": "RESEARCH_RODS",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Research all rods.",
+          "unlockedDisplayName": "Researcher: Rods",
+          "unlockedIconId": "ResearcherRods.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/e2865f046d1526bcb0cfbe582214807d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sell a total of $2500 worth of fish.",
+          "lockedDisplayName": "Lives for Profit",
+          "lockedIconId": "LivesForProfit_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/00861bb72cbe4576fdb76ce98897cbc2",
+          "name": "SELL_FISH_VALUE_1",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sell a total of $2500 worth of fish.",
+          "unlockedDisplayName": "Lives for Profit",
+          "unlockedIconId": "LivesForProfit.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/f9724f1e17fde1b02ccbd28fc8ee8149"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sell a total of $1500 worth of trinkets.",
+          "lockedDisplayName": "Cash for Gold",
+          "lockedIconId": "CashForGold_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/da18baebbf6cb105da8d0b3c6003f980",
+          "name": "SELL_TRINKETS_VALUE_1",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sell a total of $1500 worth of trinkets.",
+          "unlockedDisplayName": "Cash for Gold",
+          "unlockedIconId": "CashForGold.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/43086739cf144280dcf7ecf540b99d41"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Solve all fish shrine puzzles.",
+          "lockedDisplayName": "Servant of the Shrines",
+          "lockedIconId": "ServantOfTheShrines_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/f6833aa6b96362fc95ce9adaf6de72ff",
+          "name": "SOLVE_ALL_SHRINES",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Solve all fish shrine puzzles.",
+          "unlockedDisplayName": "Servant of the Shrines",
+          "unlockedIconId": "ServantOfTheShrines.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/75b072deba6a8386ec208b164de0ce84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have a combined engine speed of 75kn.",
+          "lockedDisplayName": "No Time to Linger",
+          "lockedIconId": "NoTimeToLinger_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/43e8dfbfe4dc16c862ec4e468f3bba5c",
+          "name": "STAT_ENGINE_SPEED",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have a combined engine speed of 75kn.",
+          "unlockedDisplayName": "No Time to Linger",
+          "unlockedIconId": "NoTimeToLinger.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/e550e997a14df0d0d94bd0c3863e0362"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have a combined fishing speed of 200%.",
+          "lockedDisplayName": "Swift Reaper",
+          "lockedIconId": "SwiftReaper_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/f2e1cdf5deec91c5c523d00fec44f911",
+          "name": "STAT_FISHING_SPEED",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have a combined fishing speed of 200%.",
+          "unlockedDisplayName": "Swift Reaper",
+          "unlockedIconId": "SwiftReaper.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/cb271ffd208c9a3881e1d1d75846d8f5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have a combined light strength of 3000 lumens.",
+          "lockedDisplayName": "Light up the Night",
+          "lockedIconId": "LightUpTheNight_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/adc6faa79e05b8cd3a016ffeb4f1eca2",
+          "name": "STAT_LIGHT_STRENGTH",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have a combined light strength of 3000 lumens.",
+          "unlockedDisplayName": "Light up the Night",
+          "unlockedIconId": "LightUpTheNight.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/068f920aa2e3477db96c60a00aebf8a3/8b454b47f5544fc6829cf0fed42ebae0/icons/c351bf5fa7ec34be8a2e434e8d1ce106"
+        }
+      }
+    ],
+    "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+    "platinum_rarity": {
+      "percent": 0.7
+    },
+    "total_achievements": 60,
+    "total_product_xp": 1450
+  },
+  "app_name": "65c25644a2e0444d8766967a008b1d69",
+  "app_title": "DREDGE",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "65c25644a2e0444d8766967a008b1d69",
+      "asset_id": "65c25644a2e0444d8766967a008b1d69",
+      "build_version": "prod-windows-2994.1",
+      "catalog_item_id": "eac6533129434f98a6b04a81cbcaf357",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "422cb8171c0249ccad70aab57b0c5d1f",
+        "update_type": "PATCH"
+      },
+      "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-10-05T13:36:46.899Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Black Salt Games/DREDGE/eos/saves/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{AppData}/Black Salt Games/DREDGE/eos/saves/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "DREDGEmKMzx"
+      }
+    },
+    "description": "DREDGE is a single-player fishing adventure with a sinister undercurrent. Sell your catch, upgrade your boat, and dredge the depths for long-buried secrets. Explore a mysterious archipelago and discover why some things are best left forgotten.",
+    "developer": "Team17 Digital Ltd",
+    "developerId": "o-uvtztrtfjdn3xgrwyhbuwwb5z42mbv",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2024-09-24T11:25:11.968Z",
+        "description": "DREDGE - Expansion Bundle_SeasonPassAudience",
+        "developer": "Team17 Digital Ltd",
+        "developerId": "o-uvtztrtfjdn3xgrwyhbuwwb5z42mbv",
+        "endOfSupport": false,
+        "entitlementName": "2a040b67d07f4c64b4522b88fe977ff9",
+        "entitlementType": "AUDIENCE",
+        "id": "2a040b67d07f4c64b4522b88fe977ff9",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2025-01-13T11:15:06.362Z",
+        "mainGameItem": {
+          "id": "eac6533129434f98a6b04a81cbcaf357",
+          "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "eac6533129434f98a6b04a81cbcaf357",
+            "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "DREDGE - Expansion Bundle_SeasonPassAudience",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2024-09-24T12:36:24.414Z",
+        "description": "DREDGE - Complete Edition Upgrade Bundle_SeasonPassAudience",
+        "developer": "Team17 Digital Ltd",
+        "developerId": "o-uvtztrtfjdn3xgrwyhbuwwb5z42mbv",
+        "endOfSupport": false,
+        "entitlementName": "fb396afeff004f4c9fdf628ee004ac4b",
+        "entitlementType": "AUDIENCE",
+        "id": "fb396afeff004f4c9fdf628ee004ac4b",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2025-01-13T11:15:06.362Z",
+        "mainGameItem": {
+          "id": "eac6533129434f98a6b04a81cbcaf357",
+          "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "eac6533129434f98a6b04a81cbcaf357",
+            "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "DREDGE - Complete Edition Upgrade Bundle_SeasonPassAudience",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-08-28T13:56:22.859Z",
+        "description": "\u201cThe Iron Rig\u201d introduces a new constructible town to your DREDGE adventure. Uncover ancient disturbances and craft advanced equipment, items and gadgets with the help of new acquaintances. Progress always comes at a price.",
+        "developer": "Team17 Digital Ltd",
+        "developerId": "o-uvtztrtfjdn3xgrwyhbuwwb5z42mbv",
+        "endOfSupport": false,
+        "entitlementName": "4e8f4a86697048ea82b8d7eb305fa476",
+        "entitlementType": "EXECUTABLE",
+        "id": "4e8f4a86697048ea82b8d7eb305fa476",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "DREDGE DREDGE: The Iron Rig Offer",
+            "height": 1440,
+            "md5": "db9b1d59b3c6303a3d720507f199a336",
+            "size": 511964,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-10-09T10:14:21.083Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/068f920aa2e3477db96c60a00aebf8a3/dredge-96yut.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download DREDGE DREDGE: The Iron Rig Offer",
+            "height": 1600,
+            "md5": "126bc7d68d4616295c3523b6bc0f8fb3",
+            "size": 297625,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-10-09T10:14:20.870Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/068f920aa2e3477db96c60a00aebf8a3/dredge-1h65u.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-01-13T11:15:06.362Z",
+        "mainGameItem": {
+          "id": "eac6533129434f98a6b04a81cbcaf357",
+          "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "eac6533129434f98a6b04a81cbcaf357",
+            "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "DREDGE: The Iron Rig",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-08-28T13:54:51.173Z",
+        "description": "The mysterious workshop on Blackstone Isle is locked tight. Inside are otherworldly creations, products of cruel machinations by the previous occupants. Now they lie idle and abandoned.",
+        "developer": "Team17 Digital Ltd",
+        "developerId": "o-uvtztrtfjdn3xgrwyhbuwwb5z42mbv",
+        "endOfSupport": false,
+        "entitlementName": "3cd5312aba0248afa7d13ce792ccaa14",
+        "entitlementType": "EXECUTABLE",
+        "id": "3cd5312aba0248afa7d13ce792ccaa14",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "DREDGE DREDGE: Blackstone Key Offer",
+            "height": 1440,
+            "md5": "d9a2d789a81c871a112190dd2bb24676",
+            "size": 325395,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-10-09T10:12:44.765Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/068f920aa2e3477db96c60a00aebf8a3/dredge-qxj86.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download DREDGE DREDGE: Blackstone Key Offer",
+            "height": 1600,
+            "md5": "572a63a0be068affa6f6650453cb3cd1",
+            "size": 194881,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-10-09T10:12:44.456Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/068f920aa2e3477db96c60a00aebf8a3/dredge-dxpaw.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-01-13T11:15:06.362Z",
+        "mainGameItem": {
+          "id": "eac6533129434f98a6b04a81cbcaf357",
+          "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "eac6533129434f98a6b04a81cbcaf357",
+            "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "DREDGE: Blackstone Key",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-08-28T13:55:52.633Z",
+        "description": "\"The Pale Reach\" takes your DREDGE adventure into unchartered territory. Explore icy waters that hide more than just fish, sell your discoveries, enhance your boat, and unravel a bitter betrayal, dredging up long-buried mysteries from this frozen land.",
+        "developer": "Team17 Digital Ltd",
+        "developerId": "o-uvtztrtfjdn3xgrwyhbuwwb5z42mbv",
+        "endOfSupport": false,
+        "entitlementName": "f8be7509fbdd491cabe3c9ff6120f54d",
+        "entitlementType": "EXECUTABLE",
+        "id": "f8be7509fbdd491cabe3c9ff6120f54d",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "DREDGE DREDGE: The Pale Reach Offer",
+            "height": 1440,
+            "md5": "b000a08e5e659e4061a0db450946101a",
+            "size": 401815,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-10-09T10:14:43.869Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/068f920aa2e3477db96c60a00aebf8a3/dredge-4jmwm.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download DREDGE DREDGE: The Pale Reach Offer",
+            "height": 1600,
+            "md5": "7d4da040a02013f67e914d4746ad0567",
+            "size": 234407,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-10-09T10:14:44.162Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/068f920aa2e3477db96c60a00aebf8a3/dredge-b2wzx.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-01-13T11:15:06.362Z",
+        "mainGameItem": {
+          "id": "eac6533129434f98a6b04a81cbcaf357",
+          "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "eac6533129434f98a6b04a81cbcaf357",
+            "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "DREDGE: The Pale Reach",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "eac6533129434f98a6b04a81cbcaf357",
+    "entitlementType": "EXECUTABLE",
+    "id": "eac6533129434f98a6b04a81cbcaf357",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "DREDGE Offer",
+        "height": 1440,
+        "md5": "e7f50ab8854eff0c117ed9e89a5da577",
+        "size": 489149,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-09-26T12:42:12.477Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/068f920aa2e3477db96c60a00aebf8a3/dredge-1k3u5.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download DREDGE Offer",
+        "height": 1600,
+        "md5": "96b45cb9d8e328bfab04329ab88d450d",
+        "size": 293526,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-09-26T12:42:13.221Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/068f920aa2e3477db96c60a00aebf8a3/dredge-1tu9m.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-01-13T11:15:06.362Z",
+    "mainGameItemList": [],
+    "namespace": "8b454b47f5544fc6829cf0fed42ebae0",
+    "releaseInfo": [
+      {
+        "appId": "65c25644a2e0444d8766967a008b1d69",
+        "id": "1a1b29dc7ef946edaa9fbf05e6a3d329",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "DREDGE",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "adbb85c9080b4f08958d27ce8ef13114"
+    },
+    "rev": 1
+  }
+}

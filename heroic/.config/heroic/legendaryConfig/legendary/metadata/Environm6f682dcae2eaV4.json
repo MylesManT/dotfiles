@@ -1,0 +1,164 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "Environm6f682dcae2eaV4",
+  "app_title": "Environment Set",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "Environm6f682dcae2eaV4",
+      "asset_id": "Environm6f682dcae2eaV4",
+      "build_version": "5.9.0-59494840+++UE5+Dev-Marketplace-Windows",
+      "catalog_item_id": "a658e1a700b74da3818edaa37afe4406",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "89efe5924d3d467c839449ab6ab52e7f",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "categories": [
+      {
+        "path": "asset-format/game-engine"
+      },
+      {
+        "path": "type/format-item"
+      },
+      {
+        "path": "asset-format/game-engine/unreal-engine"
+      },
+      {
+        "path": "type"
+      },
+      {
+        "path": "asset-format"
+      }
+    ],
+    "creationDate": "2024-10-16T09:36:26.174Z",
+    "customAttributes": {
+      "ListingIdentifier": {
+        "type": "STRING",
+        "value": "7861982c-92d2-43df-a75d-c07a7cee8b24"
+      }
+    },
+    "description": "Environment Set",
+    "developer": "NatureManufacture",
+    "developerId": "o-4ccd097580442c82e887f3201b1ea7",
+    "endOfSupport": false,
+    "entitlementName": "a658e1a700b74da3818edaa37afe4406",
+    "entitlementType": "AUDIENCE",
+    "id": "a658e1a700b74da3818edaa37afe4406",
+    "itemType": "DURABLE",
+    "keyImages": [],
+    "lastModifiedDate": "2026-10-21T09:24:04.221Z",
+    "mainGameItemList": [],
+    "namespace": "89efe5924d3d467c839449ab6ab52e7f",
+    "releaseInfo": [
+      {
+        "appId": "Environmc42701c10ce54f379f9345e4cc0ae87aV1",
+        "compatibleApps": [
+          "UE_4.16",
+          "UE_4.17",
+          "UE_4.18",
+          "UE_4.19",
+          "UE_4.20"
+        ],
+        "dateAdded": "2026-10-21T09:23:42.806Z",
+        "id": "500630218d134c7eb8ad86d0f08e7c15",
+        "platform": [
+          "Windows",
+          "PS4",
+          "Xbox One",
+          "SteamVR / HTC Vive",
+          "Mac"
+        ],
+        "releaseNote": "small fix in fir 1 tree.",
+        "versionTitle": "1.1"
+      },
+      {
+        "appId": "Environmc42701c10ce5V2",
+        "compatibleApps": [
+          "UE_4.21",
+          "UE_4.22",
+          "UE_4.23",
+          "UE_4.24",
+          "UE_4.25",
+          "UE_4.26",
+          "UE_4.27"
+        ],
+        "dateAdded": "2026-10-21T09:23:42.806Z",
+        "id": "3b0f5f6f2e7f4eafa094ce89116420df",
+        "platform": [
+          "Mac",
+          "PS4",
+          "SteamVR / HTC Vive",
+          "Win32",
+          "Windows",
+          "Xbox One"
+        ],
+        "releaseNote": "refreshed materials, crosses and optimisations",
+        "versionTitle": "2"
+      },
+      {
+        "appId": "Environmc42701c10ce5V3",
+        "compatibleApps": [
+          "UE_5.0",
+          "UE_5.1",
+          "UE_5.2",
+          "UE_5.3",
+          "UE_5.4",
+          "UE_5.5",
+          "UE_5.6",
+          "UE_5.7"
+        ],
+        "dateAdded": "2026-10-21T09:23:42.806Z",
+        "id": "7440f8753ca84affbf06dbf523831748",
+        "platform": [
+          "Mac",
+          "PS4",
+          "SteamVR / HTC Vive",
+          "Win32",
+          "Xbox One",
+          "Windows"
+        ],
+        "versionTitle": "1.0 UE5"
+      },
+      {
+        "appId": "Environm6f682dcae2eaV4",
+        "compatibleApps": [
+          "UE_5.8"
+        ],
+        "dateAdded": "2026-10-21T09:23:42.806Z",
+        "id": "77f2b8a78a514a3ea6e89a964fc7d03b",
+        "platform": [
+          "Windows",
+          "Mac",
+          "PS4",
+          "Xbox One",
+          "SteamVR / HTC Vive",
+          "Gear VR",
+          "Nintendo Switch",
+          "HoloLens 2",
+          "Linux",
+          "iOS",
+          "Android",
+          "Oculus"
+        ],
+        "releaseNote": "Optimisation and fixes for 5.8\nNew cross system for trees.",
+        "versionTitle": "UE5.8"
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Environment Set",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

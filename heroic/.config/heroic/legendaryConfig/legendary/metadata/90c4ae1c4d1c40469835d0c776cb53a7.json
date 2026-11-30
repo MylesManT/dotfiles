@@ -1,0 +1,764 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "aonfdi9",
+        "isBase": true,
+        "totalAchievements": 19,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/c4adfe1732346a936b41437d111b1fe1",
+          "name": "ACH_500_LAYERS_USED",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Use 500 layers in the Livery Designer",
+          "unlockedDisplayName": "TSW6: Livery Layer Leader",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/615cd0ab56bbbcad69b6d7e71bd71068"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/a0b44452e5a8bdc56764180b7da9bc10",
+          "name": "ACH_COMPLETED_COLLECTIBLE_SETS_1",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete any set of route tasks",
+          "unlockedDisplayName": "TSW6: Taskmaster",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/489d394fd563429553fadb798fc225ec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/d61b36a7a404758f0203af632c4834ff",
+          "name": "ACH_CREATED_SCENARIOS_COMPLETED_1",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 1 of your created scenarios",
+          "unlockedDisplayName": "TSW6: Quality Assurance",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/fd3de4775bdd7f7c371c415055fc20d2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/765e8cf0b07af8f456a298be9aa8d1fc",
+          "name": "ACH_DISTANCE_DRIVEN_100",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Drive any locomotive for 100 miles within the speed limit",
+          "unlockedDisplayName": "TSW6: Centurion",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/a2d489ac9a621ebc383836539a33abff"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/b3b8b942a7e5b2c0ac63b663b877deb4",
+          "name": "ACH_DISTANCE_DRIVEN_20",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive any locomotive for 20 miles within the speed limit",
+          "unlockedDisplayName": "TSW6: Score!",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/c098248b5a516b83dd8dd23caf60419a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/30e753f23055ac4d9ff52f92d27b348e",
+          "name": "ACH_DISTANCE_DRIVEN_250",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Drive any locomotive for 250 miles within the speed limit",
+          "unlockedDisplayName": "TSW6: Intuition",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/12b1d59f05777faa1fac9c628c2b244e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/0e66fd289d53c1fb367547c47aa790b8",
+          "name": "ACH_DISTANCE_DRIVEN_5",
+          "rarity": {
+            "percent": 47
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive any locomotive for 5 miles within the speed limit",
+          "unlockedDisplayName": "TSW6: Pathfinder",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/627c91f81c4ac505952809629db22534"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/0fc30e46307ce4c76d9eeabd282f077a",
+          "name": "ACH_DISTANCE_DRIVEN_50",
+          "rarity": {
+            "percent": 39
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Drive any locomotive for 50 miles within the speed limit",
+          "unlockedDisplayName": "TSW6: Achieving Gold",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/faf8f89758b5e761b88214cfc9ba44cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/88a9849a371c29f7456e22d1ebf7fc5b",
+          "name": "ACH_DISTANCE_DRIVEN_500",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Drive any locomotive for 500 miles within the speed limit",
+          "unlockedDisplayName": "TSW6: Proclaimer",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/455bb9f0bb99dedc16e89ffe35d89a3c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/297afba93296deab40174f66d2325cc7",
+          "name": "ACH_DRIVER_LEVEL_2",
+          "rarity": {
+            "percent": 70
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Driver Level 2",
+          "unlockedDisplayName": "TSW6: First Step",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/0e4f42f4dfa5ee112eac309093c1d49a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/79ba07670114f02f87cad426c762adde",
+          "name": "ACH_FIRST_BEGINNER_SCENARIO_COMPLETE",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete your first scenario in Beginner Mode",
+          "unlockedDisplayName": "TSW6: First Success",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/5f3e121e44b83890a5d11bbb5e657036"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/24a3f04dda664bd5f10fcce653e9bc99",
+          "name": "ACH_FIRST_EXPERT_SCENARIO_COMPLETE",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete your first scenario in Expert Mode",
+          "unlockedDisplayName": "TSW6: Top Link!",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/a11565d5b6ba238a4162fd48f8934143"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/c001bb274b0fc45601fd2c19e36492ef",
+          "name": "ACH_FIRST_PHOTOMODE_PHOTO",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Capture your first photo using the Photo Mode",
+          "unlockedDisplayName": "TSW6: Trainspotting",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/7128d96e272996391f4c323b0bc43d7a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/dec4ed0a5585ddac435bbafe10593aa3",
+          "name": "ACH_FIRST_STANDARD_SCENARIO_COMPLETE",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete your first scenario in Standard Mode",
+          "unlockedDisplayName": "TSW6: Setting the Standard",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/0d41f844d6373f3c301cd071bd4d583d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/887f152ef0bcf343849a7cf103589f6f",
+          "name": "ACH_RESKINS_CREATED_1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Create your first reskin in the Livery Designer",
+          "unlockedDisplayName": "TSW6: Artist",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/2ccf9a77962e54bd136bc3713664903a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/aa0e1273882ca95fd3c683b0a4762064",
+          "name": "ACH_SCENARIOS_CREATED_1",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Create your first scenario in the Scenario Planner",
+          "unlockedDisplayName": "TSW6: Cunning Plan",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/a8f1136db99120aac7cf05a2683f0745"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/5c9e315b2456a277393245fadd0dc0bd",
+          "name": "ACH_SCENARIO_WITH_LIVERY_COMPLETED_1",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a scenario using your own created livery",
+          "unlockedDisplayName": "TSW6: Exhibitionist",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/2f40a6658fbd85479def38dcbbbc0e02"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/69f0ea91308768ce7c0f83ef710eb68a",
+          "name": "ACH_TUTORIALS_COMPLETED_1",
+          "rarity": {
+            "percent": 77
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 1 Training Module",
+          "unlockedDisplayName": "TSW6: Freshman!",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/0e8b96fc993b569950740941fca20e23"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "EGS_Locked_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/b47e1a1072803fc41307babc46769d5f",
+          "name": "ACH_TUTORIALS_COMPLETED_4",
+          "rarity": {
+            "percent": 47
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 4 Training Modules",
+          "unlockedDisplayName": "TSW6: Graduate",
+          "unlockedIconId": "EGS_Core_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44fb9ce277334d839513e55faaf45d2d/1d34d1fbf2f44d4493fbc39811a5405d/icons/9a3a96e1c8e186b33137ef44529bbaf3"
+        }
+      }
+    ],
+    "namespace": "1d34d1fbf2f44d4493fbc39811a5405d",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 19,
+    "total_product_xp": 1000
+  },
+  "app_name": "90c4ae1c4d1c40469835d0c776cb53a7",
+  "app_title": "Train Sim World\u00ae 6: Bakerloo Line",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "90c4ae1c4d1c40469835d0c776cb53a7",
+      "asset_id": "90c4ae1c4d1c40469835d0c776cb53a7",
+      "build_version": "1.0.1",
+      "catalog_item_id": "4c9310fdb3ea4b7480a4bb9fd99c6912",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "7b57cd3927cf427c9898dfd0402c1dce"
+      },
+      "namespace": "1d34d1fbf2f44d4493fbc39811a5405d",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "addons"
+      }
+    ],
+    "creationDate": "2025-07-14T17:01:38.277Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "TSW6BakerlooLine"
+      }
+    },
+    "description": "Train Sim World\u00ae 6: Bakerloo Line",
+    "developer": "Dovetail Games",
+    "developerId": "o-hsu3hatj83tj7fpcykxyf7tn6ypg3e",
+    "endOfSupport": false,
+    "entitlementName": "4c9310fdb3ea4b7480a4bb9fd99c6912",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "4c9310fdb3ea4b7480a4bb9fd99c6912",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "8a74ce35453f56a9207b8c27e54fe64b",
+        "size": 1004044,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-09-01T17:34:56.961Z",
+        "url": "https://cdn1.epicgames.com/item/1d34d1fbf2f44d4493fbc39811a5405d/EGS_TrainSimWorld6BakerlooLine_DovetailGames_DLC_S1_2560x1440-8a74ce35453f56a9207b8c27e54fe64b",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "54d19696a6b434ed6ec0d8c03b6dab43",
+        "size": 472195,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-09-01T17:34:59.586Z",
+        "url": "https://cdn1.epicgames.com/item/1d34d1fbf2f44d4493fbc39811a5405d/EGS_TrainSimWorld6BakerlooLine_DovetailGames_DLC_S2_1200x1600-54d19696a6b434ed6ec0d8c03b6dab43",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-09-29T15:56:39.606Z",
+    "mainGameItem": {
+      "ageGatings": {},
+      "applicationId": "",
+      "categories": [
+        {
+          "path": "games"
+        },
+        {
+          "path": "applications"
+        }
+      ],
+      "creationDate": "2025-06-24T19:59:23.452Z",
+      "customAttributes": {
+        "CanSkipKoreanIdVerification": {
+          "type": "STRING",
+          "value": "true"
+        },
+        "FolderName": {
+          "type": "STRING",
+          "value": "TrainSimWorld6"
+        },
+        "MonitorPresence": {
+          "type": "STRING",
+          "value": "false"
+        },
+        "PresenceId": {
+          "type": "STRING",
+          "value": "1d34d1fbf2f44d4493fbc39811a5405d"
+        },
+        "RequirementsJson": {
+          "type": "STRING",
+          "value": "[]"
+        }
+      },
+      "description": "Train Sim World \u00ae 6",
+      "developer": "Dovetail Games",
+      "developerId": "o-hsu3hatj83tj7fpcykxyf7tn6ypg3e",
+      "endOfSupport": false,
+      "entitlementName": "c99b26e8175d4a35a3bce7395584b1ec",
+      "entitlementType": "EXECUTABLE",
+      "eulaIds": [
+        "egstore"
+      ],
+      "id": "c99b26e8175d4a35a3bce7395584b1ec",
+      "itemType": "DURABLE",
+      "keyImages": [
+        {
+          "height": 1440,
+          "md5": "dfc533ad1825c9c96235b411d47e989c",
+          "size": 861936,
+          "type": "DieselGameBox",
+          "uploadedDate": "2025-08-08T10:48:27.838Z",
+          "url": "https://cdn1.epicgames.com/item/1d34d1fbf2f44d4493fbc39811a5405d/ND25-NonEdition_2560x1440_2560x1440-dfc533ad1825c9c96235b411d47e989c",
+          "width": 2560
+        },
+        {
+          "height": 1600,
+          "md5": "3392a9da607c287fba7e133be7f59fe1",
+          "size": 645809,
+          "type": "DieselGameBoxTall",
+          "uploadedDate": "2025-08-08T10:48:32.017Z",
+          "url": "https://cdn1.epicgames.com/item/1d34d1fbf2f44d4493fbc39811a5405d/ND25-NonEdition_Box_Art_1200x1600_1200x1600-3392a9da607c287fba7e133be7f59fe1",
+          "width": 1200
+        }
+      ],
+      "lastModifiedDate": "2026-07-13T13:46:11.145Z",
+      "mainGameItemList": [],
+      "namespace": "1d34d1fbf2f44d4493fbc39811a5405d",
+      "releaseInfo": [
+        {
+          "appId": "304499ecade04782a8581623f067658e",
+          "id": "0a0963eb9aed4741a6d51f9764cd8dc0",
+          "platform": [
+            "Windows"
+          ]
+        }
+      ],
+      "requiresSecureAccount": false,
+      "status": "ACTIVE",
+      "title": "Train Sim World \u00ae 6",
+      "unsearchable": true
+    },
+    "mainGameItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "games"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2025-06-24T19:59:23.452Z",
+        "customAttributes": {
+          "CanSkipKoreanIdVerification": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "TrainSimWorld6"
+          },
+          "MonitorPresence": {
+            "type": "STRING",
+            "value": "false"
+          },
+          "PresenceId": {
+            "type": "STRING",
+            "value": "1d34d1fbf2f44d4493fbc39811a5405d"
+          },
+          "RequirementsJson": {
+            "type": "STRING",
+            "value": "[]"
+          }
+        },
+        "description": "Train Sim World \u00ae 6",
+        "developer": "Dovetail Games",
+        "developerId": "o-hsu3hatj83tj7fpcykxyf7tn6ypg3e",
+        "endOfSupport": false,
+        "entitlementName": "c99b26e8175d4a35a3bce7395584b1ec",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "c99b26e8175d4a35a3bce7395584b1ec",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "dfc533ad1825c9c96235b411d47e989c",
+            "size": 861936,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-08-08T10:48:27.838Z",
+            "url": "https://cdn1.epicgames.com/item/1d34d1fbf2f44d4493fbc39811a5405d/ND25-NonEdition_2560x1440_2560x1440-dfc533ad1825c9c96235b411d47e989c",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "3392a9da607c287fba7e133be7f59fe1",
+            "size": 645809,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-08-08T10:48:32.017Z",
+            "url": "https://cdn1.epicgames.com/item/1d34d1fbf2f44d4493fbc39811a5405d/ND25-NonEdition_Box_Art_1200x1600_1200x1600-3392a9da607c287fba7e133be7f59fe1",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-07-13T13:46:11.145Z",
+        "mainGameItemList": [],
+        "namespace": "1d34d1fbf2f44d4493fbc39811a5405d",
+        "releaseInfo": [
+          {
+            "appId": "304499ecade04782a8581623f067658e",
+            "id": "0a0963eb9aed4741a6d51f9764cd8dc0",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Train Sim World \u00ae 6",
+        "unsearchable": true
+      }
+    ],
+    "namespace": "1d34d1fbf2f44d4493fbc39811a5405d",
+    "releaseInfo": [
+      {
+        "appId": "90c4ae1c4d1c40469835d0c776cb53a7",
+        "id": "692ba94ff3af4fa2bb0a81ab21fca44a",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Train Sim World\u00ae 6: Bakerloo Line",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

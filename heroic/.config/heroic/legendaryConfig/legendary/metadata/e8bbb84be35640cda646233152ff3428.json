@@ -1,0 +1,3310 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "4j00oki",
+        "isBase": false,
+        "totalAchievements": 26,
+        "totalXP": 320
+      },
+      {
+        "achievementSetId": "6f45he5",
+        "isBase": true,
+        "totalAchievements": 91,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 10 Ranged Damage and get 3 structures at the same time",
+          "lockedDisplayName": "Advanced Technology",
+          "lockedIconId": "achievement_locked_chal_advanced_technology.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/cee4e9d9411721338636c4623aa0d656",
+          "name": "chal_advanced_technology",
+          "rarity": {
+            "percent": 39
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 10 Ranged Damage and get 3 structures at the same time",
+          "unlockedDisplayName": "Advanced Technology",
+          "unlockedIconId": "achievement_unlocked_chal_advanced_technology.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2a9cb2e92087c1582dfcc368e10d7e20"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 200 Harvesting",
+          "lockedDisplayName": "Agriculture",
+          "lockedIconId": "achievement_locked_chal_agriculture.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/cfc22846ee79c8c07e0c362282174428",
+          "name": "chal_agriculture",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 200 Harvesting",
+          "unlockedDisplayName": "Agriculture",
+          "unlockedIconId": "achievement_unlocked_chal_agriculture.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/df6773560ebbda92ef37c92395fe9c14"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Apprentice",
+          "lockedDisplayName": "Apprentice",
+          "lockedIconId": "achievement_locked_chal_apprentice.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0d0903aee3ce3442b6d9e7c55583ceb0",
+          "name": "chal_apprentice",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Apprentice",
+          "unlockedDisplayName": "Apprentice",
+          "unlockedIconId": "achievement_unlocked_chal_apprentice.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/c13a63d1468b6b24ca6e0a7c722c9bb2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Arms Dealer",
+          "lockedDisplayName": "Arms Dealer",
+          "lockedIconId": "achievement_locked_chal_arms_dealer.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/4f24a82460b20b30799f190e9acf80fe",
+          "name": "chal_arms_dealer",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Arms Dealer",
+          "unlockedDisplayName": "Arms Dealer",
+          "unlockedIconId": "achievement_unlocked_chal_arms_dealer.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e9d3504b789cff24a2770dfb82937425"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Artificer",
+          "lockedDisplayName": "Artificer",
+          "lockedIconId": "achievement_locked_chal_artificer.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/aab0bb10a5d73f4fbd7f792f78586efe",
+          "name": "chal_artificer",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Artificer",
+          "unlockedDisplayName": "Artificer",
+          "unlockedIconId": "achievement_unlocked_chal_artificer.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/c9a216e3642ec13907398e2eacb40af0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Baby",
+          "lockedDisplayName": "Baby",
+          "lockedIconId": "achievement_locked_chal_baby.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6437ce099e409abec7657a137390b50d",
+          "name": "chal_baby",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Baby",
+          "unlockedDisplayName": "Baby",
+          "unlockedIconId": "achievement_unlocked_chal_baby.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6e05a66c1154063165c33c0067a9ee44"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 2 Bait during a run",
+          "lockedDisplayName": "Baited",
+          "lockedIconId": "achievement_locked_chal_baited.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/d963d58e0f9695171748bdc2620d4804",
+          "name": "chal_baited",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get 2 Bait during a run",
+          "unlockedDisplayName": "Baited",
+          "unlockedIconId": "achievement_unlocked_chal_baited.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/7b31076e87d635b09c57a53ba953762b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Have at least 25 enemies burning at the same time",
+          "lockedDisplayName": "Barbecue",
+          "lockedIconId": "achievement_locked_chal_barbecue.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6d46314abcdcdfa5bed757dfaa31870a",
+          "name": "chal_barbecue",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have at least 25 enemies burning at the same time",
+          "unlockedDisplayName": "Barbecue",
+          "unlockedIconId": "achievement_unlocked_chal_barbecue.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/88cc253838fabebfae80fbc3f72ebe0a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Beast Master",
+          "lockedDisplayName": "Beast Master",
+          "lockedIconId": "beast_master_gray_512x512.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/fa71b7be231908d4bab5ef36cf63aad8",
+          "name": "chal_beast_master",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Beast Master",
+          "unlockedDisplayName": "Beast Master",
+          "unlockedIconId": "beast_master_512x512.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e9b7d64657d8bc8f8542537d47e1dee6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Reach 100 % Pickup Range",
+          "lockedDisplayName": "Blind Greed",
+          "lockedIconId": "achievement_locked_chal_blind_greed.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/09dff233cc5049af599c34ce5c2ee379",
+          "name": "chal_blind_greed",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 100 % Pickup Range",
+          "unlockedDisplayName": "Blind Greed",
+          "unlockedIconId": "achievement_unlocked_chal_blind_greed.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/c72328f327b510b8c08748a0dbf679cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 40 % Life Steal",
+          "lockedDisplayName": "Blood Drinker",
+          "lockedIconId": "achievement_locked_chal_blood_drinker.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/bd30a9066fdf3b6fd07cbcd2841cfb7e",
+          "name": "chal_blood_drinker",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 40 % Life Steal",
+          "unlockedDisplayName": "Blood Drinker",
+          "unlockedIconId": "achievement_unlocked_chal_blood_drinker.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/56053244b316f989bc3bd7c5332d3dea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 3 tier IV weapons at once",
+          "lockedDisplayName": "Bourgeoisie",
+          "lockedIconId": "achievement_locked_chal_bourgeoisie.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/f83adc016bd818723f437f58b2e001a5",
+          "name": "chal_bourgeoisie",
+          "rarity": {
+            "percent": 52
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get 3 tier IV weapons at once",
+          "unlockedDisplayName": "Bourgeoisie",
+          "unlockedIconId": "achievement_unlocked_chal_bourgeoisie.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/c19eec303e9eb3706b1f4dc02b5f118f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Brawler",
+          "lockedDisplayName": "Brawler",
+          "lockedIconId": "achievement_locked_chal_brawler.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/60fca15b2a2ed09860cfb190062fc291",
+          "name": "chal_brawler",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Brawler",
+          "unlockedDisplayName": "Brawler",
+          "unlockedIconId": "achievement_unlocked_chal_brawler.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/156c3207a171e36b42622da71f9fb50f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Buccaneer",
+          "lockedDisplayName": "Buccaneer",
+          "lockedIconId": "achievement_locked_chal_buccaneer.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/1a37ee7504cf18f5497e2b9d348d45a5",
+          "name": "chal_buccaneer",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Buccaneer",
+          "unlockedDisplayName": "Buccaneer",
+          "unlockedIconId": "achievement_unlocked_chal_buccaneer.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/977815d493a6a03a42347eac9fabf0c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Builder",
+          "lockedDisplayName": "Builder",
+          "lockedIconId": "achievement_locked_chal_builder.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2da8454050856afd3bc83773b72b82d4",
+          "name": "chal_builder",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Builder",
+          "unlockedDisplayName": "Builder",
+          "unlockedIconId": "achievement_unlocked_chal_builder.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/73cd8b9732b72d54fb736c171ddbb61d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Bull",
+          "lockedDisplayName": "Bull",
+          "lockedIconId": "achievement_locked_chal_bull.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/4cbb012b9c3825f5595ea4560c370f30",
+          "name": "chal_bull",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Bull",
+          "unlockedDisplayName": "Bull",
+          "unlockedIconId": "achievement_unlocked_chal_bull.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/b67419c4a588ebcd6905a7012634a1cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Captain",
+          "lockedDisplayName": "Captain",
+          "lockedIconId": "achievement_locked_chal_captain.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/9d0a6f23cb3174263d1bf9ef8b6bf828",
+          "name": "chal_captain",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Captain",
+          "unlockedDisplayName": "Captain",
+          "unlockedIconId": "achievement_unlocked_chal_captain.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/727ca8fe68340dce280b7923298ca5e4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Kill 1000 enemies that are more than 700 range away from you",
+          "lockedDisplayName": "Cautious",
+          "lockedIconId": "achievement_locked_chal_cautious.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/a78c2cc507705bbe1e87b191b32a48b3",
+          "name": "chal_cautious",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 1000 enemies that are more than 700 range away from you",
+          "unlockedDisplayName": "Cautious",
+          "unlockedIconId": "achievement_unlocked_chal_cautious.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e1b1edad8e12cf21cf7a4e7eae05ac59"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Chef",
+          "lockedDisplayName": "Chef",
+          "lockedIconId": "achievement_locked_chal_chef.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/1d3ad347e912f83c17ef64f113f40f86",
+          "name": "chal_chef",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Chef",
+          "unlockedDisplayName": "Chef",
+          "unlockedIconId": "achievement_unlocked_chal_chef.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e5a0f93d5a4bb55a05e8875e6e032b23"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Chunky",
+          "lockedDisplayName": "Chunky",
+          "lockedIconId": "achievement_locked_chal_chunky.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/52ed346e73d0960d541587437f9bd3af",
+          "name": "chal_chunky",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Chunky",
+          "unlockedDisplayName": "Chunky",
+          "unlockedIconId": "achievement_unlocked_chal_chunky.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/19f6f7cc9280285f9ed45f076995f515"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Crazy",
+          "lockedDisplayName": "Crazy",
+          "lockedIconId": "achievement_locked_chal_crazy.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0d4dcd0f2b360b33bc8eb97b95341ebb",
+          "name": "chal_crazy",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Crazy",
+          "unlockedDisplayName": "Crazy",
+          "unlockedIconId": "achievement_unlocked_chal_crazy.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/620cc4f0fcc2f5b77af9c77fa9fc8a4b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Creature",
+          "lockedDisplayName": "Creature",
+          "lockedIconId": "achievement_locked_chal_creature.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/a249717dd91b5c8f105746f24a432c27",
+          "name": "chal_creature",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Creature",
+          "unlockedDisplayName": "Creature",
+          "unlockedIconId": "achievement_unlocked_chal_creature.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/eda378e51b212b7fb02144c1dad1fa20"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Cryptid",
+          "lockedDisplayName": "Cryptid",
+          "lockedIconId": "achievement_locked_chal_cryptid.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/ad4b4d529ac5b33f1a7f5c8e81af5b22",
+          "name": "chal_cryptid",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Cryptid",
+          "unlockedDisplayName": "Cryptid",
+          "unlockedIconId": "achievement_unlocked_chal_cryptid.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/7d1a1a2063b197f8c570f27a828448fd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Curious",
+          "lockedDisplayName": "Curious",
+          "lockedIconId": "achievement_locked_chal_curious.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/56b4558482ac328b527a7de56b2992a0",
+          "name": "chal_curious",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Curious",
+          "unlockedDisplayName": "Curious",
+          "unlockedIconId": "achievement_unlocked_chal_curious.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2db55565d88e29831c46534cae6d8e93"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Cyborg",
+          "lockedDisplayName": "Cyborg",
+          "lockedIconId": "achievement_locked_chal_cyborg.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2e242a7ebdf4fbecc77d986b63a23259",
+          "name": "chal_cyborg",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Cyborg",
+          "unlockedDisplayName": "Cyborg",
+          "unlockedIconId": "achievement_unlocked_chal_cyborg.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/3a545673a8cb72b37ee8efc0eeffdd49"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Demon",
+          "lockedDisplayName": "Demon",
+          "lockedIconId": "achievement_locked_chal_demon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/1b45faf46cdf26c1957bf9cbb4731eb3",
+          "name": "chal_demon",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Demon",
+          "unlockedDisplayName": "Demon",
+          "unlockedIconId": "achievement_unlocked_chal_demon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/9baf8e819a4c3a7208330ea20965ce77"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run in Danger 0",
+          "lockedDisplayName": "Danger 0",
+          "lockedIconId": "achievement_locked_chal_difficulty_0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/aaec8a9e0fc74ebb831b2665c8be3316",
+          "name": "chal_difficulty_0",
+          "rarity": {
+            "percent": 47
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run in Danger 0",
+          "unlockedDisplayName": "Danger 0",
+          "unlockedIconId": "achievement_unlocked_chal_difficulty_0.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/837cc8e09fdcb0fe47d0186a5660df25"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run in Danger 1",
+          "lockedDisplayName": "Danger 1",
+          "lockedIconId": "achievement_locked_chal_difficulty_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/034a805e664caf6554552adae98bf35e",
+          "name": "chal_difficulty_1",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run in Danger 1",
+          "unlockedDisplayName": "Danger 1",
+          "unlockedIconId": "achievement_unlocked_chal_difficulty_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2d60f35fb2dd15ee3d2d821e9893a72e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run in Danger 2",
+          "lockedDisplayName": "Danger 2",
+          "lockedIconId": "achievement_locked_chal_difficulty_2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/5f073685ddb301b37ca863759fee7ef2",
+          "name": "chal_difficulty_2",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run in Danger 2",
+          "unlockedDisplayName": "Danger 2",
+          "unlockedIconId": "achievement_unlocked_chal_difficulty_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/57c07c551c1513425929925af47380a8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run in Danger 3",
+          "lockedDisplayName": "Danger 3",
+          "lockedIconId": "achievement_locked_chal_difficulty_3.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/43bcf52b8d43910de0f584d29446782e",
+          "name": "chal_difficulty_3",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Win a run in Danger 3",
+          "unlockedDisplayName": "Danger 3",
+          "unlockedIconId": "achievement_unlocked_chal_difficulty_3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/5385152235dbddca6e64d5f4ee320dad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run in Danger 4",
+          "lockedDisplayName": "Danger 4",
+          "lockedIconId": "achievement_locked_chal_difficulty_4.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2bf955766db7db7395b4340dd0e86f0b",
+          "name": "chal_difficulty_4",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Win a run in Danger 4",
+          "unlockedDisplayName": "Danger 4",
+          "unlockedIconId": "achievement_unlocked_chal_difficulty_4.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/ed8d1c16cf68972d374e3bc355a746d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run in Danger 5",
+          "lockedDisplayName": "Danger 5",
+          "lockedIconId": "achievement_locked_chal_difficulty_5.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/b5d244190bc103515ea622fa31a58717",
+          "name": "chal_difficulty_5",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Win a run in Danger 5",
+          "unlockedDisplayName": "Danger 5",
+          "unlockedIconId": "achievement_unlocked_chal_difficulty_5.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/73be892a40e835e5a363a8a84b7bec2e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run in Nightmare",
+          "lockedDisplayName": "Nightmare",
+          "lockedIconId": "nightmare_gray_256x256.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2d3f4321955b471cbf4cc67f62bdd2ec",
+          "name": "chal_difficulty_6",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Win a run in Nightmare",
+          "unlockedDisplayName": "Nightmare",
+          "unlockedIconId": "nightmare_256x256.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/7bc79a5dbf21e96502c359b936797497"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Diver",
+          "lockedDisplayName": "Diver",
+          "lockedIconId": "achievement_locked_chal_diver.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/57626f8e53698162d36bbcb74a94ffe2",
+          "name": "chal_diver",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Diver",
+          "unlockedDisplayName": "Diver",
+          "unlockedIconId": "achievement_unlocked_chal_diver.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/eca562c671eccc4675213a0ad0f139b1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Doctor",
+          "lockedDisplayName": "Doctor",
+          "lockedIconId": "achievement_locked_chal_doctor.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/62a0f73f097a399f4df68325f47cd9f9",
+          "name": "chal_doctor",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Doctor",
+          "unlockedDisplayName": "Doctor",
+          "unlockedIconId": "achievement_unlocked_chal_doctor.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/985e52f798ca37a7e00c8636079d1464"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Druid",
+          "lockedDisplayName": "Druid",
+          "lockedIconId": "achievement_locked_chal_druid.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/b0a6def0160298dd682ad481fa33407c",
+          "name": "chal_druid",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Druid",
+          "unlockedDisplayName": "Druid",
+          "unlockedIconId": "achievement_unlocked_chal_druid.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/5140db4607d160b4178d8543a56e44ae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Dwarf",
+          "lockedDisplayName": "Dwarf",
+          "lockedIconId": "achievement_locked_chal_dwarf.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/cbbf60e3f433c1cfe0d3b0f7976668b3",
+          "name": "chal_dwarf",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Dwarf",
+          "unlockedDisplayName": "Dwarf",
+          "unlockedIconId": "achievement_unlocked_chal_dwarf.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/9b860dedf9bc7bef0b33976af6c56bfa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach -5 HP Regeneration",
+          "lockedDisplayName": "Dying",
+          "lockedIconId": "achievement_locked_chal_dying.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/131c3b432542f51ce6177078b39ee8fa",
+          "name": "chal_dying",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach -5 HP Regeneration",
+          "unlockedDisplayName": "Dying",
+          "unlockedIconId": "achievement_unlocked_chal_dying.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/3a6764227fd9c25f2d742bd2af87c16c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Engineer",
+          "lockedDisplayName": "Engineer",
+          "lockedIconId": "achievement_locked_chal_engineer.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/7537dd41751475bbff0aaa3bdee03e77",
+          "name": "chal_engineer",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Engineer",
+          "unlockedDisplayName": "Engineer",
+          "unlockedIconId": "achievement_unlocked_chal_engineer.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/328624432ded10be6b61dbb94717197d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Entrepreneur",
+          "lockedDisplayName": "Entrepreneur",
+          "lockedIconId": "achievement_locked_chal_entrepreneur.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/a24fb1685abb5cf30012b03fd802696e",
+          "name": "chal_entrepreneur",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Entrepreneur",
+          "unlockedDisplayName": "Entrepreneur",
+          "unlockedIconId": "achievement_unlocked_chal_entrepreneur.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2482120ed8cf0d9afed3b380a9a44213"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have 6 different weapons at once",
+          "lockedDisplayName": "Experimentation",
+          "lockedIconId": "achievement_locked_chal_experimentation.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6cf4bb886360c2e2c413287944dc2244",
+          "name": "chal_experimentation",
+          "rarity": {
+            "percent": 69
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have 6 different weapons at once",
+          "unlockedDisplayName": "Experimentation",
+          "unlockedIconId": "achievement_unlocked_chal_experimentation.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e81d40c907e86157864ddbdb040ec2ee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Explorer",
+          "lockedDisplayName": "Explorer",
+          "lockedIconId": "achievement_locked_chal_explorer.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/be957c02350226eabee3ff69801a19e4",
+          "name": "chal_explorer",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Explorer",
+          "unlockedDisplayName": "Explorer",
+          "unlockedIconId": "achievement_unlocked_chal_explorer.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e86717a8cad20952753d7f8c705b0991"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Farmer",
+          "lockedDisplayName": "Farmer",
+          "lockedIconId": "achievement_locked_chal_farmer.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0dd758c957b6c1086c683d55b722b6c4",
+          "name": "chal_farmer",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Farmer",
+          "unlockedDisplayName": "Farmer",
+          "unlockedIconId": "achievement_unlocked_chal_farmer.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/21de925adf508e121d89572b4b0291cf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 50 % Speed",
+          "lockedDisplayName": "Fast",
+          "lockedIconId": "achievement_locked_chal_fast.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6c4317e29c23d45ac407a601a1be90e6",
+          "name": "chal_fast",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 50 % Speed",
+          "unlockedDisplayName": "Fast",
+          "unlockedIconId": "achievement_unlocked_chal_fast.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/afac6bf038dc1a261912abc28497c1ad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach level 10 before wave 6",
+          "lockedDisplayName": "Fast Learner",
+          "lockedIconId": "achievement_locked_chal_fast_learner.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/b6372e83502727c26c11ce4f93b81d78",
+          "name": "chal_fast_learner",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach level 10 before wave 6",
+          "unlockedDisplayName": "Fast Learner",
+          "unlockedIconId": "achievement_unlocked_chal_fast_learner.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6b38e8a2e09c7346dff600970fa1be81"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 15 enemies with a single explosion",
+          "lockedDisplayName": "Fireworks",
+          "lockedIconId": "achievement_locked_chal_fireworks.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/485be8ed66a5782b597bf5bf65d56e91",
+          "name": "chal_fireworks",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 15 enemies with a single explosion",
+          "unlockedDisplayName": "Fireworks",
+          "unlockedIconId": "achievement_unlocked_chal_fireworks.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/c61e0786d4931f6a558e25ed976eb9c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Fisherman",
+          "lockedDisplayName": "Fisherman",
+          "lockedIconId": "achievement_locked_chal_fisherman.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0f3a0816d4954fbec7566c2cb46ef475",
+          "name": "chal_fisherman",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Fisherman",
+          "unlockedDisplayName": "Fisherman",
+          "unlockedIconId": "achievement_unlocked_chal_fisherman.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/f9e50d49264315ff19da3fc7cc67aed2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a wave with 10 or more living trees",
+          "lockedDisplayName": "Forest",
+          "lockedIconId": "achievement_locked_chal_forest.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/3fb67602b188525fbae86b1e46dffbe6",
+          "name": "chal_forest",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a wave with 10 or more living trees",
+          "unlockedDisplayName": "Forest",
+          "unlockedIconId": "achievement_unlocked_chal_forest.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/f1f5504d2b1e6a20d28c6a691d5e79e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Gangster",
+          "lockedDisplayName": "Gangster",
+          "lockedIconId": "achievement_locked_chal_gangster.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/3de015b10c8ff908e532c771cc7bdbe1",
+          "name": "chal_gangster",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Gangster",
+          "unlockedDisplayName": "Gangster",
+          "unlockedIconId": "achievement_unlocked_chal_gangster.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/67a414087c1acb2ba5a470b18df99320"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 300 materials",
+          "lockedDisplayName": "Gatherer 1",
+          "lockedIconId": "achievement_locked_chal_gatherer_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/408d14b2d5b47525da00910cd9ec2e66",
+          "name": "chal_gatherer_1",
+          "rarity": {
+            "percent": 94
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 300 materials",
+          "unlockedDisplayName": "Gatherer 1",
+          "unlockedIconId": "achievement_unlocked_chal_gatherer_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/eb49966505cfb50311afdaf4731aa5b2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 2000 materials",
+          "lockedDisplayName": "Gatherer 2",
+          "lockedIconId": "achievement_locked_chal_gatherer_2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/8d510295d7c04dcda99f1d1d818a3547",
+          "name": "chal_gatherer_2",
+          "rarity": {
+            "percent": 75
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 2000 materials",
+          "unlockedDisplayName": "Gatherer 2",
+          "unlockedIconId": "achievement_unlocked_chal_gatherer_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/8557a4c44378fe06918610171277b1fb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 5000 materials",
+          "lockedDisplayName": "Gatherer 3",
+          "lockedIconId": "achievement_locked_chal_gatherer_3.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2250267bf47bbc827021d869433fa284",
+          "name": "chal_gatherer_3",
+          "rarity": {
+            "percent": 59
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 5000 materials",
+          "unlockedDisplayName": "Gatherer 3",
+          "unlockedIconId": "achievement_unlocked_chal_gatherer_3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/8633f045ec0d32add58c6c96f24e255e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 10000 materials",
+          "lockedDisplayName": "Gatherer 4",
+          "lockedIconId": "achievement_locked_chal_gatherer_4.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/312e06396168951790958c94ddd94f11",
+          "name": "chal_gatherer_4",
+          "rarity": {
+            "percent": 48
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 10000 materials",
+          "unlockedDisplayName": "Gatherer 4",
+          "unlockedIconId": "achievement_unlocked_chal_gatherer_4.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/39ca7ad72c47d297c97c56d432f007fb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 20000 materials",
+          "lockedDisplayName": "Gatherer 5",
+          "lockedIconId": "achievement_locked_chal_gatherer_5.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/419ea23ca97cd5c6da9b27a6bd65e66c",
+          "name": "chal_gatherer_5",
+          "rarity": {
+            "percent": 37
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 20000 materials",
+          "unlockedDisplayName": "Gatherer 5",
+          "unlockedIconId": "achievement_unlocked_chal_gatherer_5.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/14927661f0e7df8f938987a153238f92"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Generalist",
+          "lockedDisplayName": "Generalist",
+          "lockedIconId": "achievement_locked_chal_generalist.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/d58b492aaa7555d7b84a645b9c88ccae",
+          "name": "chal_generalist",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Generalist",
+          "unlockedDisplayName": "Generalist",
+          "unlockedIconId": "achievement_unlocked_chal_generalist.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/d043ff8f20e09542886c1607c485c443"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Ghost",
+          "lockedDisplayName": "Ghost",
+          "lockedIconId": "achievement_locked_chal_ghost.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/3c7b97f7ec4497946e098bf87318a47e",
+          "name": "chal_ghost",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Ghost",
+          "unlockedDisplayName": "Ghost",
+          "unlockedIconId": "achievement_unlocked_chal_ghost.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/98938fd6cfbba7b83b7cb6d0845b1b2d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill a boss or an elite in less than 15 seconds",
+          "lockedDisplayName": "Giant Slayer",
+          "lockedIconId": "achievement_locked_chal_giant_slayer.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/8434063fcd61adc3de318034bd5fc131",
+          "name": "chal_giant_slayer",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill a boss or an elite in less than 15 seconds",
+          "unlockedDisplayName": "Giant Slayer",
+          "unlockedIconId": "achievement_unlocked_chal_giant_slayer.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/4bdf3c8d669b10f234394e53537d03af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Gladiator",
+          "lockedDisplayName": "Gladiator",
+          "lockedIconId": "achievement_locked_chal_gladiator.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/f9f7b903ce235178c504dd86fbbbadb0",
+          "name": "chal_gladiator",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Gladiator",
+          "unlockedDisplayName": "Gladiator",
+          "unlockedIconId": "achievement_unlocked_chal_gladiator.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6dfc8073c4d2c3dffad2cc78a53116be"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Glutton",
+          "lockedDisplayName": "Glutton",
+          "lockedIconId": "achievement_locked_chal_glutton.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/d9f9a201921946d1eeccef94af20794d",
+          "name": "chal_glutton",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Glutton",
+          "unlockedDisplayName": "Glutton",
+          "unlockedIconId": "achievement_unlocked_chal_glutton.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/75b4c6eae0fd32a145cbe3e79caca3c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Golem",
+          "lockedDisplayName": "Golem",
+          "lockedIconId": "achievement_locked_chal_golem.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/4ba84559a4b78f4868e95fec38eeafe3",
+          "name": "chal_golem",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Golem",
+          "unlockedDisplayName": "Golem",
+          "unlockedIconId": "achievement_unlocked_chal_golem.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e4fcf078c601669887f988777ef6ef97"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 60 % Dodge",
+          "lockedDisplayName": "Hallucination",
+          "lockedIconId": "achievement_locked_chal_hallucination.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2abbd7d5f83feb01f9c19de62b698fed",
+          "name": "chal_hallucination",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 60 % Dodge",
+          "unlockedDisplayName": "Hallucination",
+          "unlockedIconId": "achievement_unlocked_chal_hallucination.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/3cc3b1eff9fcd492ebfad011e0b4eb0b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Collect 250 consumables by the end of wave 20",
+          "lockedDisplayName": "Herbalist",
+          "lockedIconId": "achievement_locked_chal_herbalist.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2279bec93ff7d9b125c0d7742132b2ce",
+          "name": "chal_herbalist",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 250 consumables by the end of wave 20",
+          "unlockedDisplayName": "Herbalist",
+          "unlockedIconId": "achievement_unlocked_chal_herbalist.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/a2862759ddf93b55f4de295ad9458090"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Hiker",
+          "lockedDisplayName": "Hiker",
+          "lockedIconId": "achievement_locked_chal_hiker.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/b72ed378f96e89e57fd99f60e9940d17",
+          "name": "chal_hiker",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Hiker",
+          "unlockedDisplayName": "Hiker",
+          "unlockedIconId": "achievement_unlocked_chal_hiker.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/aeaaa6d53a3ee15c261d406aee820a89"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hold 3000 materials",
+          "lockedDisplayName": "Hoarder",
+          "lockedIconId": "achievement_locked_chal_hoarder.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/946dd1ebfbc5157ec12955f4910ca329",
+          "name": "chal_hoarder",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hold 3000 materials",
+          "unlockedDisplayName": "Hoarder",
+          "unlockedIconId": "achievement_unlocked_chal_hoarder.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/22082013b578b3d9b02c281b70a4d2ae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pick up 20 consumables during a run",
+          "lockedDisplayName": "Hungry",
+          "lockedIconId": "achievement_locked_chal_hungry.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6f72b9f6a0563088533ca8ec3ae7c97e",
+          "name": "chal_hungry",
+          "rarity": {
+            "percent": 90
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pick up 20 consumables during a run",
+          "unlockedDisplayName": "Hungry",
+          "unlockedIconId": "achievement_unlocked_chal_hungry.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/ece7ac137565c7d73b70b4d825b4042c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Hunter",
+          "lockedDisplayName": "Hunter",
+          "lockedIconId": "achievement_locked_chal_hunter.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/b4ec2fafd4f5cebb24f48d3fcbcc5df0",
+          "name": "chal_hunter",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Hunter",
+          "unlockedDisplayName": "Hunter",
+          "unlockedIconId": "achievement_unlocked_chal_hunter.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0612cca11dbc95c57e53607aaa0fbc99"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Jack",
+          "lockedDisplayName": "Jack",
+          "lockedIconId": "achievement_locked_chal_jack.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0627fc7cd5843d82ae0495c5770ae540",
+          "name": "chal_jack",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Jack",
+          "unlockedDisplayName": "Jack",
+          "unlockedIconId": "achievement_unlocked_chal_jack.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e5c643dc3e2199b3405880c975333c0a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with King",
+          "lockedDisplayName": "King",
+          "lockedIconId": "achievement_locked_chal_king.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/a69abd5a8da4f08e75784cf563705cdf",
+          "name": "chal_king",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with King",
+          "unlockedDisplayName": "King",
+          "unlockedIconId": "achievement_unlocked_chal_king.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/232ff5090acccea4fd35a23866144c26"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Knight",
+          "lockedDisplayName": "Knight",
+          "lockedIconId": "achievement_locked_chal_knight.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/b51eb7d4a9e1fa6d726edc4886fc5c4a",
+          "name": "chal_knight",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Knight",
+          "unlockedDisplayName": "Knight",
+          "unlockedIconId": "achievement_unlocked_chal_knight.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/7e02a73a6472eac2d3261aad7f188e84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Lich",
+          "lockedDisplayName": "Lich",
+          "lockedIconId": "achievement_locked_chal_lich.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/dfc69b580d2a51d984e33d91afe665b1",
+          "name": "chal_lich",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Lich",
+          "unlockedDisplayName": "Lich",
+          "unlockedIconId": "achievement_unlocked_chal_lich.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/10d8db7338720da4d13dc74f2b9e46b5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Loud",
+          "lockedDisplayName": "Loud",
+          "lockedIconId": "achievement_locked_chal_loud.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/d2d6c0b7af23090ac0248974e581e8cc",
+          "name": "chal_loud",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Loud",
+          "unlockedDisplayName": "Loud",
+          "unlockedIconId": "achievement_unlocked_chal_loud.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/43862dcd75e94656cb21b2829f49f461"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Lucky",
+          "lockedDisplayName": "Lucky",
+          "lockedIconId": "achievement_locked_chal_lucky.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6ae0c917dedbad7fae99a3104e8be5c0",
+          "name": "chal_lucky",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Lucky",
+          "unlockedDisplayName": "Lucky",
+          "unlockedIconId": "achievement_unlocked_chal_lucky.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/a450b25bbef9d1b1fdfbedd14c6d8c60"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 50 trees",
+          "lockedDisplayName": "Lumberjack",
+          "lockedIconId": "achievement_locked_chal_lumberjack.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/423172f16f326b801024915f7c024dfd",
+          "name": "chal_lumberjack",
+          "rarity": {
+            "percent": 68
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 50 trees",
+          "unlockedDisplayName": "Lumberjack",
+          "unlockedIconId": "achievement_unlocked_chal_lumberjack.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/330119a0446cd0db1074594572ad038b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Mage",
+          "lockedDisplayName": "Mage",
+          "lockedIconId": "achievement_locked_chal_mage.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/fd4ace45f109786935b113eb6ccad3b2",
+          "name": "chal_mage",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Mage",
+          "unlockedDisplayName": "Mage",
+          "unlockedIconId": "achievement_unlocked_chal_mage.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/7c9823d7d7aba18c6107dc719d18524f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 10 Elemental Damage and get 3 structures at the same time",
+          "lockedDisplayName": "Magic and Machinery",
+          "lockedIconId": "achievement_locked_chal_magic_and_machinery.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/f5129bd37b1ce6f9482dde2757a3e935",
+          "name": "chal_magic_and_machinery",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 10 Elemental Damage and get 3 structures at the same time",
+          "unlockedDisplayName": "Magic and Machinery",
+          "unlockedIconId": "achievement_unlocked_chal_magic_and_machinery.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6950a9f39f5de1c275abed81865844b3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Masochist",
+          "lockedDisplayName": "Masochist",
+          "lockedIconId": "achievement_locked_chal_masochist.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/90ce9a58c96edb7814cf37c3aa922107",
+          "name": "chal_masochist",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Masochist",
+          "unlockedDisplayName": "Masochist",
+          "unlockedIconId": "achievement_unlocked_chal_masochist.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/5295b9f599aa07f1776ad8bea648babc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Heal 200 HP in one wave",
+          "lockedDisplayName": "Medicine",
+          "lockedIconId": "achievement_locked_chal_medicine.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/9ba2d92d0e7d48752bf0c34bdd8dc9f6",
+          "name": "chal_medicine",
+          "rarity": {
+            "percent": 36
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Heal 200 HP in one wave",
+          "unlockedDisplayName": "Medicine",
+          "unlockedIconId": "achievement_unlocked_chal_medicine.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/1da735d887d9dd853e1c179f39fa4833"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Multitasker",
+          "lockedDisplayName": "Multitasker",
+          "lockedIconId": "achievement_locked_chal_multitasker.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/10b9df67f456912cd74e2077b1b87021",
+          "name": "chal_multitasker",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Multitasker",
+          "unlockedDisplayName": "Multitasker",
+          "unlockedIconId": "achievement_unlocked_chal_multitasker.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/8cd972bac3698a473445b2380ad00b95"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Mutant",
+          "lockedDisplayName": "Mutant",
+          "lockedIconId": "achievement_locked_chal_mutant.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/431f1bde3458ec1340c8d7d5dcf2cf5c",
+          "name": "chal_mutant",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Mutant",
+          "unlockedDisplayName": "Mutant",
+          "unlockedIconId": "achievement_unlocked_chal_mutant.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e7a5f98f8f53f2fbfa534708bd7310a6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Ogre",
+          "lockedDisplayName": "Ogre",
+          "lockedIconId": "achievement_locked_chal_ogre.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/07aba2e889dfdb0271150f833403caeb",
+          "name": "chal_ogre",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Ogre",
+          "unlockedDisplayName": "Ogre",
+          "unlockedIconId": "achievement_unlocked_chal_ogre.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/caf17d426053bc6374f9cfe1a4bd4130"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Old",
+          "lockedDisplayName": "Old",
+          "lockedIconId": "achievement_locked_chal_old.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/198da930cc27d5c3f448be77f7b3c2b3",
+          "name": "chal_old",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Old",
+          "unlockedDisplayName": "Old",
+          "unlockedIconId": "achievement_unlocked_chal_old.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/f62ec5fc751177fdfba3a839ce2e8ff9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with One-Armed",
+          "lockedDisplayName": "One-Armed",
+          "lockedIconId": "achievement_locked_chal_one_arm.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/1797a8544a6c8d2877fd543929db3a8f",
+          "name": "chal_one_arm",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with One-Armed",
+          "unlockedDisplayName": "One-Armed",
+          "unlockedIconId": "achievement_unlocked_chal_one_arm.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/fd98fa51fb38106f84b9002c41d696c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Deal 1000 damage to an enemy in a single hit",
+          "lockedDisplayName": "Overkill",
+          "lockedIconId": "achievement_locked_chal_overkill.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/04efc133494cae79b11d820ca623e02f",
+          "name": "chal_overkill",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deal 1000 damage to an enemy in a single hit",
+          "unlockedDisplayName": "Overkill",
+          "unlockedIconId": "achievement_unlocked_chal_overkill.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/f1c2cbcd86a4afcd20bb4b2718c0e5d1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Pacifist",
+          "lockedDisplayName": "Pacifist",
+          "lockedIconId": "achievement_locked_chal_pacifist.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/32bd5e1d6e3f3ef0c07071274be7ad53",
+          "name": "chal_pacifist",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Pacifist",
+          "unlockedDisplayName": "Pacifist",
+          "unlockedIconId": "achievement_unlocked_chal_pacifist.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/a26983cc881f1a09ba319a16cbc30a5d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 300 Range",
+          "lockedDisplayName": "Perfect Vision",
+          "lockedIconId": "achievement_locked_chal_perfect_vision.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/a1cd1a6cbe646e27fd2a03b7157847fc",
+          "name": "chal_perfect_vision",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 300 Range",
+          "unlockedDisplayName": "Perfect Vision",
+          "unlockedIconId": "achievement_unlocked_chal_perfect_vision.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/12e0a41cc17c9f0c94e8c63574e57224"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Ranger",
+          "lockedDisplayName": "Ranger",
+          "lockedIconId": "achievement_locked_chal_ranger.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/d6651ea5e2e68830744cdc1faaae5764",
+          "name": "chal_ranger",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Ranger",
+          "unlockedDisplayName": "Ranger",
+          "unlockedIconId": "achievement_unlocked_chal_ranger.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0e1e1b40c09fbc8a90a8d80ab5f063ae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a wave with 1 HP",
+          "lockedDisplayName": "Reckless",
+          "lockedIconId": "achievement_locked_chal_reckless.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/1cea9ddab914592b73291de4d2f254f2",
+          "name": "chal_reckless",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a wave with 1 HP",
+          "unlockedDisplayName": "Reckless",
+          "unlockedIconId": "achievement_unlocked_chal_reckless.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/72a7040ef2e1073a95bc9b209c31a031"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recycle 12 weapons during a run",
+          "lockedDisplayName": "Recycling",
+          "lockedIconId": "achievement_locked_chal_recycling.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/111be19ace0762a225c22b6780886deb",
+          "name": "chal_recycling",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recycle 12 weapons during a run",
+          "unlockedDisplayName": "Recycling",
+          "unlockedIconId": "achievement_unlocked_chal_recycling.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/4fe7a4e18ed65a966b698fc6cab40212"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Renegade",
+          "lockedDisplayName": "Renegade",
+          "lockedIconId": "achievement_locked_chal_renegade.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/3c7ab6b7b2efa5e25945b153120de58a",
+          "name": "chal_renegade",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Renegade",
+          "unlockedDisplayName": "Renegade",
+          "unlockedIconId": "achievement_unlocked_chal_renegade.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2b3fc7caa9a29ca2fda9cd87fc70f999"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 100 Max HP",
+          "lockedDisplayName": "Robust",
+          "lockedIconId": "achievement_locked_chal_robust.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/28915b856416c15f7ab58a472d9ea1cd",
+          "name": "chal_robust",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 100 Max HP",
+          "unlockedDisplayName": "Robust",
+          "unlockedIconId": "achievement_unlocked_chal_robust.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/300bb227e4e0ab34f77f2b3c38869bc9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Romantic",
+          "lockedDisplayName": "Romantic",
+          "lockedIconId": "achievement_locked_chal_romantic.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/01fc1d8596dfca3266d2803d03018b3e",
+          "name": "chal_romantic",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Romantic",
+          "unlockedDisplayName": "Romantic",
+          "unlockedIconId": "achievement_unlocked_chal_romantic.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/ba56c69a30d79e814c1e7ba6dd6f0bad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Die for the first time",
+          "lockedDisplayName": "Rookie",
+          "lockedIconId": "achievement_locked_chal_rookie.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/14dd030304ce5bfd2f37aa2281ccf7ae",
+          "name": "chal_rookie",
+          "rarity": {
+            "percent": 91
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Die for the first time",
+          "unlockedDisplayName": "Rookie",
+          "unlockedIconId": "achievement_unlocked_chal_rookie.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/1a9a8761501347ceab5a4ceb04285ed3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Sailor",
+          "lockedDisplayName": "Sailor",
+          "lockedIconId": "achievement_locked_chal_sailor.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0ab93c8a595ae06e44ed292660ccabe1",
+          "name": "chal_sailor",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Sailor",
+          "unlockedDisplayName": "Sailor",
+          "unlockedIconId": "achievement_unlocked_chal_sailor.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/8631319f38c159256d7fc23227df677e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Saver",
+          "lockedDisplayName": "Saver",
+          "lockedIconId": "achievement_locked_chal_saver.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/1589df416a240213f62ac5e4b0b63c31",
+          "name": "chal_saver",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Saver",
+          "unlockedDisplayName": "Saver",
+          "unlockedIconId": "achievement_unlocked_chal_saver.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0c54ee4678eef9582378adc4ad4236b9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 10 different tier I items during a run",
+          "lockedDisplayName": "Scavenger",
+          "lockedIconId": "achievement_locked_chal_scavenger.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/c0cab656ea47298f9cc7141072312bf2",
+          "name": "chal_scavenger",
+          "rarity": {
+            "percent": 71
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get 10 different tier I items during a run",
+          "unlockedDisplayName": "Scavenger",
+          "unlockedIconId": "achievement_unlocked_chal_scavenger.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/31aab3bec58c5656b7880418841966bd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Sick",
+          "lockedDisplayName": "Sick",
+          "lockedIconId": "achievement_locked_chal_sick.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/982136485bc44b645a0b40f3b215d0c0",
+          "name": "chal_sick",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Sick",
+          "unlockedDisplayName": "Sick",
+          "unlockedIconId": "achievement_unlocked_chal_sick.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2a1fde300f8ad2bde693ec163b8fc73b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach -20 % Speed",
+          "lockedDisplayName": "Slow",
+          "lockedIconId": "achievement_locked_chal_slow.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/5aa2e1968dc82c4ccb9545c96a61c790",
+          "name": "chal_slow",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach -20 % Speed",
+          "unlockedDisplayName": "Slow",
+          "unlockedIconId": "achievement_unlocked_chal_slow.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/ee825424e4e86af88d5a01035d88b7b9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Walk a total of 20000 steps",
+          "lockedDisplayName": "Smelly Feet",
+          "lockedIconId": "achievement_locked_chal_smelly_feet.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/29bdb87b1ad92a675709cff8ff2b2512",
+          "name": "chal_smelly_feet",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Walk a total of 20000 steps",
+          "unlockedDisplayName": "Smelly Feet",
+          "unlockedIconId": "achievement_unlocked_chal_smelly_feet.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/7da000b742d4b7ce77074b0fb9146f5d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Soldier",
+          "lockedDisplayName": "Soldier",
+          "lockedIconId": "achievement_locked_chal_soldier.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/7a2a4977717c02d06de294b665c96c3f",
+          "name": "chal_soldier",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Soldier",
+          "unlockedDisplayName": "Soldier",
+          "unlockedIconId": "achievement_unlocked_chal_soldier.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6774c6c5be24024fff9b10251f13d127"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Speedy",
+          "lockedDisplayName": "Speedy",
+          "lockedIconId": "achievement_locked_chal_speedy.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/ef7ebb07a2e12d45bd063d128e98f699",
+          "name": "chal_speedy",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Speedy",
+          "unlockedDisplayName": "Speedy",
+          "unlockedIconId": "achievement_unlocked_chal_speedy.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6f00bf814f186ac39a07ffff5d1c8fb9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Streamer",
+          "lockedDisplayName": "Streamer",
+          "lockedIconId": "achievement_locked_chal_streamer.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/ab2a9b6ecab5a1432118fa5714b0d33e",
+          "name": "chal_streamer",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Streamer",
+          "unlockedDisplayName": "Streamer",
+          "unlockedIconId": "achievement_unlocked_chal_streamer.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6a6b80b8844d4ff780dfcd0aa474b47f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach level 20",
+          "lockedDisplayName": "Student",
+          "lockedIconId": "achievement_locked_chal_student.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/e32b5352496802c54911e7a69ed50394",
+          "name": "chal_student",
+          "rarity": {
+            "percent": 60
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach level 20",
+          "unlockedDisplayName": "Student",
+          "unlockedIconId": "achievement_unlocked_chal_student.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/50639c79510a99df305ec0b2ed368c2d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 300 enemies",
+          "lockedDisplayName": "Survivor 1",
+          "lockedIconId": "achievement_locked_chal_survivor_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/32d69c0de040fc41a95e1e83eb215a5f",
+          "name": "chal_survivor_1",
+          "rarity": {
+            "percent": 95
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 300 enemies",
+          "unlockedDisplayName": "Survivor 1",
+          "unlockedIconId": "achievement_unlocked_chal_survivor_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/3fc11ad6cab461890129aac8b4baa92a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 2000 enemies",
+          "lockedDisplayName": "Survivor 2",
+          "lockedIconId": "achievement_locked_chal_survivor_2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/304e12085f261aefa10ec73c69f206d2",
+          "name": "chal_survivor_2",
+          "rarity": {
+            "percent": 82
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 2000 enemies",
+          "unlockedDisplayName": "Survivor 2",
+          "unlockedIconId": "achievement_unlocked_chal_survivor_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/120324a963ca6726dff8ae6047f69b42"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 5000 enemies",
+          "lockedDisplayName": "Survivor 3",
+          "lockedIconId": "achievement_locked_chal_survivor_3.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/4e34b9d608f32956ace8c104021186cc",
+          "name": "chal_survivor_3",
+          "rarity": {
+            "percent": 66
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 5000 enemies",
+          "unlockedDisplayName": "Survivor 3",
+          "unlockedIconId": "achievement_unlocked_chal_survivor_3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/f227dd46657e55010551a93f808eba5e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 10000 enemies",
+          "lockedDisplayName": "Survivor 4",
+          "lockedIconId": "achievement_locked_chal_survivor_4.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/781ac2b26fa0f3c8cebe6724506cedd6",
+          "name": "chal_survivor_4",
+          "rarity": {
+            "percent": 53
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 10000 enemies",
+          "unlockedDisplayName": "Survivor 4",
+          "unlockedIconId": "achievement_unlocked_chal_survivor_4.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/19c353edc277022f44afde7d2868f48d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 20000 enemies",
+          "lockedDisplayName": "Survivor 5",
+          "lockedIconId": "achievement_locked_chal_survivor_5.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/80eedb5be4eea4efbd82e3dc000ca873",
+          "name": "chal_survivor_5",
+          "rarity": {
+            "percent": 42
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 20000 enemies",
+          "unlockedDisplayName": "Survivor 5",
+          "unlockedIconId": "achievement_unlocked_chal_survivor_5.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/8764f1f2c9344dd3845576a42003cf7a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Technomage",
+          "lockedDisplayName": "Technomage",
+          "lockedIconId": "achievement_locked_chal_technomage.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/1068d6d716edff16829cca38b65afd0a",
+          "name": "chal_technomage",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Technomage",
+          "unlockedDisplayName": "Technomage",
+          "unlockedIconId": "achievement_unlocked_chal_technomage.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/5a8fb7ae2e18a82d85f94d1a98e89624"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 5 turrets on the map simultaneously",
+          "lockedDisplayName": "Industrialization",
+          "lockedIconId": "achievement_locked_chal_turrets.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/084ec86128f7e279e9d0ac9fbe7e61c8",
+          "name": "chal_turrets",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get 5 turrets on the map simultaneously",
+          "unlockedDisplayName": "Industrialization",
+          "unlockedIconId": "achievement_unlocked_chal_turrets.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/418676df367e2dc3ea92114b53d9f54e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish a run with 0 Curse",
+          "lockedDisplayName": "Uncorrupted",
+          "lockedIconId": "achievement_locked_chal_uncorrupted.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/43e5d34a6a654fb59e511a87d4f994f7",
+          "name": "chal_uncorrupted",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a run with 0 Curse",
+          "unlockedDisplayName": "Uncorrupted",
+          "unlockedIconId": "achievement_unlocked_chal_uncorrupted.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/96a3ba536c5f2bea4aa4e25036d30e46"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Reroll 10 times in a single shop",
+          "lockedDisplayName": "Unlucky",
+          "lockedIconId": "achievement_locked_chal_unlucky.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/4c4f926cc7bff65efde2d04305b766c1",
+          "name": "chal_unlucky",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reroll 10 times in a single shop",
+          "unlockedDisplayName": "Unlucky",
+          "unlockedIconId": "achievement_unlocked_chal_unlucky.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/f4c86cad5e659b6ab2b46c447f4699ce"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Hit at least 25 enemies with a single melee attack",
+          "lockedDisplayName": "Unstoppable Force",
+          "lockedIconId": "achievement_locked_chal_unstoppable_force.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/b8ad97e959380d8510636da1753a911a",
+          "name": "chal_unstoppable_force",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hit at least 25 enemies with a single melee attack",
+          "unlockedDisplayName": "Unstoppable Force",
+          "unlockedIconId": "achievement_unlocked_chal_unstoppable_force.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/a0c0de62522eb0374bbc7a243f48b763"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Vagabond",
+          "lockedDisplayName": "Vagabond",
+          "lockedIconId": "achievement_locked_chal_vagabond.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/2af645d9b961891e252cd736ef77f123",
+          "name": "chal_vagabond",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Vagabond",
+          "unlockedDisplayName": "Vagabond",
+          "unlockedIconId": "achievement_unlocked_chal_vagabond.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/c5299a3b662e11c955acc1a45f19cb9b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Vampire",
+          "lockedDisplayName": "Vampire",
+          "lockedIconId": "achievement_locked_chal_vampire.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/acc593a7d52df5d69a6af84faa564716",
+          "name": "chal_vampire",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Vampire",
+          "unlockedDisplayName": "Vampire",
+          "unlockedIconId": "achievement_unlocked_chal_vampire.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/5a0faafda369d615299846b666ddc55b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Well-Rounded",
+          "lockedDisplayName": "Well-Rounded",
+          "lockedIconId": "achievement_locked_chal_well_rounded.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/bfe4db3e6f314c1a40dc60e033215e34",
+          "name": "chal_well_rounded",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Well-Rounded",
+          "unlockedDisplayName": "Well-Rounded",
+          "unlockedIconId": "achievement_unlocked_chal_well_rounded.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/0764088d420dc6def42c6fba105d1580"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with Wildling",
+          "lockedDisplayName": "Wildling",
+          "lockedIconId": "achievement_locked_chal_wildling.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/6c9cd3055c4c97b3dd16938faca19d9a",
+          "name": "chal_wildling",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Wildling",
+          "unlockedDisplayName": "Wildling",
+          "unlockedIconId": "achievement_unlocked_chal_wildling.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/9f4a62d409850a659705a5e25ead7029"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a run with Wounded",
+          "lockedDisplayName": "Wounded",
+          "lockedIconId": "wounded_gray_256x256.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/98f3585ee5a45b356cfaf53d1a4109dd",
+          "name": "chal_wounded",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with Wounded",
+          "unlockedDisplayName": "Wounded",
+          "unlockedIconId": "wounded_256x256.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2c5525406ea34caebf391f1f4c8a44a5/3b391953ce4b42bb9a28a2fee249154b/icons/160bd832d2fd11bf1a9243a8d99660ca"
+        }
+      }
+    ],
+    "namespace": "3b391953ce4b42bb9a28a2fee249154b",
+    "platinum_rarity": {
+      "percent": 2
+    },
+    "total_achievements": 117,
+    "total_product_xp": 1320
+  },
+  "app_name": "e8bbb84be35640cda646233152ff3428",
+  "app_title": "Brotato",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "e8bbb84be35640cda646233152ff3428",
+      "asset_id": "e8bbb84be35640cda646233152ff3428",
+      "build_version": "v1.2.0.1-3bc572a-win",
+      "catalog_item_id": "518490da62794d0a8f3695cbe2fcf0a6",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "909197427dd24d2fbc8bd09c6c934dcb",
+        "update_type": "PATCH"
+      },
+      "namespace": "3b391953ce4b42bb9a28a2fee249154b",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567uFc3J5LYUGoDTK08IpEq3nxH",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-05-02T10:37:03.079Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "*.json"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../Roaming/Brotato/{EpicID}/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/Brotato/{EpicID}/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "Brotato"
+      }
+    },
+    "description": "Brotato is a top-down arena shooter roguelite where you play a potato wielding up to 6 weapons at a time to fight off hordes of aliens. Choose from a variety of traits and items to create unique builds and survive until help arrives.",
+    "developer": "Blobfish Games",
+    "developerId": "o-bgr72ktympm37plu4ubp6uf46chs6m",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-10-16T13:48:45.681Z",
+        "customAttributes": {},
+        "description": "After countless nights battling fiends on the scorching grounds of a treacherous planet, Brotato has decided to take refuge in the depths of the oceans. But he will soon discover that he is not alone.",
+        "developer": "Blobfish Games",
+        "developerId": "o-bgr72ktympm37plu4ubp6uf46chs6m",
+        "endOfSupport": false,
+        "entitlementName": "7ec138ea2df647799d82d74dee76b4e0",
+        "entitlementType": "EXECUTABLE",
+        "id": "7ec138ea2df647799d82d74dee76b4e0",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Brotato Brotato: Abyssal Terrors Offer",
+            "height": 1440,
+            "md5": "dd4b19c561e0578391c53f6a12257f1e",
+            "size": 2131788,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-10-19T21:15:43.522Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/2c5525406ea34caebf391f1f4c8a44a5/brotato-eftay.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Brotato Brotato: Abyssal Terrors Offer",
+            "height": 1600,
+            "md5": "06691bad7a026953fdbfd2644f3f126c",
+            "size": 1313184,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-10-21T16:54:20.966Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/2c5525406ea34caebf391f1f4c8a44a5/brotato-5xc9h.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-10-27T15:10:29.329Z",
+        "mainGameItem": {
+          "id": "518490da62794d0a8f3695cbe2fcf0a6",
+          "namespace": "3b391953ce4b42bb9a28a2fee249154b",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "518490da62794d0a8f3695cbe2fcf0a6",
+            "namespace": "3b391953ce4b42bb9a28a2fee249154b",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "3b391953ce4b42bb9a28a2fee249154b",
+        "releaseInfo": [
+          {
+            "appId": "0c32e89246ba49b6ad133e5723ae142e",
+            "id": "d5fb3f4b0f084ffe956b6fb5b1458a8c",
+            "platform": [
+              "Windows",
+              "Mac"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Brotato: Abyssal Terrors",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-10T14:14:24.293Z",
+        "customAttributes": {},
+        "description": "Finally emerging from the depths of the abyss, Brotato continues his exploration of this deadly planet, falling upon a hostile jungle. This prehistoric forest holds many secrets, so beware of the mutated and cyber-enhanced predators that dwell in the shadows...",
+        "developer": "Blobfish Games",
+        "developerId": "o-bgr72ktympm37plu4ubp6uf46chs6m",
+        "endOfSupport": false,
+        "entitlementName": "a6bf5302413b4a839c0786172be6ab73",
+        "entitlementType": "EXECUTABLE",
+        "id": "a6bf5302413b4a839c0786172be6ab73",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Brotato Brotato: Primal Dread Offer",
+            "height": 1440,
+            "md5": "82c7043cd3bb023c49b8dcb47d785084",
+            "size": 2442184,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-03-10T14:30:19.582Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/2c5525406ea34caebf391f1f4c8a44a5/brotato-q1560.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Brotato Brotato: Primal Dread Offer",
+            "height": 1600,
+            "md5": "c591451fbba1db92d8a17ea51c38e5fa",
+            "size": 1820267,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-03-10T14:30:19.106Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/2c5525406ea34caebf391f1f4c8a44a5/brotato-akizo.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-11-06T09:14:38.248Z",
+        "mainGameItem": {
+          "id": "518490da62794d0a8f3695cbe2fcf0a6",
+          "namespace": "3b391953ce4b42bb9a28a2fee249154b",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "518490da62794d0a8f3695cbe2fcf0a6",
+            "namespace": "3b391953ce4b42bb9a28a2fee249154b",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "3b391953ce4b42bb9a28a2fee249154b",
+        "releaseInfo": [
+          {
+            "appId": "18ff898e005040d1b285598c8da55f24",
+            "id": "fb718e797ae6437593c1c582f1a788a3",
+            "platform": [
+              "Windows",
+              "Mac"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Brotato: Primal Dread",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "518490da62794d0a8f3695cbe2fcf0a6",
+    "entitlementType": "EXECUTABLE",
+    "id": "518490da62794d0a8f3695cbe2fcf0a6",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Brotato Offer",
+        "height": 1440,
+        "md5": "2c803e7c5289ff60815c5a0fade37d34",
+        "size": 2117762,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-10-09T22:05:54.096Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/2c5525406ea34caebf391f1f4c8a44a5/brotato-8c0er.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Brotato Offer",
+        "height": 1600,
+        "md5": "00245ddd02d40475afa78e9b65c344ce",
+        "size": 1334239,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-10-21T17:03:35.008Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/2c5525406ea34caebf391f1f4c8a44a5/brotato-1q96s.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-09-24T07:55:46.209Z",
+    "mainGameItemList": [],
+    "namespace": "3b391953ce4b42bb9a28a2fee249154b",
+    "releaseInfo": [
+      {
+        "appId": "e8bbb84be35640cda646233152ff3428",
+        "id": "781879b1718e44be9ce20647202b52a4",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Brotato",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "c380f33c4c86475e863cedb0126e53a3"
+    },
+    "rev": 1
+  }
+}

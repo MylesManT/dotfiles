@@ -1,0 +1,34 @@
+/* FullscreenButtons */
+
+
+html .headerExitFullScreenButton, html .headerExitButton {
+    display: none;
+}
+
+
+html .headerFullScreenButton {
+    display: block;
+}
+
+html.isFullScreen .headerFullScreenButton, html.isMaximized .headerFullScreenButton {
+    display: none;
+}
+
+html.isFullScreen .headerExitButton {
+    display: block;
+}
+
+html.isMaximized .headerExitFullScreenButton, html.isFullScreen .headerExitFullScreenButton {
+    display: block;
+}
+
+
+html.isMaximized .headerFullScreenButton {
+    display: none;
+    ;
+}
+
+
+html.layout-tv .headerFullScreenButton, html.layout-tv .headerExitFullScreenButton, html.layout-tv .headerExitButton {
+    display: none;
+}

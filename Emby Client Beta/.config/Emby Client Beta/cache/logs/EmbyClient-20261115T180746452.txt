@@ -1,0 +1,269 @@
+2026-11-15 17:59:08.978 Debug Application: Initialize: start
+2026-11-15 17:59:08.979 Debug Application: Initialize: InitServices
+2026-11-15 17:59:08.979 Debug Application: InitServices: start
+2026-11-15 17:59:08.985 Debug Application: InitServices: InitServicesCore
+2026-11-15 17:59:08.986 Debug Application: InitServices: CreateServiceFactory
+2026-11-15 17:59:08.986 Debug Application: InitServices: CreateServices
+2026-11-15 17:59:09.020 Debug ServiceFactory: CreateServices: start
+2026-11-15 17:59:09.020 Debug ServiceFactory: CreateServices: JsonSerializer
+2026-11-15 17:59:09.128 Debug ServiceFactory: CreateServices: FileSystem
+2026-11-15 17:59:09.129 Debug ServiceFactory: CreateServices: EnvironmentInfo
+2026-11-15 17:59:09.131 Debug ServiceFactory: CreateServices: PlatformCode
+2026-11-15 17:59:09.132 Debug ServiceFactory: CreateServices: ApplicationSettings
+2026-11-15 17:59:09.140 Debug ServiceFactory: CreateServices: CryptoProvider
+2026-11-15 17:59:09.140 Debug ServiceFactory: CreateServices: LocalizationManager
+2026-11-15 17:59:09.141 Debug ServiceFactory: CreateServices: ResourceProvider
+2026-11-15 17:59:09.141 Debug ServiceFactory: CreateServices: HttpClient
+2026-11-15 17:59:09.143 Debug ServiceFactory: CreateServices: ApplicationStateMonitor
+2026-11-15 17:59:09.178 Debug ServiceFactory: CreateServices: ConnectionManager
+2026-11-15 17:59:09.232 Debug ServiceFactory: CreateServices: PushReceiver
+2026-11-15 17:59:09.232 Debug ServiceFactory: CreateServices: ErrorReporter
+2026-11-15 17:59:09.371 Debug ServiceFactory: CreateServices: complete
+2026-11-15 17:59:09.384 Debug Application: InitServices: RegisterServices
+2026-11-15 17:59:09.514 Debug Application: InitServices: complete
+2026-11-15 17:59:09.514 Debug Application: Initialize: SetDebugLoggingDefault
+2026-11-15 17:59:09.514 Debug Application: Initialize: LogAppInfo
+2026-11-15 17:59:09.826 Info Application: App details
+	Name:         Emby Client Beta
+	Version:      2.325.0
+	Device Name:  Desktop-MT CachyOS
+	Device Id:    0bd7d174692f4c2788587386747bd019
+	Package:      Emby Client, X64, CachyOS
+	Data Path:    /home/myles/.config/Emby Client Beta/data
+	Log Path:     /home/myles/.config/Emby Client Beta/cache/logs
+	Webroot:      /opt/Emby-Beta/resources/bin/web
+	OS Info::     Unix .NET 8.0.33
+	OS/App::      x64/x64
+	DesktopEnvironment::KDE - Version 6.8.2
+	Sesstion::    KDE - Version wayland
+	IsWSL::       False
+	
+2026-11-15 17:59:09.826 Debug Application: Initialize: InitBackgroundComponents
+2026-11-15 17:59:09.826 Debug Application: Initialize: complete
+2026-11-15 17:59:09.826 Debug Application: EmbyClientApp.Initialize: start
+2026-11-15 17:59:09.826 Debug Application: EmbyClientApp.Initialize: CreateHostObjectCollection
+2026-11-15 17:59:09.828 Debug Application: EmbyClientApp.Initialize: InitFeatures
+2026-11-15 17:59:09.844 Debug Application: EmbyClientApp.Initialize: InitPlugins
+2026-11-15 17:59:09.900 Debug Application: EmbyClientApp.Initialize: complete
+2026-11-15 17:59:09.900 Info MainViewLinux: MainViewLinux - Run
+2026-11-15 17:59:09.900 Info MainViewLinux: MainViewLinux - CommandLine: /opt/Emby-Beta/resources/bin/Emby.Client.Electron.dll --no-sandbox
+2026-11-15 17:59:09.957 Info PlatformCodeService: System Spec: OS: Linux
+Distro: Unknown (raw: cachyos)
+DE: KDE (raw: KDE)
+DisplayServer: Wayland
+CPU: Intel (raw: Intel(R) Core(TM) i7-5820K CPU @ 3.30GHz)
+IntelGen: Unknown
+GPU: Nvidia (raw: 01:00.0 VGA compatible controller [0300]: NVIDIA Corporation GM204 [GeForce GTX 970] [10de:13c2] (rev a1))
+NvidiaGen: Unknown
+RAM: Gb16 (bytes: 16664150016)
+Display1: FHD (raw: 1920x1080) [Primary] (HDMI-A-1)
+Display2: NoDisplay (raw: )
+Display3: NoDisplay (raw: )
+Display4: NoDisplay (raw: )
+Notes:
+- de version=6.8.2
+
+2026-11-15 17:59:09.962 Info PlatformCodeService: System ^Code: 4C79ZU8TAOANR7P84C31
+2026-11-15 17:59:10.838 Warn ApplicationStateMonitor: App_BrowserWindowFocus
+2026-11-15 17:59:12.115 Debug Application: ConnectWebView: start
+2026-11-15 17:59:12.128 Debug Application: ConnectWebView 1
+2026-11-15 17:59:12.724 Debug InhibitionHost: Try PortalInhibitProvider
+2026-11-15 17:59:12.769 Debug InhibitionHost: Adding candidate 'PortalInhibitProvider'
+2026-11-15 17:59:12.769 Debug InhibitionHost: Try GnomeSessionManager
+2026-11-15 17:59:12.771 Debug InhibitionHost: Dropping candidate 'GnomeSessionManager'
+2026-11-15 17:59:12.771 Debug InhibitionHost: Try ScreenSaverProvider
+2026-11-15 17:59:12.799 Debug InhibitionHost: Adding candidate 'ScreenSaverProvider'
+2026-11-15 17:59:12.799 Debug InhibitionHost: Try FreedesktopPowerManagementProvider
+2026-11-15 17:59:12.805 Debug InhibitionHost: Adding candidate 'FreedesktopPowerManagementProvider'
+2026-11-15 17:59:12.941 Debug CoreMpvPlayer: .ctor [1 - 0 9]: ctor2
+2026-11-15 17:59:13.036 Debug CoreMpvPlayer: .ctor [1 - 7F4F64021B40 9]: ctor2-exit
+2026-11-15 17:59:13.038 Debug CoreMpvPlayer: CommandNoThrow [1 - 7F4F64021B40 9]: CommandNoThrow: set d3d11-adapter help
+2026-11-15 17:59:13.050 Debug CoreMpvPlayer: CommandNoThrow [1 - 7F4F64021B40 9]: CommandNoThrow: set gpu-context help
+2026-11-15 17:59:13.147 Debug CoreMpvPlayer: DisposeAsync [1 - 7F4F64021B40 9]: DisposeAsync
+2026-11-15 17:59:13.148 Debug CoreMpvPlayer: EventLoop [1 - 7F4F64021B40 20]: EventLoop: isDisposing detected, exiting loop
+2026-11-15 17:59:13.149 Debug CoreMpvPlayer: OnShutdown [1 - 7F4F64021B40 20]: OnShutdown
+2026-11-15 17:59:13.165 Debug Application: ConnectWebView 2
+2026-11-15 17:59:13.167 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:13.167 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:13.168 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:13.171 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsAppHost.Resume
+2026-11-15 17:59:13.171 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.238 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.238 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.239 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.239 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.239 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.239 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.245 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.245 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.245 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.245 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.245 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.245 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.249 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.249 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.249 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.249 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.249 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.251 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.255 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.255 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.255 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.255 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.255 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.255 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.259 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.259 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.259 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.259 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.259 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.260 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for AppAboutHostObject.ContentUpdate
+2026-11-15 17:59:15.260 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.264 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.264 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.264 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.264 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.264 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.265 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for LogFileInfoHostObject.ContentUpdate
+2026-11-15 17:59:15.265 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.269 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.269 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.269 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.269 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.269 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.271 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for BetaExperimentsHostObject.ContentUpdate
+2026-11-15 17:59:15.271 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.276 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.276 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.276 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.276 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.276 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.276 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.282 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.283 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.283 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.283 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.283 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.284 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.Pause
+2026-11-15 17:59:15.284 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.Stopped
+2026-11-15 17:59:15.285 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.Started
+2026-11-15 17:59:15.285 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.TimeUpdate
+2026-11-15 17:59:15.285 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.Unpause
+2026-11-15 17:59:15.285 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.StateChanged
+2026-11-15 17:59:15.285 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.295 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.296 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.296 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.296 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.296 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.299 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for IVolumeController.VolumeChange
+2026-11-15 17:59:15.300 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.TimeUpdate
+2026-11-15 17:59:15.301 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.Pause
+2026-11-15 17:59:15.301 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.Unpause
+2026-11-15 17:59:15.302 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.Stopped
+2026-11-15 17:59:15.302 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.Started
+2026-11-15 17:59:15.304 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for IPlaybackRateController.PlaybackRateChange
+2026-11-15 17:59:15.304 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.314 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.314 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.314 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-15 17:59:15.314 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-15 17:59:15.314 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-15 17:59:15.320 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-15 17:59:15.324 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-15 17:59:15.324 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-15 17:59:15.324 Debug Application: ConnectWebView 3
+2026-11-15 17:59:15.375 Debug WebViewAdapterElectron: SetStartInfo: SetStartInfo 1
+2026-11-15 17:59:15.412 Debug WebViewAdapterElectron: SetStartInfo: SetStartInfo 2
+2026-11-15 17:59:15.413 Debug Application: ConnectWebView 4
+2026-11-15 17:59:15.428 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IAppHost_0.apphost (1)
+2026-11-15 17:59:15.548 Info Application: Calling OnAppReady for plugin Client resource strings provider plugin (clientresourcestrings)
+2026-11-15 17:59:15.548 Info Application: Calling OnAppReady for plugin Input Devices UI (inputdevicesui)
+2026-11-15 17:59:15.549 Info Application: Calling OnAppReady for plugin App Diagnostics Plugin (appdiagnosticsplugin)
+2026-11-15 17:59:15.550 Info Application: Calling OnAppReady for plugin Linux MPRI2 Integration (linuxmediasession)
+2026-11-15 17:59:15.589 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: NativeAppHost.supportsAsync - ID: 8 - Thread: 9
+2026-11-15 17:59:15.591 Warn Application: IsFeatureSupported: the specified feature 'test' does not exist in the features enum.
+2026-11-15 17:59:15.591 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: NativeAppHost.supportsAsync - ID: 8 - Thread: 9
+2026-11-15 17:59:15.599 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: NativeAppHost.supportsAsync - ID: 8
+2026-11-15 17:59:18.029 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: NativeFeatures.findServersAsync - ID: 56 - Thread: 17
+2026-11-15 17:59:18.041 Debug FeatureServerLocator: FindServers: Request Packet 'who is EmbyServer? | emby' sent to 255.255.255.255 via 'System.Net.NetworkInformation.UnixUnicastIPAddressInformation'
+2026-11-15 17:59:18.044 Debug FeatureServerLocator: FindServers: Request Packet 'who is EmbyServer? | emby' sent to 255.255.255.255 via 'System.Net.NetworkInformation.UnixUnicastIPAddressInformation'
+2026-11-15 17:59:18.058 Debug FeatureServerLocator: Receive:   >> Response: {"Address":"http://172.18.0.1:8096","Id":"d95d122b59ce4e0d9586cde276b6160c","Name":"Myles' Emby Servarr"}
+2026-11-15 17:59:18.058 Debug FeatureServerLocator: Receive:   >> Response: {"Address":"http://192.168.2.47:8096","Id":"d95d122b59ce4e0d9586cde276b6160c","Name":"Myles' Emby Servarr"}
+2026-11-15 17:59:19.045 Debug FeatureServerLocator: FindServers: Found 2 servers
+2026-11-15 17:59:19.045 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: NativeFeatures.findServersAsync - ID: 56 - Thread: 4
+2026-11-15 17:59:19.052 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: NativeFeatures.findServersAsync - ID: 56
+2026-11-15 17:59:20.567 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - ICurrentPlayer_1.currentPlayer (1)
+2026-11-15 17:59:20.597 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.init (2)
+2026-11-15 17:59:20.599 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.playbackstart (3)
+2026-11-15 17:59:20.600 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.playbackstop (4)
+2026-11-15 17:59:20.601 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.pause (5)
+2026-11-15 17:59:20.603 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.unpause (6)
+2026-11-15 17:59:20.604 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.statechange (7)
+2026-11-15 17:59:20.605 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.timeupdate (8)
+2026-11-15 17:59:20.607 Info Application: Calling OnAppReady for plugin MPV Video Player (MpvVideo)
+2026-11-15 17:59:20.607 Info Application: Calling OnAppReady for feature FeatureServerLocator
+2026-11-15 17:59:20.607 Info Application: Calling OnAppReady for feature FeatureWakeOnLan
+2026-11-15 17:59:20.607 Info Application: Calling OnAppReady for feature FeatureFileInput
+2026-11-15 17:59:20.607 Info Application: Calling OnAppReady for feature FeatureExitElectron
+2026-11-15 17:59:20.607 Info Application: Calling OnAppReady for feature FeatureShutdownElectron
+2026-11-15 17:59:20.609 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IToast_2.toast (1)
+2026-11-15 17:59:20.633 Info Application: Calling OnAppReady for feature FeatureRestartElectron
+2026-11-15 17:59:20.633 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IToast_3.toast (1)
+2026-11-15 17:59:20.638 Info Application: Calling OnAppReady for feature FeatureSleepElectron
+2026-11-15 17:59:20.638 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IToast_4.toast (1)
+2026-11-15 17:59:20.641 Info Application: Calling OnAppReady for feature FeatureShellOpenUrlElectron
+2026-11-15 17:59:20.641 Info Application: Calling OnAppReady for feature FeaturePlaybackStopOnSleep
+2026-11-15 17:59:20.657 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IPlaybackManager_5.playbackManager (1)
+2026-11-15 17:59:20.663 Info Application: Calling OnAppReady for feature FeatureCultureControl
+2026-11-15 17:59:20.673 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IConnectionManager_6.connectionManager (1)
+2026-11-15 17:59:20.697 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IUserSettings_7.userSettings (1)
+2026-11-15 17:59:20.707 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IGlobalize_8.globalize (1)
+2026-11-15 17:59:20.713 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - IConnectionManager_6.localusersignedin (2)
+2026-11-15 17:59:20.715 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - IUserSettings_7.change (2)
+2026-11-15 17:59:20.719 Info Application: Calling OnAppReady for feature FeatureDefaultLayoutEelectron
+2026-11-15 17:59:20.719 Info Application: Calling OnAppReady for feature FeatureCredentialsSync
+2026-11-15 17:59:20.720 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IConnectionManager_9.connectionManager (1)
+2026-11-15 17:59:20.725 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - IConnectionManager_9.credentialsupdated (2)
+2026-11-15 17:59:20.726 Info Application: Calling OnAppReady for feature FeatureScreenSaverInhibitorX11
+2026-11-15 17:59:24.719 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IGlobalize_8.getCurrentLocale (2)
+2026-11-15 17:59:24.727 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IGlobalize_8.getCurrentDateTimeLocale (3)
+2026-11-15 17:59:24.731 Debug FeatureCultureControl: ProcessCultureChange: CurrentCulture set to en-GB - CurrenUItCulture set to en-GB 
+2026-11-15 17:59:25.727 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - ICurrentPlayer_10.currentPlayer (1)
+2026-11-15 17:59:25.734 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_10.playbackstart (2)
+2026-11-15 17:59:25.735 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_10.playbackstop (3)
+2026-11-15 17:59:25.737 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_10.pause (4)
+2026-11-15 17:59:25.739 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_10.unpause (5)
+2026-11-15 17:59:25.742 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_10.statechange (6)
+2026-11-15 17:59:25.745 Info Application: Calling OnAppReady for feature FeatureGetWindowStateElectronX11
+2026-11-15 17:59:25.750 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IFullscreenManager_11.fullscreenManager (1)
+2026-11-15 17:59:25.765 Info Application: Calling OnAppReady for feature FeatureSetWindowStateElectron
+2026-11-15 17:59:25.765 Info Application: Calling OnAppReady for feature AppCommandHandlerElectron
+2026-11-15 17:59:25.765 Debug Application: ConnectWebView: complete
+2026-11-15 17:59:25.765 Info Application: ==== STARTUP COMPLETE ====
+2026-11-15 17:59:37.117 Warn ApplicationStateMonitor: App_BrowserWindowBlur
+2026-11-15 18:00:29.265 Warn ApplicationStateMonitor: App_BrowserWindowFocus
+2026-11-15 18:00:39.395 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: NativeFeatures.findServersAsync - ID: 82 - Thread: 4
+2026-11-15 18:00:39.399 Debug FeatureServerLocator: FindServers: Request Packet 'who is EmbyServer? | emby' sent to 255.255.255.255 via 'System.Net.NetworkInformation.UnixUnicastIPAddressInformation'
+2026-11-15 18:00:39.400 Debug FeatureServerLocator: Receive:   >> Response: {"Address":"http://192.168.2.47:8096","Id":"d95d122b59ce4e0d9586cde276b6160c","Name":"Myles' Emby Servarr"}
+2026-11-15 18:00:39.400 Debug FeatureServerLocator: FindServers: Request Packet 'who is EmbyServer? | emby' sent to 255.255.255.255 via 'System.Net.NetworkInformation.UnixUnicastIPAddressInformation'
+2026-11-15 18:00:39.400 Debug FeatureServerLocator: Receive:   >> Response: {"Address":"http://172.18.0.1:8096","Id":"d95d122b59ce4e0d9586cde276b6160c","Name":"Myles' Emby Servarr"}
+2026-11-15 18:00:40.401 Debug FeatureServerLocator: FindServers: Found 2 servers
+2026-11-15 18:00:40.401 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: NativeFeatures.findServersAsync - ID: 82 - Thread: 17
+2026-11-15 18:00:40.405 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: NativeFeatures.findServersAsync - ID: 82
+2026-11-15 18:00:40.812 Warn Application: IsFeatureSupported: the specified feature 'maskembynameonlogin' does not exist in the features enum.
+2026-11-15 18:00:42.939 Warn Application: IsFeatureSupported: the specified feature 'maskembynameonlogin' does not exist in the features enum.
+2026-11-15 18:00:42.945 Warn Application: IsFeatureSupported: the specified feature 'maskembynameonlogin' does not exist in the features enum.
+2026-11-15 18:00:55.780 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IGlobalize_8.getCurrentLocale (4)
+2026-11-15 18:00:55.787 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IGlobalize_8.getCurrentDateTimeLocale (5)
+2026-11-15 18:00:55.793 Debug FeatureCultureControl: ProcessCultureChange: CurrentCulture set to en-GB - CurrenUItCulture set to en-GB 
+2026-11-15 18:02:16.619 Warn MainViewLinux: MainWindow_OnClose
+2026-11-15 18:02:16.656 Info MainViewLinux: MainWindow_OnClosed
+2026-11-15 18:02:16.658 Info FeaturePlaybackStopOnSleep: FeaturePlaybackStopOnSleep.ApplicationStateMonitor_StateChanged: Calling PlaybackManager.OnAppClose - ApplicationState: Closed
+2026-11-15 18:02:16.659 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IPlaybackManager_5.onAppClose (2)
+2026-11-15 18:02:16.763 Debug MainViewLinux: Shutdown: Attempting to dispose Electron socket
+2026-11-15 18:02:16.763 Warn MainViewLinux: Shutdown: Failed to dispose Electron socket: Cannot access socket bridge. Runtime is not in 'Ready' state
+2026-11-15 18:02:16.769 Warn MainViewLinux: MainWindow_OnClosed: Before underlay close
+2026-11-15 18:02:16.773 Warn MainViewLinux: MainWindow_OnClosed: After underlay close
+2026-11-15 18:02:16.773 Debug MainViewLinux: MainWindow_OnClosed: after TrySetResult
+2026-11-15 18:02:16.773 Debug MainViewLinux: MainWindow_Run: after await tcsRun

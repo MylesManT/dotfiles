@@ -1,0 +1,702 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "89ki2f0",
+        "isBase": true,
+        "totalAchievements": 23,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "fca278b30d7eb7979dfec1898be1c697c564bfbb.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/332f2efee9ae1ef47fdb27dd9f4a57b6",
+          "name": "BANK_DAD",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Found dad's stuff",
+          "unlockedDisplayName": "Found dad's old stuff",
+          "unlockedIconId": "ef19731c85eb09ddc0e92d494a46cea5053d405b.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/82e094c05eafa63e2b71fe99db84aa58"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Break into the Botanical Bank",
+          "lockedDisplayName": "Break into the Botanical Bank",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/9a1de6993d70bdf2d7706601ff581328",
+          "name": "BANK_FIRST",
+          "rarity": {
+            "percent": 86
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Broke into the Botanical Bank",
+          "unlockedDisplayName": "Broke into the Botanical Bank",
+          "unlockedIconId": "f6c16100ec54556b5c8f1d8a7a7527aa10dc014a.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/88d03e2700ddeed9e413c59cce9e9ce1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 45,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "fca278b30d7eb7979dfec1898be1c697c564bfbb.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/22176160b6c09a88bc4d1efbbbf29f34",
+          "name": "BANK_MOTHERLODE",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Found the Mysterious Motherlode",
+          "unlockedDisplayName": "JACKPOT!!!",
+          "unlockedIconId": "a092059fbe580bdd3b8cc3c03a095c2554a42efd.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/af7476f863d0799817c086c70ddfe7eb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "fca278b30d7eb7979dfec1898be1c697c564bfbb.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/97cf4e41b38660822c564f2d3332a348",
+          "name": "BANK_STEAL",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stole the Botanical Bank",
+          "unlockedDisplayName": "See you later space turnip\u2026",
+          "unlockedIconId": "b1892af70dd4cfb3157f9df4ab2514aaa98a5215.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/eb510938479aab6d043e0a0f5b045465"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "fca278b30d7eb7979dfec1898be1c697c564bfbb.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/9466b51ead825ffb30c16cec56797ae8",
+          "name": "BOSS_1",
+          "rarity": {
+            "percent": 44
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Yeehaw",
+          "unlockedDisplayName": "Down the rabbit hole",
+          "unlockedIconId": "71b0f3a6a505e625fee328faa1f73a089813e227.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/f622893b789de617d52e609ede469f34"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "fca278b30d7eb7979dfec1898be1c697c564bfbb.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/09eae357c4850e1e336106b6ecd31d3b",
+          "name": "BOSS_2",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Rotten Candy Apple",
+          "unlockedDisplayName": "Sour apple",
+          "unlockedIconId": "796cef6d45d7c4d4bb21eff7981d777b98c2ccdb.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/364601e79dd0a54a13fad0b017b9f760"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "fca278b30d7eb7979dfec1898be1c697c564bfbb.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/a263d63d7bc1f2fbfde1500373294e41",
+          "name": "BOSS_3",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated Mecha-Chad",
+          "unlockedDisplayName": "Thiccc & snatched",
+          "unlockedIconId": "747f94a78eb860535ec76cfefd2b0f3710976829.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/b754d81abd210b2aa5a8f86b07a8dbbd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "fca278b30d7eb7979dfec1898be1c697c564bfbb.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/25da9ad235ac74fc019b638cdbd294cf",
+          "name": "BOSS_4",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated Uncle Rigsby",
+          "unlockedDisplayName": "Killed another human...?",
+          "unlockedIconId": "aeb833356645657859774448072cc98c13aab905.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/2196c199799e2d683590133b1844e68a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "fca278b30d7eb7979dfec1898be1c697c564bfbb.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/bdd614db756749b5405a9e26d7c5635e",
+          "name": "BOSS_FINAL",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat the final boss",
+          "unlockedDisplayName": "But at what cost...",
+          "unlockedIconId": "a8244d280dcdb3168367216c195a34b61fd117bd.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/b58fa873e84c6266efaa64e290d812e3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase all the items from the dark web",
+          "lockedDisplayName": "Five star customer",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/366d7995f08c4ca63046665ccdbe93fd",
+          "name": "DARKWEB_ALL",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Purchased all the items from the dark web",
+          "unlockedDisplayName": "Five star customer",
+          "unlockedIconId": "b667878efa9155b73aed63862947432c450d718a.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/4230d78723463bf063ceca23ffe7e558"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Break into the Botanical Bank",
+          "lockedDisplayName": "Illegal goods",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/505462d4a80eba725b72bc1c43720dc4",
+          "name": "DARKWEB_FIRST",
+          "rarity": {
+            "percent": 61
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Broke into the Botanical Bank",
+          "unlockedDisplayName": "Illegal goods",
+          "unlockedIconId": "de22651b83aa68401924693b0656146aa0638d0d.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/7a3b2dcf8348336e890a865410108c1c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtained all the hats",
+          "lockedDisplayName": "High fashion",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/3177ea9607fd47ff94f4ed20f26a3c8f",
+          "name": "HATS_ALL",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Obtained all the hats",
+          "unlockedDisplayName": "High fashion",
+          "unlockedIconId": "36994f4bfc12dcf574bcf2f26629248a53587daa.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/fab4be08b6ec80cb556dfc49f5597d1e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Steal $100,000",
+          "lockedDisplayName": "Hiding your wealth",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/c3c94dbe0f9701225d15e815763201d5",
+          "name": "MONEY_100K",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stole $100,000",
+          "unlockedDisplayName": "Hiding your wealth",
+          "unlockedIconId": "7733c27b2efe420e43d43590b7f25322fe826d10.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/b3f70fc1c76b2f352e32845ad92f7f6f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Steal $10,000",
+          "lockedDisplayName": "Rolling in it",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/9e11296d56a8672c5e952296552f51c2",
+          "name": "MONEY_10K",
+          "rarity": {
+            "percent": 44
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stole $10,000",
+          "unlockedDisplayName": "Rolling in it",
+          "unlockedIconId": "420272b34519bf26f4619d4a9f3ff6830f1394c0.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/a55294b771ce20242caa387ce3059087"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Steal $1,000",
+          "lockedDisplayName": "Buy yourself something nice",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/7b275458750902f5ea2a3384a9b1cee6",
+          "name": "MONEY_1K",
+          "rarity": {
+            "percent": 63
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stole $1,000",
+          "unlockedDisplayName": "Buy yourself something nice",
+          "unlockedIconId": "45b1e2b39507283a750fb75ae2c96b30a0bb38ce.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/78b6e52842108aa361c11975f40ac560"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Steal $1,000,000",
+          "lockedDisplayName": "Please stop asking me for money",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/fa6147e9f233a09b0f67b26b76bec8b5",
+          "name": "MONEY_1M",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Stole $1,000,000",
+          "unlockedDisplayName": "Please stop asking me for money",
+          "unlockedIconId": "31f5b58e2ae10a8e3861a72491f1ebf5034493e9.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/5d5a0b276f19c547029abfc319cbdad4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take all the photos",
+          "lockedDisplayName": "Photography student",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/8f093b1b4fb01988a121494d994327f1",
+          "name": "PHOTOS_ALL",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Took all the photos",
+          "unlockedDisplayName": "Photography student",
+          "unlockedIconId": "ccacb83c8990ea1dc880147a2eb51d9f0eb548d1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/615274eebf05e27c1e6448272031e109"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the max level in weapon research",
+          "lockedDisplayName": "Five head",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/62ea5ffd58f497c4b9829c6b4bcea2a5",
+          "name": "RESEARCH_ALL",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reached the max level in weapon research",
+          "unlockedDisplayName": "Five head",
+          "unlockedIconId": "fcc715e6a222c34c9b85c62ff932f583e8e052a8.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/c411103af979de88750d9c470fd79877"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Research a weapon",
+          "lockedDisplayName": "For science!",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/18b55da1adee96b20ad7cb79cfd2788c",
+          "name": "RESEARCH_FIRST",
+          "rarity": {
+            "percent": 54
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Researched a weapon",
+          "unlockedDisplayName": "For science!",
+          "unlockedIconId": "d18904b241ac9b2dad2ce6cd586519a72e3cea68.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/4d337130adb4ff065949f32526bc6ce4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all tasks",
+          "lockedDisplayName": "Completionist",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/e81f6bc7fffabb71c1c6c6ce9bc1a771",
+          "name": "TASKS_ALL",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Completed all tasks",
+          "unlockedDisplayName": "Completionist",
+          "unlockedIconId": "dee644103c0f07ce369c1353085c5f7be1bbb4a7.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/12b7e960d37a3bc84ad674c777d5c39b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Puchase all the Robo-Roids",
+          "lockedDisplayName": "Ol' natural",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/e2b986a2c517a0ca79137cf6d0dd9081",
+          "name": "UPGRADES_ALL",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Puchased all the Robo-Roids",
+          "unlockedDisplayName": "Ol' natural",
+          "unlockedIconId": "0953dbd4370c3337f4963f9ee04715dff3193833.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/5a9abd5c157472c2ec263ea5c31cc4b1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase a Robo-Roid",
+          "lockedDisplayName": "Better, faster, stronger",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/6fd085340cd83925d2dd84f795e7e1f7",
+          "name": "UPGRADES_FIRST",
+          "rarity": {
+            "percent": 53
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchased a Robo-Roid",
+          "unlockedDisplayName": "Better, faster, stronger",
+          "unlockedIconId": "cebe8efcadc165f1af357377bf35da332faa81ec.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/540bef9677723c814157921400e1683e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use the weapon rack",
+          "lockedDisplayName": "Woah! Guns!",
+          "lockedIconId": "0d23d82d19cdd850a2c1049a5ddca7cd5a8419a2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/91fd11490451e3dcfe8662b21d4cef96",
+          "name": "WEAPONRACK_FIRST",
+          "rarity": {
+            "percent": 60
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Used the weapon rack",
+          "unlockedDisplayName": "Woah! Guns!",
+          "unlockedIconId": "63b67798b707fe75c94a6a93b8b631210a533d1e.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/12f0012342a94c95985afbaa7568b51b/263de26be57d43528bb9c7fdb133b9fe/icons/0066bd3c3b3ed36eb5dd7dc3c135e231"
+        }
+      }
+    ],
+    "namespace": "263de26be57d43528bb9c7fdb133b9fe",
+    "platinum_rarity": {
+      "percent": 5
+    },
+    "total_achievements": 23,
+    "total_product_xp": 1000
+  },
+  "app_name": "5a957b485bc148f3959acc964fab9da3",
+  "app_title": "Turnip Boy Robs a Bank",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "5a957b485bc148f3959acc964fab9da3",
+      "asset_id": "5a957b485bc148f3959acc964fab9da3",
+      "build_version": "1.0.5",
+      "catalog_item_id": "684038853ad04b0580bdd154c434dce5",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "d97b3f54c0c6444a9b8356fad8a4db20"
+      },
+      "namespace": "263de26be57d43528bb9c7fdb133b9fe",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567sAesH322NMZwqcGKFbNfAgLh",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-09-14T21:11:09.277Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "TurnipBoyRobsaBankgouFf"
+      }
+    },
+    "description": "Turnip Boy is back! This time he\u2019s teaming up with the fearsome Pickled Gang to plan and execute the weirdest heist of all time.",
+    "developer": "Graffiti Games",
+    "developerId": "o-87c748zl24r2zsfe7t98b49ghm86kr",
+    "endOfSupport": false,
+    "entitlementName": "684038853ad04b0580bdd154c434dce5",
+    "entitlementType": "EXECUTABLE",
+    "id": "684038853ad04b0580bdd154c434dce5",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Turnip Boy Robs a Bank Offer",
+        "height": 1440,
+        "md5": "6289747788cb5d75bd9a0ff1a2ba5adf",
+        "size": 1547139,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-09-25T22:59:06.461Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/12f0012342a94c95985afbaa7568b51b/turnip-boy-robs-a-bank-bzmiq.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Turnip Boy Robs a Bank Offer",
+        "height": 1600,
+        "md5": "7ab063d0fa8f0d4a90aaa7c7430f9f1a",
+        "size": 666655,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-09-25T22:59:06.572Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/12f0012342a94c95985afbaa7568b51b/turnip-boy-robs-a-bank-1lbkv.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2024-03-06T21:02:01.497Z",
+    "mainGameItemList": [],
+    "namespace": "263de26be57d43528bb9c7fdb133b9fe",
+    "releaseInfo": [
+      {
+        "appId": "5a957b485bc148f3959acc964fab9da3",
+        "id": "f99cfd66aca34ba69a3cb20b22069244",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Turnip Boy Robs a Bank",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

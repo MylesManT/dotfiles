@@ -1,0 +1,881 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "dgaao68",
+        "isBase": true,
+        "totalAchievements": 27,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive over 100 kilometers",
+          "lockedDisplayName": "You Can Drive My Car",
+          "lockedIconId": "01_-_You_Can_Drive_My_Car_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/39e04e17c00373a68a7792a46a4c9109",
+          "name": "MW_Achievement01",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive over 100 kilometers",
+          "unlockedDisplayName": "You Can Drive My Car",
+          "unlockedIconId": "01_-_You_Can_Drive_My_Car_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/fb85ad1c60e1e62240ee82591c73704b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Slipstream over 100 kilometers",
+          "lockedDisplayName": "Draft That Wheeler",
+          "lockedIconId": "02_-_Draft_That_Wheeler_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/8569b064a7045d7fc9299e10a3b4d50c",
+          "name": "MW_Achievement02",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Slipstream over 100 kilometers",
+          "unlockedDisplayName": "Draft That Wheeler",
+          "unlockedIconId": "02_-_Draft_That_Wheeler_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/3c20332deaf9a76f48ea2601b3b57483"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Travel over 100 kilometers in the air",
+          "lockedDisplayName": "We Have Liftoff",
+          "lockedIconId": "03_-_We_Have_Liftoff_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/d5ef15d4d9ff9a4986220868f821c95a",
+          "name": "MW_Achievement03",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Travel over 100 kilometers in the air",
+          "unlockedDisplayName": "We Have Liftoff",
+          "unlockedIconId": "03_-_We_Have_Liftoff_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/28fae1db75947347071c5b19c9aa906f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Boost for over 100 kilometers",
+          "lockedDisplayName": "Out of My Way!",
+          "lockedIconId": "04_-_Out_of_My_Way_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/22498f73429dc569a8fbe93978303dc7",
+          "name": "MW_Achievement04",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Boost for over 100 kilometers",
+          "unlockedDisplayName": "Out of My Way!",
+          "unlockedIconId": "04_-_Out_of_My_Way_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/39f6ce487e6b04adb2ccc324759a86f8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Score over 100,000 points in battle mode",
+          "lockedDisplayName": "Big Time",
+          "lockedIconId": "05_-_Big_Time_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/715e9807355955d60fb4bccec2296352",
+          "name": "MW_Achievement05",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Score over 100,000 points in battle mode",
+          "unlockedDisplayName": "Big Time",
+          "unlockedIconId": "05_-_Big_Time_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/80bdc8d3a253119fc3830ceb21e1ae20"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach level 25",
+          "lockedDisplayName": "Toot One's Own Horn",
+          "lockedIconId": "06_-_Toot_Ones_Own_Horn_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/57474fd20459e1d1441971e4ec3d181d",
+          "name": "MW_Achievement06",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reach level 25",
+          "unlockedDisplayName": "Toot One's Own Horn",
+          "unlockedIconId": "06_-_Toot_Ones_Own_Horn_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/8269b98e7a93825e3892313a5c0202c8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach level 50",
+          "lockedDisplayName": "Big Baby Bonuses",
+          "lockedIconId": "07_-_Big_Baby_Bonuses_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/7aa12c7eee09d1c2d1e0934ad3bf0dcd",
+          "name": "MW_Achievement07",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reach level 50",
+          "unlockedDisplayName": "Big Baby Bonuses",
+          "unlockedIconId": "07_-_Big_Baby_Bonuses_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/f1171e4a4b33f49e17bee06a2de0e4db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win in every location",
+          "lockedDisplayName": "World Tour",
+          "lockedIconId": "08_-_World_Tour_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/5f94b867f278d2fa97f9d2fae5072c7b",
+          "name": "MW_Achievement08",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win in every location",
+          "unlockedDisplayName": "World Tour",
+          "unlockedIconId": "08_-_World_Tour_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/4f644d0ae3af5b545788e0614d6b6ec2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win with the rocket car JATO",
+          "lockedDisplayName": "Arizona Highway",
+          "lockedIconId": "09_-_Arizona_Highway_-_unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/16515da54bb5d4741fdfd33ba0a88437",
+          "name": "MW_Achievement09",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Win with the rocket car JATO",
+          "unlockedDisplayName": "Arizona Highway",
+          "unlockedIconId": "09_-_Arizona_Highway_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/acc5f20dd80dc63234ed8b59a3ca3d7f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive every vehicle except for the DLC vehicles marked with an icon",
+          "lockedDisplayName": "Say, That's a Nice Car",
+          "lockedIconId": "10_-_Say_Thats_a_Nice_Car_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/cd2ad4808b11c0fca7fc725f7ab950ea",
+          "name": "MW_Achievement10",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Drive every vehicle except for the DLC vehicles marked with an icon",
+          "unlockedDisplayName": "Say, That's a Nice Car",
+          "unlockedIconId": "10_-_Say_Thats_a_Nice_Car_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/01e4fc8e146c82843699ed6e80f3f700"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play 100 Battles",
+          "lockedDisplayName": "Battle Hardened",
+          "lockedIconId": "11_-_Battle_Hardened_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/25dc0d8236bbd1a566a410dc17f8751a",
+          "name": "MW_Achievement11",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play 100 Battles",
+          "unlockedDisplayName": "Battle Hardened",
+          "unlockedIconId": "11_-_Battle_Hardened_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/6c5ba9224b0566f58b2143c32afb6932"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a Battle",
+          "lockedDisplayName": "The Taste of Victory",
+          "lockedIconId": "12_-_The_Taste_of_Victory_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/50c22575309e4e7faae1c571757cd8d7",
+          "name": "MW_Achievement12",
+          "rarity": {
+            "percent": 46
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a Battle",
+          "unlockedDisplayName": "The Taste of Victory",
+          "unlockedIconId": "12_-_The_Taste_of_Victory_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/88d8b29df26d2eabb78fb3a6b616e3e5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 100 Battles",
+          "lockedDisplayName": "Winner, Winner...",
+          "lockedIconId": "13_-_Winner_Winner_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/13f30238267051928bf1a1f892f30b44",
+          "name": "MW_Achievement13",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Win 100 Battles",
+          "unlockedDisplayName": "Winner, Winner...",
+          "unlockedIconId": "13_-_Winner_Winner_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/9741109696b2cc886c8d6246165fd331"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a sudden death round",
+          "lockedDisplayName": "Photo Finish",
+          "lockedIconId": "14_-_Photo_Finish_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/e684002f7ad75e9bca7281e3cc79e854",
+          "name": "MW_Achievement14",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a sudden death round",
+          "unlockedDisplayName": "Photo Finish",
+          "unlockedIconId": "14_-_Photo_Finish_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/ccf3ff1a7123cd3073fd37fe8309df82"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 25 sudden death rounds",
+          "lockedDisplayName": "I Rule!",
+          "lockedIconId": "15_-_I_Rule_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/30d544e4ab7bb56c7b3d34a4cf83eb42",
+          "name": "MW_Achievement15",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Win 25 sudden death rounds",
+          "unlockedDisplayName": "I Rule!",
+          "unlockedIconId": "15_-_I_Rule_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/c98075e76c090d35b104d8d018ea276f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hit 100 checkpoints",
+          "lockedDisplayName": "Extend Play!",
+          "lockedIconId": "16_-_Extend_Play_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/fd803590ac3ae38f7087e22dd7974dec",
+          "name": "MW_Achievement16",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hit 100 checkpoints",
+          "unlockedDisplayName": "Extend Play!",
+          "unlockedIconId": "16_-_Extend_Play_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/f7238d09044e5a87863a9cb6c05feba3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Build over 100 kilometers in track length",
+          "lockedDisplayName": "Caution! Road Works Ahead",
+          "lockedIconId": "17_-_Caution_Road_Works_Ahead_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/5147e13fd987c7a48cf55d4368849c9c",
+          "name": "MW_Achievement17",
+          "rarity": {
+            "percent": 63
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Build over 100 kilometers in track length",
+          "unlockedDisplayName": "Caution! Road Works Ahead",
+          "unlockedIconId": "17_-_Caution_Road_Works_Ahead_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/5a4e9670d1b208461b0debdbc8515fbf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Overtake 1000 opposition",
+          "lockedDisplayName": "Fly Right By",
+          "lockedIconId": "18_-_Fly_Right_By_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/020cca18952231cfce2476b4a88b56e3",
+          "name": "MW_Achievement18",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Overtake 1000 opposition",
+          "unlockedDisplayName": "Fly Right By",
+          "unlockedIconId": "18_-_Fly_Right_By_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/6c94ad63e7357b5f39cf67942db576dd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Zap 50 opposition with the tesla coil weapon",
+          "lockedDisplayName": "Its Electrifying",
+          "lockedIconId": "19_-_Its_Electrifying_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/e6e7009bd1c5b3b7b9fe54ee877c7385",
+          "name": "MW_Achievement19",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Zap 50 opposition with the tesla coil weapon",
+          "unlockedDisplayName": "Its Electrifying",
+          "unlockedIconId": "19_-_Its_Electrifying_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/02973f3a4a2e8a99fd2f09ca457fe14b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hit an opponent with every weapon",
+          "lockedDisplayName": "Armed and Dangerous",
+          "lockedIconId": "20_-_Armed_and_Dangerous_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/f59c14269082bb1481b9d56aa99f136d",
+          "name": "MW_Achievement20",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hit an opponent with every weapon",
+          "unlockedDisplayName": "Armed and Dangerous",
+          "unlockedIconId": "20_-_Armed_and_Dangerous_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/ce8f44d591bb118b239cde00ca40b35e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Push 50 opposition off the track",
+          "lockedDisplayName": "See Ya!",
+          "lockedIconId": "21_-_See_Ya_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/74a33cc7d0abb33de83b4582c934c753",
+          "name": "MW_Achievement21",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Push 50 opposition off the track",
+          "unlockedDisplayName": "See Ya!",
+          "unlockedIconId": "21_-_See_Ya_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/10130f94fe12da9685bffb1d98c62a54"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hit 50 opposition with the hammer",
+          "lockedDisplayName": "Hammer Time",
+          "lockedIconId": "22_-_Hammer_Time_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/b131dcfaa3f04e8864ccabe9da6d015d",
+          "name": "MW_Achievement22",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hit 50 opposition with the hammer",
+          "unlockedDisplayName": "Hammer Time",
+          "unlockedIconId": "22_-_Hammer_Time_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/df734386d14e86b4f38175a68c244cca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hit a opponent with every trap",
+          "lockedDisplayName": "Devious",
+          "lockedIconId": "23_-_Devious_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/fed41143bad67553500d023cf8449685",
+          "name": "MW_Achievement23",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hit a opponent with every trap",
+          "unlockedDisplayName": "Devious",
+          "unlockedIconId": "23_-_Devious_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/9330a74916959e32593522f35dceb38c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Crash into a passing train",
+          "lockedDisplayName": "Choo Choo",
+          "lockedIconId": "24_-_Choo_Choo_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/336a2858a675fbe064c6643b3cdc6976",
+          "name": "MW_Achievement24",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Crash into a passing train",
+          "unlockedDisplayName": "Choo Choo",
+          "unlockedIconId": "24_-_Choo_Choo_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/f4250bb3a74503c5e3c19ca0433c16b5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a round without dying",
+          "lockedDisplayName": "Perfection",
+          "lockedIconId": "25_-_Perfection-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/a65fe93eada964acb0231f95a9084c83",
+          "name": "MW_Achievement25",
+          "rarity": {
+            "percent": 66
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a round without dying",
+          "unlockedDisplayName": "Perfection",
+          "unlockedIconId": "25_-_Perfection-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/ffc914b3f0a43bbbfc0fa7aa980cd7ba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive over your own mine",
+          "lockedDisplayName": "Hoisted By Your Own Petard",
+          "lockedIconId": "26_-_Hoisted_By_Your_Own_Petard_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/bc160410f002a08340135654d68a00a7",
+          "name": "MW_Achievement26",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive over your own mine",
+          "unlockedDisplayName": "Hoisted By Your Own Petard",
+          "unlockedIconId": "26_-_Hoisted_By_Your_Own_Petard_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/963167a6ea6ee995f1403ba35b5bdcb3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have three or more sticky blobs stuck to your vehicle",
+          "lockedDisplayName": "Sticky Situation",
+          "lockedIconId": "27_-_Sticky_Situation_-_Unachieved_Icon.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/85a27ee1879f592e2bdc9c1018bf7b3d",
+          "name": "MW_Achievement27",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have three or more sticky blobs stuck to your vehicle",
+          "unlockedDisplayName": "Sticky Situation",
+          "unlockedIconId": "27_-_Sticky_Situation_-_Achieved_Icon.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17b5c19c1e0e48e99cde4bc54dde505a/99d8ac4b0cd94611b52bae792d84b0e4/icons/74c3c1922147116f98ffa5d2535da7e1"
+        }
+      }
+    ],
+    "namespace": "99d8ac4b0cd94611b52bae792d84b0e4",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 27,
+    "total_product_xp": 1000
+  },
+  "app_name": "4ff6e3e8e29a4c94a177af77baba1fde",
+  "app_title": "Make Way",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "4ff6e3e8e29a4c94a177af77baba1fde",
+      "asset_id": "4ff6e3e8e29a4c94a177af77baba1fde",
+      "build_version": "EpicMasterWin64-1.4.0.6",
+      "catalog_item_id": "04e6f55930d545c7b52ceae1ad5cd433",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "6eeb441ecd8a4556a8e00fefb86d66f6"
+      },
+      "namespace": "99d8ac4b0cd94611b52bae792d84b0e4",
+      "sidecar_rev": 3
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi45674oN0OiQnIRc7g7A3iEHgkPEO",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-06-30T10:19:43.718Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "save.ibg"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Ice BEAM/Make Way/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "MakeWaybd5d1"
+      }
+    },
+    "description": "Speed around loops, dart through train crossings, drift around helter skelters, and unleash wacky weaponry in this modern take on classic top-down multiplayer racing games. The twist? You build the track.",
+    "developer": "Secret Mode Limited",
+    "developerId": "o-rdrzv6e26usvcn4dsevv2mpfr4bytu",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-09-24T14:01:10.504Z",
+        "customAttributes": {},
+        "description": "Stylishly smash the competition with the Legends pack!",
+        "developer": "Secret Mode Limited",
+        "developerId": "o-rdrzv6e26usvcn4dsevv2mpfr4bytu",
+        "endOfSupport": false,
+        "entitlementName": "9a0dde01fdca4f1e83d6fc891f599e97",
+        "entitlementType": "EXECUTABLE",
+        "id": "9a0dde01fdca4f1e83d6fc891f599e97",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Make Way Make Way DLC 01 Offer",
+            "height": 1440,
+            "md5": "62f5d3298d701bd09bb309104aebdb83",
+            "size": 3037889,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-02-25T14:43:27.548Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/17b5c19c1e0e48e99cde4bc54dde505a/make-way-1of2x.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Make Way Make Way DLC 01 Offer",
+            "height": 1600,
+            "md5": "7437995e327684b897cb43986e5d6b94",
+            "size": 1454188,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-02-25T14:43:32.082Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/17b5c19c1e0e48e99cde4bc54dde505a/make-way-11k75.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-05-14T15:00:06.327Z",
+        "mainGameItem": {
+          "id": "04e6f55930d545c7b52ceae1ad5cd433",
+          "namespace": "99d8ac4b0cd94611b52bae792d84b0e4",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "04e6f55930d545c7b52ceae1ad5cd433",
+            "namespace": "99d8ac4b0cd94611b52bae792d84b0e4",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "99d8ac4b0cd94611b52bae792d84b0e4",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Make Way: Legends Pack",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "04e6f55930d545c7b52ceae1ad5cd433",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "04e6f55930d545c7b52ceae1ad5cd433",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Make Way Offer",
+        "height": 1440,
+        "md5": "1fb143f744f7088b692d1fb8df87efc5",
+        "size": 906664,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-04-22T11:37:49.457Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/17b5c19c1e0e48e99cde4bc54dde505a/make-way-1yaqb.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Make Way Offer",
+        "height": 1600,
+        "md5": "32e28d840461136392019f51191d098c",
+        "size": 544008,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-04-22T11:37:48.955Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/17b5c19c1e0e48e99cde4bc54dde505a/make-way-qnlvx.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-05-14T16:59:26.406Z",
+    "mainGameItemList": [],
+    "namespace": "99d8ac4b0cd94611b52bae792d84b0e4",
+    "releaseInfo": [
+      {
+        "appId": "4ff6e3e8e29a4c94a177af77baba1fde",
+        "id": "77e1dc06-85e7-453c-a0d8-2e5ca1750ba8",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Make Way",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "1bce957cb1504639a0ace4427f8422a4"
+    },
+    "rev": 3
+  }
+}

@@ -1,0 +1,494 @@
+2026-11-18 00:38:33.015 [info] 
+2026-11-18 00:38:33.015 [info] === Customizations Snapshot ===
+2026-11-18 00:38:33.015 [info]   Root: (none)
+2026-11-18 00:38:33.015 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:33.015 [info] 
+2026-11-18 00:38:33.015 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:33.015 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:33.017 [info]   agents                0      0      0       0
+2026-11-18 00:38:33.034 [info]   skills                0      0     10      10
+2026-11-18 00:38:33.130 [info]   instructions          0      0      0       0
+2026-11-18 00:38:33.158 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:33.158 [info] 
+2026-11-18 00:38:33.158 [info]   -- agents --
+2026-11-18 00:38:33.158 [info]      Search paths:
+2026-11-18 00:38:33.159 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:33.159 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:33.159 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:33.162 [info] 
+2026-11-18 00:38:33.162 [info]   -- skills --
+2026-11-18 00:38:33.162 [info]      Search paths:
+2026-11-18 00:38:33.163 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:33.163 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:33.163 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:33.170 [info]      Found 10 item(s):
+2026-11-18 00:38:33.171 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:33.171 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:33.171 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:33.171 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:33.171 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:33.172 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:33.172 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:33.172 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:33.172 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:33.173 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:33.173 [info] 
+2026-11-18 00:38:33.173 [info]   -- instructions --
+2026-11-18 00:38:33.173 [info]      Search paths:
+2026-11-18 00:38:33.173 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:33.174 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:33.174 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:33.182 [info] 
+2026-11-18 00:38:33.183 [info]   -- hooks --
+2026-11-18 00:38:33.183 [info]      Search paths:
+2026-11-18 00:38:33.183 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:33.184 [info] 
+2026-11-18 00:38:33.184 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:33.185 [info]      (none registered)
+2026-11-18 00:38:33.185 [info] 
+2026-11-18 00:38:33.185 [info] 
+2026-11-18 00:38:33.185 [info] === Customizations Snapshot ===
+2026-11-18 00:38:33.185 [info]   Root: (none)
+2026-11-18 00:38:33.185 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:33.186 [info] 
+2026-11-18 00:38:33.186 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:33.186 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:33.204 [info]   agents                0      0      0       0
+2026-11-18 00:38:33.211 [info]   skills                0      0     10      10
+2026-11-18 00:38:33.241 [info]   instructions          0      0      0       0
+2026-11-18 00:38:33.243 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:33.243 [info] 
+2026-11-18 00:38:33.244 [info]   -- agents --
+2026-11-18 00:38:33.244 [info]      Search paths:
+2026-11-18 00:38:33.244 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:33.244 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:33.244 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:33.248 [info] 
+2026-11-18 00:38:33.248 [info]   -- skills --
+2026-11-18 00:38:33.248 [info]      Search paths:
+2026-11-18 00:38:33.248 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:33.248 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:33.248 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:33.251 [info]      Found 10 item(s):
+2026-11-18 00:38:33.251 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:33.251 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:33.251 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:33.251 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:33.251 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:33.252 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:33.252 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:33.252 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:33.252 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:33.252 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:33.252 [info] 
+2026-11-18 00:38:33.253 [info]   -- instructions --
+2026-11-18 00:38:33.253 [info]      Search paths:
+2026-11-18 00:38:33.253 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:33.253 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:33.253 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:33.256 [info] 
+2026-11-18 00:38:33.257 [info]   -- hooks --
+2026-11-18 00:38:33.257 [info]      Search paths:
+2026-11-18 00:38:33.257 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:33.258 [info] 
+2026-11-18 00:38:33.258 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:33.259 [info]      (none registered)
+2026-11-18 00:38:33.259 [info] 
+2026-11-18 00:38:33.314 [info] 
+2026-11-18 00:38:33.314 [info] === Customizations Snapshot ===
+2026-11-18 00:38:33.314 [info]   Root: (none)
+2026-11-18 00:38:33.314 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:33.314 [info] 
+2026-11-18 00:38:33.315 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:33.315 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:33.318 [info]   agents                0      0      0       0
+2026-11-18 00:38:33.320 [info]   skills                0      0     10      10
+2026-11-18 00:38:33.323 [info]   instructions          0      0      0       0
+2026-11-18 00:38:33.324 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:33.324 [info] 
+2026-11-18 00:38:33.324 [info]   -- agents --
+2026-11-18 00:38:33.324 [info]      Search paths:
+2026-11-18 00:38:33.324 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:33.324 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:33.324 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:33.326 [info] 
+2026-11-18 00:38:33.326 [info]   -- skills --
+2026-11-18 00:38:33.326 [info]      Search paths:
+2026-11-18 00:38:33.326 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:33.326 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:33.327 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:33.335 [info]      Found 10 item(s):
+2026-11-18 00:38:33.335 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:33.335 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:33.335 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:33.335 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:33.336 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:33.336 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:33.336 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:33.336 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:33.337 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:33.337 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:33.338 [info] 
+2026-11-18 00:38:33.338 [info]   -- instructions --
+2026-11-18 00:38:33.338 [info]      Search paths:
+2026-11-18 00:38:33.338 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:33.338 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:33.338 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:33.341 [info] 
+2026-11-18 00:38:33.341 [info]   -- hooks --
+2026-11-18 00:38:33.341 [info]      Search paths:
+2026-11-18 00:38:33.342 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:33.342 [info] 
+2026-11-18 00:38:33.343 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:33.343 [info]      (none registered)
+2026-11-18 00:38:33.343 [info] 
+2026-11-18 00:38:33.343 [info] 
+2026-11-18 00:38:33.343 [info] === Customizations Snapshot ===
+2026-11-18 00:38:33.344 [info]   Root: (none)
+2026-11-18 00:38:33.344 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:33.344 [info] 
+2026-11-18 00:38:33.344 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:33.344 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:33.347 [info]   agents                0      0      0       0
+2026-11-18 00:38:33.350 [info]   skills                0      0     10      10
+2026-11-18 00:38:33.352 [info]   instructions          0      0      0       0
+2026-11-18 00:38:33.353 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:33.353 [info] 
+2026-11-18 00:38:33.354 [info]   -- agents --
+2026-11-18 00:38:33.354 [info]      Search paths:
+2026-11-18 00:38:33.354 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:33.354 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:33.354 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:33.357 [info] 
+2026-11-18 00:38:33.357 [info]   -- skills --
+2026-11-18 00:38:33.357 [info]      Search paths:
+2026-11-18 00:38:33.357 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:33.357 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:33.357 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:33.360 [info]      Found 10 item(s):
+2026-11-18 00:38:33.360 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:33.361 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:33.361 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:33.361 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:33.361 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:33.361 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:33.362 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:33.362 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:33.362 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:33.362 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:33.362 [info] 
+2026-11-18 00:38:33.363 [info]   -- instructions --
+2026-11-18 00:38:33.363 [info]      Search paths:
+2026-11-18 00:38:33.363 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:33.363 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:33.363 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:33.369 [info] 
+2026-11-18 00:38:33.370 [info]   -- hooks --
+2026-11-18 00:38:33.370 [info]      Search paths:
+2026-11-18 00:38:33.370 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:33.374 [info] 
+2026-11-18 00:38:33.374 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:33.375 [info]      (none registered)
+2026-11-18 00:38:33.375 [info] 
+2026-11-18 00:38:33.943 [info] 
+2026-11-18 00:38:33.943 [info] === Customizations Snapshot ===
+2026-11-18 00:38:33.944 [info]   Root: (none)
+2026-11-18 00:38:33.944 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:33.944 [info] 
+2026-11-18 00:38:33.944 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:33.944 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:33.960 [info]   agents                0      0      0       0
+2026-11-18 00:38:33.982 [info]   skills                0      0     10      10
+2026-11-18 00:38:33.992 [info]   instructions          0      0      0       0
+2026-11-18 00:38:34.000 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:34.000 [info] 
+2026-11-18 00:38:34.000 [info]   -- agents --
+2026-11-18 00:38:34.001 [info]      Search paths:
+2026-11-18 00:38:34.001 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:34.001 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:34.001 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.018 [info] 
+2026-11-18 00:38:34.019 [info]   -- skills --
+2026-11-18 00:38:34.019 [info]      Search paths:
+2026-11-18 00:38:34.019 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:34.019 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:34.020 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:34.053 [info]      Found 11 item(s):
+2026-11-18 00:38:34.054 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:34.054 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:34.054 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:34.054 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:34.055 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:34.055 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:34.055 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:34.055 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:34.055 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:34.055 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:34.056 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/chronicle/SKILL.md
+2026-11-18 00:38:34.056 [info] 
+2026-11-18 00:38:34.056 [info]   -- instructions --
+2026-11-18 00:38:34.057 [info]      Search paths:
+2026-11-18 00:38:34.058 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:34.058 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:34.058 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.076 [info] 
+2026-11-18 00:38:34.077 [info]   -- hooks --
+2026-11-18 00:38:34.077 [info]      Search paths:
+2026-11-18 00:38:34.077 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:34.083 [info] 
+2026-11-18 00:38:34.084 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:34.084 [info]      (none registered)
+2026-11-18 00:38:34.084 [info] 
+2026-11-18 00:38:34.084 [info] 
+2026-11-18 00:38:34.084 [info] === Customizations Snapshot ===
+2026-11-18 00:38:34.085 [info]   Root: (none)
+2026-11-18 00:38:34.085 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:34.085 [info] 
+2026-11-18 00:38:34.085 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:34.085 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:34.092 [info]   agents                0      0      0       0
+2026-11-18 00:38:34.102 [info]   skills                0      0     11      11
+2026-11-18 00:38:34.104 [info]   instructions          0      0      0       0
+2026-11-18 00:38:34.105 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:34.105 [info] 
+2026-11-18 00:38:34.105 [info]   -- agents --
+2026-11-18 00:38:34.105 [info]      Search paths:
+2026-11-18 00:38:34.105 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:34.105 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:34.106 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.108 [info] 
+2026-11-18 00:38:34.108 [info]   -- skills --
+2026-11-18 00:38:34.109 [info]      Search paths:
+2026-11-18 00:38:34.109 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:34.109 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:34.109 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:34.112 [info]      Found 11 item(s):
+2026-11-18 00:38:34.112 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:34.112 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:34.112 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:34.112 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:34.112 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:34.113 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:34.113 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:34.113 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:34.113 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:34.113 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:34.113 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/chronicle/SKILL.md
+2026-11-18 00:38:34.114 [info] 
+2026-11-18 00:38:34.114 [info]   -- instructions --
+2026-11-18 00:38:34.114 [info]      Search paths:
+2026-11-18 00:38:34.114 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:34.114 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:34.115 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.118 [info] 
+2026-11-18 00:38:34.119 [info]   -- hooks --
+2026-11-18 00:38:34.119 [info]      Search paths:
+2026-11-18 00:38:34.119 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:34.120 [info] 
+2026-11-18 00:38:34.120 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:34.120 [info]      (none registered)
+2026-11-18 00:38:34.120 [info] 
+2026-11-18 00:38:34.168 [info] 
+2026-11-18 00:38:34.169 [info] === Customizations Snapshot ===
+2026-11-18 00:38:34.169 [info]   Root: (none)
+2026-11-18 00:38:34.169 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:34.169 [info] 
+2026-11-18 00:38:34.169 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:34.169 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:34.190 [info]   agents                0      0      0       0
+2026-11-18 00:38:34.194 [info]   skills                0      0     11      11
+2026-11-18 00:38:34.197 [info]   instructions          0      0      0       0
+2026-11-18 00:38:34.200 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:34.201 [info] 
+2026-11-18 00:38:34.201 [info]   -- agents --
+2026-11-18 00:38:34.201 [info]      Search paths:
+2026-11-18 00:38:34.201 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:34.201 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:34.201 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.203 [info] 
+2026-11-18 00:38:34.204 [info]   -- skills --
+2026-11-18 00:38:34.204 [info]      Search paths:
+2026-11-18 00:38:34.204 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:34.204 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:34.204 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:34.207 [info]      Found 11 item(s):
+2026-11-18 00:38:34.207 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:34.207 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:34.207 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:34.208 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:34.208 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:34.208 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:34.208 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:34.208 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:34.208 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:34.208 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:34.208 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/chronicle/SKILL.md
+2026-11-18 00:38:34.208 [info] 
+2026-11-18 00:38:34.209 [info]   -- instructions --
+2026-11-18 00:38:34.209 [info]      Search paths:
+2026-11-18 00:38:34.209 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:34.209 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:34.209 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.211 [info] 
+2026-11-18 00:38:34.211 [info]   -- hooks --
+2026-11-18 00:38:34.211 [info]      Search paths:
+2026-11-18 00:38:34.212 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:34.213 [info] 
+2026-11-18 00:38:34.213 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:34.213 [info]      (none registered)
+2026-11-18 00:38:34.213 [info] 
+2026-11-18 00:38:34.214 [info] 
+2026-11-18 00:38:34.214 [info] === Customizations Snapshot ===
+2026-11-18 00:38:34.214 [info]   Root: (none)
+2026-11-18 00:38:34.214 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:34.214 [info] 
+2026-11-18 00:38:34.215 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:34.215 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:34.218 [info]   agents                0      0      0       0
+2026-11-18 00:38:34.221 [info]   skills                0      0     11      11
+2026-11-18 00:38:34.236 [info]   instructions          0      0      0       0
+2026-11-18 00:38:34.251 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:34.251 [info] 
+2026-11-18 00:38:34.252 [info]   -- agents --
+2026-11-18 00:38:34.252 [info]      Search paths:
+2026-11-18 00:38:34.252 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:34.252 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:34.252 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.255 [info] 
+2026-11-18 00:38:34.255 [info]   -- skills --
+2026-11-18 00:38:34.255 [info]      Search paths:
+2026-11-18 00:38:34.255 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:34.255 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:34.255 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:34.258 [info]      Found 11 item(s):
+2026-11-18 00:38:34.258 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:34.259 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:34.259 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:34.259 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:34.259 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:34.259 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:34.259 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:34.259 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:34.260 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:34.260 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:34.260 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/chronicle/SKILL.md
+2026-11-18 00:38:34.260 [info] 
+2026-11-18 00:38:34.260 [info]   -- instructions --
+2026-11-18 00:38:34.260 [info]      Search paths:
+2026-11-18 00:38:34.261 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:34.261 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:34.261 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.270 [info] 
+2026-11-18 00:38:34.270 [info]   -- hooks --
+2026-11-18 00:38:34.270 [info]      Search paths:
+2026-11-18 00:38:34.270 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:34.271 [info] 
+2026-11-18 00:38:34.271 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:34.272 [info]      (none registered)
+2026-11-18 00:38:34.272 [info] 
+2026-11-18 00:38:34.491 [info] 
+2026-11-18 00:38:34.491 [info] === Customizations Snapshot ===
+2026-11-18 00:38:34.491 [info]   Root: (none)
+2026-11-18 00:38:34.491 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:34.491 [info] 
+2026-11-18 00:38:34.492 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:34.492 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:34.495 [info]   agents                0      0      0       0
+2026-11-18 00:38:34.500 [info]   skills                0      0     11      11
+2026-11-18 00:38:34.503 [info]   instructions          0      0      0       0
+2026-11-18 00:38:34.504 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:34.504 [info] 
+2026-11-18 00:38:34.504 [info]   -- agents --
+2026-11-18 00:38:34.504 [info]      Search paths:
+2026-11-18 00:38:34.504 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:34.504 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:34.504 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.507 [info] 
+2026-11-18 00:38:34.507 [info]   -- skills --
+2026-11-18 00:38:34.507 [info]      Search paths:
+2026-11-18 00:38:34.508 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:34.508 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:34.508 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:34.512 [info]      Found 11 item(s):
+2026-11-18 00:38:34.512 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:34.512 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:34.513 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:34.513 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:34.513 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:34.513 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:34.513 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:34.513 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:34.513 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:34.514 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:34.514 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/chronicle/SKILL.md
+2026-11-18 00:38:34.514 [info] 
+2026-11-18 00:38:34.514 [info]   -- instructions --
+2026-11-18 00:38:34.514 [info]      Search paths:
+2026-11-18 00:38:34.514 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:34.514 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:34.514 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.516 [info] 
+2026-11-18 00:38:34.517 [info]   -- hooks --
+2026-11-18 00:38:34.517 [info]      Search paths:
+2026-11-18 00:38:34.517 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:34.517 [info] 
+2026-11-18 00:38:34.518 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:34.518 [info]      (none registered)
+2026-11-18 00:38:34.518 [info] 
+2026-11-18 00:38:34.518 [info] 
+2026-11-18 00:38:34.518 [info] === Customizations Snapshot ===
+2026-11-18 00:38:34.518 [info]   Root: (none)
+2026-11-18 00:38:34.518 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:34.519 [info] 
+2026-11-18 00:38:34.519 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:34.519 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:34.522 [info]   agents                0      0      0       0
+2026-11-18 00:38:34.525 [info]   skills                0      0     11      11
+2026-11-18 00:38:34.528 [info]   instructions          0      0      0       0
+2026-11-18 00:38:34.529 [info]   hooks                 0      0      0       0
+2026-11-18 00:38:34.529 [info] 
+2026-11-18 00:38:34.530 [info]   -- agents --
+2026-11-18 00:38:34.530 [info]      Search paths:
+2026-11-18 00:38:34.530 [info]        [local] /home/myles/.copilot/agents
+2026-11-18 00:38:34.530 [info]        [local] /home/myles/.claude/agents
+2026-11-18 00:38:34.531 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.534 [info] 
+2026-11-18 00:38:34.534 [info]   -- skills --
+2026-11-18 00:38:34.535 [info]      Search paths:
+2026-11-18 00:38:34.535 [info]        [user] /home/myles/.agents/skills
+2026-11-18 00:38:34.535 [info]        [user] /home/myles/.copilot/skills
+2026-11-18 00:38:34.535 [info]        [user] /home/myles/.claude/skills
+2026-11-18 00:38:34.538 [info]      Found 11 item(s):
+2026-11-18 00:38:34.539 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/project-setup-info-local/SKILL.md
+2026-11-18 00:38:34.539 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/get-search-view-results/SKILL.md
+2026-11-18 00:38:34.539 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/troubleshoot/SKILL.md
+2026-11-18 00:38:34.539 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/agent-customization/SKILL.md
+2026-11-18 00:38:34.540 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/init/SKILL.md
+2026-11-18 00:38:34.540 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-prompt/SKILL.md
+2026-11-18 00:38:34.540 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-instructions/SKILL.md
+2026-11-18 00:38:34.541 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-skill/SKILL.md
+2026-11-18 00:38:34.541 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-agent/SKILL.md
+2026-11-18 00:38:34.541 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/create-hook/SKILL.md
+2026-11-18 00:38:34.542 [info]        [extension] /usr/lib/code/extensions/copilot/assets/prompts/skills/chronicle/SKILL.md
+2026-11-18 00:38:34.542 [info] 
+2026-11-18 00:38:34.542 [info]   -- instructions --
+2026-11-18 00:38:34.543 [info]      Search paths:
+2026-11-18 00:38:34.543 [info]        [local] /home/myles/.copilot/instructions
+2026-11-18 00:38:34.543 [info]        [local] /home/myles/.claude/rules
+2026-11-18 00:38:34.543 [info]        [user] /home/myles/.config/Code - OSS/User/prompts
+2026-11-18 00:38:34.562 [info] 
+2026-11-18 00:38:34.562 [info]   -- hooks --
+2026-11-18 00:38:34.562 [info]      Search paths:
+2026-11-18 00:38:34.562 [info]        [user] /home/myles/.copilot/hooks
+2026-11-18 00:38:34.566 [info] 
+2026-11-18 00:38:34.566 [info]   -- MCP Servers (0) --
+2026-11-18 00:38:34.566 [info]      (none registered)
+2026-11-18 00:38:34.566 [info] 
+2026-11-18 00:38:34.674 [info] 
+2026-11-18 00:38:34.674 [info] === Customizations Snapshot ===
+2026-11-18 00:38:34.674 [info]   Root: (none)
+2026-11-18 00:38:34.675 [info]   Sections: plugins, mcpServers, skills, instructions, agents, hooks, tools, automations, harnessSettings
+2026-11-18 00:38:34.675 [info] 
+2026-11-18 00:38:34.675 [info]   Section           Local   User    Ext   Total
+2026-11-18 00:38:34.676 [info]   --------          -----   ----    ---   -----
+2026-11-18 00:38:34.688 [info]   agents                0      0      0       0

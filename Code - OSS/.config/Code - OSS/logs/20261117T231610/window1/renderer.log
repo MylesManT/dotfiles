@@ -1,0 +1,112 @@
+2026-11-18 00:16:12.170 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-18 00:16:12.194 [warning] Creation of workbench contribution 'workbench.contrib.agentHostChatDebug' took 25ms.
+2026-11-18 00:16:12.226 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-11-18 00:16:12.560 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-11-18 00:16:12.767 [info] Started local extension host with pid 329992.
+2026-11-18 00:16:13.057 [info] [AgentHost:renderer] Protocol connection established; clientId=221ae679-3cac-47b1-95a8-37453c14fe11
+2026-11-18 00:16:14.197 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-18 00:16:15.137 [error] [Extension Host] (node:329992) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-11-18 00:16:16.440 [info] [perf] Render performance baseline is 31ms
+2026-11-18 00:16:16.587 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-11-18 00:16:16.609 [error] [Extension Host] Error: Cannot find module 'source-map-support'
+Require stack:
+- /usr/lib/code/extensions/copilot/dist/extension.js
+- /usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js
+	at node:internal/modules/cjs/loader:1524:15
+	at Module.<anonymous> (node:electron/js2c/utility_init:2:16269)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29582)
+	at wrapResolveFilename (node:internal/modules/cjs/loader:1078:27)
+	at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1102:10)
+	at defaultResolve (node:internal/modules/cjs/loader:1159:20)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:993)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1172:25)
+	at node:internal/modules/cjs/loader:1301:5
+	at Module.<anonymous> (node:electron/js2c/node_init:2:18159)
+	at r._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:864:6673)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29304)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:687:26830)
+	at wrapModuleLoad (node:internal/modules/cjs/loader:262:19)
+	at Module.<anonymous> (node:internal/modules/cjs/loader:1624:12)
+	at Module.require (/usr/lib/code/extensions/copilot/dist/extension.js:273:36345)
+	at require (node:internal/modules/helpers:153:16)
+	at Object.kns [as configureDevPackages] (/usr/lib/code/extensions/copilot/dist/extension.js:6983:1385)
+	at OCn (/usr/lib/code/extensions/copilot/dist/extension.js:1079:8323)
+	at Tns (/usr/lib/code/extensions/copilot/dist/extension.js:6983:1536)
+	at dc._callActivateOptional (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:18738)
+	at dc._callActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:18448)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:16422
+	at async Ub._activate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:16021)
+	at async Ub._waitForDepsThenActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:15963)
+	at async Ub._initialize (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:15330)
+2026-11-18 00:16:17.006 [error] Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+	at node:internal/modules/cjs/loader:1524:15
+	at Module.<anonymous> (node:electron/js2c/utility_init:2:16269)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29582)
+	at wrapResolveFilename (node:internal/modules/cjs/loader:1078:27)
+	at defaultResolve (node:internal/modules/cjs/loader:1159:20)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:993)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1172:25)
+	at require.resolve (node:internal/modules/helpers:171:31)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:2258)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at ModuleLoader.resolveSync (node:internal/modules/esm/loader:747:16)
+	at #resolve (node:internal/modules/esm/loader:683:17)
+	at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:603:35)
+	at node:internal/modules/esm/loader:632:32
+	at TracingChannel.tracePromise (node:diagnostics_channel:362:14)
+	at ModuleLoader.import (node:internal/modules/esm/loader:628:21)
+	at defaultImportModuleDynamicallyForScript (node:internal/modules/esm/utils:239:31)
+	at importModuleDynamicallyCallback (node:internal/modules/esm/utils:263:12)
+	at MZ.getPackage (/usr/lib/code/extensions/copilot/dist/extension.js:2791:15460)
+2026-11-18 00:16:17.286 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-11-18 00:16:17.379 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:16:17.380 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:16:19.198 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-18 00:17:25.299 [error] Extension 'jeanp413.open-remote-ssh CANNOT USE these API proposals 'resolvers, contribViewsRemote'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2026-11-18 00:17:25.326 [warning] [jeanp413.open-remote-ssh]: View container 'remote' requires 'enabledApiProposals: ["contribViewsRemote"]' to be added to 'Remote'.
+2026-11-18 00:20:22.020 [error] [text file model] handleSaveError(4) - exit - resulted in a save error: Error: Unable to write file 'sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile' (Error: Permission denied) sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile
+2026-11-18 00:21:05.129 [error] [text file model] handleSaveError(13) - exit - resulted in a save error: Error: Unable to write file 'sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile' (Error: Permission denied) sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile
+2026-11-18 00:22:53.329 [error] [text file model] handleSaveError(13) - exit - resulted in a save error: Error: Unable to write file 'sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile' (Error: Permission denied) sftp://09eab80f-f47f-4488-b1b1-d78c06fcbd76/etc/caddy/Caddyfile
+2026-11-18 00:24:36.048 [error] [UriError]: If a URI contains an authority component, then the path component must either be empty or begin with a slash ("/") character: Error: [UriError]: If a URI contains an authority component, then the path component must either be empty or begin with a slash ("/") character
+    at jOn (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:57291)
+    at new s (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:58425)
+    at new Cie (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:60174)
+    at s.from (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:434:59257)
+    at YZe.remoteUriFrom (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5579:26882)
+    at YZe.filePickBoxValue (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5579:33059)
+    at YZe.onDidAccept (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5579:34318)
+    at p (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5579:30561)
+    at CLe.value (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5579:30701)
+    at D._deliver (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:433:3642)
+    at D.fire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:433:3961)
+    at s.handleAccept (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1253:40949)
+    at s.accept (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1253:44649)
+    at handler (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:2033:191351)
+    at s.invokeFunction (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:2262:944)
+    at Cvt._tryExecuteCommand (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:2017:4962)
+    at Cvt.executeCommand (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:2017:4376)
+    at GX._doDispatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1995:16975)
+    at GX._dispatch (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1995:13855)
+    at vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1996:3124

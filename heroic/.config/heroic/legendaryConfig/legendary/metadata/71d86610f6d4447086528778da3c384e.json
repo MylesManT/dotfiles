@@ -1,0 +1,890 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "1icc7kd",
+        "isBase": true,
+        "totalAchievements": 30,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play 40 or more cards in a single turn.",
+          "lockedDisplayName": "My Turn",
+          "lockedIconId": "Achievement09_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/5c7626767a1a89529fb0871c0dfd0d65",
+          "name": "40CARD_PLAY",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Play 40 or more cards in a single turn.",
+          "unlockedDisplayName": "My Turn",
+          "unlockedIconId": "Achievement09.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/ea61732f2836e24913888b70f6a6ad36"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Clawed Spider Queen in story scene 1.",
+          "lockedDisplayName": "Breaking Free",
+          "lockedIconId": "Achievement19_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/c4ce68ed9483c6890e465c842360961d",
+          "name": "BOSS_KILL1",
+          "rarity": {
+            "percent": 53
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Clawed Spider Queen in story scene 1.",
+          "unlockedDisplayName": "Breaking Free",
+          "unlockedIconId": "Achievement19.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/6519f5a26201088461d6497d51433620"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Fiendish Ogre in story scene 2.",
+          "lockedDisplayName": "Column Crusher",
+          "lockedIconId": "Achievement28_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/43ef4aa6dd4ab6586a414ed9f5d3adb7",
+          "name": "BOSS_KILL10",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Fiendish Ogre in story scene 2.",
+          "unlockedDisplayName": "Column Crusher",
+          "unlockedIconId": "Achievement28.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/4763fd7a419974979d78b774590482db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Stoneback Fiend in story scene 2.",
+          "lockedDisplayName": "Armor Annihilator",
+          "lockedIconId": "Achievement29_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/fc159dd39012c00f34d2572e62255fa2",
+          "name": "BOSS_KILL11",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Stoneback Fiend in story scene 2.",
+          "unlockedDisplayName": "Armor Annihilator",
+          "unlockedIconId": "Achievement29.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/a616fa3bb45345a7787b25b44785e580"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Shadowcrystal Beast in Story Mode.",
+          "lockedDisplayName": "Crystal Hunter",
+          "lockedIconId": "Achievement30_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/6fe20bb9c55708237ac3610fc2c71ca8",
+          "name": "BOSS_KILL12",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Shadowcrystal Beast in Story Mode.",
+          "unlockedDisplayName": "Crystal Hunter",
+          "unlockedIconId": "Achievement30.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/d49cc4cc23e5e4531f6e43b97130f7ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Crystallized Slime in story scene 1.",
+          "lockedDisplayName": "Overcoming Weakness",
+          "lockedIconId": "Achievement20_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/f31d5c08ba82aa35477fe0c342202ab5",
+          "name": "BOSS_KILL2",
+          "rarity": {
+            "percent": 49
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Crystallized Slime in story scene 1.",
+          "unlockedDisplayName": "Overcoming Weakness",
+          "unlockedIconId": "Achievement20.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/6f743ef967bc0dae0aa2c5b9710bbd12"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Mossy Statue in story scene 1.",
+          "lockedDisplayName": "Boulder Breaker",
+          "lockedIconId": "Achievement21_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/9e508f45af4fd19750d1db608126672f",
+          "name": "BOSS_KILL3",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Mossy Statue in story scene 1.",
+          "unlockedDisplayName": "Boulder Breaker",
+          "unlockedIconId": "Achievement21.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/53dbcf6634b3657212799e1cc30cf92b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Fiendish Centipede in story scene 1.",
+          "lockedDisplayName": "Fence-Sitter",
+          "lockedIconId": "Achievement22_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/f959ed0c3a971b200ff158f8319068a3",
+          "name": "BOSS_KILL4",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Fiendish Centipede in story scene 1.",
+          "unlockedDisplayName": "Fence-Sitter",
+          "unlockedIconId": "Achievement22.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/1a4ee5a107760b134288ea0ed0eb4a64"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Fiendish Butcher in story scene 1.",
+          "lockedDisplayName": "Bye-Bye, Butcher",
+          "lockedIconId": "Achievement23_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/d7b563dc6ad3c30542655dada45c2520",
+          "name": "BOSS_KILL5",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Fiendish Butcher in story scene 1.",
+          "unlockedDisplayName": "Bye-Bye, Butcher",
+          "unlockedIconId": "Achievement23.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/ed8b034758cb3b543a37d567ed4d04e5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Withered Mushie Fiend in story scene 1.",
+          "lockedDisplayName": "Rejected Parasite",
+          "lockedIconId": "Achievement24_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/f0201db969d5975e73cb8b8bb12a3234",
+          "name": "BOSS_KILL6",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Withered Mushie Fiend in story scene 1.",
+          "unlockedDisplayName": "Rejected Parasite",
+          "unlockedIconId": "Achievement24.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/c8b810f642828d5694fc895b9720c68e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Frozen Phantomflower in story scene 2.",
+          "lockedDisplayName": "Green Thumb",
+          "lockedIconId": "Achievement25_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/f3b81fd8990e3efae4c3078d176f91d2",
+          "name": "BOSS_KILL7",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Frozen Phantomflower in story scene 2.",
+          "unlockedDisplayName": "Green Thumb",
+          "unlockedIconId": "Achievement25.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/c113a46f4ba8a2cbb9ba4c8ad8f920e3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Elder Brother and Younger Brother in story scene 2.",
+          "lockedDisplayName": "Equivalent Exchange",
+          "lockedIconId": "Achievement26_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/a0a045dd78dc7124a49d0038269f55c5",
+          "name": "BOSS_KILL8",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Elder Brother and Younger Brother in story scene 2.",
+          "unlockedDisplayName": "Equivalent Exchange",
+          "unlockedIconId": "Achievement26.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/2cfdf8d0a9c587f04741671dc6e02163"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Clawed Spider Queen Fiend in story scene 2.",
+          "lockedDisplayName": "Rebellious Servant",
+          "lockedIconId": "Achievement27_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/6a80ad0df2bcb8d11aaacafbc80f42e6",
+          "name": "BOSS_KILL9",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Clawed Spider Queen Fiend in story scene 2.",
+          "unlockedDisplayName": "Rebellious Servant",
+          "unlockedIconId": "Achievement27.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/1f25fdb4e9b1d6cde1b5891917cebe8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear story scene 1.",
+          "lockedDisplayName": "Setting Off",
+          "lockedIconId": "Achievement13_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/97d9138792bb2cf8274455a114d47b6d",
+          "name": "CLEAR1",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear story scene 1.",
+          "unlockedDisplayName": "Setting Off",
+          "unlockedIconId": "Achievement13.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/de6d9a86a1c3dac6b37c299e18feece1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear story scene 2.",
+          "lockedDisplayName": "Danger",
+          "lockedIconId": "Achievement14_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/c933555fba3f9b07e5e5591d22bf31fb",
+          "name": "CLEAR2",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Clear story scene 2.",
+          "unlockedDisplayName": "Danger",
+          "unlockedIconId": "Achievement14.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/d4d29e0a7b4ba9d748986287af57602d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear story scene 3.",
+          "lockedDisplayName": "A Twist of Fate",
+          "lockedIconId": "Achievement15_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/165e74a15dd27bd2c1d8fdd834cdc424",
+          "name": "CLEAR3",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Clear story scene 3.",
+          "unlockedDisplayName": "A Twist of Fate",
+          "unlockedIconId": "Achievement15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/b81e8950967176181b787ef527d8ecfc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear story scene 3 with Valetina.",
+          "lockedDisplayName": "Strength",
+          "lockedIconId": "Achievement16_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/2c5eb64ec3a48387a0ff09d59f9d6b12",
+          "name": "CLEAR3_PLAYER1",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear story scene 3 with Valetina.",
+          "unlockedDisplayName": "Strength",
+          "unlockedIconId": "Achievement16.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/2232a7e9d3e006cb9ca93da5880c91be"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear story scene 3 with Alves.",
+          "lockedDisplayName": "Hermit",
+          "lockedIconId": "Achievement17_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/4f4fab73dab17145032e70aff5048c79",
+          "name": "CLEAR3_PLAYER2",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear story scene 3 with Alves.",
+          "unlockedDisplayName": "Hermit",
+          "unlockedIconId": "Achievement17.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/053174e4e1aee8213ec6f48dcdf61c7d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear story scene 3 with Nicora.",
+          "lockedDisplayName": "Tower",
+          "lockedIconId": "Achievement18_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/895e307bdf6d97c92460e5d514000711",
+          "name": "CLEAR3_PLAYER3",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear story scene 3 with Nicora.",
+          "unlockedDisplayName": "Tower",
+          "unlockedIconId": "Achievement18.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/30f001597f668f3530f702ebe09f0923"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat all hidden bosses during a single Adventure Mode game.",
+          "lockedDisplayName": "No Mercy",
+          "lockedIconId": "Achievement08_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/6bf559dcbe62027c2520efe32eea9ec5",
+          "name": "HIDE_BOSS_KILL",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Defeat all hidden bosses during a single Adventure Mode game.",
+          "unlockedDisplayName": "No Mercy",
+          "unlockedIconId": "Achievement08.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/b266da5a4ab2ace01cc18e20ee86ad0b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level up Valetina to Lv. 10.",
+          "lockedDisplayName": "Elite Warrior",
+          "lockedIconId": "Achievement10_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/343f49b364332324d681aeb64bbb5e1f",
+          "name": "PLAYER1_LEVEL",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Level up Valetina to Lv. 10.",
+          "unlockedDisplayName": "Elite Warrior",
+          "unlockedIconId": "Achievement10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/61fcb6fcebaeff261dc245dc973c9e0e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level up Alves to Lv. 10.",
+          "lockedDisplayName": "Criminal Investigator",
+          "lockedIconId": "Achievement11_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/3b89548b85b60c4e32fd9716c551e91c",
+          "name": "PLAYER2_LEVEL",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Level up Alves to Lv. 10.",
+          "unlockedDisplayName": "Criminal Investigator",
+          "unlockedIconId": "Achievement11.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/7bb1f233802f1e8db6c46d8758aea78d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level up Nicora to Lv. 10.",
+          "lockedDisplayName": "Elite Scholar",
+          "lockedIconId": "Achievement12_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/ec6c0756818806095b9ffd6d297b07e4",
+          "name": "PLAYER3_LEVEL",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Level up Nicora to Lv. 10.",
+          "unlockedDisplayName": "Elite Scholar",
+          "unlockedIconId": "Achievement12.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/7c55ccb107c6f1253076c909e90c5597"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Jealous Apostle alone.",
+          "lockedDisplayName": "Conqueror of the Devil Blade",
+          "lockedIconId": "Achievement01_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/d2b6c4b1e00427f11cbbac25849dc14d",
+          "name": "STORY1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat the Jealous Apostle alone.",
+          "unlockedDisplayName": "Conqueror of the Devil Blade",
+          "unlockedIconId": "Achievement01.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/01695d30d1a3ddd056354bb50dc0755e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive the battle with the Snow Hornet.",
+          "lockedDisplayName": "Eviction",
+          "lockedIconId": "Achievement02_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/5fae47df49c65cff2c725ae7e46c2297",
+          "name": "STORY2",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Survive the battle with the Snow Hornet.",
+          "unlockedDisplayName": "Eviction",
+          "unlockedIconId": "Achievement02.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/86ae3376594281de282d8be5d50698ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Jumper.",
+          "lockedDisplayName": "For Justice",
+          "lockedIconId": "Achievement03_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/c47c42ad731fd12bac0daaa6b3392dfb",
+          "name": "STORY3",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat Jumper.",
+          "unlockedDisplayName": "For Justice",
+          "unlockedIconId": "Achievement03.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/42560f34974cf263dce45d26c79cdd16"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Frozen Spiritbun alone in story scene 2.",
+          "lockedDisplayName": "Rabbit Hunter",
+          "lockedIconId": "Achievement04_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/4822e14a0f2bdecb4c5fe373f1234a13",
+          "name": "STORY4",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat the Frozen Spiritbun alone in story scene 2.",
+          "unlockedDisplayName": "Rabbit Hunter",
+          "unlockedIconId": "Achievement04.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/30cb3bf8a5ad4d3605d6f9bdb28f34c3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Extinction Fiend alone in Story Mode.",
+          "lockedDisplayName": "Astral Envoy",
+          "lockedIconId": "Achievement05_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/c47ff5622589dd936684caa4553b82ce",
+          "name": "STORY5",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat the Extinction Fiend alone in Story Mode.",
+          "unlockedDisplayName": "Astral Envoy",
+          "unlockedIconId": "Achievement05.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/a0c22348d2cc95260fe6bd389f71d29f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Bloodmist Phantom alone in Story Mode.",
+          "lockedDisplayName": "The End of Fate",
+          "lockedIconId": "Achievement06_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/1f83339c929e3cefb11172e2da983873",
+          "name": "STORY6",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat the Bloodmist Phantom alone in Story Mode.",
+          "unlockedDisplayName": "The End of Fate",
+          "unlockedIconId": "Achievement06.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/2efffd947336552a4207dfdc19350e14"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Baron Rotin in Story Mode.",
+          "lockedDisplayName": "Breach of Contract",
+          "lockedIconId": "Achievement07_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/a2fa0523e8b38c9651ee00ea0d5436a7",
+          "name": "STORY7",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat Baron Rotin in Story Mode.",
+          "unlockedDisplayName": "Breach of Contract",
+          "unlockedIconId": "Achievement07.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/78af28ae56cb41e69cbca318bbc180e3/1a7cbda7efe7435dabda1af662aeb1ba/icons/ea6da8d3d1647152d016f02ac6a88fd4"
+        }
+      }
+    ],
+    "namespace": "1a7cbda7efe7435dabda1af662aeb1ba",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 30,
+    "total_product_xp": 1000
+  },
+  "app_name": "71d86610f6d4447086528778da3c384e",
+  "app_title": "Zoeti",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "71d86610f6d4447086528778da3c384e",
+      "asset_id": "71d86610f6d4447086528778da3c384e",
+      "build_version": "1.2.4_PC",
+      "catalog_item_id": "6905f08128b5477c8efd768c37d9b967",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "209003f872c248d3b5e0d7932ef5b50c",
+        "update_type": "PATCH"
+      },
+      "namespace": "1a7cbda7efe7435dabda1af662aeb1ba",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567PIZdq6YlDyh7C2ty2LPoJg9E",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-03-09T19:23:18.298Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Dusklight/Zoeti/{EpicID}/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "Zoeti"
+      }
+    },
+    "description": "Zoeti",
+    "developer": "Akupara Games",
+    "developerId": "o-vzv8n7jse99sluj4vaa8522rh45cvg",
+    "endOfSupport": false,
+    "entitlementName": "6905f08128b5477c8efd768c37d9b967",
+    "entitlementType": "EXECUTABLE",
+    "id": "6905f08128b5477c8efd768c37d9b967",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Zoeti Offer",
+        "height": 1440,
+        "md5": "e3cc3d909faa96fbf96e4f4445459602",
+        "size": 687346,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-04-15T19:42:24.838Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/78af28ae56cb41e69cbca318bbc180e3/zoeti-1h9qn.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Zoeti Offer",
+        "height": 1600,
+        "md5": "52beb9df93b3af1c97b34f8435d6dc43",
+        "size": 2289213,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-06-27T21:58:56.308Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/78af28ae56cb41e69cbca318bbc180e3/download-zoeti-offer-1j0lj.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-10-20T21:14:17.499Z",
+    "mainGameItemList": [],
+    "namespace": "1a7cbda7efe7435dabda1af662aeb1ba",
+    "releaseInfo": [
+      {
+        "appId": "71d86610f6d4447086528778da3c384e",
+        "id": "49ffee86a8584f6280738589a4ac2292",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Zoeti",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

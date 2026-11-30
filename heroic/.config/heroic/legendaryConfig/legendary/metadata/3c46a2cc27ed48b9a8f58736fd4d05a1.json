@@ -1,0 +1,421 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "cpii7ik",
+        "isBase": true,
+        "totalAchievements": 12,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 130,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "End your story in the bathroom.",
+          "lockedDisplayName": "A warm place",
+          "lockedIconId": "ach_a_warm_place_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/5f0abc88b590e5ac9abd0120a20a47fb",
+          "name": "ach_a_warm_place",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "End your story in the bathroom.",
+          "unlockedDisplayName": "A warm place",
+          "unlockedIconId": "ach_a_warm_place_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/c551e201e589b5856777e87b0471c794"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 45,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be kind and see the results.",
+          "lockedDisplayName": "Cause and effect",
+          "lockedIconId": "ach_cause_and_effect_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/30ff1c947750eae17336ae3113298ead",
+          "name": "ach_cause_and_effect",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Be kind and see the results.",
+          "unlockedDisplayName": "Cause and effect",
+          "unlockedIconId": "ach_cause_and_effect_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/be039942367742fdae7cda80d69b3f91"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discard a deadly item.",
+          "lockedDisplayName": "A close call",
+          "lockedIconId": "ach_a_close_call_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/1e0b71852aa68633b0d698bd17bbe48b",
+          "name": "ach_close_call",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discard a deadly item.",
+          "unlockedDisplayName": "A close call",
+          "unlockedIconId": "ach_a_close_call_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/358fa3d8d3409d92086b86380c02d140"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 130,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "End your story in the kitchen.",
+          "lockedDisplayName": "Eraser",
+          "lockedIconId": "ach_eraser_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/441c457adbaf09b4137f4082b1b456ea",
+          "name": "ach_eraser",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "End your story in the kitchen.",
+          "unlockedDisplayName": "Eraser",
+          "unlockedIconId": "ach_eraser_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/9e77df4a76ddf976bc181eaabb56b35b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Investigate potential travel plans.",
+          "lockedDisplayName": "Escape route",
+          "lockedIconId": "ach_escape_route_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/a856b7b988552b32702e15852b6cff41",
+          "name": "ach_escape_route",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Investigate potential travel plans.",
+          "unlockedDisplayName": "Escape route",
+          "unlockedIconId": "ach_escape_route_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/b5f504d206770698691b909866e0cef0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Realize your worst fears.",
+          "lockedDisplayName": "Grim discovery",
+          "lockedIconId": "ach_grim_discovery_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/a63acaa8367fb8aa9377075b33dcd2e1",
+          "name": "ach_grim_discovery",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Realize your worst fears.",
+          "unlockedDisplayName": "Grim discovery",
+          "unlockedIconId": "ach_grim_discovery_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/653087a3a64f5a0f6b99a182c3571a14"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pick up nothing along the way.",
+          "lockedDisplayName": "Like it never even happened",
+          "lockedIconId": "ach_like_it_never_even_happened_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/81258daad24c4933bd7384eea52db889",
+          "name": "ach_never_happened",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Pick up nothing along the way.",
+          "unlockedDisplayName": "Like it never even happened",
+          "unlockedIconId": "ach_like_it_never_even_happened_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/36d2b948416f834502ef8cb0db9c99e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Maybe this wasn't what you thought at all.",
+          "lockedDisplayName": "I like to remember things my own way",
+          "lockedIconId": "ach_remember_my_own_way_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/09b7e9eb393e392fb312a3e90aff96c9",
+          "name": "ach_remember_my_own_way",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Maybe this wasn't what you thought at all.",
+          "unlockedDisplayName": "I like to remember things my own way",
+          "unlockedIconId": "ach_remember_my_own_way_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/88027c123a2f790bc844d2725331ef98"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Open the safe.",
+          "lockedDisplayName": "Secret documents",
+          "lockedIconId": "ach_secret_documents_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/9f2834a200c048f59bba574b7c020a8b",
+          "name": "ach_secret_documents",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Open the safe.",
+          "unlockedDisplayName": "Secret documents",
+          "unlockedIconId": "ach_secret_documents_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/b3f6b4975530afabdc3f6b9d85c3e038"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 130,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "End your story by leaving.",
+          "lockedDisplayName": "Slipping away",
+          "lockedIconId": "ach_slipping_away_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/7415e0c42130ddc95537ec2201198732",
+          "name": "ach_slipping_away",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "End your story by leaving.",
+          "unlockedDisplayName": "Slipping away",
+          "unlockedIconId": "ach_slipping_away_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/1a6c7ba552ce121513bcbbbdbef33268"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recover the pieces of your wallet.",
+          "lockedDisplayName": "Stolen identity",
+          "lockedIconId": "ach_stolen_identity_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/7dd55775d8dd18396d16d4d35adb2470",
+          "name": "ach_stolen_identity",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recover the pieces of your wallet.",
+          "unlockedDisplayName": "Stolen identity",
+          "unlockedIconId": "ach_stolen_identity_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/6ae5ac4047605c8c0d18be03cd819acd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Piece together what happened in the woods.",
+          "lockedDisplayName": "A terrible tragedy",
+          "lockedIconId": "ach_terrible_tragedy_egs_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/0898c8a6073674219019f768d5bda30b",
+          "name": "ach_terrible_tragedy",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Piece together what happened in the woods.",
+          "unlockedDisplayName": "A terrible tragedy",
+          "unlockedIconId": "ach_terrible_tragedy_egs.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/46fc0cdb9f164a848e916249a8f68fc7/c7e46cce751b40b6937e878abd0fc531/icons/101aa3ce64ad919bea14ac2305fdbb87"
+        }
+      }
+    ],
+    "namespace": "c7e46cce751b40b6937e878abd0fc531",
+    "platinum_rarity": {
+      "percent": 0.3
+    },
+    "total_achievements": 12,
+    "total_product_xp": 1000
+  },
+  "app_name": "3c46a2cc27ed48b9a8f58736fd4d05a1",
+  "app_title": "Home - A Unique Horror Adventure",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "3c46a2cc27ed48b9a8f58736fd4d05a1",
+      "asset_id": "3c46a2cc27ed48b9a8f58736fd4d05a1",
+      "build_version": "Home_Windows-EGS_v1.7.3_001_261030d",
+      "catalog_item_id": "5cd30a054efe451d988f242f0f493a7d",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "1b0303f6e76c4ca89e9183e333e64054",
+        "update_type": "PATCH"
+      },
+      "namespace": "c7e46cce751b40b6937e878abd0fc531",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567qzGBdHIQf5q9TQ4ocZmeyAYT",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-02-16T15:28:03.910Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "Home_EGS"
+      }
+    },
+    "description": "Home - A Unique Horror Adventure",
+    "developer": "BancyCo",
+    "developerId": "o-83e82fecwnr2s4jzm3gw3dd428lhnn",
+    "endOfSupport": false,
+    "entitlementName": "5cd30a054efe451d988f242f0f493a7d",
+    "entitlementType": "EXECUTABLE",
+    "id": "5cd30a054efe451d988f242f0f493a7d",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Home Offer",
+        "height": 1440,
+        "md5": "36c4cdfd92ba30cdfcb6ed27f50a9387",
+        "size": 506640,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-08-26T16:43:24.784Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/46fc0cdb9f164a848e916249a8f68fc7/home-yhpv8.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Home Offer",
+        "height": 1600,
+        "md5": "293d57ffb9ffad61d6c38ce020b1e086",
+        "size": 392808,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-08-26T16:43:27.427Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/46fc0cdb9f164a848e916249a8f68fc7/home-17yp2.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-10-20T12:39:33.148Z",
+    "mainGameItemList": [],
+    "namespace": "c7e46cce751b40b6937e878abd0fc531",
+    "releaseInfo": [
+      {
+        "appId": "3c46a2cc27ed48b9a8f58736fd4d05a1",
+        "id": "fa229d46a0d745c287b632341b0a0df2",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Home - A Unique Horror Adventure",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "a81e1a90b4e9493b8fb384add0cb22c5"
+    },
+    "rev": 1
+  }
+}

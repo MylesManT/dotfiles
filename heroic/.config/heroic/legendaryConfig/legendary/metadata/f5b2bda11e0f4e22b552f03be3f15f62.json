@@ -1,0 +1,649 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "7m06add",
+        "isBase": true,
+        "totalAchievements": 21,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorb all nine essence orbs of Orisha Oya",
+          "lockedDisplayName": "Orisha Oya's Essence",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_ABSORB_ALL_ESSENCE",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorb all nine essence orbs of Orisha Oya",
+          "unlockedDisplayName": "Orisha Oya's Essence",
+          "unlockedIconId": "12_OyasEssence.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/d0ee076a63b95d03b79e02c90cfd1812"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Akinolu",
+          "lockedDisplayName": "Akinolu",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_DEFEAT_AKINOLU",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Akinolu",
+          "unlockedDisplayName": "Akinolu",
+          "unlockedIconId": "2_Akinolu.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/02768ed2db3d76fb1daaa4e5c5424069"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Kukuteko",
+          "lockedDisplayName": "Kukuteko",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_DEFEAT_KUKUTEKO",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Kukuteko",
+          "unlockedDisplayName": "Kukuteko",
+          "unlockedIconId": "3_Kukuteku.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/e44141dd5b850284af2c13a392fb825f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Omotoke",
+          "lockedDisplayName": "Omotoke",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_DEFEAT_OMOTOKE",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Omotoke",
+          "unlockedDisplayName": "Omotoke",
+          "unlockedIconId": "1_Omotoke.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/45e627ebcec7d2474d893416f7cfd1d8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Sangodele",
+          "lockedDisplayName": "Sangodele",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_DEFEAT_SANGODELE",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Sangodele",
+          "unlockedDisplayName": "Sangodele",
+          "unlockedIconId": "4_Sangodele.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/d22726fa755e1f00a39cc31124802aac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the last guardian",
+          "lockedDisplayName": "The Last Guardian",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_DEFEAT_SPECIAL_GUARDIAN",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat the last guardian",
+          "unlockedDisplayName": "The Last Guardian",
+          "unlockedIconId": "15_SpecialGuardian.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/dfafe8f950e38bf7013c141ad465af70"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 150 wanderers",
+          "lockedDisplayName": "One Man Army",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_DEFEAT_WANDERERS",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat 150 wanderers",
+          "unlockedDisplayName": "One Man Army",
+          "unlockedIconId": "14_OneManArmy.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/90e6dd5595575cba218974357798b44e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy 50 explosive barrels",
+          "lockedDisplayName": "Barrel Hunter",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_DESTROY_BARRELS",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroy 50 explosive barrels",
+          "unlockedDisplayName": "Barrel Hunter",
+          "unlockedIconId": "13_BarrelHunter.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/53c70ae8830cb8690cdd6cc8f860d53b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the campaign",
+          "lockedDisplayName": "The Imbued One",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_FINISH_GAME",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the campaign",
+          "unlockedDisplayName": "The Imbued One",
+          "unlockedIconId": "16_TheImbuedOne.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/f4c05271bf0a5882a594ee1c10812baa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the campaign without dying",
+          "lockedDisplayName": "Ain't Got Time To Die",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_FINISH_GAME_NO_DEATH",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete the campaign without dying",
+          "unlockedDisplayName": "Ain't Got Time To Die",
+          "unlockedIconId": "19_NoDeath.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/5743f49d06f75ea8c0738060c2f9bca1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the campaign without saving",
+          "lockedDisplayName": "Saving Is For Losers",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_FINISH_GAME_NO_SAVE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete the campaign without saving",
+          "unlockedDisplayName": "Saving Is For Losers",
+          "unlockedIconId": "18_NoSave.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/5d283f1022b7956fe07ff7ff351b7d02"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the campaign with an S rank final grade.",
+          "lockedDisplayName": "The Great Warrior",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_FINISH_GAME_SRANK",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete the campaign with an S rank final grade.",
+          "unlockedDisplayName": "The Great Warrior",
+          "unlockedIconId": "20_TheGreatWarrior.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c2e5b52bf437c023198c3cb64ebd853a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade all upgradables to the maximum",
+          "lockedDisplayName": "The Prepper",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_MAX_ALL_UPGRADES",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade all upgradables to the maximum",
+          "unlockedDisplayName": "The Prepper",
+          "unlockedIconId": "11_ThePrepper.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/8787ce7ab18ce5394b6f08de860c5ebc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade the eldergun damage to the maximum",
+          "lockedDisplayName": "The Eldergun",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_MAX_ELDERGUN_DAMAGE",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Upgrade the eldergun damage to the maximum",
+          "unlockedDisplayName": "The Eldergun",
+          "unlockedIconId": "10_Eldergun.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/a7c240b5cd5c25fdfd9f88bba1738f9d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade the explosive charm to the maximum",
+          "lockedDisplayName": "Explosive Charm",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_MAX_EXPLOSIVE_CHARM",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Upgrade the explosive charm to the maximum",
+          "unlockedDisplayName": "Explosive Charm",
+          "unlockedIconId": "7_ExplosiveCharm.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/4dc63ee0756f51da7ed7f9bc3fe3d76a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade the health charm to the maximum",
+          "lockedDisplayName": "Health Charm",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_MAX_HEALTH_CHARM",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Upgrade the health charm to the maximum",
+          "unlockedDisplayName": "Health Charm",
+          "unlockedIconId": "5_HealthCharm.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/045c001b3babc8710d3df988778937c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade the lightning charm to the maximum",
+          "lockedDisplayName": "Lightning Charm",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_MAX_LIGHTNING_CHARM",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Upgrade the lightning charm to the maximum",
+          "unlockedDisplayName": "Lightning Charm",
+          "unlockedIconId": "8_LightningCharm.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/564791f3c3f911ba93d5466380a8e23b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade the shield charm to the maximum",
+          "lockedDisplayName": "Shield Charm",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_MAX_SHIELD_CHARM",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Upgrade the shield charm to the maximum",
+          "unlockedDisplayName": "Shield Charm",
+          "unlockedIconId": "6_ShieldCharm.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/875fd9ab303d9ff8c1a6f726ada9d756"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade spirit essence regeneration speed to the maximum",
+          "lockedDisplayName": "Spirit Essence",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_MAX_SPIRIT_ESSENCE",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Upgrade spirit essence regeneration speed to the maximum",
+          "unlockedDisplayName": "Spirit Essence",
+          "unlockedIconId": "9_SpiritEssence.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/65c8dab7183da6653a5d40754761d50a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the campaign in less than 2:30",
+          "lockedDisplayName": "The Impatient One",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_SPEEDRUN_GAME",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete the campaign in less than 2:30",
+          "unlockedDisplayName": "The Impatient One",
+          "unlockedIconId": "17_SpeedRunner.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/95b5ea54ba0f92f7c83652a66e67c30e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use the teleportation portal for the first time!",
+          "lockedDisplayName": "The Realm Of Tribulations",
+          "lockedIconId": "Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/c00bacf90168dfb797a27d6167acd254",
+          "name": "ACH_WELCOME_TO_ROT",
+          "rarity": {
+            "percent": 90
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use the teleportation portal for the first time!",
+          "unlockedDisplayName": "The Realm Of Tribulations",
+          "unlockedIconId": "0_Teleporter.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b3880830b9a54ae7bf9262ec56487f2f/13e30807efce43ea9e04ac1c45668d8e/icons/1c2e66da2dbbb789bb257932254516eb"
+        }
+      }
+    ],
+    "namespace": "13e30807efce43ea9e04ac1c45668d8e",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 21,
+    "total_product_xp": 1000
+  },
+  "app_name": "f5b2bda11e0f4e22b552f03be3f15f62",
+  "app_title": "Outliver: Tribulation",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "f5b2bda11e0f4e22b552f03be3f15f62",
+      "asset_id": "f5b2bda11e0f4e22b552f03be3f15f62",
+      "build_version": "1.1.5",
+      "catalog_item_id": "2036f1c3d4074be6b5adb31a3713918a",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "69047ccc8af744b5bb30220d88b3de3e"
+      },
+      "namespace": "13e30807efce43ea9e04ac1c45668d8e",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-06-12T13:38:21.113Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "OutliverTribulation"
+      }
+    },
+    "description": "A dark history comes calling in this \"African Mythology meets Survival-Horror and Souls-like\" experience! You play as the soldier who mysteriously ends up in a supernatural realm, of which her only way out is to partake in an ancient ritual... or so she believes.",
+    "developer": "Plug In Digital SAS",
+    "developerId": "o-yw5ga5z854qs64ld82qey3dz2d7z32",
+    "endOfSupport": false,
+    "entitlementName": "2036f1c3d4074be6b5adb31a3713918a",
+    "entitlementType": "EXECUTABLE",
+    "id": "2036f1c3d4074be6b5adb31a3713918a",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Outliver - Tribulation Offer",
+        "height": 1440,
+        "md5": "687e0817d3316730109d36ed0c739ae0",
+        "size": 4024333,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-06-18T19:49:21.293Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b3880830b9a54ae7bf9262ec56487f2f/outliver--tribulation-1urwx.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Outliver - Tribulation Offer",
+        "height": 1600,
+        "md5": "82bd9448ec3e1f8c2ffbe3d7d3dcaa20",
+        "size": 2136268,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-06-18T19:49:08.353Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b3880830b9a54ae7bf9262ec56487f2f/outliver--tribulation-beix3.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-06-30T09:47:23.588Z",
+    "mainGameItemList": [],
+    "namespace": "13e30807efce43ea9e04ac1c45668d8e",
+    "releaseInfo": [
+      {
+        "appId": "f5b2bda11e0f4e22b552f03be3f15f62",
+        "id": "148fec9b04c049f496fe31bf7a4087c4",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Outliver: Tribulation",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

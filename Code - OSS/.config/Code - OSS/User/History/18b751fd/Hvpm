@@ -1,0 +1,10 @@
+#!/bin/sh
+if [ -f /tmp/clicklock.active ]; then
+  rm -f /tmp/clicklock.active
+  ydotool click 0x80
+  notify-send -t 1500 -h string:x-canonical-private-synchronous:clicklock "Click Lock: OFF"
+else
+  touch /tmp/clicklock.active
+  ydotool click 0x40
+  notify-send -t 1500 -h string:x-canonical-private-synchronous:clicklock "Click Lock: ON"
+fi

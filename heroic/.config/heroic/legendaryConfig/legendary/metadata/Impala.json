@@ -1,0 +1,2493 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "Impala",
+  "app_title": "Tom Clancy's The Division 2",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "Impala",
+      "asset_id": "Impala",
+      "build_version": "TU1.8",
+      "catalog_item_id": "7179d788901e40ea8b7ab8605815d8f0",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "impala",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2019-01-24T19:46:36.182Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "TheDivision2"
+      },
+      "GameID": {
+        "type": "STRING",
+        "value": "4932"
+      },
+      "MainWindowProcessName": {
+        "type": "STRING",
+        "value": "TheDivision2.exe"
+      },
+      "NeverUpdate": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceID": {
+        "type": "STRING",
+        "value": "impala"
+      },
+      "ProcessNames": {
+        "type": "STRING",
+        "value": "TheDivision2.exe,thedivision2launcher.exe,The Division 2/EACLaunch.exe"
+      },
+      "RegistryKey": {
+        "type": "STRING",
+        "value": "InstallDir"
+      },
+      "RegistryPath": {
+        "type": "STRING",
+        "value": "SOFTWARE\\WOW6432Node\\Ubisoft\\Launcher\\Installs\\4932"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "{}"
+      },
+      "ThirdPartyManagedProvider": {
+        "type": "STRING",
+        "value": "UbisoftConnect"
+      },
+      "partnerLinkId": {
+        "type": "STRING",
+        "value": "666f319539c748fb860a419233a9921e"
+      },
+      "partnerLinkType": {
+        "type": "STRING",
+        "value": "ubisoft"
+      }
+    },
+    "description": "Tom Clancy's The Division 2",
+    "developer": "Ubisoft Entertainment",
+    "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "games"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2020-02-06T23:13:19.995Z",
+        "customAttributes": {
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "63567f41ee594413a911bd48e9eceaf3"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy's The Division 2 - Y2 Season Pass",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "f2012dac14854ce98803922ecaec8038",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [],
+        "id": "f2012dac14854ce98803922ecaec8038",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2020-09-28T14:54:22.704Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "SeasonPass2Test",
+            "compatibleApps": [],
+            "dateAdded": "2019-03-13T00:00:00.000Z",
+            "id": "79ada9a52c9a4f6fa83608b012cb280d",
+            "platform": [
+              "Windows"
+            ],
+            "releaseNote": "",
+            "versionTitle": ""
+          }
+        ],
+        "status": "ACTIVE",
+        "title": "Tom Clancy's The Division 2 - Y2 Season Pass",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "games"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2019-03-13T17:54:06.153Z",
+        "customAttributes": {
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "e9d4b8cc9581441bb44f67167c8c9d84"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy's The Division 2 - Y1 Season Pass",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "e95267125c9f4278a23cdc448f25aa23",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [],
+        "id": "e95267125c9f4278a23cdc448f25aa23",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2020-09-28T14:54:22.704Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "SeasonPassTest",
+            "compatibleApps": [],
+            "dateAdded": "2019-03-13T00:00:00.000Z",
+            "id": "e303b2c169c1461aa2e5041a401dff33",
+            "platform": [
+              "Windows"
+            ],
+            "releaseNote": "",
+            "versionTitle": ""
+          }
+        ],
+        "status": "ACTIVE",
+        "title": "Tom Clancy's The Division 2 - Y1 Season Pass",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2022-05-05T17:24:25.167Z",
+        "customAttributes": {
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "191a07c7ba7c4b01a1f93eba70f33003"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy's The Division 2 - One-time DLC",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "f0829a044047495d833644221482038f",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "f0829a044047495d833644221482038f",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2022-10-20T14:47:46.931Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "ImpalaOneTime",
+            "compatibleApps": [],
+            "dateAdded": "2022-06-28T19:59:58.731Z",
+            "id": "dbd5b3845aa84e38820dfdd66c4113e3",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy's The Division 2 - One-time DLC",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-09-28T15:04:55.438Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkID": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "6915e128ce0b499b85cd8eecfec18136"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "One Time Offer Pack Y5S2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "60812fb873f340ffbaf62043bbea3cb6",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "60812fb873f340ffbaf62043bbea3cb6",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-11-01T13:37:24.307Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "division2onetimeofferpack2022",
+            "compatibleApps": [],
+            "dateAdded": "2023-11-01T13:37:22.824Z",
+            "id": "04b4bfd4ff4544159a3f2a3947cb5713",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "One Time Offer Pack Y5S2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-06-06T15:12:10.499Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkID": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "c92f900989934ff4bedcffd9e7ba232c"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Wrapped Pack",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "1a3dc2e9fa154a4c9f1f9cec36c9e993",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "1a3dc2e9fa154a4c9f1f9cec36c9e993",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2024-06-11T14:11:01.031Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Wrapped Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-06-06T15:12:13.580Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkID": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "6fe441a58bc347fd95c7f1c853bb46eb"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "'FIRST ROGUE VALUE PACK'",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "8f1b5cc28c1e4fb8874a378c6f84d960",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "8f1b5cc28c1e4fb8874a378c6f84d960",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2024-06-11T14:11:01.037Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "'FIRST ROGUE VALUE PACK'",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-10-24T18:45:06.943Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkID": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "caac97d147ae499caf800786796a2091"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Augury Pack - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "937de0bc92654a87823dd28cfa1ed86a",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "937de0bc92654a87823dd28cfa1ed86a",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2024-10-29T07:57:32.566Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Augury Pack - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-10-24T18:45:05.135Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkID": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "40e570cc024142a996600ba4e6207885"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Shades of Red Season Pass Bundle - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "fc781129ceab48559d2e62e8b50a4f84",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "fc781129ceab48559d2e62e8b50a4f84",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2024-10-29T07:57:32.574Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Shades of Red Season Pass Bundle - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-11-28T14:53:33.784Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "19b38c7c97af4671bb391682b2e5b062"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Activation Bundle - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "9a9a43bb9f4f43d585cb80be934c9f1c",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "9a9a43bb9f4f43d585cb80be934c9f1c",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-05-27T07:57:12.229Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "BargainBundle",
+            "compatibleApps": [],
+            "id": "ff3f29c5adcf4b8a912c29d8b9913a02",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Activation Bundle - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-02-11T17:59:41.187Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkID": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "17779b5777164254ac8a5663902d7ae5"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Clawed Pack",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "d2c11628510b483d82c20b1a274bcd0d",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "d2c11628510b483d82c20b1a274bcd0d",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2025-03-12T19:10:00.263Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Clawed Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-02-11T17:59:43.589Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkID": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "9ff9364c09c14fae9f7a81390119756f"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Burden of Truth Season Pass Bundle",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "55cf263e9ca84a9797dbf24f738f1a99",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "55cf263e9ca84a9797dbf24f738f1a99",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2025-03-12T19:10:00.263Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Burden of Truth Season Pass Bundle",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-05-22T11:35:53.725Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "8013492236f54ce790ebb8d949a73325"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Bedlam Pack - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "2b225c851fe145d794077d2dec3d6d6f",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "2b225c851fe145d794077d2dec3d6d6f",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-05-27T07:57:12.221Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "BedlamPack",
+            "compatibleApps": [],
+            "id": "1eaf06ee789c4961be0ff013eedee3a4",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Bedlam Pack - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-05-22T11:36:28.711Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "ccd3a990e4e0466f86bd6325be013eb6"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Battle for Brooklyn Deluxe DLC - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "31b79bb1f7934e0cbedc881403bae931",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "31b79bb1f7934e0cbedc881403bae931",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-05-27T07:57:12.222Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "BattleforBrooklynDeluxe",
+            "compatibleApps": [],
+            "id": "58830657930e44f39148aa0e6c30be4b",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Battle for Brooklyn Deluxe DLC - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-05-22T11:37:10.928Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "9171a63e8b0b498a8aa4bb1a7b0a8833"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Battle for Brooklyn DLC - Tom Clancy's The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "481d3add5c644b30a6ac79e89e1e0671",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "481d3add5c644b30a6ac79e89e1e0671",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-05-27T07:57:12.224Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "BattleforBrooklynDLC",
+            "compatibleApps": [],
+            "id": "5689d86fbb9849b8a6feb22800311e61",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Battle for Brooklyn DLC - Tom Clancy's The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-05-22T11:37:36.921Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "aca2fb98c10e4f18906bc2eb617ce0bd"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Crossroads Season Pass Bundle - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "16945947a9074f86ba1d11d6f6ef3f7e",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "16945947a9074f86ba1d11d6f6ef3f7e",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-05-27T07:57:12.220Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "CrossroadsSeasonPass",
+            "compatibleApps": [],
+            "id": "39b6aefe7ca54a08a3fdddb9edf5fc2d",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Crossroads Season Pass Bundle - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-05-22T11:38:03.519Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "62c423a77eba404d897feecf5d7bc375"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "New York DLC Bundle - Tom Clancy's The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "e0ed5bad7d4b403797611c2e1774e2ec",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "e0ed5bad7d4b403797611c2e1774e2ec",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-05-27T07:57:12.233Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "NewYorkDLC",
+            "compatibleApps": [],
+            "id": "77fe2c247fa641f48e49edab9feebc3f",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "New York DLC Bundle - Tom Clancy's The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-09-04T22:25:43.971Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "f2f40f7038aa4108a3582e312ef34ef6"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Red Eye Pack",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "84f301307ec049d1958fb77be02704ca",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "84f301307ec049d1958fb77be02704ca",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-09-09T07:55:35.931Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "RedEyePack",
+            "compatibleApps": [],
+            "id": "66703257b108479d84e9298cf8384732",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Red Eye Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-09-04T22:27:03.905Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "1923df8fc2de475bb1551f7bedfd7a7c"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 The Pact Season Bundle",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "6dd58e608fe5419c8b7d1c012951637d",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "6dd58e608fe5419c8b7d1c012951637d",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-09-09T07:55:35.930Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "ThePactSP",
+            "compatibleApps": [],
+            "id": "4247a1662d8b42a1ab814fb91c95abdd",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 The Pact Season Bundle",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-25T18:44:42.229Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "e65a490d59d74b59a56ab2c699e75d4a"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Mutiny Season Bundle",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "e2dc03546e044af98ffb319a3a9e09f5",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "e2dc03546e044af98ffb319a3a9e09f5",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-12-01T23:32:50.323Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "MutinySeasonBundle",
+            "compatibleApps": [],
+            "id": "67ae6b91d11d4ae1bf1e8a5147032349",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Mutiny Season Bundle",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-25T18:45:21.589Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "7cd562342b3b44fbab00f78159e0107f"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Fang Pack",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "cf4ce891f317429db5358e3af9a5a995",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "cf4ce891f317429db5358e3af9a5a995",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-12-01T23:32:50.323Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "FangPack",
+            "compatibleApps": [],
+            "id": "9de39ded6ff74a778d4899b2a5777cdc",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Fang Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-02-26T19:37:51.669Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkID": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "04b2c81f685948e0902b949faae98ec2"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Shady Pack",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "713e9e6b5e644a34bf8d9ee47c154ca2",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "713e9e6b5e644a34bf8d9ee47c154ca2",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-03-04T21:45:38.174Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "ShadyPack",
+            "compatibleApps": [],
+            "id": "134c275980bd44cb8cbdfbaee8852dc6",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Shady Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-31T10:34:44.611Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "5347f3465f2c4a9aa44d7b568f17a418"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Bug Mask Pack - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "ed3a205d2266416fae620d3982c69981",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "ed3a205d2266416fae620d3982c69981",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-04-01T23:32:36.464Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "BugMaskPack",
+            "compatibleApps": [],
+            "id": "3b95099aaf1f4b749d02a94ddfa694b6",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Bug Mask Pack - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-31T10:35:27.645Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "64ceb85aff1a4856ae1f95b6a2d345ec"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Rise Up Bundle - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "a9991438094341fdaffcc702494c8aa0",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "a9991438094341fdaffcc702494c8aa0",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-04-01T23:32:36.464Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "RiseUpBundle",
+            "compatibleApps": [],
+            "id": "a929630c37e941478e8984772d0972e6",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Rise Up Bundle - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "hidden"
+          },
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-31T10:36:03.834Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "6d98767c857c48e59497c510f442be0a"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Rise Up Supply Drop - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "7e8f4d2222c547c3b295a75d7836dc30",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "7e8f4d2222c547c3b295a75d7836dc30",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-04-01T23:32:36.463Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "RiseUpSupplyDrop",
+            "compatibleApps": [],
+            "id": "35967084876742ff8469f4496ef18269",
+            "platform": []
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Rise Up Supply Drop - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-06-11T16:58:04.974Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "a5cf25545a7e4468bedc3ee9ca26d380"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "8S2 Season Bundle",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "f844f48b910741fe8dab603019e142d0",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "f844f48b910741fe8dab603019e142d0",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-06-16T14:47:35.906Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "IntoTheDarkBundle",
+            "compatibleApps": [],
+            "id": "12f82423b1634aa293ebd70f9c20c35e",
+            "platform": []
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "8S2 Season Bundle",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-06-11T16:58:08.153Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "8f4c3a0321be4102bc40de4644c11530"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Y8S2 Season Bundle Plus",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "aeb70bf3ad8f4e42bf143c9beb10ef87",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "aeb70bf3ad8f4e42bf143c9beb10ef87",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-06-16T14:47:35.906Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "IntoTheDarkSupplyDrop",
+            "compatibleApps": [],
+            "id": "1c6e0fb7144446d6a1a96642bdaaed92",
+            "platform": []
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Y8S2 Season Bundle Plus",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-06-11T16:58:16.041Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkID": {
+            "type": "STRING",
+            "value": "1ddf5f67cbf74bfbbe1e9006e00ccf3d"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Y8S2 One Time Offer",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "1be98bc194da4fc7ad19b252425c1c57",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "1be98bc194da4fc7ad19b252425c1c57",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-06-16T14:47:35.896Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [
+          {
+            "appId": "CBRNMaskPack",
+            "compatibleApps": [],
+            "id": "180ab534f2004986b512c2d514e5ff14",
+            "platform": []
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Y8S2 One Time Offer",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-08-24T15:18:12.910Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "b97260f23ffd4cabac184a8c747b25f3"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Classic Mask Pack",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "77f17ac704c4418a844a22bd9dcb111a",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "77f17ac704c4418a844a22bd9dcb111a",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-08-26T22:05:56.763Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Classic Mask Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-08-24T15:18:58.717Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "29f0e41cd7e14366bd49683ccbf96f48"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Red Horizon Supply Drop",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "a64503f2794d464fbb3e5d5a96c567a1",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "a64503f2794d464fbb3e5d5a96c567a1",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-08-26T22:05:56.763Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Red Horizon Supply Drop",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-08-24T15:19:45.965Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "875385fc91424ea0bfa3d950117f1003"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Red Horizon Bundle",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "d0ebba915238483fbf8b875c7bce8633",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "d0ebba915238483fbf8b875c7bce8633",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-08-26T22:05:56.763Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Red Horizon Bundle",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-09-21T19:25:22.578Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "eb4e3e1c92834541b7e7086d62a660ad"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Echoes of Central Park Deluxe DLC - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "31e61d00b8ea4f7daed2f2b3bbe3f19e",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "31e61d00b8ea4f7daed2f2b3bbe3f19e",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-09-24T15:45:42.184Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Echoes of Central Park Deluxe DLC - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-09-21T19:25:53.489Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "0dfa553a38ff4b34b2ff8fc0157b1618"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Echoes of Central Park DLC - Tom Clancy\u2019s The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "7a3137168b19485bb7bcd9bdf0ea239a",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "7a3137168b19485bb7bcd9bdf0ea239a",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-09-24T15:45:42.193Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Echoes of Central Park DLC - Tom Clancy\u2019s The Division 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-10-30T16:42:16.662Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "dd24569068c6469f8ba90fa269c4160e"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "Tom Clancy\u2019s The Division 2 \u2013 Angler Mask Pack",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "836da46eef7b46f886ce1a3edbe52629",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "836da46eef7b46f886ce1a3edbe52629",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-11-02T20:24:37.475Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Tom Clancy\u2019s The Division 2 \u2013 Angler Mask Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-10-30T16:42:45.785Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "NeverUpdate": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "parentPartnerLinkId": {
+            "type": "STRING",
+            "value": "666f319539c748fb860a419233a9921e"
+          },
+          "partnerLinkId": {
+            "type": "STRING",
+            "value": "d4375291b9214fd7ab3f69579d0cefa9"
+          },
+          "partnerLinkType": {
+            "type": "STRING",
+            "value": "ubisoft"
+          }
+        },
+        "description": "New York Collection - Tom Clancy's The Division 2",
+        "developer": "Ubisoft Entertainment",
+        "developerId": "o-3efjudxdtgsqnulml4bkeq3v9nec38",
+        "endOfSupport": false,
+        "entitlementName": "4b1eb6937a81483eade2fdad01270b58",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "4b1eb6937a81483eade2fdad01270b58",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-11-02T20:24:37.475Z",
+        "mainGameItem": {
+          "id": "7179d788901e40ea8b7ab8605815d8f0",
+          "namespace": "impala",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "7179d788901e40ea8b7ab8605815d8f0",
+            "namespace": "impala",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "impala",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "New York Collection - Tom Clancy's The Division 2",
+        "unsearchable": true
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "7179d788901e40ea8b7ab8605815d8f0",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "7179d788901e40ea8b7ab8605815d8f0",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1080,
+        "md5": "8155734f67ca516a42c0bace0144c8d3",
+        "size": 830038,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-01-28T00:57:57.300Z",
+        "url": "https://cdn1.epicgames.com/item/impala/UCS29355_EGST_BABU_US_TCTD2_Edition_Thumbnail_1920X1080_1920x1080-8155734f67ca516a42c0bace0144c8d3",
+        "width": 1920
+      },
+      {
+        "height": 1600,
+        "md5": "70fdcdc3068b4e3a6bf683403e4f7c15",
+        "size": 698565,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-01-28T00:58:02.187Z",
+        "url": "https://cdn1.epicgames.com/item/impala/UCS29355_EGST_BABU_US_TCTD2_StorePortrait_1200x1600_1200x1600-70fdcdc3068b4e3a6bf683403e4f7c15",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-10-30T16:42:45.797Z",
+    "mainGameItemList": [],
+    "namespace": "impala",
+    "releaseInfo": [
+      {
+        "appId": "Impala",
+        "compatibleApps": [],
+        "dateAdded": "2019-01-24T00:00:00.000Z",
+        "id": "b0ab2d60ce854ce0abba8654ad5e3b0a",
+        "platform": [
+          "Windows"
+        ],
+        "releaseNote": "",
+        "versionTitle": ""
+      }
+    ],
+    "status": "ACTIVE",
+    "title": "Tom Clancy's The Division 2",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

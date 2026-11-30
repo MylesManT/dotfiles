@@ -1,0 +1,118 @@
+2026-11-18 17:06:16.875 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-11-18 17:06:16.875 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-11-18 17:06:16.875 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-11-18 17:06:16.875 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-11-18 17:06:16.875 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-11-18 17:06:16.875 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-18 17:06:16.875 [info] [CopilotCLIModels] Skipping model fetch since there is no Copilot token source
+2026-11-18 17:06:16.875 [info] BYOK: registered 9 provider(s): ollama, anthropic, gemini, xai, openai, openrouter, azure, customoai, customendpoint
+2026-11-18 17:06:16.875 [info] BYOK: fetching known models list
+2026-11-18 17:06:16.875 [info] Using the Electron fetcher.
+2026-11-18 17:06:16.875 [info] activationBlocker from 'languageModelAccess' took for 90ms
+2026-11-18 17:06:16.875 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] [CopilotCLISDK] Failed to initialize logger: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] Failed to initialize Copilot CLI Session Manager: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-18 17:06:16.875 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:16.875 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-11-18 17:06:16.875 [info] [CopilotCLI] MCP server started. Lock file: /home/myles/.copilot/ide/d6305036-fc9f-4d22-ba4d-b3ee82537e57.lock
+2026-11-18 17:06:16.875 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-ZOxPIJ/mcp.sock#%2Fmcp
+2026-11-18 17:06:16.961 [info] ConversationFeature: BYOK models available
+2026-11-18 17:06:16.961 [info] ConversationFeature: Activating contributions
+2026-11-18 17:06:16.961 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-11-18 17:06:16.980 [warning] Unable to fetch remote agents because user is not signed in.
+2026-11-18 17:06:16.980 [info] activationBlocker from 'conversationFeature' took for 694ms
+2026-11-18 17:06:16.991 [info] Logged in as MylesManT
+2026-11-18 17:06:17.015 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:17.387 [info] Got Copilot token for MylesManT
+2026-11-18 17:06:17.387 [info] Copilot Chat: 0.66.0, VS Code: 1.138.0
+2026-11-18 17:06:17.429 [info] copilot token sku: free_limited_copilot
+2026-11-18 17:06:17.430 [info] copilot token sku: free_limited_copilot
+2026-11-18 17:06:17.430 [info] [code-referencing] Public code references are enabled.
+2026-11-18 17:06:17.430 [info] copilot token sku: free_limited_copilot
+2026-11-18 17:06:17.430 [info] [code-referencing] Public code references are enabled.
+2026-11-18 17:06:17.430 [info] copilot token sku: free_limited_copilot
+2026-11-18 17:06:17.430 [info] [code-referencing] Public code references are enabled.
+2026-11-18 17:06:17.430 [info] copilot token sku: free_limited_copilot
+2026-11-18 17:06:17.430 [info] [code-referencing] Public code references are enabled.
+2026-11-18 17:06:17.438 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-11-18 17:06:17.439 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent identity change. Has token: true
+2026-11-18 17:06:17.439 [info] copilot token sku: free_limited_copilot
+2026-11-18 17:06:17.445 [info] Registering default platform agent...
+2026-11-18 17:06:17.447 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-11-18 17:06:17.449 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-11-18 17:06:17.451 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:17.451 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:17.451 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 17:06:17.959 [info] Fetched model metadata in 1641ms d31817a8-c629-4430-94f0-3a32b70c3b23
+2026-11-18 17:06:18.080 [info] Latest entry: ccreq:latest.copilotmd
+2026-11-18 17:06:18.081 [info] ccreq:71a3d50c.copilotmd | markdown
+2026-11-18 18:29:53.526 [info] ccreq:0159dcb6.copilotmd | markdown
+2026-11-18 18:29:54.074 [info] ccreq:f60739cf.copilotmd | markdown
+2026-11-18 18:29:54.562 [info] [fetchCompletions] Request 219f686c-af08-4e66-9271-40ed585527b8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 477.72960599977523ms
+2026-11-18 18:29:54.598 [info] ccreq:f0855799.copilotmd | markdown
+2026-11-18 18:30:04.290 [info] ccreq:ffce00ac.copilotmd | markdown
+2026-11-18 18:30:04.347 [info] ccreq:704fbb08.copilotmd | markdown
+2026-11-18 18:30:04.738 [info] [fetchCompletions] Request 7d4f4147-67f4-4d12-a369-07decf3f82d5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 416.1150919999927ms
+2026-11-18 18:30:04.782 [info] ccreq:6d274a1a.copilotmd | markdown
+2026-11-18 18:30:12.394 [info] ccreq:4da8e279.copilotmd | markdown
+2026-11-18 18:30:12.414 [info] ccreq:2dd6e11c.copilotmd | markdown
+2026-11-18 18:30:12.640 [info] [fetchCompletions] Request 7d1651cd-1b49-43ef-ab0a-2793e356dacd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 222.12179200071841ms
+2026-11-18 18:30:12.680 [info] ccreq:7986ac94.copilotmd | markdown
+2026-11-18 18:30:23.979 [info] ccreq:d84d9bb2.copilotmd | markdown
+2026-11-18 18:30:24.009 [info] ccreq:393aa9e9.copilotmd | markdown
+2026-11-18 18:30:24.290 [info] [fetchCompletions] Request 333c1c27-ebe9-4fd2-9ebc-3e0d4cb146cd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 299.9718510005623ms
+2026-11-18 18:30:24.331 [info] ccreq:fbd94b02.copilotmd | markdown
+2026-11-18 18:30:26.321 [info] message 0 returned. finish reason: [stop]
+2026-11-18 18:30:26.323 [info] request done: requestId: [238d835e-cfba-4fc4-97ef-7ee9377783ae] model deployment ID: []
+2026-11-18 18:30:26.707 [info] ccreq:dd14c5d0.copilotmd | success | nes-callisto-003 | 596ms | [XtabProvider]
+2026-11-18 18:30:27.003 [info] message 0 returned. finish reason: [stop]
+2026-11-18 18:30:27.003 [info] request done: requestId: [b6ace2d0-3026-4354-afbd-49f83b3ff816] model deployment ID: []
+2026-11-18 18:30:27.218 [info] ccreq:e864b02c.copilotmd | success | copilot-suggestions-himalia-001 | 502ms | [nes.nextCursorPosition]
+2026-11-18 18:30:27.447 [info] message 0 returned. finish reason: [stop]
+2026-11-18 18:30:27.447 [info] request done: requestId: [238d835e-cfba-4fc4-97ef-7ee9377783ae] model deployment ID: []
+2026-11-18 18:30:27.451 [info] ccreq:dc0758cb.copilotmd | success | nes-callisto-003 | 215ms | [XtabProvider]
+2026-11-18 18:30:39.669 [info] ccreq:2bdeda0d.copilotmd | markdown
+2026-11-18 18:30:39.710 [info] ccreq:6913f053.copilotmd | markdown
+2026-11-18 18:30:39.965 [info] [fetchCompletions] Request d8ec92d3-a5e9-4386-b608-b168693e8b0b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 278.12741599977016ms
+2026-11-18 18:30:40.008 [info] ccreq:35f4a61d.copilotmd | markdown

@@ -1,0 +1,1505 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "3ce838d7a25c49368a22918b56e88f2a",
+  "app_title": "The Battle of Polytopia",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "3ce838d7a25c49368a22918b56e88f2a",
+      "asset_id": "3ce838d7a25c49368a22918b56e88f2a",
+      "build_version": "2.17.3.16375",
+      "catalog_item_id": "8325b3ee3dfa48feb553fbe3175d3971",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "b1c4241bfa644d7cbb4348a3c4b00348"
+      },
+      "namespace": "c28a4972ae574f27af0304e6ac625009",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-03-29T12:05:42.378Z",
+    "customAttributes": {
+      "AllowMultipleInstances": {
+        "type": "STRING",
+        "value": "TRUE"
+      },
+      "AllowUriCmdArgs": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "TheBattleofPolytopiaACfMZ"
+      }
+    },
+    "description": "Award-winning strategy game! Build your civilization, master tech, conquer tribes, and dominate the world map!",
+    "developer": "Midjiwan AB",
+    "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:08:14.230Z",
+        "customAttributes": {},
+        "description": "The gilded Aumux Mercenaries have been serving as the personal army of the Luxidoorian Emperor for many years, as there's no one else who can match their exorbitant demands for gold and precious gems!",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "13747b1b3d534f7e849f9f297c708bcc",
+        "entitlementType": "EXECUTABLE",
+        "id": "13747b1b3d534f7e849f9f297c708bcc",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Aumux Skin Offer",
+            "height": 1440,
+            "md5": "1582aa1489ce632732c94964a2f11d45",
+            "size": 1329129,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T13:42:16.720Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-2323l.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Aumux Skin Offer",
+            "height": 1600,
+            "md5": "f7ef5a7c794b6fa723820a9b3d6b9ca7",
+            "size": 677548,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T13:42:20.095Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1y8m4.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Aumux",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:15:04.610Z",
+        "customAttributes": {},
+        "description": "The honor of forging your helmet into a laurel is reserved for the Lirepacci, a group of scholars, philosophers, and magistrates near the top of Imperius society.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "0a237838d28c45c89beb8ae307e4dfcb",
+        "entitlementType": "EXECUTABLE",
+        "id": "0a237838d28c45c89beb8ae307e4dfcb",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Lirepacci Skin Offer",
+            "height": 1440,
+            "md5": "487d9a58fcaaf829e326ace88c51d54f",
+            "size": 1339467,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T11:59:37.942Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-7kqki.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Lirepacci Skin Offer",
+            "height": 1600,
+            "md5": "cc29688c52e88c66a8db9e2426f7bb4f",
+            "size": 661099,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T11:59:41.587Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-187aj.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Lirepacci",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:22:41.305Z",
+        "customAttributes": {},
+        "description": "Vengir of the fanatical Burzgor Cult will perform the visceral Thdkrkr Ritual, shrugging off their mortal flesh and gaining power directly from the God of Blood, themself. Their zealous display of devotion isn\u2019t taken as seriously as they\u2019d like by the other tribes, however.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "68f27b1bc66b4401971543da8082f856",
+        "entitlementType": "EXECUTABLE",
+        "id": "68f27b1bc66b4401971543da8082f856",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Skeleton Skin Offer",
+            "height": 1440,
+            "md5": "ac1f616f3eea2143f4a7dba6cd4f3c6a",
+            "size": 1765512,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T10:20:16.340Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-i9s0n.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Skeleton Skin Offer",
+            "height": 1600,
+            "md5": "aa74790398700c002ba5289d05b8d3a2",
+            "size": 927157,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T10:20:21.185Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-xjqwj.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:13.433Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Cultists",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:06:12.467Z",
+        "customAttributes": {},
+        "description": "The disciples of Anzala eschewed the scientific lifestyle of their Zebasi siblings and followed the calling of art and unrestrained expression! Now they\u2019re here, with the Square as their canvas, and no one will hinder their creative conquest!",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "ba8b210de3e64d368765158812bcc913",
+        "entitlementType": "EXECUTABLE",
+        "id": "ba8b210de3e64d368765158812bcc913",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Anzala Skin Offer",
+            "height": 1440,
+            "md5": "a29464007d3653818f7b2b1c1248c691",
+            "size": 2024410,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T13:52:07.744Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-ejukf.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Anzala Skin Offer",
+            "height": 1600,
+            "md5": "498b34b452b9b415d99ed7ebaf63fe55",
+            "size": 1159521,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T13:52:10.766Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-123wl.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:13.433Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Anzala",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:12:15.205Z",
+        "customAttributes": {},
+        "description": "The Quetzali may worship the birds, but members of the Iqaruz have taken their devotion a step further by trying to transform themselves into actual birds, with wings and all. Some are even attempting to fly, so they can meet the Bird Gods in the sky, but it rarely ends well.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "2e5775d6e83840ed874ad5b072c28cc3",
+        "entitlementType": "EXECUTABLE",
+        "id": "2e5775d6e83840ed874ad5b072c28cc3",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Ikarus Skin Offer",
+            "height": 1440,
+            "md5": "abac402b6e2d116315399544fbabb6fb",
+            "size": 1935082,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T12:57:18.763Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1eosx.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Ikarus Skin Offer",
+            "height": 1600,
+            "md5": "b63b4a5aed90452aa838f2a24fb860a3",
+            "size": 1176302,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T12:57:22.532Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1s1gd.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:13.433Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Iqaruz",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:09:18.997Z",
+        "customAttributes": {},
+        "description": "The Cymanti are a breakout group of Polytopians who moved to the swampy forests and learned to live with the Ciru Bug, which attaches to their faces and merges with their brains! Led by a Shaman, the Cymanti train gigantic bugs, grow mighty fungi, and utilize deadly poisons.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "11d22f200a5142738bbad569bf1b96d2",
+        "entitlementType": "EXECUTABLE",
+        "id": "11d22f200a5142738bbad569bf1b96d2",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Cymanti Offer",
+            "height": 1440,
+            "md5": "7b5d4e2fc1d896ad514406a7328633a9",
+            "size": 2382989,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-10T09:28:37.964Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1m5e9.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Cymanti Offer",
+            "height": 1600,
+            "md5": "c6f75b41d6cc3c37a29cc2570c0c2285",
+            "size": 1285225,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-10T09:28:37.996Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1x4fj.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:13.433Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Cymanti",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:17:01.630Z",
+        "customAttributes": {},
+        "description": "The Polaris have lain trapped in the far reaches of the freezing tundra for eons, but were blessed by the unknowable Gaami with the power to expand their icy terrain.\nThe mystical Polaris are determined to entomb the Square in ice and transform the land into a frigid paradise.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "1a7abb349d9b4a2cbb0508916596c1ef",
+        "entitlementType": "EXECUTABLE",
+        "id": "1a7abb349d9b4a2cbb0508916596c1ef",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Polaris Tribe Offer",
+            "height": 1440,
+            "md5": "b3018a53bb304ef7d2cb3110898956d8",
+            "size": 1425705,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-09T13:21:07.804Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-79izc.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Polaris Tribe Offer",
+            "height": 1600,
+            "md5": "8bb9c02682042ac580c015122ddebb0f",
+            "size": 802140,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-09T13:21:08.004Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-10x1t.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:13.433Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Polaris",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:19:21.630Z",
+        "customAttributes": {},
+        "description": "The Sha-po are a secretive legion of soldiers, saboteurs, and assassins trained in the ways of warfare and subterfuge from the moment they're hatched.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "8ebd76e2b44349edae6125d5b9802630",
+        "entitlementType": "EXECUTABLE",
+        "id": "8ebd76e2b44349edae6125d5b9802630",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Sha-Po Skin Offer",
+            "height": 1440,
+            "md5": "90b21218c9223d91f97c2e99674c2e87",
+            "size": 2159328,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T10:28:35.521Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1rvfj.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Sha-Po Skin Offer",
+            "height": 1600,
+            "md5": "381dbeeea10f1de7f79299114e5831a0",
+            "size": 1186945,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T10:28:38.414Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-lgzs4.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Sha-po",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-04-24T15:36:27.204Z",
+        "customAttributes": {},
+        "description": "Burn the Square with the Solaris! Led by the diabolical, extradimensional Ralmi, the Solaris are here to both defeat their icy foes, the Gaami. Using the powers of lava, fire, and steam, the Solaris are the biggest challenge the Polytopians have faced, yet!",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "1a7a60058e804c30b7d487062973595a",
+        "entitlementType": "EXECUTABLE",
+        "id": "1a7a60058e804c30b7d487062973595a",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Magma Skin Offer",
+            "height": 1440,
+            "md5": "05c0b2b16fd955d34d036b033f05d355",
+            "size": 2886525,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T11:19:52.455Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1w8lt.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Magma Skin Offer",
+            "height": 1600,
+            "md5": "5ce1642271b15a85433b96b8038a0854",
+            "size": 1522439,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T11:19:56.804Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-oyzmv.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Solaris",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-02-07T12:07:28.132Z",
+        "customAttributes": {},
+        "description": "The To-L\u00ef rigorously train their bodies and minds in their sturdy Binba forests. They\u2019ve been summoned from their temples and gyms to aid the Ai-Mo in the war, as few can match their sheer strength and discipline.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "9fbac08c50af4124b435bd5676d8edce",
+        "entitlementType": "EXECUTABLE",
+        "id": "9fbac08c50af4124b435bd5676d8edce",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia To-L\u00ef Skin Offer",
+            "height": 1440,
+            "md5": "4255c28df01c2721b6bd9e8767bc9880",
+            "size": 2185780,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T08:55:58.172Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-dqr8n.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia To-L\u00ef Skin Offer",
+            "height": 1600,
+            "md5": "57184225be933397aa5e203a5eb52b3b",
+            "size": 1613969,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T08:56:02.721Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-3ocrq.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "To-L\u00ef",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:10:12.071Z",
+        "customAttributes": {},
+        "description": "The Forgotten can befriend swampy fauna, build structures on the water, create giant squids, ride crocodiles, tame toads and swim effortlessly in their marshy terrain.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "1600fbf34fdf4aec841c8e12ae4f97e4",
+        "entitlementType": "EXECUTABLE",
+        "id": "1600fbf34fdf4aec841c8e12ae4f97e4",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Forgotten Skin Offer",
+            "height": 1440,
+            "md5": "d982e305a2e79561252edc7fdd4b5992",
+            "size": 3547611,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T13:31:13.506Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-54tu1.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Forgotten Skin Offer",
+            "height": 1600,
+            "md5": "215ede74de6e279edcfc14d0033dfda3",
+            "size": 2002021,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T13:31:18.938Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-wkmd4.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Forgotten",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:21:38.500Z",
+        "customAttributes": {},
+        "description": "Can you hit a BuzzFly with an arrow from 2 tiles away? Then you might be ready for the Hoodrick Yorthwober. These expert sharpshooters have been personally trained in combat and survival by Yorth, the legendary archer, and comprise the most elite force the Hoodrick can muster.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "35848c6a904748e29acb2667debeb729",
+        "entitlementType": "EXECUTABLE",
+        "id": "35848c6a904748e29acb2667debeb729",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Ranger Skin Offer",
+            "height": 1440,
+            "md5": "d56c948003fe1e55ba589418cb000cd4",
+            "size": 1141477,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T10:37:37.769Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-13hs9.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Ranger Skin Offer",
+            "height": 1600,
+            "md5": "75d11e232bb8c4ee9dbf56215dddb4b7",
+            "size": 762589,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T10:37:41.704Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-oz9cb.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Yorthwober",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:13:33.681Z",
+        "customAttributes": {},
+        "description": "The ancient sacred order of Khondor Honor Guards has appeared! Hailing from the time of Mubehasi the Undefeated, the Khondor have put on their masks, mounted their Sphelix, and set out to reform the Oumaji out of nomadism and back into a more \"civilized age.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "b70ff006a27843e68108adb4f0dbbd25",
+        "entitlementType": "EXECUTABLE",
+        "id": "b70ff006a27843e68108adb4f0dbbd25",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Khondor Skin Offer",
+            "height": 1440,
+            "md5": "f4b10d6815f21b66e7c31cf17a6bd66f",
+            "size": 2013830,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T13:07:30.120Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-55qm7.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Khondor Skin Offer",
+            "height": 1600,
+            "md5": "fef9169cbb57a18bf0eb387d7e0b7825",
+            "size": 1184553,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T13:07:34.961Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-vij2y.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Khondor",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:26:29.339Z",
+        "customAttributes": {},
+        "description": "Build crypts, summon demons & dark fire dragons! Among the dark, spooky forests resides the \u20bcid\u014bigh\u0163 Cult, an insidious grouping of \u2211\u222b\u1ef9ri\u0231\u014b that worship and draw their power from the mysterious Shard of D'Naeh.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "5b7889fd29f945e9bc583799e66dc6ab",
+        "entitlementType": "EXECUTABLE",
+        "id": "5b7889fd29f945e9bc583799e66dc6ab",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia \u20bcid\u014bigh\u0163 Skin Offer",
+            "height": 1440,
+            "md5": "7e2dc84cf99e878d9f18051637bda175",
+            "size": 2127132,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T12:22:50.729Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1y4xn.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia \u20bcid\u014bigh\u0163 Skin Offer",
+            "height": 1600,
+            "md5": "c75e5e46ab84e71cefc4dba1d42db27e",
+            "size": 1609846,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T12:22:54.938Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1i87d.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "\u20bcid\u014bigh\u0163",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:25:35.488Z",
+        "customAttributes": {},
+        "description": "The \u00dcrkaz from the Khalee Highlands are known as a gruff and unfriendly group that controls the Y\u0103dakk's criminal underground. Smuggling, racketeering, and other shady dealings are all steps to their goal of economic domination of the Square!",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "e1a01b9750ae4f33a3d933b58ee4f4f6",
+        "entitlementType": "EXECUTABLE",
+        "id": "e1a01b9750ae4f33a3d933b58ee4f4f6",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia \u00dcrkaz Skin Offer",
+            "height": 1440,
+            "md5": "cffdaa67ed734c8aae8b8b94b1ca97b1",
+            "size": 2090301,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T08:45:12.594Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1widf.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia \u00dcrkaz Skin Offer",
+            "height": 1600,
+            "md5": "bff3bd2ae80559e03a37b4901e61731d",
+            "size": 1587276,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T08:45:17.103Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-8aay9.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "\u00dcrkaz",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-11-21T13:57:22.112Z",
+        "customAttributes": {},
+        "description": "The \u2211\u222b\u1ef9ri\u0231\u014b  are known for using their powers to lure woodland denizens to their Sanctuaries for profit, bargain with awesome dragons, and enchant animals into soldiers to help them fight.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "d91f10d8318b4004af91483b9615dd2c",
+        "entitlementType": "EXECUTABLE",
+        "id": "d91f10d8318b4004af91483b9615dd2c",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Elyrion Tribe Offer",
+            "height": 1440,
+            "md5": "79efd9c46f0a3ebeab35f91f545a286c",
+            "size": 1560913,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-09T13:24:32.743Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-mlink.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Elyrion Tribe Offer",
+            "height": 1600,
+            "md5": "e389f848dcb718be7d6cfedcf559dfbd",
+            "size": 852805,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-09T13:24:32.964Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-362a2.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "\u2211\u222b\u1ef9ri\u0231\u014b",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:20:41.330Z",
+        "customAttributes": {},
+        "description": "Bardur who have survived the 5 Tests of Strength are given the rank of Baerg\u00f8ff, meaning \u201cElite Baerion Hunter\u201d. The sanctified Baerion pelt is thought to let the wearer channel the animal's raw ferocity in battle.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "f92423dc40494f869f00f4d7aeb7d46d",
+        "entitlementType": "EXECUTABLE",
+        "id": "f92423dc40494f869f00f4d7aeb7d46d",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Baerion Skin Offer",
+            "height": 1440,
+            "md5": "5a5704ba5c26d1f00577464250383994",
+            "size": 1196575,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T12:31:52.167Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-djr2n.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Baerion Skin Offer",
+            "height": 1600,
+            "md5": "64a815f70637372b8796c5d4c9d51748",
+            "size": 604338,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T12:31:56.746Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1o6x5.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Baerg\u00f8ff",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:18:38.792Z",
+        "customAttributes": {},
+        "description": "The scourge of the waters, the bane of navies, the serpents of the seas - The Ragoo Pirates! Their fleets of ships and lust for plunder are ready to expand their operations from the Kickoo Isles to the rest of the Square!",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "7e0b484f75d443958f0fcf3388a7dcd6",
+        "entitlementType": "EXECUTABLE",
+        "id": "7e0b484f75d443958f0fcf3388a7dcd6",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Ragoo Skin Offer",
+            "height": 1440,
+            "md5": "1b0552a61637a3f02d380dcdf3cdb0e0",
+            "size": 1984324,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-12T10:51:48.271Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1j603.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Ragoo Skin Offer",
+            "height": 1600,
+            "md5": "973e2fba02f3f4be2384a413cac76603",
+            "size": 1220701,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-12T10:51:52.015Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-x9rv1.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Ragoo",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-03-10T17:06:56.607Z",
+        "customAttributes": {},
+        "description": "From the depths, a long-lost civilization appears! The oceangoing Aquarion tribe has returned from the bottom of the ocean to bring peace back to the Square, and they\u2019ve recruited all sorts of underwater creatures to help them accomplish their goal.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "f4c1db2e8723486aa0fb0064c4abe1de",
+        "entitlementType": "EXECUTABLE",
+        "id": "f4c1db2e8723486aa0fb0064c4abe1de",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia Aquarion Tribe Offer",
+            "height": 1440,
+            "md5": "c230eb7e22af126bfa754b06c4862efb",
+            "size": 1789555,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-05-09T13:23:25.209Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-aqpna.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia Aquarion Tribe Offer",
+            "height": 1600,
+            "md5": "9c86494081747259de66c669731a8d18",
+            "size": 1080757,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-05-09T13:23:25.527Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-6wpfm.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:13.433Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Aquarion",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-12-01T14:25:59.811Z",
+        "customAttributes": {},
+        "description": "Cymanti geneticists of New Dawn created these cuter forms to secure the swarm\u2019s future.\n\nLed by the Guru, this sect breeds adorable insects, bright flowers, and odd toxins to defeat their foes and begin a new age for the Cymanti.",
+        "developer": "Midjiwan AB",
+        "developerId": "o-2mkf2lxtzafg97txffccjfxmjmj3sb",
+        "endOfSupport": false,
+        "entitlementName": "64e3211f4fa742ddb6f15c48ef19bb84",
+        "entitlementType": "EXECUTABLE",
+        "id": "64e3211f4fa742ddb6f15c48ef19bb84",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "The Battle of Polytopia New Dawn Offer",
+            "height": 1440,
+            "md5": "61ac130efe4c207b13f27a7107f1fbee",
+            "size": 1850077,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-12-03T11:36:28.785Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-6jmxd.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download The Battle of Polytopia New Dawn Offer",
+            "height": 1600,
+            "md5": "b07236771476b40aa6ef0291c7da1427",
+            "size": 1022453,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-12-03T11:36:28.682Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-wjpom.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+        "mainGameItem": {
+          "id": "8325b3ee3dfa48feb553fbe3175d3971",
+          "namespace": "c28a4972ae574f27af0304e6ac625009",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "8325b3ee3dfa48feb553fbe3175d3971",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "f224809b5d8646edada112ca256fa72f",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          },
+          {
+            "id": "86a95712f3eb48b19bdbbf3ccdcc0d06",
+            "namespace": "c28a4972ae574f27af0304e6ac625009",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c28a4972ae574f27af0304e6ac625009",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "New Dawn - Cymanti Skin",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "8325b3ee3dfa48feb553fbe3175d3971",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "8325b3ee3dfa48feb553fbe3175d3971",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "The Battle of Polytopia Offer",
+        "height": 1440,
+        "md5": "0d7be303d1972efd1da23952fbf8c464",
+        "size": 1191842,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-09-26T15:24:38.052Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-1y082.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download The Battle of Polytopia Offer",
+        "height": 1600,
+        "md5": "3fa525dad321f225aebf478f08bd854e",
+        "size": 780831,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-09-26T15:24:50.881Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b312dfc1b33d459daa55a67d53a56223/the-battle-of-polytopia-128mo.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-02-17T14:27:17.326Z",
+    "mainGameItemList": [],
+    "namespace": "c28a4972ae574f27af0304e6ac625009",
+    "releaseInfo": [
+      {
+        "appId": "3ce838d7a25c49368a22918b56e88f2a",
+        "id": "5f00e4b8659240a6ba292cde6406778a",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "The Battle of Polytopia",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

@@ -1,0 +1,1401 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "4l1m16p",
+        "isBase": true,
+        "totalAchievements": 49,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn access to and enter the Administrative Chamber",
+          "lockedDisplayName": "Back to Work",
+          "lockedIconId": "AchAccessAdminChamber_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/e3df5f06c39aa148f8d7623d13e37e9b",
+          "name": "AchAccessAdminChamber",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn access to and enter the Administrative Chamber",
+          "unlockedDisplayName": "Back to Work",
+          "unlockedIconId": "AchAccessAdminChamber.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/751d8150a881ee8b92526d9c9559aa7c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'War-God's Bloodlust' Prophecy",
+          "lockedDisplayName": "War-God's Bloodlust",
+          "lockedIconId": "AchAresKills_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/64494bf302e11498a573e8f3882d52aa",
+          "name": "AchAresKills",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'War-God's Bloodlust' Prophecy",
+          "unlockedDisplayName": "War-God's Bloodlust",
+          "unlockedIconId": "AchAresKills.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/adcb86a42489051eaa7ef605601cc2bd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn a Loyalty Card",
+          "lockedDisplayName": "To Charon's Credit",
+          "lockedIconId": "AchBeatCharon_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/53aa79db8e1b8769ecc3d38e9b2f133f",
+          "name": "AchBeatCharon",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn a Loyalty Card",
+          "unlockedDisplayName": "To Charon's Credit",
+          "unlockedIconId": "AchBeatCharon.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/28484757e9172ed4e87e637fbba0f37f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn the first of Skelly's prizes",
+          "lockedDisplayName": "The Useless Trinket",
+          "lockedIconId": "AchSilverSkellyTrophy_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/32da322cda1535551491015d84822cdd",
+          "name": "AchBronzeSkellyTrophy",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn the first of Skelly's prizes",
+          "unlockedDisplayName": "The Useless Trinket",
+          "unlockedIconId": "AchBronzeSkellyTrophy.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/ced5e7d4faa2a965d4239ae0e4218594"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 30% bonus damage with the Pierced Butterfly",
+          "lockedDisplayName": "Thorn of Thanatos",
+          "lockedIconId": "AchBuffedButterfly_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/47fb706a2956734da2ef3348c937ae39",
+          "name": "AchBuffedButterfly",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get 30% bonus damage with the Pierced Butterfly",
+          "unlockedDisplayName": "Thorn of Thanatos",
+          "unlockedIconId": "AchBuffedButterfly.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/7c0aa6eba6c6ff7d634df0b9d0d17770"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 20% dodge chance with the Lambent Plume",
+          "lockedDisplayName": "Haste of Hermes",
+          "lockedIconId": "AchBuffedPlume_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/c228ef54b6e6f2651e5d45bf99369126",
+          "name": "AchBuffedPlume",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get 20% dodge chance with the Lambent Plume",
+          "unlockedDisplayName": "Haste of Hermes",
+          "unlockedIconId": "AchBuffedPlume.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/4a955b4d02694717c5f0eb54015c9102"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pet Cerberus 10 times",
+          "lockedDisplayName": "Three-Headed Boy",
+          "lockedIconId": "AchCerberusPets_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/95b5b31aea904d99ef53bedf6f2f70a1",
+          "name": "AchCerberusPets",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pet Cerberus 10 times",
+          "unlockedDisplayName": "Three-Headed Boy",
+          "unlockedIconId": "AchCerberusPets.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/7b9faa45d20cf33356378a46fa01fd13"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear an escape attempt",
+          "lockedDisplayName": "Is There No Escape?",
+          "lockedIconId": "AchClearAnyRun_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/8e4a48316516f400a7932648db046ad3",
+          "name": "AchClearAnyRun",
+          "rarity": {
+            "percent": 52
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Clear an escape attempt",
+          "unlockedDisplayName": "Is There No Escape?",
+          "unlockedIconId": "AchClearAnyRun.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/43a39002bbd9209d6b6bad5fcff680f9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear Asphodel",
+          "lockedDisplayName": "Escaped Asphodel",
+          "lockedIconId": "AchClearAsphodel_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/ecd5d5af32850ef6531b8c3aeea643d4",
+          "name": "AchClearAsphodel",
+          "rarity": {
+            "percent": 79
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear Asphodel",
+          "unlockedDisplayName": "Escaped Asphodel",
+          "unlockedIconId": "AchClearAsphodel.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/9d7600498f7d79cc260008849b232be3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear Elysium",
+          "lockedDisplayName": "Escaped Elysium",
+          "lockedIconId": "AchClearElysium_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/d9f894a1f3603809a1b6ea0bf8e0ea0b",
+          "name": "AchClearElysium",
+          "rarity": {
+            "percent": 66
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear Elysium",
+          "unlockedDisplayName": "Escaped Elysium",
+          "unlockedIconId": "AchClearElysium.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/029dd0393eef9b88f9a2eb9b5a7e3d1b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear Elysium with the 'Extreme Measures' Condition",
+          "lockedDisplayName": "Champion of Elysium",
+          "lockedIconId": "AchClearElysiumEM_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/da32ade0ec6f09a774d916eab9b94ef4",
+          "name": "AchClearElysiumEM",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear Elysium with the 'Extreme Measures' Condition",
+          "unlockedDisplayName": "Champion of Elysium",
+          "unlockedIconId": "AchClearElysiumEM.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/185c03ba5067a92a3013b8e3dcf64d9c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear an Erebus Gate without taking damage",
+          "lockedDisplayName": "Hold the Onions",
+          "lockedIconId": "AchClearHeatGate_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/ed9d054affa95734005cd910906bb8ea",
+          "name": "AchClearHeatGate",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear an Erebus Gate without taking damage",
+          "unlockedDisplayName": "Hold the Onions",
+          "unlockedIconId": "ed7357_objectFile",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/7e8fd483ed9d3203c121058a1f18a09d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear an escape attempt with a hidden Weapon Aspect",
+          "lockedDisplayName": "Weapon of Fate",
+          "lockedIconId": "AchClearRun4thAspect_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/3451c45fe81af3d7150c0fa6fc2680fe",
+          "name": "AchClearRun4thAspect",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear an escape attempt with a hidden Weapon Aspect",
+          "unlockedDisplayName": "Weapon of Fate",
+          "unlockedIconId": "AchClearRun4thAspect.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/9491b3199ca3ee00386933d7b918b1b9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear Tartarus",
+          "lockedDisplayName": "Escaped Tartarus",
+          "lockedIconId": "AchClearTartarus_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/ed7feb4b4ee1885eba271d8f3ddc0a06",
+          "name": "AchClearTartarus",
+          "rarity": {
+            "percent": 88
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear Tartarus",
+          "unlockedDisplayName": "Escaped Tartarus",
+          "unlockedIconId": "AchClearTartarus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/43ecb13f85f2b260b2bf25003ea63e62"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Thanatos by 15 kills or more",
+          "lockedDisplayName": "Death Dealer",
+          "lockedIconId": "AchCrushedThanatos_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/f4e7307e781e7ab4060bf46ba0437447",
+          "name": "AchCrushedThanatos",
+          "rarity": {
+            "percent": 45
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Beat Thanatos by 15 kills or more",
+          "unlockedDisplayName": "Death Dealer",
+          "unlockedIconId": "AchCrushedThanatos.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/2f9b962623e31f6a57e3ead0067a0a0f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'Slashed Benefits' Prophecy",
+          "lockedDisplayName": "Slashed Benefits",
+          "lockedIconId": "AchEliteAttributeKills_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/9a0f14facfe8262b0f238650a8eb4927",
+          "name": "AchEliteAttributeKills",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'Slashed Benefits' Prophecy",
+          "unlockedDisplayName": "Slashed Benefits",
+          "unlockedIconId": "AchEliteAttributeKills.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/291622b277c3b10c5901fb4c3cec375d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch a fish from each region",
+          "lockedDisplayName": "River Denizens",
+          "lockedIconId": "AchFishFromEachBiome_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/aa24d93f6cf990bcf14d8e91cdfe3ef4",
+          "name": "AchFishFromEachBiome",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch a fish from each region",
+          "unlockedDisplayName": "River Denizens",
+          "unlockedIconId": "AchFishFromEachBiome.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/3836706fcef27c57213f9ecfb3c8901f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Forge a bond with any character",
+          "lockedDisplayName": "Grown Close",
+          "lockedIconId": "AchForgedBond2_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/d25d62943a6d58617a514dbd89b6c62c",
+          "name": "AchForgedBond",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Forge a bond with any character",
+          "unlockedDisplayName": "Grown Close",
+          "unlockedIconId": "AchForgedBond2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/f362ad0a750c3718e4e68c70abcaf5c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn all Chthonic Companions",
+          "lockedDisplayName": "Complete Set",
+          "lockedIconId": "AchFoundAllSummons_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/2970cab5e0832dab45f77f6830ddf673",
+          "name": "AchFoundAllSummons",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn all Chthonic Companions",
+          "unlockedDisplayName": "Complete Set",
+          "unlockedIconId": "AchFoundAllSummons.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/b9c5ad931d4cb745e557e7f7e7227ace"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock each standard Keepsake",
+          "lockedDisplayName": "Something From Everyone",
+          "lockedIconId": "AchFoundAllKeepsakes_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/9f3d5432493b1f5d00c78e3518b2edc5",
+          "name": "AchFoundKeepsakes",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock each standard Keepsake",
+          "unlockedDisplayName": "Something From Everyone",
+          "unlockedIconId": "AchFoundAllKeepsakes.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/fc30f75826db76b4d86a05706b1ed8c8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Equip a Chthonic Companion",
+          "lockedDisplayName": "Rare Collectible",
+          "lockedIconId": "AchFoundSummon_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/c432e4d59b2471a63ccdd52592004092",
+          "name": "AchFoundSummon",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Equip a Chthonic Companion",
+          "unlockedDisplayName": "Rare Collectible",
+          "unlockedIconId": "AchFoundSummon.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/fd87d2802f870b7a2ddf449eab2aa4e3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Greater Call to invoke an Olympian's aid",
+          "lockedDisplayName": "Friends in High Places",
+          "lockedIconId": "AchGreaterCall_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/65b7a7579120f7c245d07d0590a1107d",
+          "name": "AchGreaterCall",
+          "rarity": {
+            "percent": 67
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Greater Call to invoke an Olympian's aid",
+          "unlockedDisplayName": "Friends in High Places",
+          "unlockedIconId": "AchGreaterCall.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/3bd49fe6c2ab4b0599ee2a4b0b220b5d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use an Olympian's Greater Call against them in a Trial",
+          "lockedDisplayName": "Bad Call",
+          "lockedIconId": "AchGreaterCallSpurned_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/7a3d801ad76c16c3832cd92576f9f57e",
+          "name": "AchGreaterCallSpurned",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use an Olympian's Greater Call against them in a Trial",
+          "unlockedDisplayName": "Bad Call",
+          "unlockedIconId": "AchGreaterCallSpurned.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/aa8364880398b6da1ca6b5581ab81563"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Max-rank each standard Keepsake",
+          "lockedDisplayName": "Friends Forever",
+          "lockedIconId": "AchLeveledKeepsakes_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/eecb5e0e0b6d59c352f262b289121bb3",
+          "name": "AchLeveledKeepsakes",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Max-rank each standard Keepsake",
+          "unlockedDisplayName": "Friends Forever",
+          "unlockedIconId": "AchLeveledKeepsakes.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/5216b7f509656a8afa5621dd202f8cd1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Trade 20 times with the Wretched Broker",
+          "lockedDisplayName": "Day-or-Night Trader",
+          "lockedIconId": "AchBrokerTrades_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/0add7a69015d165541ec61c8e4cba126",
+          "name": "AchManyBrokerTrades",
+          "rarity": {
+            "percent": 37
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Trade 20 times with the Wretched Broker",
+          "unlockedDisplayName": "Day-or-Night Trader",
+          "unlockedIconId": "AchBrokerTrades.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/a71c1e53b1ca1ed751089e90442544f8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pay for 50 jobs from the House Contractor",
+          "lockedDisplayName": "Home Makeover",
+          "lockedIconId": "AchManyCosmetics_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/6581f39da91534a233190c6e2a98da93",
+          "name": "AchManyCosmetics",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pay for 50 jobs from the House Contractor",
+          "unlockedDisplayName": "Home Makeover",
+          "unlockedIconId": "AchManyCosmetics.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/4b3c16c3dc6c2fc503bdd48d7a2fffd6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill any 15 Prophecies",
+          "lockedDisplayName": "Had to Happen",
+          "lockedIconId": "AchManyQuests_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/509cd97ad43d31c3ff41a3296abcefb4",
+          "name": "AchManyQuests",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill any 15 Prophecies",
+          "unlockedDisplayName": "Had to Happen",
+          "unlockedIconId": "AchManyQuests.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/ba90c6861997efa3ade54ac873544b9a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Max any Weapon Aspect",
+          "lockedDisplayName": "Blood Bound",
+          "lockedIconId": "AchMaxedAnyAspect_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/101722f1257e35d5617a77ebe98cbdeb",
+          "name": "AchMaxedAnyAspect",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Max any Weapon Aspect",
+          "unlockedDisplayName": "Blood Bound",
+          "unlockedIconId": "AchMaxedAnyAspect.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/09740746b885159a8767cde55311d6a9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'Chthonic Colleagues' Prophecy",
+          "lockedDisplayName": "Chthonic Colleagues",
+          "lockedIconId": "AchMeetChthonicGods_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/d48ccbb196af95f9550e2546191fddcd",
+          "name": "AchMeetChthonicGods",
+          "rarity": {
+            "percent": 62
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'Chthonic Colleagues' Prophecy",
+          "unlockedDisplayName": "Chthonic Colleagues",
+          "unlockedIconId": "AchMeetChthonicGods.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/e5898fe3fd83863bfb33e094d7f124c9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have at least one rank in each Mirror of Night Talent",
+          "lockedDisplayName": "Nyx's Mirror",
+          "lockedIconId": "AchMirrorAllUnlocked_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/3ef751bffd9f829c898a8bd66dff00bc",
+          "name": "AchMirrorAllUnlocked",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have at least one rank in each Mirror of Night Talent",
+          "unlockedDisplayName": "Nyx's Mirror",
+          "unlockedIconId": "AchMirrorAllUnlocked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/f7f09d8f902ec727ae1e353534e19156"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'Dark Reflections' Prophecy",
+          "lockedDisplayName": "Dark Reflections",
+          "lockedIconId": "AchMirrorUpgradeClears_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/69099aacca564706a59d5da2222bf024",
+          "name": "AchMirrorUpgradeClears",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'Dark Reflections' Prophecy",
+          "unlockedDisplayName": "Dark Reflections",
+          "unlockedIconId": "AchMirrorUpgradeClears.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/771023b569de719f92299a449d6c7384"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'Divided by Death' Prophecy",
+          "lockedDisplayName": "Divided by Death",
+          "lockedIconId": "AchMyrmidonReunion_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/fe6a7b6e4aba5b2c6a8f48c95609f90e",
+          "name": "AchMyrmidonReunion",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'Divided by Death' Prophecy",
+          "unlockedDisplayName": "Divided by Death",
+          "unlockedIconId": "AchMyrmidonReunion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/10789ae05a417dc72ca4ac29e67b5b3b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'Night and Darkness' Prophecy",
+          "lockedDisplayName": "Night and Darkness",
+          "lockedIconId": "AchNyxChaosReunion_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/f5529e90be675f119ad6d66d0d419e77",
+          "name": "AchNyxChaosReunion",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'Night and Darkness' Prophecy",
+          "unlockedDisplayName": "Night and Darkness",
+          "unlockedIconId": "AchNyxChaosReunion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/214451b5f4c13002d2e050239ff065ad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fully Unlock the Olympians' Codex entries",
+          "lockedDisplayName": "Well Versed",
+          "lockedIconId": "AchOlympiansCodex_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/00bc30d33971954709087a5e79709a0a",
+          "name": "AchOlympiansCodex",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fully Unlock the Olympians' Codex entries",
+          "unlockedDisplayName": "Well Versed",
+          "unlockedIconId": "AchOlympiansCodex.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/ceb6c81cd851d8f3e27300abe09defae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Compel Orpheus to sing again",
+          "lockedDisplayName": "Urge to Sing",
+          "lockedIconId": "AchOrpheusSingsAgain_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/93886be50e05ae67f356498cec486509",
+          "name": "AchOrpheusSingsAgain",
+          "rarity": {
+            "percent": 36
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Compel Orpheus to sing again",
+          "unlockedDisplayName": "Urge to Sing",
+          "unlockedIconId": "AchOrpheusSingsAgain.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/e75fcdb2554f90b0c48e49029fe7b7e7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'Harsh Conditions' Prophecy",
+          "lockedDisplayName": "Harsh Conditions",
+          "lockedIconId": "AchPactUpgradeClears_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/0d59d90f36a3cf6a7349bf0bfde450d3",
+          "name": "AchPactUpgradesClears",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'Harsh Conditions' Prophecy",
+          "unlockedDisplayName": "Harsh Conditions",
+          "unlockedIconId": "AchPactUpgradeClears.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/2e746ff4eaa0fc7b4188f67c3784d415"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Choose 100 different Olympian Boon effects",
+          "lockedDisplayName": "Blessed by the Gods",
+          "lockedIconId": "AchPickedManyBoons_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/38ec20aa440f8bf9e8064c0150c6694d",
+          "name": "AchPickedManyBoons",
+          "rarity": {
+            "percent": 37
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Choose 100 different Olympian Boon effects",
+          "unlockedDisplayName": "Blessed by the Gods",
+          "unlockedIconId": "AchPickedManyBoons.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/08d252ce066049805b53462594a776fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Choose 50 different Daedalus Hammer enchantments",
+          "lockedDisplayName": "Tools of the Architect",
+          "lockedIconId": "AchPickedManyHammers_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/08c9e6fbad0374ebc026ad02ab7d040b",
+          "name": "AchPickedManyHammers",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Choose 50 different Daedalus Hammer enchantments",
+          "unlockedDisplayName": "Tools of the Architect",
+          "unlockedIconId": "AchPickedManyHammers.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/6281becea7a202ec8828ac67afa8f322"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purge a Legendary Boon",
+          "lockedDisplayName": "Thanks, But No Thanks",
+          "lockedIconId": "AchPurgedLegendBoons_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/0efbe7e26c31261af17935e17d05e5f3",
+          "name": "AchPurgedLegendBoon",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purge a Legendary Boon",
+          "unlockedDisplayName": "Thanks, But No Thanks",
+          "unlockedIconId": "AchPurgedLegendBoons.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/673ff2ce08d52ebb238efa3cd0263d3c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the main quest in the story",
+          "lockedDisplayName": "The Family Secret",
+          "lockedIconId": "AchReachedEnding_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/97ae053cbd687ed99ac761c5c9c799cb",
+          "name": "AchReachedEnding",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete the main quest in the story",
+          "unlockedDisplayName": "The Family Secret",
+          "unlockedIconId": "AchReachedEnding.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/25c46ba5578d561d183107ec32d2a8bb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the epilogue of the story",
+          "lockedDisplayName": "One for the Ages",
+          "lockedIconId": "AchReachedEpilogue_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/8fd24ae3295e103fca52fca6e6e0aafc",
+          "name": "AchReachedEpilogue",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the epilogue of the story",
+          "unlockedDisplayName": "One for the Ages",
+          "unlockedIconId": "AchReachedEpilogue.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/7bf73290653b2425830b7a505261a04b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn the second of Skelly's prizes",
+          "lockedDisplayName": "Skelly's Last Lamentations",
+          "lockedIconId": "AchSilverSkellyTrophy_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/32da322cda1535551491015d84822cdd",
+          "name": "AchSilverSkellyTrophy",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn the second of Skelly's prizes",
+          "unlockedDisplayName": "Skelly's Last Lamentations",
+          "unlockedIconId": "AchSilverSkellyTrophy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/56c6432229ca0dcf8f3021639acb4849"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'Musician and Muse' Prophecy",
+          "lockedDisplayName": "Musician and Muse",
+          "lockedIconId": "AchSingersReunion_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/0daeb3ab18c5ec6c9159157025e2102c",
+          "name": "AchSingersReunion",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'Musician and Muse' Prophecy",
+          "unlockedDisplayName": "Musician and Muse",
+          "unlockedIconId": "AchSingersReunion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/f135320f09190ee1245a20174d507460"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'End to Torment' Prophecy",
+          "lockedDisplayName": "End to Torment",
+          "lockedIconId": "AchSisyphusLiberation_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/16866231e23dcc28a8e287a130f634f9",
+          "name": "AchSisyphusLiberation",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'End to Torment' Prophecy",
+          "unlockedDisplayName": "End to Torment",
+          "unlockedIconId": "AchSisyphusLiberation.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/88b4642dc3f537dd962651f33683349a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Slay Skelly 15 times",
+          "lockedDisplayName": "Skelly Slayer",
+          "lockedIconId": "AchSkellyKills_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/914a7597bae7377b5aad0fd139191509",
+          "name": "AchSkellyKills",
+          "rarity": {
+            "percent": 42
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Slay Skelly 15 times",
+          "unlockedDisplayName": "Skelly Slayer",
+          "unlockedIconId": "AchSkellyKills.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/b77b007afadb8ba770027d68e5e3b46a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock each of the Infernal Arms",
+          "lockedDisplayName": "Arms Collector",
+          "lockedIconId": "AchUnlockedAllWeapons_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/6057f324d23ffba0c8043f1ef21b2469",
+          "name": "AchUnlockedAllWeapons",
+          "rarity": {
+            "percent": 70
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock each of the Infernal Arms",
+          "unlockedDisplayName": "Arms Collector",
+          "unlockedIconId": "AchUnlockedAllWeapons.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/7ce72ed6a61acc4b4e32530288a96c2c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the 'Master of Arms' Prophecy",
+          "lockedDisplayName": "Master of Arms",
+          "lockedIconId": "AchAllWeaponsClear_locked.PNG",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/205796c5524774d1d71d8399ac7b9f20",
+          "name": "AchWeaponClears",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the 'Master of Arms' Prophecy",
+          "unlockedDisplayName": "Master of Arms",
+          "unlockedIconId": "AchAlllWeaponsClear.PNG",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/b57c5470dbc20de85a64ebe0bd3d34f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy 9 'Well of Charon' items in one escape attempt",
+          "lockedDisplayName": "Well Stocked",
+          "lockedIconId": "AchWellShopItems_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/7607fe7a9992aacf2487c0b4a1966657",
+          "name": "AchWellShopItems",
+          "rarity": {
+            "percent": 41
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy 9 'Well of Charon' items in one escape attempt",
+          "unlockedDisplayName": "Well Stocked",
+          "unlockedIconId": "AchWellShopItems.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/83417e0f4036650d118241cbdc4aaa0c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all Weapon Aspects",
+          "lockedDisplayName": "Infernal Arms",
+          "lockedIconId": "AchUnlockedAllAspects_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/d29794002fc9d086124b7ad2735deec0",
+          "name": "ActUnlockedAllAspects",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all Weapon Aspects",
+          "unlockedDisplayName": "Infernal Arms",
+          "unlockedIconId": "AchUnlockedAllAspects.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/prod-min/min/icons/121e0562bda7fe7cd5a7fa347bbfc32b"
+        }
+      }
+    ],
+    "namespace": "min",
+    "platinum_rarity": {
+      "percent": 1
+    },
+    "total_achievements": 49,
+    "total_product_xp": 1000
+  },
+  "app_name": "3b586acd98e146ee9a92549c158d870f",
+  "app_title": "Hades Test Branch",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "3b586acd98e146ee9a92549c158d870f",
+      "asset_id": "3b586acd98e146ee9a92549c158d870f",
+      "build_version": "38239-x64",
+      "catalog_item_id": "5cd953a3341b43b791fcee6739b7e665",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "min",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2020-06-09T19:17:19.629Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "HadesTechBeta"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "min"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "{\"Requirements\": {\"DirectX\": {\"FeatureLevels\": \"D3D_FEATURE_LEVEL_11_0\"}}}"
+      },
+      "com.epicgames.app.whitelist": {
+        "type": "STRING",
+        "value": "US"
+      }
+    },
+    "description": "Hades Test Branch",
+    "developer": "Supergiant Games LLC",
+    "developerId": "o-vwkp2e2azz3ybr7ckg7pfnxhwezd4a",
+    "endOfSupport": false,
+    "entitlementName": "5cd953a3341b43b791fcee6739b7e665",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "5cd953a3341b43b791fcee6739b7e665",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1600,
+        "md5": "eb267156efded262edf78ec01a3f4ad5",
+        "size": 93776,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2020-10-01T18:30:11.262Z",
+        "url": "https://cdn1.epicgames.com/min/item/Hades_Portrait_01_Title-1200x1600-eb267156efded262edf78ec01a3f4ad5.png",
+        "width": 1200
+      },
+      {
+        "height": 1080,
+        "md5": "60675ab8452538e7e29e4c82e508dd5d",
+        "size": 97135,
+        "type": "DieselGameBox",
+        "uploadedDate": "2020-10-01T22:00:36.725Z",
+        "url": "https://cdn1.epicgames.com/min/item/Hades_Portrait_01_Title_1920x1080-1920x1080-60675ab8452538e7e29e4c82e508dd5d.png",
+        "width": 1920
+      }
+    ],
+    "lastModifiedDate": "2024-04-03T19:05:59.473Z",
+    "mainGameItemList": [],
+    "namespace": "min",
+    "releaseInfo": [
+      {
+        "appId": "3b586acd98e146ee9a92549c158d870f",
+        "compatibleApps": [],
+        "dateAdded": "2018-11-28T00:00:00.000Z",
+        "id": "e4bcca5128c348a1bc5f79fe87e5828d",
+        "platform": [
+          "Windows",
+          "Mac",
+          "Win32"
+        ],
+        "releaseNote": "",
+        "versionTitle": ""
+      }
+    ],
+    "status": "ACTIVE",
+    "title": "Hades Test Branch",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

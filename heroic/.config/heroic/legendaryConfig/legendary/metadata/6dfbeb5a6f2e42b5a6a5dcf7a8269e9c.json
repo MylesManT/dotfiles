@@ -1,0 +1,988 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "4ba71dm",
+        "isBase": true,
+        "totalAchievements": 29,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 5000 gold pieces and finish \"Meat Muffins\"",
+          "lockedDisplayName": "Blue Blood",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/3d8bb453b4fdc6055c32cef351c2e254",
+          "name": "achiv_5000_gold",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 5000 gold pieces and finish \"Meat Muffins\"",
+          "unlockedDisplayName": "Blue Blood",
+          "unlockedIconId": "av_blue_blood.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/86032107af1039987995a379688b482d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Wield all weapons available in the game at least once.",
+          "lockedDisplayName": "Weapon Master",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/6b4f07f0aed56be0d903cac55b4ae881",
+          "name": "achiv_all_weapons",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Wield all weapons available in the game at least once.",
+          "unlockedDisplayName": "Weapon Master",
+          "unlockedIconId": "av_weapon_master.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/bd46ff44005f19531d7447665f0114c0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Set the amount of blood particles in settings to x5 and attack someone.",
+          "lockedDisplayName": "Groovy!",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/3930825892d2a91f0e6d80c0e16483f0",
+          "name": "achiv_blood",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Set the amount of blood particles in settings to x5 and attack someone.",
+          "unlockedDisplayName": "Groovy!",
+          "unlockedIconId": "av_groovy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/1c2434855dcfdc51c8abe5fed4d2d611"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 20 bodies during the body collecting side activity.",
+          "lockedDisplayName": "Invasion of the Body Snatchers",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/229cbdb9bafc75298d3807ae3cfd45b8",
+          "name": "achiv_body_collector",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 20 bodies during the body collecting side activity.",
+          "unlockedDisplayName": "Invasion of the Body Snatchers",
+          "unlockedIconId": "av_invasion_of_the_body_snatchers.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/f75e3cad425a435b096fd390fd058a8a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Herd a total of 50 NPCs to mass during the church herding side activity.",
+          "lockedDisplayName": "The Other Son of Man",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/c3d8a31b5ce0cc0f049eb055b7cd4890",
+          "name": "achiv_church_herding",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Herd a total of 50 NPCs to mass during the church herding side activity.",
+          "unlockedDisplayName": "The Other Son of Man",
+          "unlockedIconId": "av_the_other_son_of_man.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/98706087b9d7267f068cb1835d08441e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill an NPC with a cow.",
+          "lockedDisplayName": "Udder Chaos",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/17aa5a7f6783a29e32a14d3b5c227f6e",
+          "name": "achiv_cow",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Kill an NPC with a cow.",
+          "unlockedDisplayName": "Udder Chaos",
+          "unlockedIconId": "av_udder_chaos.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/d9004bffd1a7804584a1969c00393249"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Block 10 attacks in 60 seconds.",
+          "lockedDisplayName": "The Forel Method",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/d06b72120fd4b3ef2a6f7165abee89ab",
+          "name": "achiv_defense_master",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Block 10 attacks in 60 seconds.",
+          "unlockedDisplayName": "The Forel Method",
+          "unlockedIconId": "av_the_forel_method.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/dc9b6ebd6ae6dab2be4e251c04924bab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 20000 gold pieces.",
+          "lockedDisplayName": "The Ecstasy of Gold",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/2ce158e7e6e51a090814da0f629fa768",
+          "name": "achiv_ecstasy_of_gold",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 20000 gold pieces.",
+          "unlockedDisplayName": "The Ecstasy of Gold",
+          "unlockedIconId": "av_the_ecstasy_of_gold.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/3e0e2d65a0cc5f5ca5e314be278d62fc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Plow the fields 10 times.",
+          "lockedDisplayName": "Harvest Moon",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/ce872bf3846121229b1c1df3abc31313",
+          "name": "achiv_farmer",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Plow the fields 10 times.",
+          "unlockedDisplayName": "Harvest Moon",
+          "unlockedIconId": "av_harvest_moon.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/44cbf7111d6bc93b42385ff78fd84fe2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the main story line.",
+          "lockedDisplayName": "Hail to the King!",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/a4a7142607395d4d5d331b1948ed1da8",
+          "name": "achiv_final_quest",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete the main story line.",
+          "unlockedDisplayName": "Hail to the King!",
+          "unlockedIconId": "av_hail_to_the_king.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/b9b9e8af016be409d0e56f5cb12ba206"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the first quest.",
+          "lockedDisplayName": "Yellow Brick Road",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/b72f582b645731eced3f68ea0272ef9b",
+          "name": "achiv_first_quest",
+          "rarity": {
+            "percent": 75
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the first quest.",
+          "unlockedDisplayName": "Yellow Brick Road",
+          "unlockedIconId": "av_yellow_brick_wall.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/c5634a41fecef9bbe03dae04c6cdd95c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 100% of the game, including all quests, side activities, and obtaining every other achievement.",
+          "lockedDisplayName": "The Crown",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/f327c1331178c71fff6121a4b21b9c0e",
+          "name": "achiv_game_completed",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete 100% of the game, including all quests, side activities, and obtaining every other achievement.",
+          "unlockedDisplayName": "The Crown",
+          "unlockedIconId": "av_the_crown.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/dee9627cb3cc5c1ae396d95ffd414e40"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Successfully complete the Halloween event.",
+          "lockedDisplayName": "Double, double toil and trouble",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/59b4a632d7285c07dbc52b976585a49c",
+          "name": "achiv_halloween_event",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Successfully complete the Halloween event.",
+          "unlockedDisplayName": "Double, double toil and trouble",
+          "unlockedIconId": "av_haloween_event.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/42e4ebc0d3bab86698303f247f4ef774"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all quests for the Herbalist and the Doctor.",
+          "lockedDisplayName": "Literally Stoned",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/7325a6861e219a292b16e819caf428ba",
+          "name": "achiv_herbalist_quests",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all quests for the Herbalist and the Doctor.",
+          "unlockedDisplayName": "Literally Stoned",
+          "unlockedIconId": "av_literally_stoned.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/03617cb42af1fdfed8b93525cd96add0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all quests for the Knights of the Holy Grail.",
+          "lockedDisplayName": "The Last Crusade",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/627c52267e33a66eadededc7790f1889",
+          "name": "achiv_holy_grail_quests",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all quests for the Knights of the Holy Grail.",
+          "unlockedDisplayName": "The Last Crusade",
+          "unlockedIconId": "av_the_last_crusade.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/659c747bdd9390f88dc1c4299985618c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all horseshoes.",
+          "lockedDisplayName": "One Man's Junk Is Another Man's Treasure",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/9fcbed4cb4cfc847fb71203ed2f1f9a1",
+          "name": "achiv_horseshoes_collector",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all horseshoes.",
+          "unlockedDisplayName": "One Man's Junk Is Another Man's Treasure",
+          "unlockedIconId": "av_one_mans_junk_is_another_mans_treasure.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/17ba8204840180b108f7cd22af662be5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all quests for the Spanish Inquisition.",
+          "lockedDisplayName": "Flat Enough",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/b4d8ff3227b4e117379bc610b778bda9",
+          "name": "achiv_inquisition_quests",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all quests for the Spanish Inquisition.",
+          "unlockedDisplayName": "Flat Enough",
+          "unlockedIconId": "av_flat_enough.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/6fbfe5c220203bde92b820a278e4e009"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 5 NPC in 5 seconds.",
+          "lockedDisplayName": "KILLUS MAGNUS",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/8d35a5c6a507b82197ef4131661ff7d6",
+          "name": "achiv_killus_magnus",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 5 NPC in 5 seconds.",
+          "unlockedDisplayName": "KILLUS MAGNUS",
+          "unlockedIconId": "av_killus_magnus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/d4bc91c66eb2149f17631fe8a6dab39e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all quests for the Loan Shark.",
+          "lockedDisplayName": "Multi-Level Manhandling",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/2a17335322695d0ff5a99ed4358e39f8",
+          "name": "achiv_loan_shark_quests",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all quests for the Loan Shark.",
+          "unlockedDisplayName": "Multi-Level Manhandling",
+          "unlockedIconId": "av_multilevel_manhandling.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/2a1ef1fe0c2c2af1829d5d77d70fe619"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive for 5 minutes at maximum Wanted rating.",
+          "lockedDisplayName": "One Guy Army",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/48729b2b09239bdf073c45ea71c116bf",
+          "name": "achiv_max_wanted_level_survivor",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive for 5 minutes at maximum Wanted rating.",
+          "unlockedDisplayName": "One Guy Army",
+          "unlockedIconId": "av_one_guy_army.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/ab548094ed8170f065bdfe7c1ecd49a1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 10 fights in the MMA side activity.",
+          "lockedDisplayName": "Call Me Conor",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/8d35a5c6a507b82197ef4131661ff7d6",
+          "name": "achiv_mma_master",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win 10 fights in the MMA side activity.",
+          "unlockedDisplayName": "Call Me Conor",
+          "unlockedIconId": "av_call_me_conor.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/bba8e3341c9e2a8c487af0127ebaa151"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 100% of the game without dying nor getting caught even once.",
+          "lockedDisplayName": "One Life Guy",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/da1bac8972eb793ce6af179456c19d16",
+          "name": "achiv_one_life",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete 100% of the game without dying nor getting caught even once.",
+          "unlockedDisplayName": "One Life Guy",
+          "unlockedIconId": "av_one_life_guy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/55f73402166672ee6406a169dd76b39b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Pimp-A-Horse 20 times.",
+          "lockedDisplayName": "Lowrider",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/4df7970d01db9b04e004551bca3c18e8",
+          "name": "achiv_pimp_a_horse",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Pimp-A-Horse 20 times.",
+          "unlockedDisplayName": "Lowrider",
+          "unlockedIconId": "av_lowrider.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/928e13855c1db2f485826c03f75f7e69"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch all horses for This Neigh Land.",
+          "lockedDisplayName": "Gotta Catch 'Em All!",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/a75439d438cc53648a6461fce3950eb3",
+          "name": "achiv_pokehorse",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Catch all horses for This Neigh Land.",
+          "unlockedDisplayName": "Gotta Catch 'Em All!",
+          "unlockedIconId": "av_gotta_catch_em_all.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/b6be6c31770d2a18d16b8b4239a9c00e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all quests for the Priest.",
+          "lockedDisplayName": "Black Sabbath",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/05e464dad3c608db166a27ecfcb438f9",
+          "name": "achiv_priest_quests",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all quests for the Priest.",
+          "unlockedDisplayName": "Black Sabbath",
+          "unlockedIconId": "av_black_sabbath.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/4c355be8be5c5df6fb3252dfd349c4b3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Come first in 10 races.",
+          "lockedDisplayName": "Highway Star",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/5b10cb7e7cde7b97cce5027d65b03e40",
+          "name": "achiv_race_master",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Come first in 10 races.",
+          "unlockedDisplayName": "Highway Star",
+          "unlockedIconId": "av_highway_star.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/e863f951ff20e5f3373ec4f7b4704d73"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all quests for Salazar.",
+          "lockedDisplayName": "13th Century Schizoid Man",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/5d2d107747b604637c0ad1c7346f949f",
+          "name": "achiv_salazar_quests",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all quests for Salazar.",
+          "unlockedDisplayName": "13th Century Schizoid Man",
+          "unlockedIconId": "av_13th_century_schizoid_man.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/152bdf9c02cb4bebf4b52dd35a308639"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 500 people.",
+          "lockedDisplayName": "Cutthroat",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/e9b997d19fe9d9d3abc4446bc2cb77bd",
+          "name": "achiv_serial_killer",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 500 people.",
+          "unlockedDisplayName": "Cutthroat",
+          "unlockedIconId": "av_cutthroat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/4144081e1631d079665f31e860e3b234"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Gain and then remove a maximum Wanted rating without dying and with no quest active.",
+          "lockedDisplayName": "Most Wanted",
+          "lockedIconId": "av_blocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/472d0c4d68d4c06b1f3bd41294ada9f9",
+          "name": "achiv_wanted_system_master",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Gain and then remove a maximum Wanted rating without dying and with no quest active.",
+          "unlockedDisplayName": "Most Wanted",
+          "unlockedIconId": "av_most_wanted.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a1324ca83bc543ae8747f8d5a99d777a/aca2ee0619aa482791f0a71dbf3eeac0/icons/fe76ff515273f39edfb4e7bf162bd633"
+        }
+      }
+    ],
+    "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 29,
+    "total_product_xp": 1000
+  },
+  "app_name": "6dfbeb5a6f2e42b5a6a5dcf7a8269e9c",
+  "app_title": "Rustler - Grand Theft Horse",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "6dfbeb5a6f2e42b5a6a5dcf7a8269e9c",
+      "asset_id": "6dfbeb5a6f2e42b5a6a5dcf7a8269e9c",
+      "build_version": "1.61.15.02",
+      "catalog_item_id": "74b8de4cd48249d794475a6b9ddea96d",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "4b81480e6eca4945a87810e1387a1d09",
+        "update_type": "PATCH"
+      },
+      "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-12-10T12:39:37.203Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/JutsuGames/Rustler/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "RustlerGrandTheftHor21486"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "25"
+      }
+    },
+    "description": "Rustler - Grand Theft Horse",
+    "developer": "Games Operators S.A.",
+    "developerId": "o-8dv8wz77w8tqnymmm8e99p28eny7kg",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-19T15:45:48.656Z",
+        "description": "Rustler - Vinci",
+        "developer": "Games Operators S.A.",
+        "developerId": "o-8dv8wz77w8tqnymmm8e99p28eny7kg",
+        "endOfSupport": false,
+        "entitlementName": "a2b65d69341e4d46a6b26efa1ccbec00",
+        "entitlementType": "EXECUTABLE",
+        "id": "a2b65d69341e4d46a6b26efa1ccbec00",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Rustler - Grand Theft Horse Rustler - Vinci Offer",
+            "height": 1440,
+            "md5": "418fa9246ab28c72bb0937445023e52d",
+            "size": 610125,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-20T16:25:56.997Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/a1324ca83bc543ae8747f8d5a99d777a/rustler--grand-theft-horse-1kmo4.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Rustler - Grand Theft Horse Rustler - Vinci Offer",
+            "height": 1600,
+            "md5": "61f869c3c6222ff50ba8059e177cab9c",
+            "size": 878780,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-20T16:25:54.114Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/a1324ca83bc543ae8747f8d5a99d777a/rustler--grand-theft-horse-1kuq9.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-01-22T18:03:41.475Z",
+        "mainGameItem": {
+          "id": "74b8de4cd48249d794475a6b9ddea96d",
+          "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "74b8de4cd48249d794475a6b9ddea96d",
+            "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Rustler - Vinci",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-19T15:46:13.129Z",
+        "description": "Rustler - Murder Madness",
+        "developer": "Games Operators S.A.",
+        "developerId": "o-8dv8wz77w8tqnymmm8e99p28eny7kg",
+        "endOfSupport": false,
+        "entitlementName": "32fb3c770114476285a3c08fbb437c6e",
+        "entitlementType": "EXECUTABLE",
+        "id": "32fb3c770114476285a3c08fbb437c6e",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Rustler - Grand Theft Horse Rustler - Murder Madness Offer",
+            "height": 1440,
+            "md5": "4018128f75260b09bed76ddae3810ef7",
+            "size": 3123673,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-12-05T19:13:12.314Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/a1324ca83bc543ae8747f8d5a99d777a/rustler--grand-theft-horse-8a6vq.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Rustler - Grand Theft Horse Rustler - Murder Madness Offer",
+            "height": 1600,
+            "md5": "6aa3085912ea95f4e858805c0bf4325e",
+            "size": 2201889,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-12-05T19:13:18.907Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/a1324ca83bc543ae8747f8d5a99d777a/rustler--grand-theft-horse-1g7dm.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-01-22T18:03:41.475Z",
+        "mainGameItem": {
+          "id": "74b8de4cd48249d794475a6b9ddea96d",
+          "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "74b8de4cd48249d794475a6b9ddea96d",
+            "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Rustler - Murder Madness",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "74b8de4cd48249d794475a6b9ddea96d",
+    "entitlementType": "EXECUTABLE",
+    "id": "74b8de4cd48249d794475a6b9ddea96d",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Rustler - Grand Theft Horse Offer",
+        "height": 1440,
+        "md5": "b2249bb901e3d7239a31e088ae552e24",
+        "size": 749249,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-11-20T16:24:37.254Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/a1324ca83bc543ae8747f8d5a99d777a/rustler--grand-theft-horse-122b0.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Rustler - Grand Theft Horse Offer",
+        "height": 1600,
+        "md5": "1bb25b744b14eff649d6e97db0711141",
+        "size": 1200969,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-11-20T16:24:41.458Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/a1324ca83bc543ae8747f8d5a99d777a/rustler--grand-theft-horse-1dmte.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-12-10T12:39:37.607Z",
+    "mainGameItemList": [],
+    "namespace": "aca2ee0619aa482791f0a71dbf3eeac0",
+    "releaseInfo": [
+      {
+        "appId": "6dfbeb5a6f2e42b5a6a5dcf7a8269e9c",
+        "id": "97a987a2-370f-43ee-82e2-65f633763caa",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Rustler - Grand Theft Horse",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "0b80586ccd354629b291045d74de24ab"
+    },
+    "rev": 1
+  }
+}

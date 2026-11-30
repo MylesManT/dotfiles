@@ -1,0 +1,3166 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "4hjc15o",
+        "isBase": true,
+        "totalAchievements": 99,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win a campaign having declared war on every faction as soon as you encounter them.",
+          "lockedDisplayName": "This is Total War!",
+          "lockedIconId": "al_ACHIEVEMENT_PSYCHOPATH.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/1ad78ffb1230249ea0c6c9f865a25eb0",
+          "name": "ACHIEVEMENT_PSYCHOPATH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Playing as any faction, win a campaign having declared war on every faction as soon as you encounter them.",
+          "unlockedDisplayName": "This is Total War!",
+          "unlockedIconId": "au_ACHIEVEMENT_PSYCHOPATH.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/bfff4205383a35dfebe21d34ce43e5e2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, have all 5 Tiger Generals (Guan Yu, Zhang Fei, Zhao Yun, Ma Chao, Huang Zhong) in your faction.",
+          "lockedDisplayName": "Party of Five",
+          "lockedIconId": "al_TK_ACHIEVEMENT_ALL_FIVE_TIGER_GENERALS_IN_SAME_FACTION.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/1bf227dc7c856a15d438baaac000d664",
+          "name": "TK_ACHIEVEMENT_ALL_FIVE_TIGER_GENERALS_IN_SAME_FACTION",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Playing as any faction, have all 5 Tiger Generals (Guan Yu, Zhang Fei, Zhao Yun, Ma Chao, Huang Zhong) in your faction.",
+          "unlockedDisplayName": "Party of Five",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_ALL_FIVE_TIGER_GENERALS_IN_SAME_FACTION.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/98a41524507d60dde1181f927cd6efef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, successfully ambush and defeat any opponent.",
+          "lockedDisplayName": "An Ambush That's Sure",
+          "lockedIconId": "al_TK_ACHIEVEMENT_AMBUSH_AND_DEFEAT_THE_ENEMY_IN_CAMPAIGN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/a7de8cff1b8e28772c7d79fd9116ebc3",
+          "name": "TK_ACHIEVEMENT_AMBUSH_AND_DEFEAT_THE_ENEMY_IN_CAMPAIGN",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, successfully ambush and defeat any opponent.",
+          "unlockedDisplayName": "An Ambush That's Sure",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_AMBUSH_AND_DEFEAT_THE_ENEMY_IN_CAMPAIGN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/1c509e5e84d0c121ae8ef6f4a0cfe4ff"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, someone else declares themselves emperor before you.",
+          "lockedDisplayName": "Han Shot First",
+          "lockedIconId": "al_TK_ACHIEVEMENT_ANOTHER_PLAYER_DECLARES_EMPEROR_FIRST.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e7d76589efda9b703570a3064e03862b",
+          "name": "TK_ACHIEVEMENT_ANOTHER_PLAYER_DECLARES_EMPEROR_FIRST",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, someone else declares themselves emperor before you.",
+          "unlockedDisplayName": "Han Shot First",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_ANOTHER_PLAYER_DECLARES_EMPEROR_FIRST.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/f361b4f90c42cd7c4da7994ea1c25f82"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, progress a character to the maximum rank.",
+          "lockedDisplayName": "Simply the Best",
+          "lockedIconId": "al_TK_ACHIEVEMENT_ATTAIN_MAXIMUM_RANK_CHARACTER.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e678dc07c277c1b8b85160b2965ba214",
+          "name": "TK_ACHIEVEMENT_ATTAIN_MAXIMUM_RANK_CHARACTER",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, progress a character to the maximum rank.",
+          "unlockedDisplayName": "Simply the Best",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_ATTAIN_MAXIMUM_RANK_CHARACTER.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d1a452a689dbbe016f425c30802b19e5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as the child of Cao Cao, proclaim yourself emperor.",
+          "lockedDisplayName": "Son of the Tortoise",
+          "lockedIconId": "al_TK_ACHIEVEMENT_BECOME_EMPEROR_AS_CHILD_TO_CAO_CAO.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/774b8fb5f2ad3e1ff82f2338121d4d45",
+          "name": "TK_ACHIEVEMENT_BECOME_EMPEROR_AS_CHILD_TO_CAO_CAO",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as the child of Cao Cao, proclaim yourself emperor.",
+          "unlockedDisplayName": "Son of the Tortoise",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_BECOME_EMPEROR_AS_CHILD_TO_CAO_CAO.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c41edc87d145a4525f53ea9df5030c24"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as one of the governor factions, become emperor.",
+          "lockedDisplayName": "Humble Beginnings",
+          "lockedIconId": "al_TK_ACHIEVEMENT_BECOME_EMPEROR_AS_GOVERNOR_FACTION.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/00138e01d03f6f498be004cb61276e0a",
+          "name": "TK_ACHIEVEMENT_BECOME_EMPEROR_AS_GOVERNOR_FACTION",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as one of the governor factions, become emperor.",
+          "unlockedDisplayName": "Humble Beginnings",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_BECOME_EMPEROR_AS_GOVERNOR_FACTION.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e99632ec4446e0510c97bed8f98db7af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Zheng Jiang, construct a bandit lair.",
+          "lockedDisplayName": "Bandits of the Marsh",
+          "lockedIconId": "al_TK_ACHIEVEMENT_BUILD_BANDIT_PALACE_AS_ZHENG_JIANG.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/6315630b79e5073794e5610ef7ed32ee",
+          "name": "TK_ACHIEVEMENT_BUILD_BANDIT_PALACE_AS_ZHENG_JIANG",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Zheng Jiang, construct a bandit lair.",
+          "unlockedDisplayName": "Bandits of the Marsh",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_BUILD_BANDIT_PALACE_AS_ZHENG_JIANG.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/65f25bf80e1129a35f0d427cb93f3563"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, capture a region.",
+          "lockedDisplayName": "First Steps",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CAPTURE_A_REGION.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/eb1a415d457aebf62d2a905aee8f9b37",
+          "name": "TK_ACHIEVEMENT_CAPTURE_A_REGION",
+          "rarity": {
+            "percent": 70
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, capture a region.",
+          "unlockedDisplayName": "First Steps",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CAPTURE_A_REGION.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/6cf018cd5702477c397f1d5a260fa80c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, capture 29 settlements.",
+          "lockedDisplayName": "Settlers of the Han",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CAPTURE_X_SETTLEMENTS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/85b1872df91caacefb01e9f25111f570",
+          "name": "TK_ACHIEVEMENT_CAPTURE_X_SETTLEMENTS",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, capture 29 settlements.",
+          "unlockedDisplayName": "Settlers of the Han",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CAPTURE_X_SETTLEMENTS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2fc1489f74267b01ca70105d6f4bc1b0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win every battle (including auto-resolve battles).",
+          "lockedDisplayName": "When the Sun Rises in the West",
+          "lockedIconId": "al_TK_ACHIEVEMENT_COMPLETE_AN_ENTIRE_CAMPAIGN_WINNING_EVERY_BATTLE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/a5b996030b0e06456450538a988075cf",
+          "name": "TK_ACHIEVEMENT_COMPLETE_AN_ENTIRE_CAMPAIGN_WINNING_EVERY_BATTLE",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Playing as any faction, win every battle (including auto-resolve battles).",
+          "unlockedDisplayName": "When the Sun Rises in the West",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_COMPLETE_AN_ENTIRE_CAMPAIGN_WINNING_EVERY_BATTLE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2316ccffeff0f1d832b07d9533702eb8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, construct a faction palace.",
+          "lockedDisplayName": "Forbidden City",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CONSTRUCTION_FACTION_PALACE_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/f3795060459b6a05e07bde28c872af33",
+          "name": "TK_ACHIEVEMENT_CONSTRUCTION_FACTION_PALACE_1",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, construct a faction palace.",
+          "unlockedDisplayName": "Forbidden City",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CONSTRUCTION_FACTION_PALACE_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/24aaa638091e61d86ba885e0c223daf3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, control all northern horse resources on the map.",
+          "lockedDisplayName": "Neighsayer",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CONTROL_ALL_HORSE_RESOURCES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2cace47e4248af91a00922a91b63b19f",
+          "name": "TK_ACHIEVEMENT_CONTROL_ALL_HORSE_RESOURCES",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, control all northern horse resources on the map.",
+          "unlockedDisplayName": "Neighsayer",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CONTROL_ALL_HORSE_RESOURCES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e3cb0f5366dadbc4ef350298d1380264"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, control all jade resources on the map.",
+          "lockedDisplayName": "Jade Empire",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CONTROL_ALL_JADE_RESOURCES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/655a81b9bf589fe8a9a1194f4ea3388a",
+          "name": "TK_ACHIEVEMENT_CONTROL_ALL_JADE_RESOURCES",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, control all jade resources on the map.",
+          "unlockedDisplayName": "Jade Empire",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CONTROL_ALL_JADE_RESOURCES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/73979be5166401898035d8629d00927d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, control all 3 spice resources on the map.",
+          "lockedDisplayName": "...Controls the Universe!",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CONTROL_ALL_SPICE_RESOURCES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/279b73e51699ac2768660e81f54f98b8",
+          "name": "TK_ACHIEVEMENT_CONTROL_ALL_SPICE_RESOURCES",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, control all 3 spice resources on the map.",
+          "unlockedDisplayName": "...Controls the Universe!",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CONTROL_ALL_SPICE_RESOURCES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/bf4d01449f698bde6a889eb74d4ffee3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, control a single spice resource.",
+          "lockedDisplayName": "First Taste",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CONTROL_ONE_SPICE_RESOURCE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/8529690313added85a00840d19256862",
+          "name": "TK_ACHIEVEMENT_CONTROL_ONE_SPICE_RESOURCE",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, control a single spice resource.",
+          "unlockedDisplayName": "First Taste",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CONTROL_ONE_SPICE_RESOURCE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/a43e577387e2d8124fa794b326a47732"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, control two spice resources.",
+          "lockedDisplayName": "They Who Control The Spice...",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CONTROL_TWO_SPICE_RESOURCES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/87917ed046ecb88af97c07ec0914d7fa",
+          "name": "TK_ACHIEVEMENT_CONTROL_TWO_SPICE_RESOURCES",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, control two spice resources.",
+          "unlockedDisplayName": "They Who Control The Spice...",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CONTROL_TWO_SPICE_RESOURCES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/8a291af10f26ef513ea9f4b885e09ca6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, form an alliance.",
+          "lockedDisplayName": "BFFs",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CREATE_ALLIANCE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c380f0559482844bc3d1e6ef4fab952d",
+          "name": "TK_ACHIEVEMENT_CREATE_ALLIANCE",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, form an alliance.",
+          "unlockedDisplayName": "BFFs",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CREATE_ALLIANCE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e1daf8b9a6cff755eca4eba4f3ffc006"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Yuan Shao, form 6 alliances.",
+          "lockedDisplayName": "One Hundred Thousand Troops",
+          "lockedIconId": "al_TK_ACHIEVEMENT_CREATE_X_ALLIANCES_YUAN_SHAO.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/92655db75a603754939d976411e09ee6",
+          "name": "TK_ACHIEVEMENT_CREATE_X_ALLIANCES_YUAN_SHAO",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Yuan Shao, form 6 alliances.",
+          "unlockedDisplayName": "One Hundred Thousand Troops",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_CREATE_X_ALLIANCES_YUAN_SHAO.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3ea6e8ef584a3f60244ab29f1553aaa3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, declare yourself emperor.",
+          "lockedDisplayName": "Huangdi",
+          "lockedIconId": "al_TK_ACHIEVEMENT_DECLARE_YOURSELF_EMPEROR.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/56cd297eef28b9bbec471a931d55b168",
+          "name": "TK_ACHIEVEMENT_DECLARE_YOURSELF_EMPEROR",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, declare yourself emperor.",
+          "unlockedDisplayName": "Huangdi",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_DECLARE_YOURSELF_EMPEROR.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/9a8a0b49244b10516cca9fa9f6811fa9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, defeat Dong Zhuo.",
+          "lockedDisplayName": "Guangdong Coalition",
+          "lockedIconId": "al_TK_ACHIEVEMENT_DEFEAT_DONG_ZHUO_CHARACTER.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/a983cc8cb10b053ea3446a012b2fdd02",
+          "name": "TK_ACHIEVEMENT_DEFEAT_DONG_ZHUO_CHARACTER",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, defeat Dong Zhuo.",
+          "unlockedDisplayName": "Guangdong Coalition",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_DEFEAT_DONG_ZHUO_CHARACTER.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/7ce40bc6e236fe500f909cc6ed6940b8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, destroy any other faction.",
+          "lockedDisplayName": "To Dust",
+          "lockedIconId": "al_TK_ACHIEVEMENT_DESTROY_A_FACTION.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/4cf8a5f3190ce53072b91f088ef04ac1",
+          "name": "TK_ACHIEVEMENT_DESTROY_A_FACTION",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, destroy any other faction.",
+          "unlockedDisplayName": "To Dust",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_DESTROY_A_FACTION.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/6e9069c1f974f1cfdaaa62dcebeb4bb6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, breach a wall during a battle.",
+          "lockedDisplayName": "Demolition Man",
+          "lockedIconId": "al_TK_ACHIEVEMENT_DESTROY_BUILDING_IN_BATTLE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e168312468aa516c0d8d6be523b3b383",
+          "name": "TK_ACHIEVEMENT_DESTROY_BUILDING_IN_BATTLE",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, breach a wall during a battle.",
+          "unlockedDisplayName": "Demolition Man",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_DESTROY_BUILDING_IN_BATTLE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/bc26b04acecb6775069c89cc49ece517"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, capture 9413 enemies.",
+          "lockedDisplayName": "If You Can't Die, Surrender",
+          "lockedIconId": "al_TK_ACHIEVEMENT_ENSLAVE_X_BATTLE_CAPTIVES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/785f878aec872f37855bf4e7db21a934",
+          "name": "TK_ACHIEVEMENT_ENSLAVE_X_BATTLE_CAPTIVES",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, capture 9413 enemies.",
+          "unlockedDisplayName": "If You Can't Die, Surrender",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_ENSLAVE_X_BATTLE_CAPTIVES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/9926cef92b8a39edc73d0ba7e857d651"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, execute 24 captives.",
+          "lockedDisplayName": "Take No Prisoners",
+          "lockedIconId": "al_TK_ACHIEVEMENT_EXECUTE_X_CAPTIVES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c73df6d83fb81327fb84caf73b542625",
+          "name": "TK_ACHIEVEMENT_EXECUTE_X_CAPTIVES",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, execute 24 captives.",
+          "unlockedDisplayName": "Take No Prisoners",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_EXECUTE_X_CAPTIVES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/238aec60fa78a8ca6f6c41c6f44d58f2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win a single battle with one of each unit type (Melee Cavalry; Shock Cavalry; Melee Infantry; Glaive & Spear Infantry; Ranged).",
+          "lockedDisplayName": "Way of the Tao",
+          "lockedIconId": "al_TK_ACHIEVEMENT_FIGHT_BATTLE_WITH_ALL_UNIT_GROUPS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3164bc1ee0fb2b5ec2c4c331fbe41a4f",
+          "name": "TK_ACHIEVEMENT_FIGHT_BATTLE_WITH_ALL_UNIT_GROUPS",
+          "rarity": {
+            "percent": 60
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, win a single battle with one of each unit type (Melee Cavalry; Shock Cavalry; Melee Infantry; Glaive & Spear Infantry; Ranged).",
+          "unlockedDisplayName": "Way of the Tao",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_FIGHT_BATTLE_WITH_ALL_UNIT_GROUPS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3c122cc6de25332e4eba0e53ee616a98"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fight a battle with Liu Bei, Guan Yu, and Zhang Fei fighting on the same side.",
+          "lockedDisplayName": "Oath of the Peach Garden",
+          "lockedIconId": "al_TK_ACHIEVEMENT_FIGHT_BATTLE_WITH_LU_BEI_GUAN_YU_ZHANG_FEI_SAME_SIDE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/641edef393f823dd3febcd30543144a3",
+          "name": "TK_ACHIEVEMENT_FIGHT_BATTLE_WITH_LU_BEI_GUAN_YU_ZHANG_FEI_SAME_SIDE",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fight a battle with Liu Bei, Guan Yu, and Zhang Fei fighting on the same side.",
+          "unlockedDisplayName": "Oath of the Peach Garden",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_FIGHT_BATTLE_WITH_LU_BEI_GUAN_YU_ZHANG_FEI_SAME_SIDE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/40bca9a2050f713242b1ab2f8c304935"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, kill a Hero with a special ability.",
+          "lockedDisplayName": "Special Delivery",
+          "lockedIconId": "al_TK_ACHIEVEMENT_KILLED_BY_ABILITY.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/10c1dce74b75a94cee7d5466965e312d",
+          "name": "TK_ACHIEVEMENT_KILLED_BY_ABILITY",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, kill a Hero with a special ability.",
+          "unlockedDisplayName": "Special Delivery",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_KILLED_BY_ABILITY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d2936d3e02feafb9ec7e15e8835992de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "With L\u00fc Bu in your party, defeat Dong Zhuo in battle.",
+          "lockedDisplayName": "Diaochan's Revenge",
+          "lockedIconId": "al_TK_ACHIEVEMENT_KILL_OR_WOUND_DONG_ZHUO_IN_BATTLE_WITH_LU_BU_IN_PARTY.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3432a3e215d079d972e4350f0c834e6e",
+          "name": "TK_ACHIEVEMENT_KILL_OR_WOUND_DONG_ZHUO_IN_BATTLE_WITH_LU_BU_IN_PARTY",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "With L\u00fc Bu in your party, defeat Dong Zhuo in battle.",
+          "unlockedDisplayName": "Diaochan's Revenge",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_KILL_OR_WOUND_DONG_ZHUO_IN_BATTLE_WITH_LU_BU_IN_PARTY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/082d3003f2a2f4aef7791e3c5c5d02fc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, kill 92,413 enemies.",
+          "lockedDisplayName": "If You Can't Surrender, Die",
+          "lockedIconId": "al_TK_ACHIEVEMENT_KILL_X_ENEMY.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/57c3f66a24e5097f33e2572fc45106f4",
+          "name": "TK_ACHIEVEMENT_KILL_X_ENEMY",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, kill 92,413 enemies.",
+          "unlockedDisplayName": "If You Can't Surrender, Die",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_KILL_X_ENEMY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2365ce988fb96411872523eb216efc9f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, maintain 8 trade routes.",
+          "lockedDisplayName": "Here Comes the Sun (Jian)",
+          "lockedIconId": "al_TK_ACHIEVEMENT_MAINTAIN_X_TRADE_ROUTES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/f34358cb7b7219b8f9ec1d1632ac370c",
+          "name": "TK_ACHIEVEMENT_MAINTAIN_X_TRADE_ROUTES",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, maintain 8 trade routes.",
+          "unlockedDisplayName": "Here Comes the Sun (Jian)",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_MAINTAIN_X_TRADE_ROUTES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/0293c1d1c50a4acfb555f89868525677"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Liu Bei, make 6 allies.",
+          "lockedDisplayName": "No Small Deed Left Undone",
+          "lockedIconId": "al_TK_ACHIEVEMENT_MAKE_X_ALLIES_LIU_BEI.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/70b0bbd8c9e884c5c54b88a1bfc67eba",
+          "name": "TK_ACHIEVEMENT_MAKE_X_ALLIES_LIU_BEI",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Liu Bei, make 6 allies.",
+          "unlockedDisplayName": "No Small Deed Left Undone",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_MAKE_X_ALLIES_LIU_BEI.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/5a5598212284c6bdf4471c7e380ddb9a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, make 8,888 income in a single turn.",
+          "lockedDisplayName": "A Land of Milk & Honey",
+          "lockedIconId": "al_TK_ACHIEVEMENT_MAKE_X_INCOME_SINGLE_TURN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/fd9e5b734f3d3dcd50bc700b34f43a36",
+          "name": "TK_ACHIEVEMENT_MAKE_X_INCOME_SINGLE_TURN",
+          "rarity": {
+            "percent": 46
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, make 8,888 income in a single turn.",
+          "unlockedDisplayName": "A Land of Milk & Honey",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_MAKE_X_INCOME_SINGLE_TURN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/1759e3247aa5bd6e57ebe35f4400d0ff"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, obtain the maximum level in any one character attribute.",
+          "lockedDisplayName": "A Sharp Point Sticks Out",
+          "lockedIconId": "al_TK_ACHIEVEMENT_MAX_OUT_CHARACTER_ATTRIBUTE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/eaf7b8b8bb90c931532e4a74c682b3d2",
+          "name": "TK_ACHIEVEMENT_MAX_OUT_CHARACTER_ATTRIBUTE",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, obtain the maximum level in any one character attribute.",
+          "unlockedDisplayName": "A Sharp Point Sticks Out",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_MAX_OUT_CHARACTER_ATTRIBUTE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/b183d6a621669ab1853386757a86e019"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Dong Zhuo, raze an emperor seat.",
+          "lockedDisplayName": "Burning Down the House",
+          "lockedIconId": "al_TK_ACHIEVEMENT_RAZE_EMPEROR_SEAT.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/709f393c66a279e0d23cabefb11049b1",
+          "name": "TK_ACHIEVEMENT_RAZE_EMPEROR_SEAT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Dong Zhuo, raze an emperor seat.",
+          "unlockedDisplayName": "Burning Down the House",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_RAZE_EMPEROR_SEAT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/5789ce10c88913ccd7d29caa7a08e89a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Dong Zhuo, raze 11 settlements.",
+          "lockedDisplayName": "Firestarter",
+          "lockedIconId": "al_TK_ACHIEVEMENT_RAZE_X_SETTLEMENTS_AS_DONG_ZHUO.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/db839f9d5cffe54d4b4aae8d48dccf77",
+          "name": "TK_ACHIEVEMENT_RAZE_X_SETTLEMENTS_AS_DONG_ZHUO",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Dong Zhuo, raze 11 settlements.",
+          "unlockedDisplayName": "Firestarter",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_RAZE_X_SETTLEMENTS_AS_DONG_ZHUO.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/cbfc32e221ca5b925eaa66848a0df863"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, unlock an entire single element of the reforms tree.",
+          "lockedDisplayName": "Branching Out",
+          "lockedIconId": "al_TK_ACHIEVEMENT_RESEARCH_ALL_TECH_ONE_ELEMENT.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3a464b9fc249e1c2c62ad082225e6d29",
+          "name": "TK_ACHIEVEMENT_RESEARCH_ALL_TECH_ONE_ELEMENT",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, unlock an entire single element of the reforms tree.",
+          "unlockedDisplayName": "Branching Out",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_RESEARCH_ALL_TECH_ONE_ELEMENT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/f493a1534a5b7111f21d09f23d79be29"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, unlock every reform in a single playthough.",
+          "lockedDisplayName": "Friend of Winter",
+          "lockedIconId": "al_TK_ACHIEVEMENT_RESEARCH_EVERY_TECH_IN_CAMPAIGN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/5aeef2b6dcb42ae3c8e763aececbf09d",
+          "name": "TK_ACHIEVEMENT_RESEARCH_EVERY_TECH_IN_CAMPAIGN",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, unlock every reform in a single playthough.",
+          "unlockedDisplayName": "Friend of Winter",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_RESEARCH_EVERY_TECH_IN_CAMPAIGN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/960e93a7c06c01ee8b0d7361be56ae7e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, make your spy become faction leader.",
+          "lockedDisplayName": "Live & Let Spy",
+          "lockedIconId": "al_TK_ACHIEVEMENT_SPY_BECOMES_FACTION_LEADER.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/138afc28eb1f40bb604ec974d24ba43e",
+          "name": "TK_ACHIEVEMENT_SPY_BECOMES_FACTION_LEADER",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, make your spy become faction leader.",
+          "unlockedDisplayName": "Live & Let Spy",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_SPY_BECOMES_FACTION_LEADER.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e2e011ce9a93b7047a4ffdab14dee960"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, declare yourself Emperor of the Three Kingdoms.",
+          "lockedDisplayName": "The Empire, Long Divided, Must Unite",
+          "lockedIconId": "al_TK_ACHIEVEMENT_THREE_KINGDOMS_DECLARED_INCLUDING_PLAYER.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/49c7245b3b4be5334195323d8251165f",
+          "name": "TK_ACHIEVEMENT_THREE_KINGDOMS_DECLARED_INCLUDING_PLAYER",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, declare yourself Emperor of the Three Kingdoms.",
+          "unlockedDisplayName": "The Empire, Long Divided, Must Unite",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_THREE_KINGDOMS_DECLARED_INCLUDING_PLAYER.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/59d4692852bebf718784cba8c2c02dae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, trigger a civil war in another faction.",
+          "lockedDisplayName": "Point Break",
+          "lockedIconId": "al_TK_ACHIEVEMENT_TRIGGER_CIVIL_WAR.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/fd5d1c364c9b1da8819e48b10bf6c6b9",
+          "name": "TK_ACHIEVEMENT_TRIGGER_CIVIL_WAR",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, trigger a civil war in another faction.",
+          "unlockedDisplayName": "Point Break",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_TRIGGER_CIVIL_WAR.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/413be37bc411b41112e0521d93d97548"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Cao Cao, trigger a proxy war.",
+          "lockedDisplayName": "Though the Tortoise Lives Long",
+          "lockedIconId": "al_TK_ACHIEVEMENT_TRIGGER_PROXY_WAR_CAO_CAO.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/fbbc0772c5da28d2c08d5633c2909293",
+          "name": "TK_ACHIEVEMENT_TRIGGER_PROXY_WAR_CAO_CAO",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Cao Cao, trigger a proxy war.",
+          "unlockedDisplayName": "Though the Tortoise Lives Long",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_TRIGGER_PROXY_WAR_CAO_CAO.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/13c48e6b37df031f9280d4f3b11ebd6d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, turn a friend into a rival.",
+          "lockedDisplayName": "Fair-weather Friend",
+          "lockedIconId": "al_TK_ACHIEVEMENT_TURN_FRIEND_TO_RIVAL.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d7d2aa3665bc3cb9d120b0c6f3893f5a",
+          "name": "TK_ACHIEVEMENT_TURN_FRIEND_TO_RIVAL",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, turn a friend into a rival.",
+          "unlockedDisplayName": "Fair-weather Friend",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_TURN_FRIEND_TO_RIVAL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c709cab25ecc74d201e111e9750057ef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, have a spy successfully complete an assassination.",
+          "lockedDisplayName": "Ill Omen",
+          "lockedIconId": "al_TK_ACHIEVEMENT_UNDERCOVER_SPY_ASSASINATION.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/019b40dcea78080cf2057a45bc7fd6d3",
+          "name": "TK_ACHIEVEMENT_UNDERCOVER_SPY_ASSASINATION",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, have a spy successfully complete an assassination.",
+          "unlockedDisplayName": "Ill Omen",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_UNDERCOVER_SPY_ASSASINATION.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/73a81e324d714380307bd840ef25c953"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, become emperor and win the game.",
+          "lockedDisplayName": "The Mandate of Heaven",
+          "lockedIconId": "al_TK_ACHIEVEMENT_WIN_CAMPAIGN_AS_EMPEROR.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/5c8766bcf6908b10afbb7d8bba8e585e",
+          "name": "TK_ACHIEVEMENT_WIN_CAMPAIGN_AS_EMPEROR",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, become emperor and win the game.",
+          "unlockedDisplayName": "The Mandate of Heaven",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_WIN_CAMPAIGN_AS_EMPEROR.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/014eccd1aa898c206b937765f2267f3e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, complete a campaign on legendary difficulty.",
+          "lockedDisplayName": "Now the Stuff of Dreams",
+          "lockedIconId": "al_TK_ACHIEVEMENT_WIN_CAMPAIGN_ON_LEGENDARY.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/6c6d576c1b8f5696cff12636ce72d1ac",
+          "name": "TK_ACHIEVEMENT_WIN_CAMPAIGN_ON_LEGENDARY",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, complete a campaign on legendary difficulty.",
+          "unlockedDisplayName": "Now the Stuff of Dreams",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_WIN_CAMPAIGN_ON_LEGENDARY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/070b1c6362202e3f37b75c8462bde8b7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win a multiplayer co-op campaign.",
+          "lockedDisplayName": "One Arrow, Two Hawks",
+          "lockedIconId": "al_TK_ACHIEVEMENT_WIN_MP_COOP_CAMPAIGN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/a3679fbe2850aca44c91366ced53b611",
+          "name": "TK_ACHIEVEMENT_WIN_MP_COOP_CAMPAIGN",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, win a multiplayer co-op campaign.",
+          "unlockedDisplayName": "One Arrow, Two Hawks",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_WIN_MP_COOP_CAMPAIGN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/1b8d8f6e4402bed59f2ca06734853ba6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win a multiplayer match.",
+          "lockedDisplayName": "Good Luck, Have Fun!",
+          "lockedIconId": "al_TK_ACHIEVEMENT_WIN_MULTIPLAYER_BATTLES_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/ff1fa274e21a3e731300aa43dd8c1a57",
+          "name": "TK_ACHIEVEMENT_WIN_MULTIPLAYER_BATTLES_1",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, win a multiplayer match.",
+          "unlockedDisplayName": "Good Luck, Have Fun!",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_WIN_MULTIPLAYER_BATTLES_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2b1b0a765157889d2e9b0129be639c7a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win a ranked match in multiplayer mode.",
+          "lockedDisplayName": "GG No Re!",
+          "lockedIconId": "al_TK_ACHIEVEMENT_WIN_RANKED_MATCH.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/ba778a93240040f4a47f5433f30ae90a",
+          "name": "TK_ACHIEVEMENT_WIN_RANKED_MATCH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, win a ranked match in multiplayer mode.",
+          "unlockedDisplayName": "GG No Re!",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_WIN_RANKED_MATCH.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/20e42c3ffd2962f92e225296200326e7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Gongsun Zan, win 11 battles with White Horse Fellows.",
+          "lockedDisplayName": "White Horse General",
+          "lockedIconId": "al_TK_ACHIEVEMENT_WIN_X_BATTLES_WITH_WHITE_HORSE_FELLOWS_AS_GONGSUN_ZAN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/ed07ec67b013c7befc8ebdac1d036d49",
+          "name": "TK_ACHIEVEMENT_WIN_X_BATTLES_WITH_WHITE_HORSE_FELLOWS_AS_GONGSUN_ZAN",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Gongsun Zan, win 11 battles with White Horse Fellows.",
+          "unlockedDisplayName": "White Horse General",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_WIN_X_BATTLES_WITH_WHITE_HORSE_FELLOWS_AS_GONGSUN_ZAN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c70436a12c88d0c4a3a1910445b84499"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win 100 battles launched from the campaign map.",
+          "lockedDisplayName": "Blood-drenched & Fancy Free",
+          "lockedIconId": "al_TK_ACHIEVEMENT_WIN_X_CAMPAIGN_BATTLES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d8b4adbc60736b5b67dd120a3c0b0135",
+          "name": "TK_ACHIEVEMENT_WIN_X_CAMPAIGN_BATTLES",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, win 100 battles launched from the campaign map.",
+          "unlockedDisplayName": "Blood-drenched & Fancy Free",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_WIN_X_CAMPAIGN_BATTLES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/385a7622cb6bcaf2409a4a402055c921"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win 66 duels.",
+          "lockedDisplayName": "Satisfaction Guaranteed",
+          "lockedIconId": "al_TK_ACHIEVEMENT_WIN_X_DUELS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d9aac98a3cdf416a4b364cac9f28b95c",
+          "name": "TK_ACHIEVEMENT_WIN_X_DUELS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, win 66 duels.",
+          "unlockedDisplayName": "Satisfaction Guaranteed",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_WIN_X_DUELS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/355210c7a51f629107c10b80f5568bd3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win 222 battles in multiplayer mode.",
+          "lockedDisplayName": "Frenemies",
+          "lockedIconId": "al_TK_ACHIEVEMENT_WIN_X_MULTIPLAYER_BATTLES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/db7c9e2dd5af1e95ed222cdc24a07265",
+          "name": "TK_ACHIEVEMENT_WIN_X_MULTIPLAYER_BATTLES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, win 222 battles in multiplayer mode.",
+          "unlockedDisplayName": "Frenemies",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_WIN_X_MULTIPLAYER_BATTLES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e866e711aaa227a2d28f502642aa831a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, attack Xiahou Dun with archers.",
+          "lockedDisplayName": "Eye of the Beholder",
+          "lockedIconId": "al_TK_ACHIEVEMENT_XIAHOU_DUN_ATTACKED_BY_ARCHERS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/fee727901867c5dd2ccff7e1d2f07371",
+          "name": "TK_ACHIEVEMENT_XIAHOU_DUN_ATTACKED_BY_ARCHERS",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, attack Xiahou Dun with archers.",
+          "unlockedDisplayName": "Eye of the Beholder",
+          "unlockedIconId": "au_TK_ACHIEVEMENT_XIAHOU_DUN_ATTACKED_BY_ARCHERS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/140453996430a21149e895900f710b34"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes faction, win the game by any means.",
+          "lockedDisplayName": "Fit For a Prince",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_CAMPAIGN_COMPLETE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c109eadf6320443b04baddd4dbdd421e",
+          "name": "TK_DLC02_ACHIEVEMENT_CAMPAIGN_COMPLETE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes faction, win the game by any means.",
+          "unlockedDisplayName": "Fit For a Prince",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_CAMPAIGN_COMPLETE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e8359f0d9c75a706fc82e49719b672b4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes faction, become the emperor then win the game.",
+          "lockedDisplayName": "Usurp Expectations",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_CAMPAIGN_COMPLETE_AS_EMPEROR.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3d470f78f90ba3b797e3d63cf3d76bb6",
+          "name": "TK_DLC02_ACHIEVEMENT_CAMPAIGN_COMPLETE_AS_EMPEROR",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes faction, become the emperor then win the game.",
+          "unlockedDisplayName": "Usurp Expectations",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_CAMPAIGN_COMPLETE_AS_EMPEROR.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d23a9472edb2211d8e1dca9118f95597"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes faction, become regent then win the game.",
+          "lockedDisplayName": "The World's Protector",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_CAMPAIGN_COMPLETE_AS_REGENT.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d774aa6fc6391a43b5846914399181d7",
+          "name": "TK_DLC02_ACHIEVEMENT_CAMPAIGN_COMPLETE_AS_REGENT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes faction, become regent then win the game.",
+          "unlockedDisplayName": "The World's Protector",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_CAMPAIGN_COMPLETE_AS_REGENT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/5ddafcc93083a090084f40b330e0a89c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes faction, capture the settlement of Luoyang.",
+          "lockedDisplayName": "Sunny Side Up",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_CAPTURE_CAPITAL.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2df635a777463dc10aaec49d70117f48",
+          "name": "TK_DLC02_ACHIEVEMENT_CAPTURE_CAPITAL",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes faction, capture the settlement of Luoyang.",
+          "unlockedDisplayName": "Sunny Side Up",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_CAPTURE_CAPITAL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/1bfe9d7ba2fd101f4c1d14591c91f1af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes faction, research all civic reforms.",
+          "lockedDisplayName": "Civil Service",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_COMPLETE_CIVIC_REFORMS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d4e130dbca2c2a3180995ef9446ee765",
+          "name": "TK_DLC02_ACHIEVEMENT_COMPLETE_CIVIC_REFORMS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes faction, research all civic reforms.",
+          "unlockedDisplayName": "Civil Service",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_COMPLETE_CIVIC_REFORMS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e965dfc6227ddf36d5807282f4f71f1e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes faction, research all military reforms.",
+          "lockedDisplayName": "Prince of War",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_COMPLETE_MILITARY_REFORMS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/cf9a991126aed96590ba2537ce522be5",
+          "name": "TK_DLC02_ACHIEVEMENT_COMPLETE_MILITARY_REFORMS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes faction, research all military reforms.",
+          "unlockedDisplayName": "Prince of War",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_COMPLETE_MILITARY_REFORMS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/385ea0a483ca40b9688bd65836b66cd8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes, research all espionage reforms.",
+          "lockedDisplayName": "Spies On Me",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_COMPLETE_SPYING_REFORMS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/f35777c95bbb860cb3df308ff77ab1d3",
+          "name": "TK_DLC02_ACHIEVEMENT_COMPLETE_SPYING_REFORMS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes, research all espionage reforms.",
+          "unlockedDisplayName": "Spies On Me",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_COMPLETE_SPYING_REFORMS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d53c91565f57b938a24cb20ef47dfeb7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes faction, construct the Grand Inspector's Palace.",
+          "lockedDisplayName": "Upon Closer Inspection",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_CONSTRUCT_GRAND_INSPECTORS_PALACE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/9b6086887efac622d9fc6e03b61ee1de",
+          "name": "TK_DLC02_ACHIEVEMENT_CONSTRUCT_GRAND_INSPECTORS_PALACE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes faction, construct the Grand Inspector's Palace.",
+          "unlockedDisplayName": "Upon Closer Inspection",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_CONSTRUCT_GRAND_INSPECTORS_PALACE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e5d5b6f24433258e9b4e8efe7604afd7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes faction, obtain more than 225 in any alignment.",
+          "lockedDisplayName": "Align of Duty",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_HIGHEST_ALIGNMENT.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/97150845808ce60faf439c2019bf19ec",
+          "name": "TK_DLC02_ACHIEVEMENT_HIGHEST_ALIGNMENT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes faction, obtain more than 225 in any alignment.",
+          "unlockedDisplayName": "Align of Duty",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_HIGHEST_ALIGNMENT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/1b42104e33a1e3469b203e1cb1a68789"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any Eight Princes faction, recruit 10 Cataphract units to your armies.",
+          "lockedDisplayName": "Horse Armour",
+          "lockedIconId": "al_TK_DLC02_ACHIEVEMENT_RECRUIT_CATAPHRACTS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e7f200778f36051d95323fe41ec32c7b",
+          "name": "TK_DLC02_ACHIEVEMENT_RECRUIT_CATAPHRACTS",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any Eight Princes faction, recruit 10 Cataphract units to your armies.",
+          "unlockedDisplayName": "Horse Armour",
+          "unlockedIconId": "au_TK_DLC02_ACHIEVEMENT_RECRUIT_CATAPHRACTS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e80de131b0d278f862c1838fb116ef6f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Lu Zhi, collect all books.",
+          "lockedDisplayName": "The Librarian",
+          "lockedIconId": "al_TK_DLC04_ACHIEVEMENT_COLLECT_ALL_BOOKS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/4555921eebf6f8d0ffbb8ed210f2fba9",
+          "name": "TK_DLC04_ACHIEVEMENT_COLLECT_ALL_BOOKS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Lu Zhi, collect all books.",
+          "unlockedDisplayName": "The Librarian",
+          "unlockedIconId": "au_TK_DLC04_ACHIEVEMENT_COLLECT_ALL_BOOKS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/4e6461adf433a9cb9d29334343cafb06"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Prince Liu Chong, collect all trophies.",
+          "lockedDisplayName": "Trophy Hunter",
+          "lockedIconId": "al_TK_DLC04_ACHIEVEMENT_COLLECT_ALL_TROPHIES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/551f1fbcd2898b719e8de6b0c1c82508",
+          "name": "TK_DLC04_ACHIEVEMENT_COLLECT_ALL_TROPHIES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Prince Liu Chong, collect all trophies.",
+          "unlockedDisplayName": "Trophy Hunter",
+          "unlockedIconId": "au_TK_DLC04_ACHIEVEMENT_COLLECT_ALL_TROPHIES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/b68880c175e7335b45c632065ade049b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as Dong Zhuo Raze Luoyang.",
+          "lockedDisplayName": "History Repeats Itself",
+          "lockedIconId": "al_TK_DLC04_ACHIEVEMENT_RAZE_LOUYANG.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/78b742cf46782e496d83c737516e0532",
+          "name": "TK_DLC04_ACHIEVEMENT_RAZE_LOUYANG",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Dong Zhuo Raze Luoyang.",
+          "unlockedDisplayName": "History Repeats Itself",
+          "unlockedIconId": "au_TK_DLC04_ACHIEVEMENT_RAZE_LOUYANG.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/41b456877e5ab111c4879c25be9eb415"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as the Han Dynasty win the campaign.",
+          "lockedDisplayName": "Restore the Empire",
+          "lockedIconId": "al_TK_DLC04_ACHIEVEMENT_WIN_CAMPAIGN_AS_EMPRESS_HE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/8403d3eca7b938bb4bf5d53dd4010bce",
+          "name": "TK_DLC04_ACHIEVEMENT_WIN_CAMPAIGN_AS_EMPRESS_HE",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as the Han Dynasty win the campaign.",
+          "unlockedDisplayName": "Restore the Empire",
+          "unlockedIconId": "au_TK_DLC04_ACHIEVEMENT_WIN_CAMPAIGN_AS_EMPRESS_HE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/ad5909832dc7e2ba80c645b810ce1eb6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play as a Jiazi Rebellion faction and win the campaign.",
+          "lockedDisplayName": "Yellow Sky",
+          "lockedIconId": "al_TK_DLC04_ACHIEVEMENT_WIN_CAMPAIGN_AS_JIAZI_REBELLION.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/6b5c4aa7b190bcdce90525f3f9a00cdf",
+          "name": "TK_DLC04_ACHIEVEMENT_WIN_CAMPAIGN_AS_JIAZI_REBELLION",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play as a Jiazi Rebellion faction and win the campaign.",
+          "unlockedDisplayName": "Yellow Sky",
+          "unlockedIconId": "au_TK_DLC04_ACHIEVEMENT_WIN_CAMPAIGN_AS_JIAZI_REBELLION.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c56bbc8134986786cdd4ab63f8fdf488"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Give out five titles to five different characters",
+          "lockedDisplayName": "Many Faces, Many Names",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_GIVE_OUT_5_TITLES_CEOS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/fdd3fe821e0f80eede4a63ab994b5329",
+          "name": "TK_DLC05_ACHIEVEMENT_GIVE_OUT_5_TITLES_CEOS",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Give out five titles to five different characters",
+          "unlockedDisplayName": "Many Faces, Many Names",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_GIVE_OUT_5_TITLES_CEOS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2518ae7cfd6295ff231d2f3cc0c661dc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "As L\u00fc Bu kill a character from your kill list",
+          "lockedDisplayName": "First Blood",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_LU_BU_1_KILL_LIST_COMPLETE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/bcc95cca3b67841f0879d2c870876786",
+          "name": "TK_DLC05_ACHIEVEMENT_LU_BU_1_KILL_LIST_COMPLETE",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As L\u00fc Bu kill a character from your kill list",
+          "unlockedDisplayName": "First Blood",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_LU_BU_1_KILL_LIST_COMPLETE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/e9720f78fda3daa7f4bed746e16fc032"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "As L\u00fc Bu Kill 25 characters from your kill list",
+          "lockedDisplayName": "Among Men, L\u00fc Bu",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_LU_BU_25_KILL_LIST_COMPLETE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2f658d9273b9bfb0afa03a474ef00442",
+          "name": "TK_DLC05_ACHIEVEMENT_LU_BU_25_KILL_LIST_COMPLETE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As L\u00fc Bu Kill 25 characters from your kill list",
+          "unlockedDisplayName": "Among Men, L\u00fc Bu",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_LU_BU_25_KILL_LIST_COMPLETE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2a8f8f2750f58e7c50b9ba5b671a9921"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "As L\u00fc Bu attack and win three battles in one turn",
+          "lockedDisplayName": "Multi-Kill",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_LU_BU_WIN_THREE_BATTLES_ONE_TURN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/cfa97eb6e0442d437b35eee911e25178",
+          "name": "TK_DLC05_ACHIEVEMENT_LU_BU_WIN_THREE_BATTLES_ONE_TURN",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As L\u00fc Bu attack and win three battles in one turn",
+          "unlockedDisplayName": "Multi-Kill",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_LU_BU_WIN_THREE_BATTLES_ONE_TURN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c60e081a0bddc894f9007fc5e0ff6439"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use \"Share the spoils\" when the army loot has reached max loot",
+          "lockedDisplayName": "Honour Among Thieves",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_STANCE_SHARE_LOOT_MAX.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/4b61a22e5f2396b7cba070082c73f323",
+          "name": "TK_DLC05_ACHIEVEMENT_STANCE_SHARE_LOOT_MAX",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use \"Share the spoils\" when the army loot has reached max loot",
+          "unlockedDisplayName": "Honour Among Thieves",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_STANCE_SHARE_LOOT_MAX.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/63502216e39eeae454556d054699a6de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach greatness like your father and achieve five of Sun Ce ambitions before the end of year 200",
+          "lockedDisplayName": "Like My Father Before Me",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_SUN_CE_5_AMBITIONS_BEFORE_201.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/5e117f6e123ec461b152a9d1c4d146cc",
+          "name": "TK_DLC05_ACHIEVEMENT_SUN_CE_5_AMBITIONS_BEFORE_201",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach greatness like your father and achieve five of Sun Ce ambitions before the end of year 200",
+          "unlockedDisplayName": "Like My Father Before Me",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_SUN_CE_5_AMBITIONS_BEFORE_201.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/6fa2e67b91981031214b89a412a9b590"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "As Sun Ce kill Huang Zu (In duel or battle)",
+          "lockedDisplayName": "You Killed My Father, Prepare To Die!",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_SUN_CE_KILL_HUANG_ZU.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/f65abe23194082356955e48cae057363",
+          "name": "TK_DLC05_ACHIEVEMENT_SUN_CE_KILL_HUANG_ZU",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As Sun Ce kill Huang Zu (In duel or battle)",
+          "unlockedDisplayName": "You Killed My Father, Prepare To Die!",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_SUN_CE_KILL_HUANG_ZU.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/b577fefbd5fbdcf3e2763c3377a0df34"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win the game with a bandit faction",
+          "lockedDisplayName": "Bandit Emperor",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_WIN_CAMPAIGN_AS_BANDIT_EMPEROR.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3f1c4d798449430ca35992503975d461",
+          "name": "TK_DLC05_ACHIEVEMENT_WIN_CAMPAIGN_AS_BANDIT_EMPEROR",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win the game with a bandit faction",
+          "unlockedDisplayName": "Bandit Emperor",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_WIN_CAMPAIGN_AS_BANDIT_EMPEROR.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2594c45886e744d3ddd936fdce7e5c21"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "As Yan Baihu, achieve the highest level of the White Tiger Confederation pooled resource",
+          "lockedDisplayName": "White Tiger Burning Bright",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_YAN_BAIHU_15_ALLICES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/be58b7148d487e3f62620a5456a6874c",
+          "name": "TK_DLC05_ACHIEVEMENT_YAN_BAIHU_15_ALLICES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As Yan Baihu, achieve the highest level of the White Tiger Confederation pooled resource",
+          "unlockedDisplayName": "White Tiger Burning Bright",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_YAN_BAIHU_15_ALLICES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/663a937e8d39ca4e19155ba3dc16e76a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "As Yan Baihu destroy Sun Ce faction",
+          "lockedDisplayName": "Fear the Tiger more than the government",
+          "lockedIconId": "al_TK_DLC05_ACHIEVEMENT_YAN_BAIHU_DESTROY_SUN_CE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/df78b31f16464733ed6d044fca161c89",
+          "name": "TK_DLC05_ACHIEVEMENT_YAN_BAIHU_DESTROY_SUN_CE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "As Yan Baihu destroy Sun Ce faction",
+          "unlockedDisplayName": "Fear the Tiger more than the government",
+          "unlockedIconId": "au_TK_DLC05_ACHIEVEMENT_YAN_BAIHU_DESTROY_SUN_CE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/4eb7ab67df961b850d6377b38f3c170a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a battle against an opponent fielding at least one elephant unit, or an opponent fielding a general that has an elephant as their mount",
+          "lockedDisplayName": "That Still Only Counts as One",
+          "lockedIconId": "al_TK_DLC06_ACHIEVEMENT_ELEPHANT_MOUNTS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/866725543e28ad23e65afd0737121665",
+          "name": "TK_DLC06_ACHIEVEMENT_ELEPHANT_MOUNTS",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a battle against an opponent fielding at least one elephant unit, or an opponent fielding a general that has an elephant as their mount",
+          "unlockedDisplayName": "That Still Only Counts as One",
+          "unlockedIconId": "au_TK_DLC06_ACHIEVEMENT_ELEPHANT_MOUNTS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/b7091760b3e29f0e3c366261f7c37bf7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Nanman, become the emperor of the Han, or establish the Nanman kingdom",
+          "lockedDisplayName": "The Barbarian Emperor",
+          "lockedIconId": "al_TK_DLC06_ACHIEVEMENT_NANMAN_EMPEROR.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d23a428d8ce57d62b29d2debadb2510e",
+          "name": "TK_DLC06_ACHIEVEMENT_NANMAN_EMPEROR",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Nanman, become the emperor of the Han, or establish the Nanman kingdom",
+          "unlockedDisplayName": "The Barbarian Emperor",
+          "unlockedIconId": "au_TK_DLC06_ACHIEVEMENT_NANMAN_EMPEROR.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/50757cd3a6c0da4d91332e950197f7af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "During a Nanman campaign, have all Nanman fealties under your control",
+          "lockedDisplayName": "I'm the Man",
+          "lockedIconId": "al_TK_DLC06_ACHIEVEMENT_NANMAN_FEALTY.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/f3403c234b85ae5b6298fc8564d52e50",
+          "name": "TK_DLC06_ACHIEVEMENT_NANMAN_FEALTY",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "During a Nanman campaign, have all Nanman fealties under your control",
+          "unlockedDisplayName": "I'm the Man",
+          "unlockedIconId": "au_TK_DLC06_ACHIEVEMENT_NANMAN_FEALTY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/4f25988448f722c7f9f2ecfbde73ac7f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "During a Nanman campaign, complete a tech tree where all major reforms are to one side",
+          "lockedDisplayName": "The Purist",
+          "lockedIconId": "al_TK_DLC06_ACHIEVEMENT_NANMAN_TECHS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/dababdc49d577535d27b312cd0586c65",
+          "name": "TK_DLC06_ACHIEVEMENT_NANMAN_TECHS",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "During a Nanman campaign, complete a tech tree where all major reforms are to one side",
+          "unlockedDisplayName": "The Purist",
+          "unlockedIconId": "au_TK_DLC06_ACHIEVEMENT_NANMAN_TECHS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d1c097d7f8b2e6c04ea6ca510879fbf8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "When playing as Shi Xie, have 4 vassals that are also members of your family at the start of a turn",
+          "lockedDisplayName": "Lords of the South",
+          "lockedIconId": "al_TK_DLC06_ACHIEVEMENT_SHI_XIE_SOUTH.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3f1aa1886d89de4ebbf4af820d4a1120",
+          "name": "TK_DLC06_ACHIEVEMENT_SHI_XIE_SOUTH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "When playing as Shi Xie, have 4 vassals that are also members of your family at the start of a turn",
+          "unlockedDisplayName": "Lords of the South",
+          "unlockedIconId": "au_TK_DLC06_ACHIEVEMENT_SHI_XIE_SOUTH.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/be0adbd736ed738044ee9d5839f9f517"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a battle where an entire retinue was made up of tiger units",
+          "lockedDisplayName": "Tiger King",
+          "lockedIconId": "al_TK_DLC06_ACHIEVEMENT_TIGER_RETINUE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/dfb38705b5b366a1d2b4a57dfb01b870",
+          "name": "TK_DLC06_ACHIEVEMENT_TIGER_RETINUE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a battle where an entire retinue was made up of tiger units",
+          "unlockedDisplayName": "Tiger King",
+          "unlockedIconId": "au_TK_DLC06_ACHIEVEMENT_TIGER_RETINUE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/059953e5698df93b8d2f15fc6b4feb75"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, construct at least 8 Prosperous Farming Estates.",
+          "lockedDisplayName": "Double Happiness",
+          "lockedIconId": "al_TK_TYR_ACHIEVEMENT_OWN_X_PROSPEROUS_FARMHOLDS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/cf534fc1fd3f994400673c0a82fed1de",
+          "name": "TK_TYR_ACHIEVEMENT_OWN_X_PROSPEROUS_FARMHOLDS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, construct at least 8 Prosperous Farming Estates.",
+          "unlockedDisplayName": "Double Happiness",
+          "unlockedIconId": "au_TK_TYR_ACHIEVEMENT_OWN_X_PROSPEROUS_FARMHOLDS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/f6143b3434a7ddb87c78e34db728586a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, construct a Concealed Fort.",
+          "lockedDisplayName": "Store Some Ice",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_OWN_CONCEALED_FORT.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3ee21830c3823a86335526c24d86c1e4",
+          "name": "TK_YTR_ACHIEVEMENT_OWN_CONCEALED_FORT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, construct a Concealed Fort.",
+          "unlockedDisplayName": "Store Some Ice",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_OWN_CONCEALED_FORT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/358c81d8f10853fefaf9b6070c9a8b34"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, construct a Grand Fishing Port.",
+          "lockedDisplayName": "There Will Be Fish Every Year",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_OWN_FISHING_PORT.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/122f5514be2e66b50a850afa216eba47",
+          "name": "TK_YTR_ACHIEVEMENT_OWN_FISHING_PORT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, construct a Grand Fishing Port.",
+          "unlockedDisplayName": "There Will Be Fish Every Year",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_OWN_FISHING_PORT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/8930170ef5548675c699cc9d06bd902a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, construct a House of Compassion.",
+          "lockedDisplayName": "D\u00f9 Z\u01d0t\u00e9ng Will See You Now",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_OWN_HOUSE_OF_COMPASSION.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/a1ab45777a0e27832fbfb82f64bef0ad",
+          "name": "TK_YTR_ACHIEVEMENT_OWN_HOUSE_OF_COMPASSION",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, construct a House of Compassion.",
+          "unlockedDisplayName": "D\u00f9 Z\u01d0t\u00e9ng Will See You Now",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_OWN_HOUSE_OF_COMPASSION.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/22633fd91c5684b165eae81a37a88098"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, construct a Garden of Divine Peace.",
+          "lockedDisplayName": "River Crab Pond",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_OWN_PEACE_GARDEN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/33925ba6d6e0ae3d450ab4eee53e7d93",
+          "name": "TK_YTR_ACHIEVEMENT_OWN_PEACE_GARDEN",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, construct a Garden of Divine Peace.",
+          "unlockedDisplayName": "River Crab Pond",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_OWN_PEACE_GARDEN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c3f37e5bad8419ce69cab9b9a9f44678"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, construct at least 7 Communal Squares.",
+          "lockedDisplayName": "Don't Cheat At The Games",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_OWN_X_COMMUNAL_SQUARES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/bcf73ef967ff108464f71ef6f5548981",
+          "name": "TK_YTR_ACHIEVEMENT_OWN_X_COMMUNAL_SQUARES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, construct at least 7 Communal Squares.",
+          "unlockedDisplayName": "Don't Cheat At The Games",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_OWN_X_COMMUNAL_SQUARES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3dc6f67d71a38fc2e3db3f50cb5ac7af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, recruit at least 7 Youxia units.",
+          "lockedDisplayName": "The Knights Who Say Q\u00ee",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_OWN_X_YOUXIA_UNITS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/2001a0bb49addb7143e85f896de4e93b",
+          "name": "TK_YTR_ACHIEVEMENT_OWN_X_YOUXIA_UNITS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, recruit at least 7 Youxia units.",
+          "unlockedDisplayName": "The Knights Who Say Q\u00ee",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_OWN_X_YOUXIA_UNITS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/ba3737c057f5a3a3fc4c072f3c8894df"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, construct a Yellow Turban Headquarters.",
+          "lockedDisplayName": "Vase On A Table",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_OWN_YTR_HEADQUARTERS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/42f60797478f2722dd3c5436d18139eb",
+          "name": "TK_YTR_ACHIEVEMENT_OWN_YTR_HEADQUARTERS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, construct a Yellow Turban Headquarters.",
+          "unlockedDisplayName": "Vase On A Table",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_OWN_YTR_HEADQUARTERS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/042515652c90b69d8df9191edf7cbd58"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, become the Yellow Sky Emperor.",
+          "lockedDisplayName": "Mandate Regained",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_REACH_EMPIRE_RANK.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/3ba222433f60fe69f8a1859224a444b1",
+          "name": "TK_YTR_ACHIEVEMENT_REACH_EMPIRE_RANK",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, become the Yellow Sky Emperor.",
+          "unlockedDisplayName": "Mandate Regained",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_REACH_EMPIRE_RANK.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/c71bd5d6fc9338dc2a0a18511cf54804"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, unlock all Heaven reforms.",
+          "lockedDisplayName": "Lord of Heaven",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_UNLOCK_ALL_HEAVEN_TECH.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/d1288b5e357309e0e920d0495c39f4d9",
+          "name": "TK_YTR_ACHIEVEMENT_UNLOCK_ALL_HEAVEN_TECH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, unlock all Heaven reforms.",
+          "unlockedDisplayName": "Lord of Heaven",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_UNLOCK_ALL_HEAVEN_TECH.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/68c2e71326abfac3bfa8b4f0d0c65f9e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, unlock all Land reforms.",
+          "lockedDisplayName": "Lord of the Land",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_UNLOCK_ALL_LAND_TECH.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/cb9d0eb1690c8abbefd780ea41d0b542",
+          "name": "TK_YTR_ACHIEVEMENT_UNLOCK_ALL_LAND_TECH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, unlock all Land reforms.",
+          "unlockedDisplayName": "Lord of the Land",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_UNLOCK_ALL_LAND_TECH.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/6ec7753bedbe5421e5bc68cc13bd2bb7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, unlock all People reforms.",
+          "lockedDisplayName": "Lord of the People",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_UNLOCK_ALL_PEOPLE_TECH.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/7550a73b9582269dfa2798dac95c1422",
+          "name": "TK_YTR_ACHIEVEMENT_UNLOCK_ALL_PEOPLE_TECH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, unlock all People reforms.",
+          "unlockedDisplayName": "Lord of the People",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_UNLOCK_ALL_PEOPLE_TECH.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/53f375e3a06578e7592848101ae461c3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as a Yellow Turban faction, complete a campaign.",
+          "lockedDisplayName": "The Yellow Sky Has Come",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_WIN_GAME.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/9bf1d616d0251197bd5e1c8c20f57b6a",
+          "name": "TK_YTR_ACHIEVEMENT_WIN_GAME",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as a Yellow Turban faction, complete a campaign.",
+          "unlockedDisplayName": "The Yellow Sky Has Come",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_WIN_GAME.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/b768a4f51a118f26ed5b6efd04ae6e8a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Playing as any faction, win 7 battles with a Healer-type Hero leading your army.",
+          "lockedDisplayName": "A Battle A Day Keeps The Doctor Away",
+          "lockedIconId": "al_TK_YTR_ACHIEVEMENT_WIN_X_BATTLES_WITH_HEALER_HERO.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/afd3379f0a24978ce1e3995421512b10",
+          "name": "TK_YTR_ACHIEVEMENT_WIN_X_BATTLES_WITH_HEALER_HERO",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as any faction, win 7 battles with a Healer-type Hero leading your army.",
+          "unlockedDisplayName": "A Battle A Day Keeps The Doctor Away",
+          "unlockedIconId": "au_TK_YTR_ACHIEVEMENT_WIN_X_BATTLES_WITH_HEALER_HERO.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3dafb7abbfc34385ba581cad1424865a/817686bfef41431b918f71c5bb3c5db7/icons/1c64102fd4dd94b6c48f3021c0b250ed"
+        }
+      }
+    ],
+    "namespace": "817686bfef41431b918f71c5bb3c5db7",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 99,
+    "total_product_xp": 1000
+  },
+  "app_name": "769f2fee68e9477180da900ccccbbcf0",
+  "app_title": "Total War: THREE KINGDOMS",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "769f2fee68e9477180da900ccccbbcf0",
+      "asset_id": "769f2fee68e9477180da900ccccbbcf0",
+      "build_version": "1.7.6",
+      "catalog_item_id": "861fda0fe0214224bfa4d00353cc8646",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "d9606bdd7eb64629b7f742e435f36ea3",
+        "update_type": "MAJOR"
+      },
+      "namespace": "817686bfef41431b918f71c5bb3c5db7",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-09-08T21:21:41.947Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "TotalWarTHREEKINGDOMS"
+      }
+    },
+    "description": "Total War: THREE KINGDOMS recreates epic conflict across ancient China in an age of heroes and legends, combining gripping empire-building, statecraft and conquest with stunning real-time battles.",
+    "developer": "SEGA of Europe",
+    "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-26T12:16:49.191Z",
+        "description": "In the verdant jungles of Southern China, forces so far unmet are stirring. The disparate tribes of the Nanman have for centuries lain divided, but now a new leader must emerge to unite them \u2013 by any means necessary.",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "9de7dc0007b3488691e79c97f5f287cd",
+        "entitlementType": "EXECUTABLE",
+        "id": "9de7dc0007b3488691e79c97f5f287cd",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - The Furious Wild Offer",
+            "height": 1440,
+            "md5": "8a93eec7ea7cb15252cfa3264e3cadd3",
+            "size": 995499,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-26T14:19:18.251Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-1neav.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - The Furious Wild Offer",
+            "height": 1600,
+            "md5": "16285a045e63803d9bec37ff6c875780",
+            "size": 494051,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-26T14:19:18.552Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-up9mm.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-17T14:06:44.022Z",
+        "mainGameItem": {
+          "id": "861fda0fe0214224bfa4d00353cc8646",
+          "namespace": "817686bfef41431b918f71c5bb3c5db7",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "861fda0fe0214224bfa4d00353cc8646",
+            "namespace": "817686bfef41431b918f71c5bb3c5db7",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "817686bfef41431b918f71c5bb3c5db7",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Total War: THREE KINGDOMS - The Furious Wild",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-26T12:19:45.506Z",
+        "description": "A World Betrayed portrays a seminal moment in the history of the Three Kingdoms. Many of the iconic warlords of Total War: THREE KINGDOMS have passed on, spurring a new generation of warlords into making a play for their own dynasties.",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "1f6403d822db4c9f81fee480c41801ce",
+        "entitlementType": "EXECUTABLE",
+        "id": "1f6403d822db4c9f81fee480c41801ce",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - A World Betrayed Offer",
+            "height": 1440,
+            "md5": "fe32f31e889a59aae864214400badea6",
+            "size": 849167,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-26T13:09:48.462Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-1kjh3.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - A World Betrayed Offer",
+            "height": 1600,
+            "md5": "75bdc4ffe7f06ce84f4a6e1dc676fac8",
+            "size": 419360,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-26T13:10:34.789Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-7skuk.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-17T14:06:44.022Z",
+        "mainGameItem": {
+          "id": "861fda0fe0214224bfa4d00353cc8646",
+          "namespace": "817686bfef41431b918f71c5bb3c5db7",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "861fda0fe0214224bfa4d00353cc8646",
+            "namespace": "817686bfef41431b918f71c5bb3c5db7",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "817686bfef41431b918f71c5bb3c5db7",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Total War: THREE KINGDOMS - A World Betrayed",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-11-26T11:53:30.056Z",
+        "description": "Total War: THREE KINGDOMS DLC Collection_SeasonPassAudience",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "5aedeb8af23c4bdda66d4bde8d02e280",
+        "entitlementType": "AUDIENCE",
+        "id": "5aedeb8af23c4bdda66d4bde8d02e280",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2026-09-17T14:06:43.093Z",
+        "mainGameItem": {
+          "id": "861fda0fe0214224bfa4d00353cc8646",
+          "namespace": "817686bfef41431b918f71c5bb3c5db7",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "861fda0fe0214224bfa4d00353cc8646",
+            "namespace": "817686bfef41431b918f71c5bb3c5db7",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "817686bfef41431b918f71c5bb3c5db7",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Total War: THREE KINGDOMS DLC Collection_SeasonPassAudience",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-26T12:18:28.362Z",
+        "customAttributes": {},
+        "description": "Experience the battlefields of ancient China in gruesome detail. This pack introduces a number of new gory effects, animations and kill-moves in both Campaign and Battle which can be activated in the graphics settings of Total War: THREE KINGDOMS.",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "9f04221685094bb3b796979f73559efc",
+        "entitlementType": "EXECUTABLE",
+        "id": "9f04221685094bb3b796979f73559efc",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Reign Of Blood Offer",
+            "height": 1440,
+            "md5": "0f53bd7ac2874eb21c6434cacbde9396",
+            "size": 572237,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-26T14:16:11.990Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-1t4yc.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Reign Of Blood Offer",
+            "height": 1600,
+            "md5": "4b8ae3f22930d986110102dbc0adf6b9",
+            "size": 380964,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-26T14:16:12.126Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-p59kf.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-01-07T15:51:26.852Z",
+        "mainGameItem": {
+          "id": "861fda0fe0214224bfa4d00353cc8646",
+          "namespace": "817686bfef41431b918f71c5bb3c5db7",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "861fda0fe0214224bfa4d00353cc8646",
+            "namespace": "817686bfef41431b918f71c5bb3c5db7",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "817686bfef41431b918f71c5bb3c5db7",
+        "releaseInfo": [
+          {
+            "appId": "a9ff2837da7f42009cade7e60e963d80",
+            "id": "2037ba1b3c41479a900f7d78797f34bd",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Total War: THREE KINGDOMS - Reign Of Blood",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-26T12:19:01.418Z",
+        "description": "The Total War: THREE KINGDOMS - Mandate of Heaven Chapter Pack depicts the events of the Yellow Turban Rebellion, enabling players to engage in the conflict from either rebel or loyalist perspectives.",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "3c6a41b8677a495985d73155684c7b4a",
+        "entitlementType": "EXECUTABLE",
+        "id": "3c6a41b8677a495985d73155684c7b4a",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Mandate of Heaven Offer",
+            "height": 1440,
+            "md5": "81432b9082f6c95af3602c17988e8d46",
+            "size": 1010725,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-26T13:21:00.373Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-15a9p.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Mandate of Heaven Offer",
+            "height": 1600,
+            "md5": "3fe030d07b7ac6ac218fd7e5f8b137ff",
+            "size": 562042,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-26T13:21:00.695Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-o5dxl.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-17T14:06:44.022Z",
+        "mainGameItem": {
+          "id": "861fda0fe0214224bfa4d00353cc8646",
+          "namespace": "817686bfef41431b918f71c5bb3c5db7",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "861fda0fe0214224bfa4d00353cc8646",
+            "namespace": "817686bfef41431b918f71c5bb3c5db7",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "817686bfef41431b918f71c5bb3c5db7",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Total War: THREE KINGDOMS - Mandate of Heaven",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-26T12:18:44.812Z",
+        "customAttributes": {},
+        "description": "Determine the fate of China in the new Chapter pack for Total War: Three Kingdoms. Grow Yuan Shao\u2019s mighty army or stand in his way as Cao Cao and use strategy to achieve the grandest of ambitions.",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "0c8a4b6c3b834e13910c13087d85a1a5",
+        "entitlementType": "EXECUTABLE",
+        "id": "0c8a4b6c3b834e13910c13087d85a1a5",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Fates Divided Offer",
+            "height": 1440,
+            "md5": "b66b7b251333d318bdd0af55df1872d7",
+            "size": 625418,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-26T13:23:32.629Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-15djj.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Fates Divided Offer",
+            "height": 1600,
+            "md5": "3cf95d96141b405a430794cdc25447a5",
+            "size": 382305,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-26T13:23:32.858Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-fe7zv.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-17T14:06:44.022Z",
+        "mainGameItem": {
+          "id": "861fda0fe0214224bfa4d00353cc8646",
+          "namespace": "817686bfef41431b918f71c5bb3c5db7",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "861fda0fe0214224bfa4d00353cc8646",
+            "namespace": "817686bfef41431b918f71c5bb3c5db7",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "817686bfef41431b918f71c5bb3c5db7",
+        "releaseInfo": [
+          {
+            "appId": "3a309aad24974c3faafaa64088cf7f36",
+            "id": "f183fef8cadb4947a3c452d5e449cd12",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Total War: THREE KINGDOMS - Fates Divided",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-26T11:52:52.886Z",
+        "customAttributes": {},
+        "description": "Playing as one of the surviving factions of the Yellow Turban Rebellion, rewrite history by rekindling the movement and uniting China under a rightful, virtuous and just Emperor.",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "52b9e4c31b0e4690868db94b23c3c6e4",
+        "entitlementType": "EXECUTABLE",
+        "id": "52b9e4c31b0e4690868db94b23c3c6e4",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Yellow Turban Rebellion Offer",
+            "height": 1440,
+            "md5": "685c868953f86ce8437d57b6b9fed7b6",
+            "size": 974407,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-26T13:05:19.406Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-p872c.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Yellow Turban Rebellion Offer",
+            "height": 1600,
+            "md5": "dcf6c91083749f87bf1810e9deece22c",
+            "size": 604550,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-26T13:05:23.942Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-mg1ja.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-17T14:06:44.022Z",
+        "mainGameItem": {
+          "id": "861fda0fe0214224bfa4d00353cc8646",
+          "namespace": "817686bfef41431b918f71c5bb3c5db7",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "861fda0fe0214224bfa4d00353cc8646",
+            "namespace": "817686bfef41431b918f71c5bb3c5db7",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "817686bfef41431b918f71c5bb3c5db7",
+        "releaseInfo": [
+          {
+            "appId": "db23f67bb9c54827856039c2d829be77",
+            "id": "df9f965b7d66453f827bdec408a0c17a",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Total War: THREE KINGDOMS - Yellow Turban Rebellion",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-26T12:19:31.946Z",
+        "customAttributes": {},
+        "description": "The Eight Princes Chapter Pack is set 100 years after the events of Total War: THREE KINGDOMS, and features a new cast of playable factions led by the foremost princes of the Jin Dynasty.",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "0bd58af53f3a4fbaae797fb8578a2fa2",
+        "entitlementType": "EXECUTABLE",
+        "id": "0bd58af53f3a4fbaae797fb8578a2fa2",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Eight Princes Offer",
+            "height": 1440,
+            "md5": "569218c1b05c6007bff62b014d699cbf",
+            "size": 936422,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-11-26T13:19:38.609Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-17dqy.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Not in use - Total War THREE KINGDOMS Total War: THREE KINGDOMS - Eight Princes Offer",
+            "height": 1600,
+            "md5": "3a538d99806111839c386f52debaabfc",
+            "size": 490485,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-11-26T13:19:38.716Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-yfaaz.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-17T14:06:44.022Z",
+        "mainGameItem": {
+          "id": "861fda0fe0214224bfa4d00353cc8646",
+          "namespace": "817686bfef41431b918f71c5bb3c5db7",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "861fda0fe0214224bfa4d00353cc8646",
+            "namespace": "817686bfef41431b918f71c5bb3c5db7",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "817686bfef41431b918f71c5bb3c5db7",
+        "releaseInfo": [
+          {
+            "appId": "d6e580ca8f7c4f97abfd54e96f319f0e",
+            "id": "938dee6ca9954fada2eac4b9a30e9158",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Total War: THREE KINGDOMS - Eight Princes",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "861fda0fe0214224bfa4d00353cc8646",
+    "entitlementType": "EXECUTABLE",
+    "id": "861fda0fe0214224bfa4d00353cc8646",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Not in use - Total War THREE KINGDOMS Offer",
+        "height": 1440,
+        "md5": "dd286a26ca75f347a6dc47c6e9156531",
+        "size": 728255,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-11-26T14:27:09.473Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-khg8t.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Not in use - Total War THREE KINGDOMS Offer",
+        "height": 1600,
+        "md5": "d700406084d2dbef39d5944448ea4c33",
+        "size": 513342,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-11-26T14:27:09.094Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/3dafb7abbfc34385ba581cad1424865a/not-in-use--total-war-three-kingdoms-t3zi1.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-06-15T15:51:24.444Z",
+    "mainGameItemList": [],
+    "namespace": "817686bfef41431b918f71c5bb3c5db7",
+    "releaseInfo": [
+      {
+        "appId": "769f2fee68e9477180da900ccccbbcf0",
+        "id": "1ebda3258eeb4868a7b8ecca1012b3ec",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Total War: THREE KINGDOMS",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "2cbaeeaa53944f0ca9b5904a806cd03b"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,1565 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "2aljc8i",
+        "isBase": false,
+        "totalAchievements": 11,
+        "totalXP": 195
+      },
+      {
+        "achievementSetId": "6ce5bmd",
+        "isBase": true,
+        "totalAchievements": 34,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete \"Another Awakening\" without dying",
+          "lockedDisplayName": "A Grade",
+          "lockedIconId": "TROP005HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/064f18daa26f98c2d1de3bd674c55d51",
+          "name": "AGrade",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete \"Another Awakening\" without dying",
+          "unlockedDisplayName": "A Grade",
+          "unlockedIconId": "TROP005HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/25dc7074eb7479f54b6da00d85e4d09c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all audiologs",
+          "lockedDisplayName": "About Adam",
+          "lockedIconId": "TROP005.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/2e2d4aa95adf1c7855d5e32915110aca",
+          "name": "AboutAdam",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all audiologs",
+          "unlockedDisplayName": "About Adam",
+          "unlockedIconId": "TROP005.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/f0e0f63d6cabfd935f130d363dca81ec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Keymaster",
+          "lockedDisplayName": "Artificial selection",
+          "lockedIconId": "TROP004.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/3e8fef0f07dab0e6796f6cebe209089a",
+          "name": "ArtificialSelection",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Keymaster",
+          "unlockedDisplayName": "Artificial selection",
+          "unlockedIconId": "TROP004.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/bd6efb12060eecacd47460c7dc5dc689"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Hel",
+          "lockedDisplayName": "Back to hell",
+          "lockedIconId": "TROP003.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/d98b8ae1da7c9389fb5693e572feb83f",
+          "name": "BackToHell",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Hel",
+          "unlockedDisplayName": "Back to hell",
+          "unlockedIconId": "TROP003.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/9ffcc02607b8e6c69ed646978244b5ab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 5 enemies with your special abilities, while they are protected by a Beacon Shield",
+          "lockedDisplayName": "Can't Run Can't Hide",
+          "lockedIconId": "TROP030.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/6078e58d14ba1c1f14492aa3537e5fdf",
+          "name": "CantRunCantHide",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 5 enemies with your special abilities, while they are protected by a Beacon Shield",
+          "unlockedDisplayName": "Can't Run Can't Hide",
+          "unlockedIconId": "TROP030.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/eb6d7c910161c74085adb7a6954fcf0e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 3 Sluggers using Blink, while they are in the air",
+          "lockedDisplayName": "Dead in the air",
+          "lockedIconId": "TROP028.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/f888df3601181658a9626f6b77c347b4",
+          "name": "DeadInTheAir",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 3 Sluggers using Blink, while they are in the air",
+          "unlockedDisplayName": "Dead in the air",
+          "unlockedIconId": "TROP028.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/0cf82bc61873f5ea7b07949cdf5cca65"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Find all the collectibles on Hel levels",
+          "lockedDisplayName": "Everyone Needs A Hobby",
+          "lockedIconId": "TROP003HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/ed183bdfaa3320a8b904d757360ecb5f",
+          "name": "EveryoneNeedsAHobby",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all the collectibles on Hel levels",
+          "unlockedDisplayName": "Everyone Needs A Hobby",
+          "unlockedIconId": "TROP003HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/c1c08832ec9b6872ede8dfb3898b4441"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete your sword collection",
+          "lockedDisplayName": "Fine addition",
+          "lockedIconId": "TROP007.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/9f63f661d3b0f706636c975463cb4e96",
+          "name": "FineAddition",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete your sword collection",
+          "unlockedDisplayName": "Fine addition",
+          "unlockedIconId": "TROP007.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/a3a123ad7fda1bb98ef6c38bc2df3b0f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete your climb up the Tower",
+          "lockedDisplayName": "Finish line",
+          "lockedIconId": "TROP001.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/c55f8dfa372bea2704c6c79235afa84f",
+          "name": "FinishLine",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete your climb up the Tower",
+          "unlockedDisplayName": "Finish line",
+          "unlockedIconId": "TROP001.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/5b07afb974d079843a6191011ec3b0fb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain all the other achievments",
+          "lockedDisplayName": "GR Project Complete",
+          "lockedIconId": "TROP033.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/5d54d1da6adc8b517f55401954cda044",
+          "name": "GRProjectComplete",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Obtain all the other achievments",
+          "unlockedDisplayName": "GR Project Complete",
+          "unlockedIconId": "TROP033.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/99f239b70236d38b99e365ae102fa9f0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Block Warden's attack 5 times in a row",
+          "lockedDisplayName": "Hit me if you can",
+          "lockedIconId": "TROP015.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/2027397c9c4923c4e31b950cc14f5b12",
+          "name": "HitMeIfYouCan",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Block Warden's attack 5 times in a row",
+          "unlockedDisplayName": "Hit me if you can",
+          "unlockedIconId": "TROP015.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/16644d2a4cd3e1f3baf5dc399f4f2cd0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill an enemy with a projectile reflected by Tempest",
+          "lockedDisplayName": "Homerunner",
+          "lockedIconId": "TROP019.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/c3995892c39167067b3e370a4325c88b",
+          "name": "Homerunner",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill an enemy with a projectile reflected by Tempest",
+          "unlockedDisplayName": "Homerunner",
+          "unlockedIconId": "TROP019.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/1f4a184b9717aa690897e9d0425a740b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Block 5 projectiles in a row using your sword",
+          "lockedDisplayName": "I call it luck",
+          "lockedIconId": "TROP016.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/8265b483f577b6dda32ab36d01479cdd",
+          "name": "ICallItLuck",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Block 5 projectiles in a row using your sword",
+          "unlockedDisplayName": "I call it luck",
+          "unlockedIconId": "TROP016.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/8f59923fe2d5da89c958270ff8b37def"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill a sniper without getting near him",
+          "lockedDisplayName": "Improvise, adapt, overrun",
+          "lockedIconId": "TROP027.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/186b98ebeb28217a30cdf473891fc68b",
+          "name": "ImproviseAdaptOverrun",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill a sniper without getting near him",
+          "unlockedDisplayName": "Improvise, adapt, overrun",
+          "unlockedIconId": "TROP027.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/a8c6d4466d102fdb1522bba9d50bf59f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect every single collectible item in the game",
+          "lockedDisplayName": "Junkrunner",
+          "lockedIconId": "TROP008.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/c9e6721468dba27882487c12cc652d3b",
+          "name": "Junkrunner",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Collect every single collectible item in the game",
+          "unlockedDisplayName": "Junkrunner",
+          "unlockedIconId": "TROP008.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/bb40ad968b8b5f77b5cf7e1066eb64ab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Defeat Bakunin in less than 3 minutes",
+          "lockedDisplayName": "Just A Man",
+          "lockedIconId": "TROP007HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/a173f075cc2729ce0f8c8a6fe585cd85",
+          "name": "JustAMan",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Bakunin in less than 3 minutes",
+          "unlockedDisplayName": "Just A Man",
+          "unlockedIconId": "TROP007HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/b5eb1217616645e958e7136c53043941"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete \"My Friend\" without using any upgrades",
+          "lockedDisplayName": "Legacy Drivers",
+          "lockedIconId": "TROP009HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/8c655447d8d3f32c6119fb25fa8504a1",
+          "name": "LegacyDrivers",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete \"My Friend\" without using any upgrades",
+          "unlockedDisplayName": "Legacy Drivers",
+          "unlockedIconId": "TROP009HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/917255053e97a12f5ead83931d562f85"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Run 42 kilometers",
+          "lockedDisplayName": "Longrunner",
+          "lockedIconId": "TROP009.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/417356798fc314beebf5553ec1f2bbfb",
+          "name": "Longrunner",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Run 42 kilometers",
+          "unlockedDisplayName": "Longrunner",
+          "unlockedIconId": "TROP009.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/d7150beed7d6f6bd53f9a30a8940529c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 23 enemies in a row without dying",
+          "lockedDisplayName": "More than human",
+          "lockedIconId": "TROP029.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/309851640df0d11063547ada517e77f5",
+          "name": "MoreThanHuman",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 23 enemies in a row without dying",
+          "unlockedDisplayName": "More than human",
+          "unlockedIconId": "TROP029.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/bac87c049f316bdc7f5e40af66e43e8f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Force enemies to kill 4 of their allies using Overlord",
+          "lockedDisplayName": "Control freak",
+          "lockedIconId": "TROP013.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/191210cf2add3c6c3fb3c4f2be346aca",
+          "name": "Neuromancer",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Force enemies to kill 4 of their allies using Overlord",
+          "unlockedDisplayName": "Control freak",
+          "unlockedIconId": "TROP013.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/cf34b5826851f68d4caef912834c547d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete \"No Other Choice\" without killing any enemies (excluding Beacons)",
+          "lockedDisplayName": "Obedient Machine",
+          "lockedIconId": "TROP004HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/65f25bd682fd375cc4365293017949fa",
+          "name": "ObedientMachine",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete \"No Other Choice\" without killing any enemies (excluding Beacons)",
+          "unlockedDisplayName": "Obedient Machine",
+          "unlockedIconId": "TROP004HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/7681cfaa7e4a60fa21aa0f2b687dc5a0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all story items",
+          "lockedDisplayName": "One man's trash",
+          "lockedIconId": "TROP006.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/c2e22296b540fceaecffed700b635598",
+          "name": "OneMansTrash",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all story items",
+          "unlockedDisplayName": "One man's trash",
+          "unlockedIconId": "TROP006.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/5e33e6990004f9d8c52f96ce26303f34"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Stay Enraged for 20 seconds",
+          "lockedDisplayName": "One Of Those Days",
+          "lockedIconId": "TROP006HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/b29ed902ba17c5bd6d13b01e81448247",
+          "name": "OneOfThoseDays",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stay Enraged for 20 seconds",
+          "unlockedDisplayName": "One Of Those Days",
+          "unlockedIconId": "TROP006HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/f3c238143ec5db10efe01ab499d867c9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Decomission Tom",
+          "lockedDisplayName": "Out of order",
+          "lockedIconId": "TROP002.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/01c43cc35b51c12a38c078c281fe2484",
+          "name": "OutOfOrder",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Decomission Tom",
+          "unlockedDisplayName": "Out of order",
+          "unlockedIconId": "TROP002.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/17b7ddcef0edbda46f2d3cfa9e0eea9f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock your full potential!",
+          "lockedDisplayName": "Perfection",
+          "lockedIconId": "TROP031.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/51e2abd49ffff87dcb23e4ab943343b9",
+          "name": "Perfection",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock your full potential!",
+          "unlockedDisplayName": "Perfection",
+          "unlockedIconId": "TROP031.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/714555988b0cf3f22c4030d1f43b4068"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill a Splitter before it manages to split itself",
+          "lockedDisplayName": "Pre-empative strike",
+          "lockedIconId": "TROP023.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/d1aae33288cebc54b8468b32e9377afe",
+          "name": "PreempativeStrike",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill a Splitter before it manages to split itself",
+          "unlockedDisplayName": "Pre-empative strike",
+          "unlockedIconId": "TROP023.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/896fd9a4101953523d99583a03fbf6dc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fill up GR-SCP so that there are no empty slots left",
+          "lockedDisplayName": "Push it to the limit",
+          "lockedIconId": "TROP020.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/389a672707a3c9595ac036c07f99a859",
+          "name": "PushItToTheLimit",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fill up GR-SCP so that there are no empty slots left",
+          "unlockedDisplayName": "Push it to the limit",
+          "unlockedIconId": "TROP020.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/9fe5f375a3ad2909e11dcb7fdb4a6973"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a level without dying",
+          "lockedDisplayName": "R is for Running",
+          "lockedIconId": "TROP000.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/a716cef2e0a0d7255f11a7ffdaf76a7f",
+          "name": "RIsForRunning",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete a level without dying",
+          "unlockedDisplayName": "R is for Running",
+          "unlockedIconId": "TROP000.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/76a96e642625d8ea38f42049b2da9539"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Save the residents of Sector Five",
+          "lockedDisplayName": "Running out of breath",
+          "lockedIconId": "TROP024.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/7a7060eb7030f7633923515334e46ddb",
+          "name": "RunningOutOfBreath",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Save the residents of Sector Five",
+          "unlockedDisplayName": "Running out of breath",
+          "unlockedIconId": "TROP024.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/0541552123346d68e154911a47339c1a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use dash, wallrun, slide and gap jammer within 1 second",
+          "lockedDisplayName": "Running Wild",
+          "lockedIconId": "TROP032.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/476610f9b5a6c577e80ed0d868c98818",
+          "name": "RunningWild",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use dash, wallrun, slide and gap jammer within 1 second",
+          "unlockedDisplayName": "Running Wild",
+          "unlockedIconId": "TROP032.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/1b4c6a23602ab95792e0cf760eb19ef1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "TROP002HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/de1dc384d7164b2104b529b61fb85125",
+          "name": "Scrapped",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Golem",
+          "unlockedDisplayName": "Scrapped",
+          "unlockedIconId": "TROP002HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/1fb4facfa6966b1bac7f2282f1ae79d6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Fill up your Rage Bar just by deflecting projectiles (Deflect: Absorb upgrade required)",
+          "lockedDisplayName": "Sticks And Stones",
+          "lockedIconId": "TROP011HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/f77ca75ae3d34c7e0b40b3819394c4f3",
+          "name": "SticksAndStones",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fill up your Rage Bar just by deflecting projectiles (Deflect: Absorb upgrade required)",
+          "unlockedDisplayName": "Sticks And Stones",
+          "unlockedIconId": "TROP011HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/7ec6e6bae9c492150034365e1ac021de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Playing as Hel, kill 3 enemies with Surge during one jump",
+          "lockedDisplayName": "Strafing Run",
+          "lockedIconId": "TROP008HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/29d5127f76f836111299ee0e680b0cb4",
+          "name": "StrafingRun",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Playing as Hel, kill 3 enemies with Surge during one jump",
+          "unlockedDisplayName": "Strafing Run",
+          "unlockedIconId": "TROP008HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/50a0f0d5db8dcd574bcd1fc70e752a54"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 3 enemies at once with a falling Drone",
+          "lockedDisplayName": "Strike",
+          "lockedIconId": "TROP018.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/470f2bfe36517a690059c71710bad518",
+          "name": "Strike",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 3 enemies at once with a falling Drone",
+          "unlockedDisplayName": "Strike",
+          "unlockedIconId": "TROP018.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/8b7c54de18e833702f13eed466021633"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 5 enemies within 10 seconds using just your sword",
+          "lockedDisplayName": "Sword Runner",
+          "lockedIconId": "TROP021.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/0c5aee309d0c8318300587306576294a",
+          "name": "SwordRunner",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 5 enemies within 10 seconds using just your sword",
+          "unlockedDisplayName": "Sword Runner",
+          "unlockedIconId": "TROP021.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/d9f5286feaba344546c014d8056d340a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 30 enemies with projectiles reflected using your sword (Reflect module required)",
+          "lockedDisplayName": "Sword to a gunfight",
+          "lockedIconId": "TROP017.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/a8fa8a619fe49daeebc60db8d2f5316c",
+          "name": "SwordToAGunfight",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 30 enemies with projectiles reflected using your sword (Reflect module required)",
+          "unlockedDisplayName": "Sword to a gunfight",
+          "unlockedIconId": "TROP017.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/fd4c2762e3ef6cba9aa6f1d57cf68755"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 3 enemies with a single use of Blink",
+          "lockedDisplayName": "Triple A",
+          "lockedIconId": "TROP011.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/1c51f547c5096adf07b024b6fa555cbb",
+          "name": "TripleA",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 3 enemies with a single use of Blink",
+          "unlockedDisplayName": "Triple A",
+          "unlockedIconId": "TROP011.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/092f8121db652aa87e8fcd729ee8c990"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 3 enemies with a single use of Tempest",
+          "lockedDisplayName": "Unstoppable force",
+          "lockedIconId": "TROP014.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/bc871ba9965632115ce15c699db1a16f",
+          "name": "UnstoppableForce",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 3 enemies with a single use of Tempest",
+          "unlockedDisplayName": "Unstoppable force",
+          "unlockedIconId": "TROP014.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/1b155152bebf6044f3f2834ceb802d5f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete \"Down Below\" without using Surge on the enemies",
+          "lockedDisplayName": "Up Close And Personal",
+          "lockedIconId": "TROP010HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/dc6c6651ebaced002056c528fdd33f4d",
+          "name": "UpCloseAndPersonal",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete \"Down Below\" without using Surge on the enemies",
+          "unlockedDisplayName": "Up Close And Personal",
+          "unlockedIconId": "TROP010HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/90586b8b23438d55465ec5aee682d19a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 10 enemies in a row without using Sensory Boost",
+          "lockedDisplayName": "Upgrades not mandatory",
+          "lockedIconId": "TROP025.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/d6624bade52a3fcec1644684af48b21d",
+          "name": "UpgradesNotMandatory",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 10 enemies in a row without using Sensory Boost",
+          "unlockedDisplayName": "Upgrades not mandatory",
+          "unlockedIconId": "TROP025.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/88df9d25a34614fe3118f64267105aba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 74 enemies right after jumping off a wall",
+          "lockedDisplayName": "Wallrunner",
+          "lockedIconId": "TROP026.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/194e60c2f5b340605d98406ed42b2cdc",
+          "name": "Wallrunner",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 74 enemies right after jumping off a wall",
+          "unlockedDisplayName": "Wallrunner",
+          "unlockedIconId": "TROP026.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/6d096048ee7d0db930a17fa8da72ad22"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 3 enemies with a single use of Surge",
+          "lockedDisplayName": "Wave of mutilation",
+          "lockedIconId": "TROP012.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/bd1494953ec7ab1d7c198402b3cd35f6",
+          "name": "WaveOfMutilation",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 3 enemies with a single use of Surge",
+          "unlockedDisplayName": "Wave of mutilation",
+          "unlockedIconId": "TROP012.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/f6fb531971064796d1b917712cb79a07"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 1000 enemies",
+          "lockedDisplayName": "Where are my Keys?",
+          "lockedIconId": "TROP010.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/a6d8605421e1aa34fc581eadcc8851a8",
+          "name": "WhereAreMyKeys",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 1000 enemies",
+          "unlockedDisplayName": "Where are my Keys?",
+          "unlockedIconId": "TROP010.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/43f7777a393918cda994d7a204f4ae32"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "TROP001HELloc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/875033f6fc00fd29da9e981a57d4b75a",
+          "name": "WhereHeStood",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Commander Bakunin",
+          "unlockedDisplayName": "Where He Stood",
+          "unlockedIconId": "TROP001HEL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/c784453f33b63ad95d4033a37c143b5c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use 2 different special abilities within 10 seconds",
+          "lockedDisplayName": "Why not both",
+          "lockedIconId": "TROP022.0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/0e692651d1ad2591abdde76590719f6e",
+          "name": "WhyNotBoth",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use 2 different special abilities within 10 seconds",
+          "unlockedDisplayName": "Why not both",
+          "unlockedIconId": "TROP022.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b9e519677b414d768fda648c4c8b5123/95d0b9561be1464cb43bd029e94cf526/icons/f1a5b17b596c91b3f0d641ef5ea30eab"
+        }
+      }
+    ],
+    "namespace": "95d0b9561be1464cb43bd029e94cf526",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 45,
+    "total_product_xp": 1195
+  },
+  "app_name": "ea8df71f923649a193ab1c1fded7e1b3",
+  "app_title": "Ghostrunner",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "ea8df71f923649a193ab1c1fded7e1b3",
+      "asset_id": "ea8df71f923649a193ab1c1fded7e1b3",
+      "build_version": "42507",
+      "catalog_item_id": "1044c51716c4423e83da5818d289057e",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "95d0b9561be1464cb43bd029e94cf526",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567myKtwTv7asezeSt7hwkcjrjF",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2020-09-10T17:42:51.584Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/Ghostrunner/Saved/SaveGames/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "Ghostrunner"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "95d0b9561be1464cb43bd029e94cf526"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "extraLaunchOption_001_Args": {
+        "type": "STRING",
+        "value": "-dx12"
+      },
+      "extraLaunchOption_001_Name": {
+        "type": "STRING",
+        "value": "Ghostrunner DirectX 12"
+      }
+    },
+    "description": "Ghostrunner",
+    "developer": "505 Games",
+    "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2021-07-13T22:33:36.977Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "MtRainier Neon Pack DLC Audience",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "91cb3a59ebb54faebb41fe732af75a4f",
+        "entitlementType": "AUDIENCE",
+        "esrbGameRatingValue": "MATURE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "91cb3a59ebb54faebb41fe732af75a4f",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 404,
+            "md5": "ae7a2909804d96414b049264244c56c6",
+            "size": 58959,
+            "type": "ESRB",
+            "uploadedDate": "2020-12-11T01:52:47.499Z",
+            "url": "https://cdn1.epicgames.com/95d0b9561be1464cb43bd029e94cf526/item/ESRM_M17-842x404-ae7a2909804d96414b049264244c56c6.png",
+            "width": 842
+          }
+        ],
+        "lastModifiedDate": "2021-08-31T16:17:12.819Z",
+        "mainGameItem": {
+          "id": "1044c51716c4423e83da5818d289057e",
+          "namespace": "95d0b9561be1464cb43bd029e94cf526",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1044c51716c4423e83da5818d289057e",
+            "namespace": "95d0b9561be1464cb43bd029e94cf526",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "95d0b9561be1464cb43bd029e94cf526",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "MtRainier Neon Pack DLC Audience",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2020-11-30T23:43:21.967Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "MtRainierWinterDLCAudience",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "88fb094400584ab18074eed2305ae547",
+        "entitlementType": "AUDIENCE",
+        "esrbGameRatingValue": "MATURE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "88fb094400584ab18074eed2305ae547",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 404,
+            "md5": "ae7a2909804d96414b049264244c56c6",
+            "size": 58959,
+            "type": "ESRB",
+            "uploadedDate": "2020-12-11T01:52:47.499Z",
+            "url": "https://cdn1.epicgames.com/95d0b9561be1464cb43bd029e94cf526/item/ESRM_M17-842x404-ae7a2909804d96414b049264244c56c6.png",
+            "width": 842
+          }
+        ],
+        "lastModifiedDate": "2021-08-31T16:17:12.819Z",
+        "mainGameItem": {
+          "id": "1044c51716c4423e83da5818d289057e",
+          "namespace": "95d0b9561be1464cb43bd029e94cf526",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1044c51716c4423e83da5818d289057e",
+            "namespace": "95d0b9561be1464cb43bd029e94cf526",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "95d0b9561be1464cb43bd029e94cf526",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "MtRainierWinterDLCAudience",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2021-08-16T14:49:03.686Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "MtRainier Neon Pack 3 DLC Audience",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "b36b7a2b625b4fadb0fd52e91281c7b6",
+        "entitlementType": "AUDIENCE",
+        "esrbGameRatingValue": "MATURE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "b36b7a2b625b4fadb0fd52e91281c7b6",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 404,
+            "md5": "ae7a2909804d96414b049264244c56c6",
+            "size": 58959,
+            "type": "ESRB",
+            "uploadedDate": "2020-12-11T01:52:47.499Z",
+            "url": "https://cdn1.epicgames.com/95d0b9561be1464cb43bd029e94cf526/item/ESRM_M17-842x404-ae7a2909804d96414b049264244c56c6.png",
+            "width": 842
+          }
+        ],
+        "lastModifiedDate": "2022-06-16T19:57:46.883Z",
+        "mainGameItem": {
+          "id": "1044c51716c4423e83da5818d289057e",
+          "namespace": "95d0b9561be1464cb43bd029e94cf526",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1044c51716c4423e83da5818d289057e",
+            "namespace": "95d0b9561be1464cb43bd029e94cf526",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "95d0b9561be1464cb43bd029e94cf526",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "MtRainier Neon Pack 3 DLC Audience",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2021-02-05T03:05:28.761Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "MtRainier Metal Ox Pack DLC",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "e98974504a9f475684ba149dbf80991b",
+        "entitlementType": "AUDIENCE",
+        "esrbGameRatingValue": "MATURE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "e98974504a9f475684ba149dbf80991b",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 404,
+            "md5": "ae7a2909804d96414b049264244c56c6",
+            "size": 58959,
+            "type": "ESRB",
+            "uploadedDate": "2020-12-11T01:52:47.499Z",
+            "url": "https://cdn1.epicgames.com/95d0b9561be1464cb43bd029e94cf526/item/ESRM_M17-842x404-ae7a2909804d96414b049264244c56c6.png",
+            "width": 842
+          }
+        ],
+        "lastModifiedDate": "2021-08-31T16:17:12.819Z",
+        "longDescription": "MtRainier Metal Ox Pack DLC",
+        "mainGameItem": {
+          "id": "1044c51716c4423e83da5818d289057e",
+          "namespace": "95d0b9561be1464cb43bd029e94cf526",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1044c51716c4423e83da5818d289057e",
+            "namespace": "95d0b9561be1464cb43bd029e94cf526",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "95d0b9561be1464cb43bd029e94cf526",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "MtRainier Metal Ox Pack DLC",
+        "unsearchable": true
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "1044c51716c4423e83da5818d289057e",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "1044c51716c4423e83da5818d289057e",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1600,
+        "md5": "a7811e23904db375486535513d10412f",
+        "size": 580015,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2020-10-26T17:22:23.516Z",
+        "url": "https://cdn1.epicgames.com/95d0b9561be1464cb43bd029e94cf526/item/GR_Portrait_Offer_1200x1600-1200x1600-a7811e23904db375486535513d10412f.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1440,
+        "md5": "08987c0c3e1701ea6a7217ed5616922d",
+        "size": 942683,
+        "type": "DieselGameBox",
+        "uploadedDate": "2020-10-26T17:22:40.545Z",
+        "url": "https://cdn1.epicgames.com/95d0b9561be1464cb43bd029e94cf526/item/GR_Epic_Landscape_Offer2560x1440-2560x1440-08987c0c3e1701ea6a7217ed5616922d.jpg",
+        "width": 2560
+      }
+    ],
+    "lastModifiedDate": "2021-08-31T16:17:12.819Z",
+    "mainGameItemList": [],
+    "namespace": "95d0b9561be1464cb43bd029e94cf526",
+    "releaseInfo": [
+      {
+        "appId": "ea8df71f923649a193ab1c1fded7e1b3",
+        "dateAdded": "2020-09-10T00:00:00.000Z",
+        "id": "cf8ea665ab554c42ada1a19c2cf334bb",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Ghostrunner",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

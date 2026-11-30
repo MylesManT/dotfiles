@@ -1,0 +1,1763 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "59jf8f5",
+        "isBase": true,
+        "totalAchievements": 63,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Accomplish all game achievements.",
+          "lockedDisplayName": "Achievements Complete",
+          "lockedIconId": "63_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/99db9e3541c58aa6d143f045d5071bcf",
+          "name": "AchieveAllAchievement",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Accomplish all game achievements.",
+          "unlockedDisplayName": "Achievements Complete",
+          "unlockedIconId": "63.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/171474b865c7c648e91e332220313d3c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all Investigation Reports.",
+          "lockedDisplayName": "A Prodigy!",
+          "lockedIconId": "54_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/8dc29ddc382ba22af210642a1157c24d",
+          "name": "AcquireReportAll",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all Investigation Reports.",
+          "unlockedDisplayName": "A Prodigy!",
+          "unlockedIconId": "54.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/eb5f637c9cb31f822362436fc3ce9ca1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find an Investigation Report.",
+          "lockedDisplayName": "Reveal the Secret!",
+          "lockedIconId": "53_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/6d2a9a36eb25966fd5ca4bfd82465b3f",
+          "name": "AcquireReportFirst",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find an Investigation Report.",
+          "unlockedDisplayName": "Reveal the Secret!",
+          "unlockedIconId": "53.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/dff976bef0d0196b8390adea0a9cf097"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Ebirah's attack to deal six damage to an enemy in one go.",
+          "lockedDisplayName": "The One-Two Wonder",
+          "lockedIconId": "35_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/14a20692a2d23296228fdee05ee4fffe",
+          "name": "AttackEnemies6AtOnceWithEbirah",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Ebirah's attack to deal six damage to an enemy in one go.",
+          "unlockedDisplayName": "The One-Two Wonder",
+          "unlockedIconId": "35.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/efad6b5bb08bad29607fc7339e2075bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Minilla to strengthen a Muscashroom.",
+          "lockedDisplayName": "No Use for Muscle",
+          "lockedIconId": "47_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/9d30fdea2c07e346aea5a911c04e6221",
+          "name": "AttackMashflyWithMinilla",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Minilla to strengthen a Muscashroom.",
+          "unlockedDisplayName": "No Use for Muscle",
+          "unlockedIconId": "47.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/1cf877b8112f7aef7e2e5ee0c2af67bc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Destoroyah to attack over magma.",
+          "lockedDisplayName": "It Goes That Far?",
+          "lockedIconId": "43_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/ec99567ca105a54e5a63bb2132b371e2",
+          "name": "AttackOverMagmaWithDestroyah",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Destoroyah to attack over magma.",
+          "unlockedDisplayName": "It Goes That Far?",
+          "unlockedIconId": "43.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/6d86c4be476c66625e043f811df5a865"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Mothra (Larva) to knock back four targets simultaneously.",
+          "lockedDisplayName": "Fireworks",
+          "lockedIconId": "38_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/162eb1317c32acf96886c528b67535d7",
+          "name": "BlowAwayEnemies4WithMothraLarvaeSimultaneously",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Mothra (Larva) to knock back four targets simultaneously.",
+          "unlockedDisplayName": "Fireworks",
+          "unlockedIconId": "38.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/e6964fd8f6c5364cb640c607852a1850"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Hedorah to knock back four targets at once.",
+          "lockedDisplayName": "Dirty Fireworks",
+          "lockedIconId": "40_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/6619e3f656b3f574bfec0f63825e6560",
+          "name": "BlowAwayFourEnemiesSimultaneouslyWithHedora",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Hedorah to knock back four targets at once.",
+          "unlockedDisplayName": "Dirty Fireworks",
+          "unlockedIconId": "40.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/e0d6455115d2e69dd78b3c35ac6ef1f4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Minilla to double a gas tank's damage and attack.",
+          "lockedDisplayName": "Bomb Expert",
+          "lockedIconId": "41_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/5eb22a2ff1d70da9f9189389299b3687",
+          "name": "BoostBombAttackWithMinilla",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Minilla to double a gas tank's damage and attack.",
+          "unlockedDisplayName": "Bomb Expert",
+          "unlockedIconId": "41.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/4e1718e6da0feb40c347686a93747b0a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fall into magma after charging with a Rhinoceroom.",
+          "lockedDisplayName": "Reckless Rush",
+          "lockedIconId": "46_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/6ce8513a7846b260ffab2330b4917a1c",
+          "name": "ChargeIntoMagmaWithKabutoDake",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fall into magma after charging with a Rhinoceroom.",
+          "unlockedDisplayName": "Reckless Rush",
+          "unlockedIconId": "46.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/7b11cbce6f981eb961c81a13d4611d7c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear all stages with the best score.",
+          "lockedDisplayName": "Legendary Figure",
+          "lockedIconId": "52_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/2126ea4863402002aae19cdafe75eef5",
+          "name": "ClearAllStagesWithBestScore",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Clear all stages with the best score.",
+          "unlockedDisplayName": "Legendary Figure",
+          "unlockedIconId": "52.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/d3f66c6783f185b22e6193704ef89873"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear one area after earning 3 stars in all its stages.",
+          "lockedDisplayName": "Area Master",
+          "lockedIconId": "5_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/2d59c03824fa683bea40b94730d680d4",
+          "name": "ClearAreaByStar3",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear one area after earning 3 stars in all its stages.",
+          "unlockedDisplayName": "Area Master",
+          "unlockedIconId": "5.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/bc9142ec906e16f107cc43d03eb8e4ba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear all underside stages.",
+          "lockedDisplayName": "Space-Time Traveler",
+          "lockedIconId": "9_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/2effaa7190234ea515d75defd3b8dd7d",
+          "name": "ClearBackAll",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Clear all underside stages.",
+          "unlockedDisplayName": "Space-Time Traveler",
+          "unlockedIconId": "9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/d07f17298e8d05d7483dbbce4ce14982"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear half of all underside stages.",
+          "lockedDisplayName": "Unraveling the Mystery",
+          "lockedIconId": "8_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/d4d2dc0c506692df0152a6387e3346fb",
+          "name": "ClearBackHalf",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear half of all underside stages.",
+          "unlockedDisplayName": "Unraveling the Mystery",
+          "unlockedIconId": "8.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/fbd3e863747e855884e0f25331b88176"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear 100 stages.",
+          "lockedDisplayName": "Cleared 100 Stages!",
+          "lockedIconId": "3_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/c53e3719368e36281cfd6285b5b55255",
+          "name": "ClearStage100",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear 100 stages.",
+          "unlockedDisplayName": "Cleared 100 Stages!",
+          "unlockedIconId": "3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/4da030335940e9a4d4168383084eb1b5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear 200 stages.",
+          "lockedDisplayName": "Cleared 200 Stages!",
+          "lockedIconId": "4_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/a626dd79d51f38c757632c84c64e5faf",
+          "name": "ClearStage200",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear 200 stages.",
+          "unlockedDisplayName": "Cleared 200 Stages!",
+          "unlockedIconId": "4.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/f3ef5c2360e8cc8c9d716c02a33049e0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear 50 stages.",
+          "lockedDisplayName": "Cleared 50 Stages!",
+          "lockedIconId": "2_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/2358604c3a0f17ba8fb718f21785c8e9",
+          "name": "ClearStage50",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear 50 stages.",
+          "unlockedDisplayName": "Cleared 50 Stages!",
+          "unlockedIconId": "2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/cd4abe5875256143005c191c6bb23292"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear all stages.",
+          "lockedDisplayName": "World Master",
+          "lockedIconId": "6_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/011f2af0cd73554392e3ae8e5953d486",
+          "name": "ClearStageAll",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Clear all stages.",
+          "unlockedDisplayName": "World Master",
+          "unlockedIconId": "6.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/25f9c53589e1c7ed146b694f59de1dd1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear the first stage.",
+          "lockedDisplayName": "The First Mushroom Hunt",
+          "lockedIconId": "1_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/14383493b9d2a0087f9ad2484cb5e052",
+          "name": "ClearStageFirst",
+          "rarity": {
+            "percent": 96
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear the first stage.",
+          "unlockedDisplayName": "The First Mushroom Hunt",
+          "unlockedIconId": "1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/a613685546ac47c42799050dbac545d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear Story Mode.",
+          "lockedDisplayName": "To Save One Universe",
+          "lockedIconId": "55_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/c2f339fa73a56ed09eafc63f2439046a",
+          "name": "ClearStory",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Clear Story Mode.",
+          "unlockedDisplayName": "To Save One Universe",
+          "unlockedIconId": "55.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/f0e260ed1ae7228dff692c644b8820ec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Traverse magma with Anguirus.",
+          "lockedDisplayName": "Fearless",
+          "lockedIconId": "31_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/43f3d5e077b7f05de951b0c40df1405e",
+          "name": "CrossMagmaWithAnguirus",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Traverse magma with Anguirus.",
+          "unlockedDisplayName": "Fearless",
+          "unlockedIconId": "31.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/a1a9f0a38033c23aad4bcce2b2c84b11"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a Stagshroom to carry an ally over magma.",
+          "lockedDisplayName": "Pleasure Flight Full of Punishment",
+          "lockedIconId": "51_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/745f984c29c38db9de8592bf80db2886",
+          "name": "CrossMagmaWithKuwaganoko",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use a Stagshroom to carry an ally over magma.",
+          "unlockedDisplayName": "Pleasure Flight Full of Punishment",
+          "unlockedIconId": "51.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/7b7bf288374b6239e55c510fa474e6a5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Simultaneously destroy six separate nests with King Ghidorah.",
+          "lockedDisplayName": "The Exterminator",
+          "lockedIconId": "33_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/16e10d96c5b598e3cffab2522278de05",
+          "name": "DestroyNest6WithKingGhidorahAtOnce",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Simultaneously destroy six separate nests with King Ghidorah.",
+          "unlockedDisplayName": "The Exterminator",
+          "unlockedIconId": "33.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/9c08ec1b80a052b2ee865433d3fbcae5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy a nest using an attack from a Funguirus.",
+          "lockedDisplayName": "A Private Issue?",
+          "lockedIconId": "44_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/ea2013994bc0565484273836a7ad6267",
+          "name": "DestroyNestsWithMashuras",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroy a nest using an attack from a Funguirus.",
+          "unlockedDisplayName": "A Private Issue?",
+          "unlockedIconId": "44.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/e31c9dfd8ca0de0daf5447f8b96afe00"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a Mantroom to destroy two separate nests simultaneously.",
+          "lockedDisplayName": "Relationship Wrecker",
+          "lockedIconId": "50_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/87d3ba6fda115b15decdef78bf47ebea",
+          "name": "DestroyTwoNestsAtOnceWithKamakinoko",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use a Mantroom to destroy two separate nests simultaneously.",
+          "unlockedDisplayName": "Relationship Wrecker",
+          "unlockedIconId": "50.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/6764e0fa3d4e080fe887a1dcd710d6df"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Biollante to drop an enemy into magma.",
+          "lockedDisplayName": "Touch of Death",
+          "lockedIconId": "42_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/b9e58f9a41bd9f9cd900b4b10be0e7bc",
+          "name": "DropEnemiesIntoMagmaWithBiolante",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Biollante to drop an enemy into magma.",
+          "unlockedDisplayName": "Touch of Death",
+          "unlockedIconId": "42.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/877f091aa5b430d11cec386bb6507905"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create a stage.",
+          "lockedDisplayName": "Universe Creator",
+          "lockedIconId": "60_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/c34d874f2f061cafecba7bd83f38a325",
+          "name": "EditStageFirst",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Create a stage.",
+          "unlockedDisplayName": "Universe Creator",
+          "unlockedIconId": "60.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/81b40d4a286fbb0ce7cc7ab8c02ded9c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Encounter all enemy types.",
+          "lockedDisplayName": "Mushroom Expert",
+          "lockedIconId": "61_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/4d60f72d9e029f2899575cb65f0441bf",
+          "name": "EncounterAllEnemiesExceptBoss",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Encounter all enemy types.",
+          "unlockedDisplayName": "Mushroom Expert",
+          "unlockedIconId": "61.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/ca47be85c79e56da71f5395531d92118"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enter the first underside stage.",
+          "lockedDisplayName": "Parallel World",
+          "lockedIconId": "7_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/c4e43b0ac84c3350461edb42c8716447",
+          "name": "EnterBackFirst",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enter the first underside stage.",
+          "unlockedDisplayName": "Parallel World",
+          "unlockedIconId": "7.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/8d8bd752afd2543cd495a0b5c4630361"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Access Build Mode.",
+          "lockedDisplayName": "Beginnings of a New Universe",
+          "lockedIconId": "57_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/8346ccc699b17c750d43ce8205c5598b",
+          "name": "EnterStageEdit",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Access Build Mode.",
+          "unlockedDisplayName": "Beginnings of a New Universe",
+          "unlockedIconId": "57.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/4a3154a9801c3e2ed4e02865ca365aab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the first boss.",
+          "lockedDisplayName": "Giant Mushroom Hunter",
+          "lockedIconId": "16_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/6ab634b947dc91b6ec55ca66286c4389",
+          "name": "KillBoss1",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the first boss.",
+          "unlockedDisplayName": "Giant Mushroom Hunter",
+          "unlockedIconId": "16.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/ccf4c8c4ac5a3ade226c24830bb3e7fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the second boss.",
+          "lockedDisplayName": "Queen Bee Hunter",
+          "lockedIconId": "17_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/d2bbb1695ba3f35c89df1328e2f5ff7c",
+          "name": "KillBoss2",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the second boss.",
+          "unlockedDisplayName": "Queen Bee Hunter",
+          "unlockedIconId": "17.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/98be09a80288810328e400e0a79112c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the third boss.",
+          "lockedDisplayName": "Giant Dung Beetle Hunter",
+          "lockedIconId": "18_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/69a19487dbe9b32f756cb227b32d670d",
+          "name": "KillBoss3",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the third boss.",
+          "unlockedDisplayName": "Giant Dung Beetle Hunter",
+          "unlockedIconId": "18.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/2da86839cd67bfb873556749dbd82d24"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the fourth boss.",
+          "lockedDisplayName": "Giant Rhinoceros Beetle Hunter",
+          "lockedIconId": "19_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/66ab342e7b1df08f3419f791da5571b8",
+          "name": "KillBoss4",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the fourth boss.",
+          "unlockedDisplayName": "Giant Rhinoceros Beetle Hunter",
+          "unlockedIconId": "19.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/5de3eb1d609ecdd821ba9da926df256c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the fifth boss.",
+          "lockedDisplayName": "Giant Slug Hunter",
+          "lockedIconId": "20_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/1b639139fe7f4dc15cfb08ffde3e06a3",
+          "name": "KillBoss5",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the fifth boss.",
+          "unlockedDisplayName": "Giant Slug Hunter",
+          "unlockedIconId": "20.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/ccb5ba510ccac046e321163e5ebaf049"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat all bosses.",
+          "lockedDisplayName": "King Mushroom Hunter",
+          "lockedIconId": "21_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/474adee62a2532c4ec0cdf43248d155b",
+          "name": "KillBossAll",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat all bosses.",
+          "unlockedDisplayName": "King Mushroom Hunter",
+          "unlockedIconId": "21.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/24a9084b7517e2195cac5c369f287bcb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat an enemy using Mothra (Imago)'s attack.",
+          "lockedDisplayName": "Not What I Intended",
+          "lockedIconId": "39_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/3c7351e3b41370b30493e89b3021acd5",
+          "name": "KillEnemiesWithAdultMothraAttack",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat an enemy using Mothra (Imago)'s attack.",
+          "unlockedDisplayName": "Not What I Intended",
+          "unlockedIconId": "39.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/adb3f740ccae649c6a8cc0e0ce209c7e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a container to prevent an enemy from spawning.",
+          "lockedDisplayName": "Beware of Container Storage",
+          "lockedIconId": "26_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/19f96c708b94e212a051c9a770bc8071",
+          "name": "KillEnemyByContainerPopping",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use a container to prevent an enemy from spawning.",
+          "unlockedDisplayName": "Beware of Container Storage",
+          "unlockedIconId": "26.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/53cce4006375ecd76b647e2f94404cb4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat an enemy using an enemy's attack.",
+          "lockedDisplayName": "Battlefield Tactician",
+          "lockedIconId": "22_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/41b3e7770e52325bd589a181dc522837",
+          "name": "KillEnemyByEnemyAttack",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat an enemy using an enemy's attack.",
+          "unlockedDisplayName": "Battlefield Tactician",
+          "unlockedIconId": "22.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/4a07db747af403168bdf0c55772466b7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat an enemy by preventing it from spawning.",
+          "lockedDisplayName": "Empty Fort Strategy",
+          "lockedIconId": "23_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/07cecc529b1fdba1ecde9a6a3c3eda9a",
+          "name": "KillEnemyByFailedGrow",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat an enemy by preventing it from spawning.",
+          "unlockedDisplayName": "Empty Fort Strategy",
+          "unlockedIconId": "23.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/55e12faf00a6458062bbc546b4270f2b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use ice to prevent an enemy from spawning.",
+          "lockedDisplayName": "Ice Pillow",
+          "lockedIconId": "30_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/35cbd0564edc74595649a561cf01275a",
+          "name": "KillEnemyByIceCrushing",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use ice to prevent an enemy from spawning.",
+          "unlockedDisplayName": "Ice Pillow",
+          "unlockedIconId": "30.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/ba3ba4a4444afea6a6e3579e389ef901"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat an enemy by knocking back an ally.",
+          "lockedDisplayName": "Earned Through Sacrifice",
+          "lockedIconId": "24_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/c208fcb43f682c8a8227ab4e900415ca",
+          "name": "KillEnemyByPlayerKnockback",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat an enemy by knocking back an ally.",
+          "unlockedDisplayName": "Earned Through Sacrifice",
+          "unlockedIconId": "24.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/563b9a36609a304c5a192e344dc263e9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use an enemy's attack to trigger a gas tank explosion.",
+          "lockedDisplayName": "Bomb Maker",
+          "lockedIconId": "28_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/1f8a40b016ec0c453ac5f1c98189f96d",
+          "name": "LaunchBombAtEnemyAttack",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use an enemy's attack to trigger a gas tank explosion.",
+          "unlockedDisplayName": "Bomb Maker",
+          "unlockedIconId": "28.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/f8df913e1f3957614cb928f12476812c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use an enemy spawning to trigger a gas tank explosion.",
+          "lockedDisplayName": "The New Time Bomb",
+          "lockedIconId": "27_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/d3177a4ce1f1379b688198428d667228",
+          "name": "LaunchBombAtSpawn",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use an enemy spawning to trigger a gas tank explosion.",
+          "unlockedDisplayName": "The New Time Bomb",
+          "unlockedIconId": "27.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/6fea85a7a96fec502bbe287ff4942ee9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Mechagodzilla's attack to trigger a gas tank explosion on the other side of magma.",
+          "lockedDisplayName": "Steel Sniper",
+          "lockedIconId": "36_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/d8dd603f153408454bca4e5e9cac8a4b",
+          "name": "LaunchBombOverMagmaWithMechagodzilla",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Mechagodzilla's attack to trigger a gas tank explosion on the other side of magma.",
+          "unlockedDisplayName": "Steel Sniper",
+          "unlockedIconId": "36.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/e362e28eb60067964688b11935da7c5c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a Fungalbee's attack to trigger a gas tank explosion.",
+          "lockedDisplayName": "Bomb Accomplice",
+          "lockedIconId": "45_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/20edd842b5ca0094178641f506a13a97",
+          "name": "LaunchBombUsingMashubiAttack",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use a Fungalbee's attack to trigger a gas tank explosion.",
+          "unlockedDisplayName": "Bomb Accomplice",
+          "unlockedIconId": "45.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/d83fcf09e3e08375ae2726a49f821855"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use poison to trigger a gas tank explosion.",
+          "lockedDisplayName": "Bomb Wizard",
+          "lockedIconId": "29_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/85ca21494d680f21faaa837a7db2adad",
+          "name": "LaunchBombWithPoison",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use poison to trigger a gas tank explosion.",
+          "unlockedDisplayName": "Bomb Wizard",
+          "unlockedIconId": "29.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/ad41a0c7c9a121240506855e1ca26048"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Send a like to another player's stage.",
+          "lockedDisplayName": "World Aficionado",
+          "lockedIconId": "59_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/90fefc2fbb83739547b66fc228f63db3",
+          "name": "LikeEveryoneStage",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Send a like to another player's stage.",
+          "unlockedDisplayName": "World Aficionado",
+          "unlockedIconId": "59.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/4924ac061cd7fa3c63c75d0b446de0d3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make King Ghidorah (Egg) invulnerable and knock it back to damage an enemy.",
+          "lockedDisplayName": "Treat the Cutie to a Trip",
+          "lockedIconId": "34_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/5daa611b7cf73e3e605c21fee1645741",
+          "name": "MakeInvincibleKingGhidorahEggAndPushEnemies",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make King Ghidorah (Egg) invulnerable and knock it back to damage an enemy.",
+          "unlockedDisplayName": "Treat the Cutie to a Trip",
+          "unlockedIconId": "34.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/26173fdf913b024de47d196e55412d88"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make Mothra (Egg) invulnerable and use it to prevent spawning.",
+          "lockedDisplayName": "Spartan Schooling",
+          "lockedIconId": "37_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/d2317c1753907b2f87a67a24c195c8d1",
+          "name": "MakeInvincibleMothraEggAndCrushEnemiesWithIt",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make Mothra (Egg) invulnerable and use it to prevent spawning.",
+          "unlockedDisplayName": "Spartan Schooling",
+          "unlockedIconId": "37.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/eac9df184b1e4c070294287b9c678cac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Move an ally using a Dungshroom's attack.",
+          "lockedDisplayName": "The Wafting Stink of Mushrooms",
+          "lockedIconId": "48_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/711820867004ba9a61e152711de98a43",
+          "name": "MoveAlliesWithKinokorogashi",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Move an ally using a Dungshroom's attack.",
+          "unlockedDisplayName": "The Wafting Stink of Mushrooms",
+          "unlockedIconId": "48.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/15525898e913b3bd204b6814658dffb5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain all monsters.",
+          "lockedDisplayName": "Monster Expert",
+          "lockedIconId": "15_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/356032fbd6898932d6448777563791e4",
+          "name": "ObtainMonsterAll",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Obtain all monsters.",
+          "unlockedDisplayName": "Monster Expert",
+          "unlockedIconId": "15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/ab0bdf0ba24808a6bc45afa254ba0cbd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain a monster for the first time.",
+          "lockedDisplayName": "Rookie Monster Collector",
+          "lockedIconId": "14_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/c51eef62123d97f8362d111ab43f1779",
+          "name": "ObtainMonsterFirst",
+          "rarity": {
+            "percent": 63
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Obtain a monster for the first time.",
+          "unlockedDisplayName": "Rookie Monster Collector",
+          "unlockedIconId": "14.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/b8de54ce95e06ff883f3d2cc3a8f5d53"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 3 stars in 100 stages.",
+          "lockedDisplayName": "Completed 100 Stages",
+          "lockedIconId": "11_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/a02c87eb9bd0ac3d3edd29965c3e9675",
+          "name": "ObtainStar3OnStage100",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 3 stars in 100 stages.",
+          "unlockedDisplayName": "Completed 100 Stages",
+          "unlockedIconId": "11.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/99a725c9df4d0b87b156ed7e9c517dd5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 3 stars in 200 stages.",
+          "lockedDisplayName": "Completed 200 Stages",
+          "lockedIconId": "12_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/529727802d71b37ffadce1369bd35c69",
+          "name": "ObtainStar3OnStage200",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn 3 stars in 200 stages.",
+          "unlockedDisplayName": "Completed 200 Stages",
+          "unlockedIconId": "12.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/75401e46101a506d7ce932f3a34e5611"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 3 stars in 50 stages.",
+          "lockedDisplayName": "Completed 50 Stages",
+          "lockedIconId": "10_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/cb914bc277dd0f9818e2042fea268f67",
+          "name": "ObtainStar3OnStage50",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 3 stars in 50 stages.",
+          "unlockedDisplayName": "Completed 50 Stages",
+          "unlockedIconId": "10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/714b220c836fdb28b8ee706e7b6c7cbe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 3 stars in all stages.",
+          "lockedDisplayName": "Godzilla Voxel Wars Champion",
+          "lockedIconId": "13_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/017eb488cc4089950b317a9a93953941",
+          "name": "ObtainStar3OnStageAll",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn 3 stars in all stages.",
+          "unlockedDisplayName": "Godzilla Voxel Wars Champion",
+          "unlockedIconId": "13.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/3bc69ce4139733a4b8b7473dbfbd3877"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play another player's stage.",
+          "lockedDisplayName": "Battle in Another Universe",
+          "lockedIconId": "58_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/22c958897c297b143203244fcbd11a7a",
+          "name": "PlayEveryoneStage",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play another player's stage.",
+          "unlockedDisplayName": "Battle in Another Universe",
+          "unlockedIconId": "58.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/ed30b831a20a704c8e041cd07ddf0463"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play the game for 20 hours.",
+          "lockedDisplayName": "A Paragon of Fandom",
+          "lockedIconId": "56_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/4029a224d5a0d21b1949ab057d22a6a9",
+          "name": "PlayGameForHours20",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play the game for 20 hours.",
+          "unlockedDisplayName": "A Paragon of Fandom",
+          "unlockedIconId": "56.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/93ddb3e7b78206394ad0316ca3b4feaf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Prevent a Slugshroom from splitting apart.",
+          "lockedDisplayName": "Giant Jam",
+          "lockedIconId": "49_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/e74e4332ea0d9928c32c6940d4c8c7b6",
+          "name": "PreventNamenokoFromSplitting",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Prevent a Slugshroom from splitting apart.",
+          "unlockedDisplayName": "Giant Jam",
+          "unlockedIconId": "49.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/807e4932e1fe5da209f07cc40d2b9c91"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Summon at least six times in one turn.",
+          "lockedDisplayName": "Summoning Festival",
+          "lockedIconId": "25_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/d56850506e7432b836affe14e8d3f6d1",
+          "name": "SummonMonster6InTurn1",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Summon at least six times in one turn.",
+          "unlockedDisplayName": "Summoning Festival",
+          "unlockedIconId": "25.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/4489dd87475bd131b47c082c40695116"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Rodan to carry an ally over magma.",
+          "lockedDisplayName": "Pleasure Flight",
+          "lockedIconId": "32_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/9195d92fbdcc3b38167f53e13e4b4d97",
+          "name": "TransportAlliesOverMagmaWithRadon",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Rodan to carry an ally over magma.",
+          "unlockedDisplayName": "Pleasure Flight",
+          "unlockedIconId": "32.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/805d50a01353de2d130409cc87e6fc5b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all edit functions.",
+          "lockedDisplayName": "The Alpha and Omega",
+          "lockedIconId": "62_gray.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/21444ee7b67c661f537462487213900f",
+          "name": "UnlockAllEditActor",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all edit functions.",
+          "unlockedDisplayName": "The Alpha and Omega",
+          "unlockedIconId": "62.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/8d0c5b1ea9254d57afd4460c6c5de7de/8549e5bffe744f67933bf4f8689030c4/icons/57ad9162a860658cb5bc6fc75a5cb9b0"
+        }
+      }
+    ],
+    "namespace": "8549e5bffe744f67933bf4f8689030c4",
+    "platinum_rarity": {
+      "percent": 0.3
+    },
+    "total_achievements": 63,
+    "total_product_xp": 1000
+  },
+  "app_name": "1fb35ad93dd64570a1a8b08525ea83de",
+  "app_title": "Godzilla Voxel Wars",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "1fb35ad93dd64570a1a8b08525ea83de",
+      "asset_id": "1fb35ad93dd64570a1a8b08525ea83de",
+      "build_version": "windows.1.0.5",
+      "catalog_item_id": "f7becae664cb4b31a3ed0dfec999b897",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "12f0a9a65a9a4c2f9bd0999b2372da1a"
+      },
+      "namespace": "8549e5bffe744f67933bf4f8689030c4",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567q88J0zgltorFJNVBykOmv3nO",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-08-16T03:44:06.134Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "*.sav"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/nukenin/voxelgodzilla/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/nukenin/voxelgodzilla/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "GodzillaWarsR8qt3"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "9"
+      }
+    },
+    "description": "\u300c\u982d\u8133\u3067\u6226\u3048\uff01\u96e3\u6613\u5ea6G(\u30b4\u30b8\u30e9)\u7d1a \u672c\u683c\u30bf\u30fc\u30f3\u5236\u30b9\u30c8\u30e9\u30c6\u30b8\u30fc\uff01\u300d\n\u30b4\u30b8\u30e9\u3001\u30e2\u30b9\u30e9\u3001\u30ad\u30f3\u30b0\u30ae\u30c9\u30e9\u305f\u3061\u304c8\u30de\u30b9\u00d78\u30de\u30b9\u306e\u76e4\u4e0a\u3092\u5927\u66b4\u308c\uff01\n\u6771\u5b9d\u602a\u7363\u3092\u64cd\u4f5c\u3057\u3066\u30ad\u30ce\u30b3\u602a\u7363\u300e\u30de\u30c3\u30b7\u30e5\u300f\u306e\u4fb5\u7565\u304b\u3089\u5730\u7403\u3092\u6551\u3048\uff01\n\u30af\u30ea\u30a2\u6642\u306e\u723d\u5feb\u611f\u304c\u30af\u30bb\u306b\u306a\u308b\u3001\u30b9\u30c8\u30e9\u30c6\u30b8\u30fc\u00d7\u30d1\u30ba\u30eb\u30b2\u30fc\u30e0\u3002",
+    "developer": "TOHO CO.,LTD.",
+    "developerId": "o-vxx4hjhsek5qubtwzdkqsvscze98sw",
+    "endOfSupport": false,
+    "entitlementName": "f7becae664cb4b31a3ed0dfec999b897",
+    "entitlementType": "EXECUTABLE",
+    "id": "f7becae664cb4b31a3ed0dfec999b897",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Godzilla Voxel Wars Offer",
+        "height": 1440,
+        "md5": "33151552cb2763a2755fc27380cd5c49",
+        "size": 1641484,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-10-19T01:08:00.832Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/8d0c5b1ea9254d57afd4460c6c5de7de/godzilla-voxel-wars-mm0xy.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Godzilla Voxel Wars Offer",
+        "height": 1600,
+        "md5": "efefff3b2fee03d3b4ddc54233fb4614",
+        "size": 901679,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-10-19T01:07:34.884Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/8d0c5b1ea9254d57afd4460c6c5de7de/godzilla-voxel-wars-1guzt.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-11-05T02:49:17.102Z",
+    "mainGameItemList": [],
+    "namespace": "8549e5bffe744f67933bf4f8689030c4",
+    "releaseInfo": [
+      {
+        "appId": "1fb35ad93dd64570a1a8b08525ea83de",
+        "id": "fa1678fd5a734b84813a79f9d552ecf0",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Godzilla Voxel Wars",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "6479b9633f9745ffbaa627b876a3f5f1"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,13 @@
+2026-11-22 01:25:57.932 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-22 01:25:57.956 [warning] Creation of workbench contribution 'workbench.contrib.agentHostChatDebug' took 26ms.
+2026-11-22 01:25:57.988 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-11-22 01:25:58.410 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-11-22 01:25:58.698 [info] Started local extension host with pid 443673.
+2026-11-22 01:25:58.829 [info] [AgentHost:renderer] Protocol connection established; clientId=a1faea2f-8d3a-4b03-bbef-e95b4a9f221a
+2026-11-22 01:25:59.813 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-22 01:26:01.557 [info] Auto updating outdated extensions. docker.docker
+2026-11-22 01:26:01.724 [info] [AgentHost] Authenticating for resource: https://api.github.com
+2026-11-22 01:26:01.747 [info] [AgentHost] Authenticating for resource: https://api.github.com/repos
+2026-11-22 01:26:01.903 [info] [perf] Render performance baseline is 53ms
+2026-11-22 01:26:04.814 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-22 01:26:12.792 [error] [text file model] handleSaveError(2) - exit - resulted in a save error: Error: Unable to write file '/usr/local/bin/set_games.sh' (NoPermissions (FileSystemError): Error: EACCES: permission denied, open '/usr/local/bin/set_games.sh') file:///usr/local/bin/set_games.sh

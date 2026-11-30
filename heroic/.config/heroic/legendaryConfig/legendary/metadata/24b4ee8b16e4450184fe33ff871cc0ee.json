@@ -1,0 +1,916 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8e1adp7",
+        "isBase": true,
+        "totalAchievements": 15,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Big Tony (Campaign only)",
+          "lockedDisplayName": "Here Comes a New Challenger",
+          "lockedIconId": "1_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/2421ac3c4ab60e22fefcbcbe6fd46656",
+          "name": "ACHIEVEMENT_5_01",
+          "rarity": {
+            "percent": 70
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat Big Tony (Campaign only)",
+          "unlockedDisplayName": "Here Comes a New Challenger",
+          "unlockedIconId": "1_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/26f38219bf6ae9f488c8a061166b4743"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat an enemy Tech from more than 100m away (Campaign only)",
+          "lockedDisplayName": "Sniped",
+          "lockedIconId": "2_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/b2dab5c178fd0494ccd2d64240b4712d",
+          "name": "ACHIEVEMENT_5_02",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat an enemy Tech from more than 100m away (Campaign only)",
+          "unlockedDisplayName": "Sniped",
+          "unlockedIconId": "2_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/117b49b30e0b96d38a9af66dabc5d8cf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach a land speed of over 322 km/h for at least 5 seconds (Campaign only)",
+          "lockedDisplayName": "Speed Demon",
+          "lockedIconId": "3_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/ce17f9a4d9b79c4d523bbcde260a0bde",
+          "name": "ACHIEVEMENT_5_03",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reach a land speed of over 322 km/h for at least 5 seconds (Campaign only)",
+          "unlockedDisplayName": "Speed Demon",
+          "unlockedIconId": "3_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/969aba53e8a1df872cd3521c305e3b79"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reattach 10 blocks that have recently fallen off your Tech due to enemy fire (Campaign only)",
+          "lockedDisplayName": "Combat Mechanic",
+          "lockedIconId": "4_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/0ad55f363564472e7a63277243a89ce1",
+          "name": "ACHIEVEMENT_5_04",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reattach 10 blocks that have recently fallen off your Tech due to enemy fire (Campaign only)",
+          "unlockedDisplayName": "Combat Mechanic",
+          "unlockedIconId": "4_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/033bc407ae25f1237f069b5a37db73b9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Lift an enemy off the ground with a digger scoop (Campaign only)",
+          "lockedDisplayName": "Flipping Brilliant!",
+          "lockedIconId": "5_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/ccb6f66ebc32eeba9068071802bd96b8",
+          "name": "ACHIEVEMENT_5_05",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Lift an enemy off the ground with a digger scoop (Campaign only)",
+          "unlockedDisplayName": "Flipping Brilliant!",
+          "unlockedIconId": "5_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/2ce1e080191b5d9c5997ff918073c442"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Build a Tech that contains 50 different types of block (Campaign only)",
+          "lockedDisplayName": "Chock-a-Block",
+          "lockedIconId": "6_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/6c81b8fc15361964dea195a6f4ee2e8c",
+          "name": "ACHIEVEMENT_5_06",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Build a Tech that contains 50 different types of block (Campaign only)",
+          "unlockedDisplayName": "Chock-a-Block",
+          "unlockedIconId": "6_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/3a4c398712ae632b06e6db1162018f3e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve unpowered flight for 500m (Campaign only)",
+          "lockedDisplayName": "Falling with Style",
+          "lockedIconId": "7_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/e26eab9fc5fd880081e5394bfee0b8e1",
+          "name": "ACHIEVEMENT_5_07",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Achieve unpowered flight for 500m (Campaign only)",
+          "unlockedDisplayName": "Falling with Style",
+          "unlockedIconId": "7_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/18becb2450374d3958dc4bb9f8029e1d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat an enemy Tech that is worth at least 20,000 BB more than your Tech (Campaign only)",
+          "lockedDisplayName": "David vs Goliath",
+          "lockedIconId": "8_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/fe014f6923b6f19d88c167e32682fe77",
+          "name": "ACHIEVEMENT_5_08",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat an enemy Tech that is worth at least 20,000 BB more than your Tech (Campaign only)",
+          "unlockedDisplayName": "David vs Goliath",
+          "unlockedIconId": "8_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/fa740e3780bf77bd04ae0ecc053786d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover a mysterious alien biome (Campaign only)",
+          "lockedDisplayName": "Another World",
+          "lockedIconId": "9_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/9e3b2c1be95c3bd23dcc2e71eb2801ea",
+          "name": "ACHIEVEMENT_5_09",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Discover a mysterious alien biome (Campaign only)",
+          "unlockedDisplayName": "Another World",
+          "unlockedIconId": "9_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/f78ec12e823120e69a06dd530af700f2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Trader Troll in under 15 minutes played (Campaign only)",
+          "lockedDisplayName": "Whack-A-Troll",
+          "lockedIconId": "10_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/e82c816831ec0661d40fb7da99c5c4d6",
+          "name": "ACHIEVEMENT_5_10",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat the Trader Troll in under 15 minutes played (Campaign only)",
+          "unlockedDisplayName": "Whack-A-Troll",
+          "unlockedIconId": "10_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/491a6b620217a40d5d7461178c1c0b6e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a Gauntlet track without touching the ground or any scenery. No hover pads allowed!",
+          "lockedDisplayName": "Aerobatics Is Easy",
+          "lockedIconId": "11_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/c6d7fa7d2cec8cd104feb980ad8bb810",
+          "name": "ACHIEVEMENT_5_11",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Finish a Gauntlet track without touching the ground or any scenery. No hover pads allowed!",
+          "unlockedDisplayName": "Aerobatics Is Easy",
+          "unlockedIconId": "11_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/d2c8f1a3fe190cfdabee7a7e07b79f38"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Craft at least one Payload Terminal from each corporation in one playthrough (Campaign only)",
+          "lockedDisplayName": "Factorius!",
+          "lockedIconId": "12_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/2e5cbfdee38441717352c9262162e0e7",
+          "name": "ACHIEVEMENT_5_12",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Craft at least one Payload Terminal from each corporation in one playthrough (Campaign only)",
+          "unlockedDisplayName": "Factorius!",
+          "unlockedIconId": "12_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/17859e475a348979ed8dafbfa54c6ad3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Acquire all Corporation Licenses in one playthrough (Campaign only)",
+          "lockedDisplayName": "Licensed to Drill",
+          "lockedIconId": "13_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/2d1e9b028799257543102299a240cca8",
+          "name": "ACHIEVEMENT_5_13",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Acquire all Corporation Licenses in one playthrough (Campaign only)",
+          "unlockedDisplayName": "Licensed to Drill",
+          "unlockedIconId": "13_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/85fae75febcc5bcf9bd53c06cb476bdd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 65,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Max out all Corporation Licenses in one playthrough (Campaign only)",
+          "lockedDisplayName": "Push It To The Limit",
+          "lockedIconId": "14_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/a53777ff837a921fcb83def9c0609d89",
+          "name": "ACHIEVEMENT_5_14",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Max out all Corporation Licenses in one playthrough (Campaign only)",
+          "unlockedDisplayName": "Push It To The Limit",
+          "unlockedIconId": "14_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/32e6ddaf3244076dffc5cf5d56b4b125"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have at least 1,000,000 Block Bucks in your possession (Campaign only)",
+          "lockedDisplayName": "Show Me The Monies",
+          "lockedIconId": "15_locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/cd2a738d419f36b0848807982853f055",
+          "name": "ACHIEVEMENT_5_15",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Have at least 1,000,000 Block Bucks in your possession (Campaign only)",
+          "unlockedDisplayName": "Show Me The Monies",
+          "unlockedIconId": "15_unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/6e13abedd200415e9622043791acf055/96830aff053e404c808a54300c941e57/icons/d55e920e7666fdee2a55df8ed7ed8971"
+        }
+      }
+    ],
+    "namespace": "96830aff053e404c808a54300c941e57",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 15,
+    "total_product_xp": 1000
+  },
+  "app_name": "24b4ee8b16e4450184fe33ff871cc0ee",
+  "app_title": "TerraTech",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "24b4ee8b16e4450184fe33ff871cc0ee",
+      "asset_id": "24b4ee8b16e4450184fe33ff871cc0ee",
+      "build_version": "1.6.7.1-Win64",
+      "catalog_item_id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "1936f35bf51446bbaf23fd853514e329",
+        "update_type": "PATCH"
+      },
+      "namespace": "96830aff053e404c808a54300c941e57",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567RWqDxenyfcgEYbUsdXGRDJWZ",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-12-17T11:58:16.222Z",
+    "customAttributes": {
+      "CloudExcludeList": {
+        "type": "STRING",
+        "value": "announcementBanners.bin,announcements.bin"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{UserDir}/My Games/TerraTech/{EpicID}/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserDir}/Library/Application Support/TerraTech/{EpicID}/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "TerraTechLFsrk"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "2000"
+      }
+    },
+    "description": "TerraTech",
+    "developer": "Mythwright",
+    "developerId": "o-qnq3rv8k67w2bvhlxdgd6kqhk95evv",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-12-17T11:58:16.220Z",
+        "description": "TerraTech - To the Stars Pack",
+        "developer": "Mythwright",
+        "developerId": "o-qnq3rv8k67w2bvhlxdgd6kqhk95evv",
+        "endOfSupport": false,
+        "entitlementName": "3276985b16a34e6d8210f503de9cf338",
+        "entitlementType": "EXECUTABLE",
+        "id": "3276985b16a34e6d8210f503de9cf338",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "TerraTech TerraTech - To the Stars Pack Offer",
+            "height": 1440,
+            "md5": "f4b380c613405894cd2a0fb4d117452e",
+            "size": 2395179,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-05-15T09:19:55.103Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-26xq8.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download TerraTech TerraTech - To the Stars Pack Offer",
+            "height": 1600,
+            "md5": "632e9a0eac57cddb25c9e68ae2560d64",
+            "size": 1400179,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-05-15T09:19:54.372Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-zgk22.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-04-22T18:19:40.370Z",
+        "mainGameItem": {
+          "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+          "namespace": "96830aff053e404c808a54300c941e57",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+            "namespace": "96830aff053e404c808a54300c941e57",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "96830aff053e404c808a54300c941e57",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "TerraTech - To the Stars Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-12-17T11:58:16.221Z",
+        "description": "TerraTech - Warriors of Future Past Pack",
+        "developer": "Mythwright",
+        "developerId": "o-qnq3rv8k67w2bvhlxdgd6kqhk95evv",
+        "endOfSupport": false,
+        "entitlementName": "6800e0c150f74d839be414cf88799a41",
+        "entitlementType": "EXECUTABLE",
+        "id": "6800e0c150f74d839be414cf88799a41",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "TerraTech TerraTech - Warriors of Future Past Pack Offer",
+            "height": 1440,
+            "md5": "ec3f48e1c29c947a2d681c2077d3142a",
+            "size": 2894018,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-05-15T09:22:28.348Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-1bj1g.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download TerraTech TerraTech - Warriors of Future Past Pack Offer",
+            "height": 1600,
+            "md5": "e9ece3ba0b3da04fcbe1e27fb5cf3810",
+            "size": 1448691,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-05-15T09:22:28.595Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-1ey58.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-04-22T18:19:40.376Z",
+        "mainGameItem": {
+          "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+          "namespace": "96830aff053e404c808a54300c941e57",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+            "namespace": "96830aff053e404c808a54300c941e57",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "96830aff053e404c808a54300c941e57",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "TerraTech - Warriors of Future Past Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-12-17T11:58:16.218Z",
+        "description": "TerraTech - Fantabulous Contraptions Pack",
+        "developer": "Mythwright",
+        "developerId": "o-qnq3rv8k67w2bvhlxdgd6kqhk95evv",
+        "endOfSupport": false,
+        "entitlementName": "1a4f1857e63c4985bbcead8c19ae88d7",
+        "entitlementType": "EXECUTABLE",
+        "id": "1a4f1857e63c4985bbcead8c19ae88d7",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "TerraTech TerraTech - Fantabulous Contraptions Pack Offer",
+            "height": 1440,
+            "md5": "01e91705d516b0435c7bcf96f1c98ceb",
+            "size": 2850484,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-05-15T09:24:19.947Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-17fm1.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download TerraTech TerraTech - Fantabulous Contraptions Pack Offer",
+            "height": 1600,
+            "md5": "5394f57278bea2fb9f26c45508b6c31f",
+            "size": 1657319,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-05-15T09:24:20.211Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-14x7s.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-04-22T18:19:40.371Z",
+        "mainGameItem": {
+          "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+          "namespace": "96830aff053e404c808a54300c941e57",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+            "namespace": "96830aff053e404c808a54300c941e57",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "96830aff053e404c808a54300c941e57",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "TerraTech - Fantabulous Contraptions Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-12-17T11:58:16.221Z",
+        "customAttributes": {},
+        "description": "TerraTech - GSO skin Pack",
+        "developer": "Mythwright",
+        "developerId": "o-qnq3rv8k67w2bvhlxdgd6kqhk95evv",
+        "endOfSupport": false,
+        "entitlementName": "712674d1db2f4050b39a6ce7507ecd0e",
+        "entitlementType": "EXECUTABLE",
+        "id": "712674d1db2f4050b39a6ce7507ecd0e",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "TerraTech TerraTech - GSO skin Pack Offer",
+            "height": 1440,
+            "md5": "2262295a782316279b0333554e271a2b",
+            "size": 3296864,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-05-16T09:15:28.649Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-14gov.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download TerraTech TerraTech - GSO skin Pack Offer",
+            "height": 1600,
+            "md5": "0ac39cdce7049ee239cb0defb8a10511",
+            "size": 1869298,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-05-16T09:15:22.681Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-12o0f.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-04-22T18:19:40.372Z",
+        "mainGameItem": {
+          "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+          "namespace": "96830aff053e404c808a54300c941e57",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+            "namespace": "96830aff053e404c808a54300c941e57",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "96830aff053e404c808a54300c941e57",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "TerraTech - GSO skin Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-12-17T11:58:16.224Z",
+        "description": "TerraTech: R&D Labs",
+        "developer": "Mythwright",
+        "developerId": "o-qnq3rv8k67w2bvhlxdgd6kqhk95evv",
+        "endOfSupport": false,
+        "entitlementName": "fb6a6f217ffe42b49e6a2d1bc2b9159f",
+        "entitlementType": "EXECUTABLE",
+        "id": "fb6a6f217ffe42b49e6a2d1bc2b9159f",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "TerraTech TerraTech: R&D Labs Offer",
+            "height": 1440,
+            "md5": "b24dcb1a37a09ded3947e7ec53b5a29c",
+            "size": 4049466,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-05-15T09:07:03.803Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-x2z5d.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download TerraTech TerraTech: R&D Labs Offer",
+            "height": 1600,
+            "md5": "f10453f3b5c6b471ab5ae2d521ddfcee",
+            "size": 1933115,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-05-15T09:07:03.040Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-7hbxb.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-04-22T18:19:40.373Z",
+        "mainGameItem": {
+          "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+          "namespace": "96830aff053e404c808a54300c941e57",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+            "namespace": "96830aff053e404c808a54300c941e57",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "96830aff053e404c808a54300c941e57",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "TerraTech: R&D Labs",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-12-17T11:58:16.219Z",
+        "description": "TerraTech - Falcon Genesis Skin Pack",
+        "developer": "Mythwright",
+        "developerId": "o-qnq3rv8k67w2bvhlxdgd6kqhk95evv",
+        "endOfSupport": false,
+        "entitlementName": "26e5742d90964cb09238a631a5b21887",
+        "entitlementType": "EXECUTABLE",
+        "id": "26e5742d90964cb09238a631a5b21887",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "TerraTech TerraTech - Falcon Genesis Skin Pack Offer",
+            "height": 1440,
+            "md5": "7f68358321313184ec5d8e9d65ae8144",
+            "size": 2986109,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-05-15T09:17:23.867Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-ll474.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download TerraTech TerraTech - Falcon Genesis Skin Pack Offer",
+            "height": 1600,
+            "md5": "1ecaf719fd0d78d0c91787c5eb4d5f50",
+            "size": 1655685,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-05-15T09:17:23.531Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-icc3o.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-04-22T18:19:40.372Z",
+        "mainGameItem": {
+          "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+          "namespace": "96830aff053e404c808a54300c941e57",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+            "namespace": "96830aff053e404c808a54300c941e57",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "96830aff053e404c808a54300c941e57",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "TerraTech - Falcon Genesis Skin Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-12-17T11:58:16.217Z",
+        "description": "TerraTech - Weapons of War Pack",
+        "developer": "Mythwright",
+        "developerId": "o-qnq3rv8k67w2bvhlxdgd6kqhk95evv",
+        "endOfSupport": false,
+        "entitlementName": "103ff04313b34ec5bcb2251e0b7f8f2d",
+        "entitlementType": "EXECUTABLE",
+        "id": "103ff04313b34ec5bcb2251e0b7f8f2d",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "TerraTech TerraTech - Weapons of War Pack Offer",
+            "height": 1440,
+            "md5": "a8b432e904a729661086056c1c57fb75",
+            "size": 2630047,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-05-15T09:15:50.247Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-t35je.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download TerraTech TerraTech - Weapons of War Pack Offer",
+            "height": 1600,
+            "md5": "0dec829b5371cff6a6877dcbe36d610a",
+            "size": 1674219,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-05-15T09:15:49.952Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-5z7e2.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-04-22T18:19:40.369Z",
+        "mainGameItem": {
+          "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+          "namespace": "96830aff053e404c808a54300c941e57",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+            "namespace": "96830aff053e404c808a54300c941e57",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "96830aff053e404c808a54300c941e57",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "TerraTech - Weapons of War Pack",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "df8a45a7adf74a7d8a9fc807d595ef2e",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "df8a45a7adf74a7d8a9fc807d595ef2e",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "TerraTech Offer",
+        "height": 1440,
+        "md5": "ffd96b77607644a56743ec5557ff9f6e",
+        "size": 2791658,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-05-16T09:17:01.947Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-o64ox.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download TerraTech Offer",
+        "height": 1600,
+        "md5": "05fca3237625a3497ffaf2a845d00d27",
+        "size": 1646558,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-05-16T09:17:02.275Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/6e13abedd200415e9622043791acf055/terratech-x5vhu.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-04-22T18:19:40.372Z",
+    "mainGameItemList": [],
+    "namespace": "96830aff053e404c808a54300c941e57",
+    "releaseInfo": [
+      {
+        "appId": "24b4ee8b16e4450184fe33ff871cc0ee",
+        "id": "a837c6e35eb446a7862b04bfe169776f",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "TerraTech",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

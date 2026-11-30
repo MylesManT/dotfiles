@@ -1,0 +1,99 @@
+2026-11-24 23:04:55.456 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-24 23:04:55.480 [warning] Creation of workbench contribution 'workbench.contrib.agentHostChatDebug' took 25ms.
+2026-11-24 23:04:55.512 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-11-24 23:04:55.839 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-11-24 23:04:55.858 [info] Started local extension host with pid 126282.
+2026-11-24 23:04:56.335 [info] [AgentHost:renderer] Protocol connection established; clientId=770eb2aa-1cff-4ad1-831c-2c89f38f4c66
+2026-11-24 23:04:57.193 [error] [text file model] handleSaveError(0) - exit - resulted in a save error: Error: Unable to write file '/usr/local/bin/set_games.sh' (NoPermissions (FileSystemError): Error: EACCES: permission denied, open '/usr/local/bin/set_games.sh') file:///usr/local/bin/set_games.sh
+2026-11-24 23:04:57.347 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-24 23:04:58.336 [error] [Extension Host] Error: Cannot find module 'source-map-support'
+Require stack:
+- /usr/lib/code/extensions/copilot/dist/extension.js
+- /usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js
+	at node:internal/modules/cjs/loader:1524:15
+	at Module.<anonymous> (node:electron/js2c/utility_init:2:16269)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29582)
+	at wrapResolveFilename (node:internal/modules/cjs/loader:1078:27)
+	at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1102:10)
+	at defaultResolve (node:internal/modules/cjs/loader:1159:20)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:993)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1172:25)
+	at node:internal/modules/cjs/loader:1301:5
+	at Module.<anonymous> (node:electron/js2c/node_init:2:18159)
+	at r._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:864:6673)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29304)
+	at n._load (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:687:26830)
+	at wrapModuleLoad (node:internal/modules/cjs/loader:262:19)
+	at Module.<anonymous> (node:internal/modules/cjs/loader:1624:12)
+	at Module.require (/usr/lib/code/extensions/copilot/dist/extension.js:273:36345)
+	at require (node:internal/modules/helpers:153:16)
+	at Object.kns [as configureDevPackages] (/usr/lib/code/extensions/copilot/dist/extension.js:6983:1385)
+	at OCn (/usr/lib/code/extensions/copilot/dist/extension.js:1079:8323)
+	at Tns (/usr/lib/code/extensions/copilot/dist/extension.js:6983:1536)
+	at dc._callActivateOptional (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:18738)
+	at dc._callActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:18448)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:559:16422
+	at async Ub._activate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:16021)
+	at async Ub._waitForDepsThenActivate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:15963)
+	at async Ub._initialize (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:555:15330)
+2026-11-24 23:04:58.564 [error] Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+	at node:internal/modules/cjs/loader:1524:15
+	at Module.<anonymous> (node:electron/js2c/utility_init:2:16269)
+	at n._resolveFilename (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:695:29582)
+	at wrapResolveFilename (node:internal/modules/cjs/loader:1078:27)
+	at defaultResolve (node:internal/modules/cjs/loader:1159:20)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:993)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1172:25)
+	at require.resolve (node:internal/modules/helpers:171:31)
+	at resolve (file:///usr/lib/code/out/bootstrap-fork.js:409:2258)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolve (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:698:113)
+	at nextStep (node:internal/modules/customization_hooks:189:26)
+	at resolveWithHooks (node:internal/modules/customization_hooks:418:10)
+	at ModuleLoader.resolveSync (node:internal/modules/esm/loader:747:16)
+	at #resolve (node:internal/modules/esm/loader:683:17)
+	at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:603:35)
+	at node:internal/modules/esm/loader:632:32
+	at TracingChannel.tracePromise (node:diagnostics_channel:362:14)
+	at ModuleLoader.import (node:internal/modules/esm/loader:628:21)
+	at defaultImportModuleDynamicallyForScript (node:internal/modules/esm/utils:239:31)
+	at importModuleDynamicallyCallback (node:internal/modules/esm/utils:263:12)
+	at MZ.getPackage (/usr/lib/code/extensions/copilot/dist/extension.js:2791:15460)
+2026-11-24 23:04:58.571 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-24 23:04:58.866 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-24 23:04:58.977 [error] Sign in to GitHub to use the Cloud Agent.: Error: Sign in to GitHub to use the Cloud Agent.
+	at wrt._authHeaders (/usr/lib/code/extensions/copilot/dist/extension.js:3120:16201)
+	at async wrt._request (/usr/lib/code/extensions/copilot/dist/extension.js:3120:16357)
+	at async wrt.listTasks (/usr/lib/code/extensions/copilot/dist/extension.js:3120:17454)
+	at async Crt.fetchSessionList (/usr/lib/code/extensions/copilot/dist/extension.js:3120:11941)
+	at async /usr/lib/code/extensions/copilot/dist/extension.js:3123:19238
+	at async Object.refreshHandler (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:582:33041)
+	at async ch.$refreshChatSessionItems (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:582:45089)
+2026-11-24 23:04:58.985 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:58.986 [error] [ChatSessionsService] Failed to resolve sessions for provider copilotcli Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-24 23:04:59.013 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-24 23:04:59.069 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-24 23:04:59.069 [error] [ChatSessionsService] Failed to resolve sessions for provider copilot-cloud-agent Sign in to GitHub to use the Cloud Agent.
+2026-11-24 23:04:59.075 [error] [ChatSessionsService] Failed to resolve sessions for provider copilot-cloud-agent Sign in to GitHub to use the Cloud Agent.
+2026-11-24 23:04:59.121 [info] [perf] Render performance baseline is 32ms
+2026-11-24 23:05:02.347 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-24 23:05:13.366 [error] [Extension Host] (node:126282) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)

@@ -1,0 +1,636 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "9epame3",
+        "isBase": true,
+        "totalAchievements": 20,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "upgrade to 2 respawn cats",
+          "lockedDisplayName": "i'll be back",
+          "lockedIconId": "WGM_achievement_locked_2_cats_1_3.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/50bd6a840ec3e53fd4011558fd93a62c",
+          "name": "2_cats_1_3",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "upgrade to 2 respawn cats",
+          "unlockedDisplayName": "i'll be back",
+          "unlockedIconId": "WGM_achievement_unlocked_2_cats_1_3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/a48d2e73a2536643439c2cb80639ab52"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "upgrade to 9 respawn cats",
+          "lockedDisplayName": "like a cat",
+          "lockedIconId": "WGM_achievement_locked_all_cats_1_4.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/180d3e5d87372d5e4318712ecd4fbc6f",
+          "name": "all_cats_1_4",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "upgrade to 9 respawn cats",
+          "unlockedDisplayName": "like a cat",
+          "unlockedIconId": "WGM_achievement_unlocked_all_cats_1_4.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/0d24734e226d10b5cc6aca96656ed234"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "purchase all dash upgrades",
+          "lockedDisplayName": "can't touch this",
+          "lockedIconId": "WGM_achievement_locked_all_dash_1_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/c98fe77b2955ee3113d721af7f34b7a9",
+          "name": "all_dash_1_1",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "purchase all dash upgrades",
+          "unlockedDisplayName": "can't touch this",
+          "unlockedIconId": "WGM_achievement_unlocked_all_dash_1_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/a4fc01309d2b032f7c23a44bb6859a9a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "purchase all grenade upgrades",
+          "lockedDisplayName": "grenadier",
+          "lockedIconId": "WGM_achievement_locked_all_grenades_1_2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/85fba2944c90465242df7ac72cc6377a",
+          "name": "all_grenades_1_2",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "purchase all grenade upgrades",
+          "unlockedDisplayName": "grenadier",
+          "unlockedIconId": "WGM_achievement_unlocked_all_grenades_1_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/5fe94771d52c1d8215eee24d69c1c439"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "acquire all weapons in the game",
+          "lockedDisplayName": "armed to the teeth",
+          "lockedIconId": "WGM_achievement_locked_all_guns_1_7.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/b672e7aa1733e1674e5bf4285e0878e4",
+          "name": "all_guns_1_7",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "acquire all weapons in the game",
+          "unlockedDisplayName": "armed to the teeth",
+          "unlockedIconId": "WGM_achievement_unlocked_all_guns_1_7.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/44a3ad8b520251775a3a5cbc2b042fce"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "purchase all movement speed upgrades",
+          "lockedDisplayName": "fleet of foot",
+          "lockedIconId": "WGM_achievement_locked_all_movement_1_0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/9c6875b377a97f0f05a271c72e6e7396",
+          "name": "all_movement_1_0",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "purchase all movement speed upgrades",
+          "unlockedDisplayName": "fleet of foot",
+          "unlockedIconId": "WGM_achievement_unlocked_all_movement_1_0.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/bd41704310fc1eb51e0863f83e844f79"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "purchase all pistols",
+          "lockedDisplayName": "armed and dangerous",
+          "lockedIconId": "WGM_achievement_locked_all_pistols_1_6.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/6b17ae6d6661f74855b8e90f68735c9b",
+          "name": "all_pistols_1_6",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "purchase all pistols",
+          "unlockedDisplayName": "armed and dangerous",
+          "unlockedIconId": "WGM_achievement_unlocked_all_pistols_1_6.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/8c76c2c77f200ae6c2dab9e3947c1d99"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "dash 20 times before triggering the cooldown",
+          "lockedDisplayName": "chain chain chain",
+          "lockedIconId": "WGM_achievement_locked_chain_dash_1_8.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/0dc30cf779d8e8bc929158bed5d95934",
+          "name": "chain_dash_1_8",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "dash 20 times before triggering the cooldown",
+          "unlockedDisplayName": "chain chain chain",
+          "unlockedIconId": "WGM_achievement_unlocked_chain_dash_1_8.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/48f9c89f055d15d8c68b9b4d91c04db8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat zinnerblilie, eye of the beast",
+          "lockedDisplayName": "zinnerblilie, eye of the beast",
+          "lockedIconId": "WGM_achievement_locked_eye_beast_1_17.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/448debe01543c09c0d90987d7083b25a",
+          "name": "eye_beast_1_17",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat zinnerblilie, eye of the beast",
+          "unlockedDisplayName": "zinnerblilie, eye of the beast",
+          "unlockedIconId": "WGM_achievement_unlocked_eye_beast_1_17.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/e51c381fbaa9c3553b8176a1ddd1d1f6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat votolato, heart of the beast",
+          "lockedDisplayName": "votolato, heart of the beast",
+          "lockedIconId": "WGM_achievement_locked_heart_beast_1_15.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/a02a72e0440cf033af22a55a95816e6f",
+          "name": "heart_beast_1_15",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat votolato, heart of the beast",
+          "unlockedDisplayName": "votolato, heart of the beast",
+          "unlockedIconId": "WGM_achievement_unlocked_heart_beast_1_15.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/859f85056917fbefd25efc8c690c66ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat meat sack",
+          "lockedDisplayName": "meat sack",
+          "lockedIconId": "WGM_achievement_locked_meat_sack_1_9.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/b8916f8baf484359f8a7e642954b6778",
+          "name": "meat_sack_1_9",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat meat sack",
+          "unlockedDisplayName": "meat sack",
+          "unlockedIconId": "WGM_achievement_unlocked_meat_sack_1_9.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/0c039b80567fd7469acfefc2e8c849e5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat serbian, mind of the beast",
+          "lockedDisplayName": "serbian, mind of the beast",
+          "lockedIconId": "WGM_achievement_locked_mind_beast_1_16.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/83a6b3417df8784c5876a1549025d79a",
+          "name": "mind_beast_1_16",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat serbian, mind of the beast",
+          "unlockedDisplayName": "serbian, mind of the beast",
+          "unlockedIconId": "WGM_achievement_unlocked_mind_beast_1_16.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/62c4c9851ed3c8083af2f804047f035b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat nosraep, true form of the beast",
+          "lockedDisplayName": "nosraep, true form of the beast",
+          "lockedIconId": "WGM_achievement_locked_nosraep_1_19.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/6151d37390a90a93afaacde1507cdd06",
+          "name": "nosraep_1_19",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat nosraep, true form of the beast",
+          "unlockedDisplayName": "nosraep, true form of the beast",
+          "unlockedIconId": "WGM_achievement_unlocked_nosraep_1_19.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/3da3a8b0b777f1ad9ce70cd296d6cda7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat the remnants",
+          "lockedDisplayName": "the remnants",
+          "lockedIconId": "WGM_achievement_locked_remnants_1_18.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/671c44c1e3b540693dc3bfaabd7697a3",
+          "name": "remnants_1_18",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat the remnants",
+          "unlockedDisplayName": "the remnants",
+          "unlockedIconId": "WGM_achievement_unlocked_remnants_1_18.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/6a8bdf9876333c6915541c20ea4aede5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat rot belcher",
+          "lockedDisplayName": "rot belcher",
+          "lockedIconId": "WGM_achievement_locked_rot_belcher_1_11.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/451f61c922331c079c1a3e0adeaad014",
+          "name": "rot_belcher_1_11",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat rot belcher",
+          "unlockedDisplayName": "rot belcher",
+          "unlockedIconId": "WGM_achievement_unlocked_rot_belcher_1_11.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/502d6e5b0043f6cf682413fdee97a721"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat sluggoth",
+          "lockedDisplayName": "sluggoth",
+          "lockedIconId": "WGM_achievement_locked_sluggoth_1_12.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/2ce0c93043b8721c3ff9a4b1cba8da3f",
+          "name": "sluggoth_1_12",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat sluggoth",
+          "unlockedDisplayName": "sluggoth",
+          "unlockedIconId": "WGM_achievement_unlocked_sluggoth_1_12.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/07d204f5c9a8e268f02eac30a205e0db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat spawning queen",
+          "lockedDisplayName": "spawning queen",
+          "lockedIconId": "WGM_achievement_locked_spawning_queen_1_10.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/5e0a6c617aa70cc51bf9662403a9c500",
+          "name": "spawning_queen_1_10",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat spawning queen",
+          "unlockedDisplayName": "spawning queen",
+          "unlockedIconId": "WGM_achievement_unlocked_spawning_queen_1_10.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/6261c5a3fd3e3baa88fcd869a44445c4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "find a special weapon",
+          "lockedDisplayName": "lock 'n' load",
+          "lockedIconId": "WGM_achievement_locked_special_weapon_1_5.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/6fe23ca4e3316f246d7d835b84019922",
+          "name": "special_weapon_1_5",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "find a special weapon",
+          "unlockedDisplayName": "lock 'n' load",
+          "unlockedIconId": "WGM_achievement_unlocked_special_weapon_1_5.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/933f19e2474a9b7e3eb5b492cc53cf1a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "unspeakable horror",
+          "lockedDisplayName": "defeat unspeakable horror",
+          "lockedIconId": "WGM_achievement_locked_unspeakable_1_14.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/7cc55de75dcd57ea328f253d08b1828b",
+          "name": "unspeakable_1_14",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "unspeakable horror",
+          "unlockedDisplayName": "defeat unspeakable horror",
+          "unlockedIconId": "WGM_achievement_unlocked_unspeakable_1_14.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/5329849811493c0c3ff0d4a981b308c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "defeat unthinkable horror",
+          "lockedDisplayName": "unthinkable horror",
+          "lockedIconId": "WGM_achievement_locked_unthinkable_1_13.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/936df027e00411f2e7fa96fcd4781de7",
+          "name": "unthinkable_1_13",
+          "rarity": {
+            "percent": 0
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "defeat unthinkable horror",
+          "unlockedDisplayName": "unthinkable horror",
+          "unlockedIconId": "WGM_achievement_unlocked_unthinkable_1_13.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d92266115f8d4d5680562d993435daa5/13cba1b288ec417badb9a276cbb6d819/icons/4e60dc7b35b4757fe6a34e50b14ff63d"
+        }
+      }
+    ],
+    "namespace": "13cba1b288ec417badb9a276cbb6d819",
+    "platinum_rarity": {
+      "percent": 0
+    },
+    "total_achievements": 20,
+    "total_product_xp": 1000
+  },
+  "app_name": "e9c18eae78964527853bfa2053d346e2",
+  "app_title": "Wildcat Gun Machine",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "e9c18eae78964527853bfa2053d346e2",
+      "asset_id": "e9c18eae78964527853bfa2053d346e2",
+      "build_version": "1.002E",
+      "catalog_item_id": "80ce94350bce414293a62d3cef420b4a",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "5e9e9c12ced546dfba46268c7926aa01"
+      },
+      "namespace": "13cba1b288ec417badb9a276cbb6d819",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-01-15T00:08:56.781Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "*.es3"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Daedalic Entertainment GmbH/Wildcat Gun Machine/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "WildcatGunMachine"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "100"
+      }
+    },
+    "description": "Wildcat Gun Machine is a bullet hell dungeon crawler where you take on hordes of disgusting flesh beasts with a wide variety of guns, giant mech robots, and cute kittens.",
+    "developer": "Daedalic Entertainment",
+    "developerId": "o-d2ygr9bjcjfebgt8842wvvbmswympz",
+    "endOfSupport": false,
+    "entitlementName": "80ce94350bce414293a62d3cef420b4a",
+    "entitlementType": "EXECUTABLE",
+    "id": "80ce94350bce414293a62d3cef420b4a",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Wildcat Gun Machine Offer",
+        "height": 1440,
+        "md5": "59374cef910ed293428216fdd609665d",
+        "size": 772041,
+        "type": "DieselGameBox",
+        "uploadedDate": "2022-02-03T17:58:44.078Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/d92266115f8d4d5680562d993435daa5/wildcat-gun-machine-offer-1y94l.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Wildcat Gun Machine Offer",
+        "height": 1600,
+        "md5": "0424e2827dfb835dfec3c3f1893f5691",
+        "size": 845468,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-02-03T17:59:17.925Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/d92266115f8d4d5680562d993435daa5/download-wildcat-gun-machine-offer-6a9vx.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2022-05-12T20:29:16.045Z",
+    "mainGameItemList": [],
+    "namespace": "13cba1b288ec417badb9a276cbb6d819",
+    "releaseInfo": [
+      {
+        "appId": "e9c18eae78964527853bfa2053d346e2",
+        "id": "1a23323145fd4db6bac69d5416ea53fb",
+        "platform": [
+          "Windows",
+          "Win32"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Wildcat Gun Machine",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

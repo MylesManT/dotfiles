@@ -1,0 +1,421 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8j6na00",
+        "isBase": true,
+        "totalAchievements": 12,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 45,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Outsmart an Ace",
+          "lockedDisplayName": "AIR SUPERIORITY",
+          "lockedIconId": "ACHV_AIR_SUPERIORITY_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/fdedbb240c052570c0d50b6172a83b64",
+          "name": "ACHV_AIR_SUPERIORITY",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Outsmart an Ace",
+          "unlockedDisplayName": "AIR SUPERIORITY",
+          "unlockedIconId": "ACHV_AIR_SUPERIORITY.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/5d497d24f51459db439e3b7977763932"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 95,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all parts",
+          "lockedDisplayName": "BIG SCIENCE",
+          "lockedIconId": "ACHV_BIG_SCIENCE_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/4ccd39f451b43c2fcd1cac720e81c149",
+          "name": "ACHV_BIG_SCIENCE",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock all parts",
+          "unlockedDisplayName": "BIG SCIENCE",
+          "unlockedIconId": "ACHV_BIG_SCIENCE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/0c5e357565a158156efd6e2f3a9918f1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 45,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Hidden achievement",
+          "lockedDisplayName": "DONT MESS WITH THE RAUSER",
+          "lockedIconId": "lockedSecret.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/d5ba5b9aba12cc297ecd2c46198b3f05",
+          "name": "ACHV_DONT_MESS",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat a Laser Ace",
+          "unlockedDisplayName": "DONT MESS WITH THE RAUSER",
+          "unlockedIconId": "ACHV_DONT_MESS.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/8098547de7ac28828fe4234a7b564db9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 95,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become a feared level 10 rauser pilot",
+          "lockedDisplayName": "EXPERT RAUSER",
+          "lockedIconId": "ACHV_EXPERT_RAUSER_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/215fc04641d61e027b126d6dfcf118b2",
+          "name": "ACHV_EXPERT_RAUSER",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Become a feared level 10 rauser pilot",
+          "unlockedDisplayName": "EXPERT RAUSER",
+          "unlockedIconId": "ACHV_EXPERT_RAUSER.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/6d4dc12c7b097ce2d0097e86a87cda5f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat all missions and launch the [CLASSIFIED]",
+          "lockedDisplayName": "MASTER RAUSER",
+          "lockedIconId": "ACHV_MASTER_RAUSER_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/95f8dd478479e1c992090a4e5771fa4b",
+          "name": "ACHV_MASTER_RAUSER",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Beat all missions and launch the [CLASSIFIED]",
+          "unlockedDisplayName": "MASTER RAUSER",
+          "unlockedIconId": "ACHV_MASTER_RAUSER.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/232477d7be418800a53c40ea675dc99a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 45,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sink a Battleship",
+          "lockedDisplayName": "SEA SUPERIORITY",
+          "lockedIconId": "ACHV_SEA_SUPERIORITY_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/ac65ef2ca85906cf025df7c751a22c8b",
+          "name": "ACHV_SEA_SUPERIORITY",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sink a Battleship",
+          "unlockedDisplayName": "SEA SUPERIORITY",
+          "unlockedIconId": "ACHV_SEA_SUPERIORITY.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/6501f04c59ee4cacae5293ae63226be9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Hidden achievement",
+          "lockedDisplayName": "SEEN IT ALL",
+          "lockedIconId": "lockedSecret.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/d5ba5b9aba12cc297ecd2c46198b3f05",
+          "name": "ACHV_SEEN_IT_ALL",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Pilot all 125 Rauser combinations",
+          "unlockedDisplayName": "SEEN IT ALL",
+          "unlockedIconId": "ACHV_SEEN_IT_ALL.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/7be9df096474d65fda90748d589feba2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 45,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Hidden achievement",
+          "lockedDisplayName": "SERIOUSLY, DONT MESS WITH THE RAUSER",
+          "lockedIconId": "lockedSecret.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/d5ba5b9aba12cc297ecd2c46198b3f05",
+          "name": "ACHV_SERIOUSLY",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sink an Acemarine",
+          "unlockedDisplayName": "SERIOUSLY, DONT MESS WITH THE RAUSER",
+          "unlockedIconId": "ACHV_SERIOUSLY.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/fc15ed3eb3d6c52ff7990a6deb79fe6e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 45,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Hidden achievement",
+          "lockedDisplayName": "WHAT DOES SFMT STAND FOR?",
+          "lockedIconId": "lockedSecret.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/d5ba5b9aba12cc297ecd2c46198b3f05",
+          "name": "ACHV_SFMT",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive SFMT long enough to hear the end of the air alarm",
+          "unlockedDisplayName": "WHAT DOES SFMT STAND FOR?",
+          "unlockedIconId": "ACHV_SFMT.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/aeb1ae073eefb05ad872b469be79e6fb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 45,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock a part",
+          "lockedDisplayName": "SMALL SCIENCE",
+          "lockedIconId": "ACHV_SMALL_SCIENCE_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/b0724c6711861f3617ca38a4331c161a",
+          "name": "ACHV_SMALL_SCIENCE",
+          "rarity": {
+            "percent": 48
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock a part",
+          "unlockedDisplayName": "SMALL SCIENCE",
+          "unlockedIconId": "ACHV_SMALL_SCIENCE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/91d84da55bca25932305b69c53ffc861"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 45,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy a Submarine",
+          "lockedDisplayName": "UNDERWATER SUPERIORITY",
+          "lockedIconId": "ACHV_UNDERWATER_SUPERIORITY_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/d4f17c80561a53a1549e240ce2933ca3",
+          "name": "ACHV_UNDERWATER_SUPERIORITY",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroy a Submarine",
+          "unlockedDisplayName": "UNDERWATER SUPERIORITY",
+          "unlockedIconId": "ACHV_UNDERWATER_SUPERIORITY.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/8656eefa9876c89bb1e67b16d4d34445"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 95,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take down a Blimp",
+          "lockedDisplayName": "YOU WERE RAISED",
+          "lockedIconId": "ACHV_YOU_WERE_RAISED_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/89f73df49b47b8265c5a3bfddad50891",
+          "name": "ACHV_YOU_WERE_RAISED",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Take down a Blimp",
+          "unlockedDisplayName": "YOU WERE RAISED",
+          "unlockedIconId": "ACHV_YOU_WERE_RAISED.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/85ddeeec9d4243b3a2d78aab87bfae7f/639daf403b554ee9b02eee5eedafc302/icons/89d6933b57157d05657a167d36101787"
+        }
+      }
+    ],
+    "namespace": "639daf403b554ee9b02eee5eedafc302",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 12,
+    "total_product_xp": 1000
+  },
+  "app_name": "367b958278744d8c9f44dac339e5bd02",
+  "app_title": "Luftrausers",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "367b958278744d8c9f44dac339e5bd02",
+      "asset_id": "367b958278744d8c9f44dac339e5bd02",
+      "build_version": "0.0.96e-20260902",
+      "catalog_item_id": "01d4a45b776e436f94098c7e5f588733",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "39c8f176eb7d49eeadaa1eba8c559c57"
+      },
+      "namespace": "639daf403b554ee9b02eee5eedafc302",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567LBuRQFllkBcWLzRoCqvIKxMo",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-08-20T07:25:28.523Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "Luftrausers51924"
+      }
+    },
+    "description": "Luftrausers",
+    "developer": "Devolver Digital, Inc.",
+    "developerId": "o-plnhdz2wfx5etjjeh88szjqy2gx8gw",
+    "endOfSupport": false,
+    "entitlementName": "01d4a45b776e436f94098c7e5f588733",
+    "entitlementType": "EXECUTABLE",
+    "id": "01d4a45b776e436f94098c7e5f588733",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Luftrausers Offer",
+        "height": 1440,
+        "md5": "6dddcd793da3003daba7d3934dbf2ff3",
+        "size": 3872779,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-08-28T18:29:38.219Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/85ddeeec9d4243b3a2d78aab87bfae7f/luftrausers-1ilzh.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Luftrausers Offer",
+        "height": 1600,
+        "md5": "0a5a50893ca50927627acf74096f6ca8",
+        "size": 2864685,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-08-28T18:29:38.551Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/85ddeeec9d4243b3a2d78aab87bfae7f/luftrausers-1g6lu.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-09-03T11:13:44.846Z",
+    "mainGameItemList": [],
+    "namespace": "639daf403b554ee9b02eee5eedafc302",
+    "releaseInfo": [
+      {
+        "appId": "367b958278744d8c9f44dac339e5bd02",
+        "id": "497bc579-b465-492f-a7d8-d9b4daf8b07f",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Luftrausers",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "a4088f25485645729d11fb275bf6d30d"
+    },
+    "rev": 1
+  }
+}

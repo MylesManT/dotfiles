@@ -1,0 +1,1926 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "48l28en",
+        "isBase": false,
+        "totalAchievements": 19,
+        "totalXP": 750
+      },
+      {
+        "achievementSetId": "dmgohpl",
+        "isBase": true,
+        "totalAchievements": 50,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the prologue.",
+          "lockedDisplayName": "The Wrath of Heaven",
+          "lockedIconId": "1-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/37013f84bfd4705f7fea3fa61ad2a96c",
+          "name": "achievement_1",
+          "rarity": {
+            "percent": 84
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish the prologue.",
+          "unlockedDisplayName": "The Wrath of Heaven",
+          "unlockedIconId": "1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/6944267dd8e743c5d0c073a6e6ce0e76"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Commit to a romantic relationship.",
+          "lockedDisplayName": "Beloved and Precious",
+          "lockedIconId": "10-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/ca7ec12f422af28e1d3f9d2da5ae4611",
+          "name": "achievement_10",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Commit to a romantic relationship.",
+          "unlockedDisplayName": "Beloved and Precious",
+          "unlockedIconId": "10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/fa59193142763498d22ee16c8fe5f19b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recruit a new companion.",
+          "lockedDisplayName": "They Who Stand",
+          "lockedIconId": "11-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/471c75e8515b71bb334d8abd655fd597",
+          "name": "achievement_11",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit a new companion.",
+          "unlockedDisplayName": "They Who Stand",
+          "unlockedIconId": "11.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/6667b9d874b7b452d8261bf8298d7c82"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Gain access to a major city for the Inquisition.",
+          "lockedDisplayName": "Speak Only the Word",
+          "lockedIconId": "12-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/e1be2050a6aa52c1e8920d7202a4edd3",
+          "name": "achievement_12",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Gain access to a major city for the Inquisition.",
+          "unlockedDisplayName": "Speak Only the Word",
+          "unlockedIconId": "12.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/ed1eac72d515c2284a225e5df5db6eed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase or secure five different mounts of any kind.",
+          "lockedDisplayName": "Saddled Up",
+          "lockedIconId": "13-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/63fd1f99e18710167a8e4bfafe60d199",
+          "name": "achievement_13",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase or secure five different mounts of any kind.",
+          "unlockedDisplayName": "Saddled Up",
+          "unlockedIconId": "13.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/733fbc3e3e60a0f562cd13e8e8bee374"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Craft a weapon or piece of armor in single-player mode.",
+          "lockedDisplayName": "Well-Prepared",
+          "lockedIconId": "14-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/5989c1206a1382552f9ad0b8614a2138",
+          "name": "achievement_14",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Craft a weapon or piece of armor in single-player mode.",
+          "unlockedDisplayName": "Well-Prepared",
+          "unlockedIconId": "14.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/1d6244f17c903cd5d7764398aafd1d9e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enchant or upgrade a piece of equipment in single-player mode.",
+          "lockedDisplayName": "Customized",
+          "lockedIconId": "15-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/d4830b95191e4b154705bd4165b7c0a7",
+          "name": "achievement_15",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enchant or upgrade a piece of equipment in single-player mode.",
+          "unlockedDisplayName": "Customized",
+          "unlockedIconId": "15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/4e5b8d12d3b8bcd72c4d54da857c5741"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a timed mission on the war table.",
+          "lockedDisplayName": "Commander",
+          "lockedIconId": "16-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/b6cd84925e92424f2ee47ad6c57d7b79",
+          "name": "achievement_16",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a timed mission on the war table.",
+          "unlockedDisplayName": "Commander",
+          "unlockedIconId": "16.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/b9d5e48e77720a173471ee65beb36a62"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover a campsite and establish an Inquisition camp in any wilderness area.",
+          "lockedDisplayName": "Trailblazer",
+          "lockedIconId": "17-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/89306b024fbc3f31b640b01f01ea01ab",
+          "name": "achievement_17",
+          "rarity": {
+            "percent": 46
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover a campsite and establish an Inquisition camp in any wilderness area.",
+          "unlockedDisplayName": "Trailblazer",
+          "unlockedIconId": "17.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/2c8a1d67e3b8473d4a9a922e8b516ddf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find and recover a shard identified by an ocularum.",
+          "lockedDisplayName": "Sharp-Eyed",
+          "lockedIconId": "18-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/4a7ef05741e2d11b0c6eb76e5f8a1ca1",
+          "name": "achievement_18",
+          "rarity": {
+            "percent": 39
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find and recover a shard identified by an ocularum.",
+          "unlockedDisplayName": "Sharp-Eyed",
+          "unlockedIconId": "18.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/9cd99a5e3bb04502ff79ca9fb9c51599"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover a veilfire rune.",
+          "lockedDisplayName": "Well-Read",
+          "lockedIconId": "19-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/9575b5a49c2a69d128a9c684d969b064",
+          "name": "achievement_19",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover a veilfire rune.",
+          "unlockedDisplayName": "Well-Read",
+          "unlockedIconId": "19.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/e81f0cd9a0a4cd9a269de98486072d06"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Close the Breach.",
+          "lockedDisplayName": "Opposition in All Things",
+          "lockedIconId": "2-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/d0d94b3d4eda059a13df8815627689d3",
+          "name": "achievement_2",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Close the Breach.",
+          "unlockedDisplayName": "Opposition in All Things",
+          "unlockedIconId": "2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/26e6f8bb64a10bf23d0be301c1dd24bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade any ability once in single-player mode.",
+          "lockedDisplayName": "Skilled",
+          "lockedIconId": "20-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/aec502d4281b1a3f4d363cb850cf50d9",
+          "name": "achievement_20",
+          "rarity": {
+            "percent": 54
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade any ability once in single-player mode.",
+          "unlockedDisplayName": "Skilled",
+          "unlockedIconId": "20.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/5e605b6e96054a9099731eb2346f6413"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Choose a specialization class.",
+          "lockedDisplayName": "Specialized",
+          "lockedIconId": "21-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/625b177f1581b1fc4881e199de72422b",
+          "name": "achievement_21",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Choose a specialization class.",
+          "unlockedDisplayName": "Specialized",
+          "unlockedIconId": "21.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/4a5dca121ca52566364d79e62e244942"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Secure a mount.",
+          "lockedDisplayName": "Cavalier",
+          "lockedIconId": "22-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/53c98fa0d4a683fd0b43f249a8a0b1f8",
+          "name": "achievement_22",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Secure a mount.",
+          "unlockedDisplayName": "Cavalier",
+          "unlockedIconId": "22.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/aad030cb867911e6c5616b20e02ca460"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Trigger a cross-class combo with a character you control in single-player mode.",
+          "lockedDisplayName": "Synergized",
+          "lockedIconId": "23-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/dc3a72708231efc93547f7a461f08ef9",
+          "name": "achievement_23",
+          "rarity": {
+            "percent": 76
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Trigger a cross-class combo with a character you control in single-player mode.",
+          "unlockedDisplayName": "Synergized",
+          "unlockedIconId": "23.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/219848a0a0b64365486532797ab20606"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Harvest 50 herbs from Skyhold's garden in a single playthrough.",
+          "lockedDisplayName": "Botanist",
+          "lockedIconId": "24-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/01834b31901ee21896fe6b9ef61423a3",
+          "name": "achievement_24",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Harvest 50 herbs from Skyhold's garden in a single playthrough.",
+          "unlockedDisplayName": "Botanist",
+          "unlockedIconId": "24.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/4765abb5475b6a1ad93d08c2ac40f8d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill a high dragon in single-player mode.",
+          "lockedDisplayName": "Wyrmslayer",
+          "lockedIconId": "25-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/fa4745f65e5fd6846e73ff818500933f",
+          "name": "achievement_25",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill a high dragon in single-player mode.",
+          "unlockedDisplayName": "Wyrmslayer",
+          "unlockedIconId": "25.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/69abdee97dc05cad013a3dba1b022123"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase any new decoration element for Skyhold.",
+          "lockedDisplayName": "Decorator",
+          "lockedIconId": "26-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/4ed6db76548a76cf87b9b9b94987f772",
+          "name": "achievement_26",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase any new decoration element for Skyhold.",
+          "unlockedDisplayName": "Decorator",
+          "unlockedIconId": "26.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/0ddfefc2f0b9137cbb8581f61983b742"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Gain the full approval of the Orlesian court.",
+          "lockedDisplayName": "Belle of the Ball",
+          "lockedIconId": "27-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/ee73a744d51f2d4ad1ea955d17d85277",
+          "name": "achievement_27",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Gain the full approval of the Orlesian court.",
+          "unlockedDisplayName": "Belle of the Ball",
+          "unlockedIconId": "27.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/7c50b7839b9661300fff20621cd14b66"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Land a single blow in excess of 1,000 damage in single-player mode.",
+          "lockedDisplayName": "Hard Hitter",
+          "lockedIconId": "28-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/5145b8a13b6eab7834ac2d71ed03fd6c",
+          "name": "achievement_28",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Land a single blow in excess of 1,000 damage in single-player mode.",
+          "unlockedDisplayName": "Hard Hitter",
+          "unlockedIconId": "28.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/d9d98ba97f97ea4e265152ac05f39b74"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Craft an item from Tier 4 materials in all non-masterwork slots in single-player mode.",
+          "lockedDisplayName": "Master Builder",
+          "lockedIconId": "29-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/51135a81cd04e802da5a5a167e00bb21",
+          "name": "achievement_29",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Craft an item from Tier 4 materials in all non-masterwork slots in single-player mode.",
+          "unlockedDisplayName": "Master Builder",
+          "unlockedIconId": "29.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/42c10dc1cd28e910f1ca1bbef5d3bc75"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive an attack on the Inquisition.",
+          "lockedDisplayName": "In Your Heart Shall Burn",
+          "lockedIconId": "3-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/2f7bab71ce0ae44eac4e85f4597aa193",
+          "name": "achievement_3",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive an attack on the Inquisition.",
+          "unlockedDisplayName": "In Your Heart Shall Burn",
+          "unlockedIconId": "3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/64e6f337689e583a11fac017f08f35bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade your alchemic potions, grenades, or tonics 30 times in a single playthrough.",
+          "lockedDisplayName": "Master Alchemist",
+          "lockedIconId": "30-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/d0d861f213f5bf5cf82436dd2deb079f",
+          "name": "achievement_30",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade your alchemic potions, grenades, or tonics 30 times in a single playthrough.",
+          "unlockedDisplayName": "Master Alchemist",
+          "unlockedIconId": "30.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/6ddf558ae1db12d217ccf5cfb82b5275"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Slay 10 high dragons in single-player mode.",
+          "lockedDisplayName": "Dragons' Bane",
+          "lockedIconId": "31-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/fff43f39519c5ffd74425ee43a33b9d2",
+          "name": "achievement_31",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Slay 10 high dragons in single-player mode.",
+          "unlockedDisplayName": "Dragons' Bane",
+          "unlockedIconId": "31.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/a5fa39d38eaae0f784de7e6046144a20"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the single-player campaign on at least Hard without lowering the difficulty.",
+          "lockedDisplayName": "Herald",
+          "lockedIconId": "32-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/943181a30d0d380cb9a9569c466495b4",
+          "name": "achievement_32",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish the single-player campaign on at least Hard without lowering the difficulty.",
+          "unlockedDisplayName": "Herald",
+          "unlockedIconId": "32.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/358a201ccb20db77026ec540cf3ef4f6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the single-player campaign on Nightmare without lowering the difficulty.",
+          "lockedDisplayName": "Inquisitor",
+          "lockedIconId": "33-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/a0b3478689771462591fddf75bf7df12",
+          "name": "achievement_33",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Finish the single-player campaign on Nightmare without lowering the difficulty.",
+          "unlockedDisplayName": "Inquisitor",
+          "unlockedIconId": "33.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/5890c19b6b027aec93f9ba675cb25710"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 15 astrariums in a single playthrough.",
+          "lockedDisplayName": "Stargazer",
+          "lockedIconId": "34-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/ad3c91db26f213a34c75a1f208a396b9",
+          "name": "achievement_34",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock 15 astrariums in a single playthrough.",
+          "unlockedDisplayName": "Stargazer",
+          "unlockedIconId": "34.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/950a675b93e6580981e8b29d00d71fe6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend 10 points in a single ability tree with any one single-player character.",
+          "lockedDisplayName": "Focused",
+          "lockedIconId": "35-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/a16701f723be34cf176b901cc84382c6",
+          "name": "achievement_35",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend 10 points in a single ability tree with any one single-player character.",
+          "unlockedDisplayName": "Focused",
+          "unlockedIconId": "35.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/7ed538a2abeeb400f65911fbfc62ad29"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 50,000 or more gold across all single-player playthroughs.",
+          "lockedDisplayName": "Well-Funded",
+          "lockedIconId": "36-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/61a7b4f64f303c719e59548fd3b664c4",
+          "name": "achievement_36",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 50,000 or more gold across all single-player playthroughs.",
+          "unlockedDisplayName": "Well-Funded",
+          "unlockedIconId": "36.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/fe021ce308b66ae07d7068010f0c0a52"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enter the heart of the Solasan temple.",
+          "lockedDisplayName": "Keymaster",
+          "lockedIconId": "37-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/09b5e6876aa3f90d67cc9b05f4b33fd5",
+          "name": "achievement_37",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enter the heart of the Solasan temple.",
+          "unlockedDisplayName": "Keymaster",
+          "unlockedIconId": "37.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/efa93620e71a1f0113c2d18d3736dd1f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover a campsite and establish at least one Inquisition camp in 10 wilderness areas.",
+          "lockedDisplayName": "Pathfinder",
+          "lockedIconId": "38-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/acdb27fea85060852a6c4e48f0d0d280",
+          "name": "achievement_38",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover a campsite and establish at least one Inquisition camp in 10 wilderness areas.",
+          "unlockedDisplayName": "Pathfinder",
+          "unlockedIconId": "38.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/40feb06cb355681530b9a2aa963dd4e2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Liberate three keeps in a single playthrough.",
+          "lockedDisplayName": "Liberator",
+          "lockedIconId": "39-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/cd91bb50a460868670b541d2143e1e81",
+          "name": "achievement_39",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Liberate three keeps in a single playthrough.",
+          "unlockedDisplayName": "Liberator",
+          "unlockedIconId": "39.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/be50a6e4126bb964948518f497f2a2c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make an impression on the Orlesian court.",
+          "lockedDisplayName": "Wicked Eyes and Wicked Hearts",
+          "lockedIconId": "4-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/410ba2fbb5b04c7feae61638bb5cf09b",
+          "name": "achievement_4",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make an impression on the Orlesian court.",
+          "unlockedDisplayName": "Wicked Eyes and Wicked Hearts",
+          "unlockedIconId": "4.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/99d1310e8268c8ef64a27b2b65159f6e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 50 missions or operations in a single playthrough.",
+          "lockedDisplayName": "High Commander",
+          "lockedIconId": "40-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/132720c1952e419b8b886357ca0b8b2c",
+          "name": "achievement_40",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 50 missions or operations in a single playthrough.",
+          "unlockedDisplayName": "High Commander",
+          "unlockedIconId": "40.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/b99a0a9afb273c30d1ff57ffe0c5da91"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completely upgrade one throne.",
+          "lockedDisplayName": "Regal",
+          "lockedIconId": "41-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/b700cf6c60f6779f7317fe8a02cbd4d4",
+          "name": "achievement_41",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completely upgrade one throne.",
+          "unlockedDisplayName": "Regal",
+          "unlockedIconId": "41.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/0b568648e36a60ed871607af322ec2d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Acquire 10 Inquisition agents in a single playthrough.",
+          "lockedDisplayName": "Persuasive",
+          "lockedIconId": "42-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/b56026faad97cecad205a7c5f0ccde9e",
+          "name": "achievement_42",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Acquire 10 Inquisition agents in a single playthrough.",
+          "unlockedDisplayName": "Persuasive",
+          "unlockedIconId": "42.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/b3a0d32e95856ccf4051249b3a0c7a82"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach level 20 in single-player mode.",
+          "lockedDisplayName": "Veteran",
+          "lockedIconId": "43-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/0c8b2735ad1be8e38471b5653920ccc3",
+          "name": "achievement_43",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach level 20 in single-player mode.",
+          "unlockedDisplayName": "Veteran",
+          "unlockedIconId": "43.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/5f0796419c260d89712fd3ad91150eb1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level up the Inquisition to rank 10.",
+          "lockedDisplayName": "Peerless",
+          "lockedIconId": "44-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/021824f02892a0ea32a449a14ae85027",
+          "name": "achievement_44",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Level up the Inquisition to rank 10.",
+          "unlockedDisplayName": "Peerless",
+          "unlockedIconId": "44.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/eb7519fae2f1f556094778bcf5ec1edc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become friends with at least three of your inner circle in one playthrough.",
+          "lockedDisplayName": "People Person",
+          "lockedIconId": "45-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/6a08045e3bbf035f9c3608068bd8e4e7",
+          "name": "achievement_45",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Become friends with at least three of your inner circle in one playthrough.",
+          "unlockedDisplayName": "People Person",
+          "unlockedIconId": "45.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/1eb98b778a4de2d139d443a10a4fbabe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 250 codex entries in a single playthrough.",
+          "lockedDisplayName": "Loremaster",
+          "lockedIconId": "46-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/939395e960213cdf9c2043eb4d9776c9",
+          "name": "achievement_46",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 250 codex entries in a single playthrough.",
+          "unlockedDisplayName": "Loremaster",
+          "unlockedIconId": "46.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/9e8c4b1790b5e28883daa71fef5ceb79"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 1,000 demons in single-player mode.",
+          "lockedDisplayName": "Demonslayer",
+          "lockedIconId": "47-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/415f10a610abd6f34c75a055a428486b",
+          "name": "achievement_47",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat 1,000 demons in single-player mode.",
+          "unlockedDisplayName": "Demonslayer",
+          "unlockedIconId": "47.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/572d38aa92a3dca98f39198dc094618f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 2,500 enemies in single-player mode.",
+          "lockedDisplayName": "Invincible",
+          "lockedIconId": "48-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/d01524fd273fb46818695ee0dcfe9b56",
+          "name": "achievement_48",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat 2,500 enemies in single-player mode.",
+          "unlockedDisplayName": "Invincible",
+          "unlockedIconId": "48.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/876dd19bcce10d8d3f0d14b577c79113"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 20 requisition requests in a single playthrough.",
+          "lockedDisplayName": "Quartermaster",
+          "lockedIconId": "49-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/41c4e2b727953a0474c1f9023e0e92a2",
+          "name": "achievement_49",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 20 requisition requests in a single playthrough.",
+          "unlockedDisplayName": "Quartermaster",
+          "unlockedIconId": "49.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/6849790f75659516bfcc2842b1580691"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Face your fears in the Fade.",
+          "lockedDisplayName": "Here Lies the Abyss",
+          "lockedIconId": "5-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/a016c1e90150830076077327b7eb6cde",
+          "name": "achievement_5",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Face your fears in the Fade.",
+          "unlockedDisplayName": "Here Lies the Abyss",
+          "unlockedIconId": "5.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/4243d809694987eaca363f3222e5edb1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Seal 75 rifts in a single playthrough.",
+          "lockedDisplayName": "Marked for Greatness",
+          "lockedIconId": "50-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/b0c12248e3a5b8b15e1e7630fb111a65",
+          "name": "achievement_50",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Seal 75 rifts in a single playthrough.",
+          "unlockedDisplayName": "Marked for Greatness",
+          "unlockedIconId": "50.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/3dbba0076748c2730c2f692ccab70b66"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Destroy all the Winter Shards and light all the fires in the Old Temple.",
+          "lockedDisplayName": "Firestarter",
+          "lockedIconId": "51-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/34d199266e0d11cc1c75dbdb76d73be0",
+          "name": "achievement_51",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroy all the Winter Shards and light all the fires in the Old Temple.",
+          "unlockedDisplayName": "Firestarter",
+          "unlockedIconId": "51.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/ff3cfa9ae908b8b6cd04e774ad7736c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Impress the Avvar of Stone-Bear Hold and gain their friendship.",
+          "lockedDisplayName": "Legend-Marked",
+          "lockedIconId": "52-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/18257b528318088e2e8eb3c185beaa00",
+          "name": "achievement_52",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Impress the Avvar of Stone-Bear Hold and gain their friendship.",
+          "unlockedDisplayName": "Legend-Marked",
+          "unlockedIconId": "52.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/98433ceb85a1e7770790aa4a10608ea8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Uncover the secrets of a legendary figure.",
+          "lockedDisplayName": "Historian",
+          "lockedIconId": "53-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/350c72aba4956176fd63f6469ebe70f8",
+          "name": "achievement_53",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Uncover the secrets of a legendary figure.",
+          "unlockedDisplayName": "Historian",
+          "unlockedIconId": "53.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/766736f2138444b18a34fb24ef64ea41"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Dispel a myth of ancient days.",
+          "lockedDisplayName": "Winter's End",
+          "lockedIconId": "54-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/d2766325c1ca51fdce1a0349b014f0f5",
+          "name": "achievement_54",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Dispel a myth of ancient days.",
+          "unlockedDisplayName": "Winter's End",
+          "unlockedIconId": "54.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/6272dc649ce00d18451eed80adbdf00c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete a mission at the expedition table in the Legion of the Dead camp.",
+          "lockedDisplayName": "Deep Roads Commander",
+          "lockedIconId": "55-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/2541df4eb18d02476fcb0041b63aadc3",
+          "name": "achievement_55",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a mission at the expedition table in the Legion of the Dead camp.",
+          "unlockedDisplayName": "Deep Roads Commander",
+          "unlockedIconId": "55.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/832db8c30bd431dce66af661fc8cfe5d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Defeat an ogre alpha.",
+          "lockedDisplayName": "Giant Slayer",
+          "lockedIconId": "56-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/fac505f6184c8f7624e42a18462d0b4d",
+          "name": "achievement_56",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat an ogre alpha.",
+          "unlockedDisplayName": "Giant Slayer",
+          "unlockedIconId": "56.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/f9b65d2ecf5e1ba47577f69ae22dc266"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Help Shaper Valta discover secret dwarven history.",
+          "lockedDisplayName": "Fact Finder",
+          "lockedIconId": "57-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/8ff29dc7891f573baf2e23bf5c5861fc",
+          "name": "achievement_57",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Help Shaper Valta discover secret dwarven history.",
+          "unlockedDisplayName": "Fact Finder",
+          "unlockedIconId": "57.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/7d8e42609edf1594672627c427786bab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "End the earthquakes threatening the surface.",
+          "lockedDisplayName": "Shaper of Stone",
+          "lockedIconId": "58-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/079678f885c0cbf8f0ac5c4671c9121e",
+          "name": "achievement_58",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "End the earthquakes threatening the surface.",
+          "unlockedDisplayName": "Shaper of Stone",
+          "unlockedIconId": "58.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/acc4a870ccf43a070b46d02d8beea724"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Slay 10 great bears promoted by Grizzly End.",
+          "lockedDisplayName": "Trial of the Hermit",
+          "lockedIconId": "59-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/9ee52c1855f3d4c2d4fa93414252f595",
+          "name": "achievement_59",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Slay 10 great bears promoted by Grizzly End.",
+          "unlockedDisplayName": "Trial of the Hermit",
+          "unlockedIconId": "59.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/85e023c9c3c80ce5aa5e79aa32abb1bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach an ancient ruin before your enemies.",
+          "lockedDisplayName": "What Pride Had Wrought",
+          "lockedIconId": "6-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/b5fb03d3ba8db8972e182df01020d071",
+          "name": "achievement_6",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach an ancient ruin before your enemies.",
+          "unlockedDisplayName": "What Pride Had Wrought",
+          "unlockedIconId": "6.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/4f8a7da0972a3675c1247abb2007edfe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Rest Easy trial always on in Emprise du Lion: claim Suledin Keep.",
+          "lockedDisplayName": "Trial of Temperance",
+          "lockedIconId": "60-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/285f809f232cf3c3d91bb342df2d1bea",
+          "name": "achievement_60",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Rest Easy trial always on in Emprise du Lion: claim Suledin Keep.",
+          "unlockedDisplayName": "Trial of Temperance",
+          "unlockedIconId": "60.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/795a55d2c4211589d930d8baa408ca9c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Travel Light on for \"In Hushed Whispers\": finish the quest.",
+          "lockedDisplayName": "Trial of the Magician",
+          "lockedIconId": "61-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/02885d31888881e7fb0adc6038fb29b4",
+          "name": "achievement_61",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Travel Light on for \"In Hushed Whispers\": finish the quest.",
+          "unlockedDisplayName": "Trial of the Magician",
+          "unlockedIconId": "61.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/968045f6253b56be670aa16ad5d684e1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Rub Some Dirt on It on: slay the Hivernal high dragon.",
+          "lockedDisplayName": "Trial of the Tower",
+          "lockedIconId": "62-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/3ee4a925405373a55145b700e496c4a1",
+          "name": "achievement_62",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Rub Some Dirt on It on: slay the Hivernal high dragon.",
+          "unlockedDisplayName": "Trial of the Tower",
+          "unlockedIconId": "62.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/323e5e8660ab687462ad5428607c4a60"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Defeat 20 foes promoted by Walk Softly.",
+          "lockedDisplayName": "Trial of the Emperor",
+          "lockedIconId": "63-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/92a2a55bf112a8e3dbd804b650d60b10",
+          "name": "achievement_63",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat 20 foes promoted by Walk Softly.",
+          "unlockedDisplayName": "Trial of the Emperor",
+          "unlockedIconId": "63.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/158595ac06c2ecaf05e0330b7b33e297"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Even Ground on: slay a level 16 or higher Fereldan Frostback.",
+          "lockedDisplayName": "Trial of the Empress",
+          "lockedIconId": "64-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/0cac4655ab09a070d653af1b0c46bc72",
+          "name": "achievement_64",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Even Ground on: slay a level 16 or higher Fereldan Frostback.",
+          "unlockedDisplayName": "Trial of the Empress",
+          "unlockedIconId": "64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/440960911c5293772c4492881e6a3a91"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Take It Slow on: reach Skyhold at level 5 or less.",
+          "lockedDisplayName": "Trial of the Fool",
+          "lockedIconId": "65-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/735250a215a3621c1ab2581c3ee87d39",
+          "name": "achievement_65",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take It Slow on: reach Skyhold at level 5 or less.",
+          "unlockedDisplayName": "Trial of the Fool",
+          "unlockedIconId": "65.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/c00502ac3f0d39542378535de6c59814"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Fair-Weather Friends always on: enter Halamshiral with all followers.",
+          "lockedDisplayName": "Trial of the Lovers",
+          "lockedIconId": "66-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/99437ddb573fd37bd2c69503cf6d9f3a",
+          "name": "achievement_66",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fair-Weather Friends always on: enter Halamshiral with all followers.",
+          "unlockedDisplayName": "Trial of the Lovers",
+          "unlockedIconId": "66.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/84a712faa80a2b81b1b483434a9f7fbb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Progress the story to unlock.",
+          "lockedDisplayName": "Forever Marked",
+          "lockedIconId": "67-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/8069ae3fc50610e5b5e1872b0506f895",
+          "name": "achievement_67",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Progress the story to unlock.",
+          "unlockedDisplayName": "Forever Marked",
+          "unlockedIconId": "67.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/ed88f9b4a163f528a79e072c844a1beb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Unlock all caches watched over by ancient statues.",
+          "lockedDisplayName": "Lateral Thinker",
+          "lockedIconId": "68-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/64f928c591df42b72cfed0dde7910296",
+          "name": "achievement_68",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all caches watched over by ancient statues.",
+          "unlockedDisplayName": "Lateral Thinker",
+          "unlockedIconId": "68.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/855bef4ed113b2408f47b0839d2290d6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Find all of the wearable items that make up the Taken Shape.",
+          "lockedDisplayName": "Coroner",
+          "lockedIconId": "69-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/8c7d9ee6a47de6f110518700161d8d98",
+          "name": "achievement_69",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all of the wearable items that make up the Taken Shape.",
+          "unlockedDisplayName": "Coroner",
+          "unlockedIconId": "69.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/9fb09d1cdf6f799f2d6a71f304f6cffa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recruit a powerful ally to even the score.",
+          "lockedDisplayName": "On Burning Wings",
+          "lockedIconId": "7-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/de9a5f9afd561eb6cd8e3f78bf5252e0",
+          "name": "achievement_7",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit a powerful ally to even the score.",
+          "unlockedDisplayName": "On Burning Wings",
+          "unlockedIconId": "7.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/bb9e74ca3c84b3d2611c333b5c993ce8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "End the threat once and for all.",
+          "lockedDisplayName": "Doom upon All the World",
+          "lockedIconId": "8-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/fedca83c80838e93b7961b796628072c",
+          "name": "achievement_8",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "End the threat once and for all.",
+          "unlockedDisplayName": "Doom upon All the World",
+          "unlockedIconId": "8.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/74ad89cfb733747378149920dcb57830"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recruit all possible companions in a single playthrough.",
+          "lockedDisplayName": "The Brightest of Their Age",
+          "lockedIconId": "9-grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/c9a3cdac81d2661ca2c4735c4ad090ed",
+          "name": "achievement_9",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit all possible companions in a single playthrough.",
+          "unlockedDisplayName": "The Brightest of Their Age",
+          "unlockedIconId": "9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/175e781d820144ce966f1c1942b64b57/afe2527e29b94db48b2eef984e34d81a/icons/6b7112602e8d98f62e04342d781bc97d"
+        }
+      }
+    ],
+    "namespace": "afe2527e29b94db48b2eef984e34d81a",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 69,
+    "total_product_xp": 1750
+  },
+  "app_name": "verdi",
+  "app_title": "Dragon Age: Inquisition \u2013 Game of the Year Edition",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "verdi",
+      "asset_id": "verdi",
+      "build_version": "v01.00",
+      "catalog_item_id": "1860f41341d1499fa4a06ae064340bbe",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "afe2527e29b94db48b2eef984e34d81a",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-04-08T22:41:42.154Z",
+    "customAttributes": {
+      "AdditionalCommandline": {
+        "type": "STRING",
+        "value": "&platform=epic"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "DragonAgeInquisitiontFgJu"
+      },
+      "MainWindowProcessName": {
+        "type": "STRING",
+        "value": "DragonAgeInquisition.exe"
+      },
+      "ProcessNames": {
+        "type": "STRING",
+        "value": "DragonAgeInquisition.exe"
+      },
+      "RegistryKey": {
+        "type": "STRING",
+        "value": "Install Dir"
+      },
+      "RegistryPath": {
+        "type": "STRING",
+        "value": "SOFTWARE\\WOW6432Node\\BioWare\\Dragon Age Inquisition"
+      },
+      "ThirdPartyManagedApp": {
+        "type": "STRING",
+        "value": "The EA App"
+      }
+    },
+    "description": "Winner of over 130 Game of the Year awards, discover the definitive Dragon Age: Inquisition experience. The Game of the Year Edition includes the critically acclaimed game, all three official add-ons - Jaws of Hakkon, The Descent, and Trespasser - and more.",
+    "developer": "Electronic Arts",
+    "developerId": "o-vtqh9b4lk8n4jpadfv6cphqs9hsly9",
+    "endOfSupport": false,
+    "entitlementName": "1860f41341d1499fa4a06ae064340bbe",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "1860f41341d1499fa4a06ae064340bbe",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Dragon Age: Inquisition Game of the Year Edition Offer",
+        "height": 1440,
+        "md5": "24b891a8ac072d9b532539047c7a1c23",
+        "size": 907501,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-04-12T20:13:01.890Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/175e781d820144ce966f1c1942b64b57/dragon-age-inquisition-game-of-the-year-edition-1l7v1.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Dragon Age: Inquisition Game of the Year Edition Offer",
+        "height": 1600,
+        "md5": "dcd0354d8c43df6f5d41a714cf3985c5",
+        "size": 864336,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-04-12T20:13:06.008Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/175e781d820144ce966f1c1942b64b57/dragon-age-inquisition-game-of-the-year-edition-kx1pf.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-05-28T17:00:19.758Z",
+    "mainGameItemList": [],
+    "namespace": "afe2527e29b94db48b2eef984e34d81a",
+    "releaseInfo": [
+      {
+        "appId": "verdi",
+        "id": "85c27fce6ff1434d8aaad907c4ad683e",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Dragon Age: Inquisition \u2013 Game of the Year Edition",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

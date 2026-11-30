@@ -1,0 +1,308 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "GraphFor802180f1900aV16",
+  "app_title": "Graph Formatter",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "GraphFor802180f1900aV16",
+      "asset_id": "GraphFor802180f1900aV16",
+      "build_version": "5.8.0-55297778+++UE5+Dev-Marketplace-Windows",
+      "catalog_item_id": "db2c2218f4aa483580c7535fe1f2cfc9",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "89efe5924d3d467c839449ab6ab52e7f",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "categories": [
+      {
+        "path": "plugins/engine"
+      },
+      {
+        "path": "plugins"
+      },
+      {
+        "path": "asset-format/game-engine"
+      },
+      {
+        "path": "type/format-item"
+      },
+      {
+        "path": "asset-format/game-engine/unreal-engine"
+      },
+      {
+        "path": "type"
+      },
+      {
+        "path": "asset-format"
+      }
+    ],
+    "creationDate": "2024-09-17T20:36:26.878Z",
+    "customAttributes": {
+      "ListingIdentifier": {
+        "type": "STRING",
+        "value": "45218c70-1d87-4d34-ae71-4f575395af64"
+      }
+    },
+    "description": "Graph Formatter",
+    "developer": "FeiSu",
+    "developerId": "o-52bka4gdl6agvq3zf5qwzxsvgxfsmr",
+    "endOfSupport": false,
+    "entitlementName": "db2c2218f4aa483580c7535fe1f2cfc9",
+    "entitlementType": "AUDIENCE",
+    "id": "db2c2218f4aa483580c7535fe1f2cfc9",
+    "itemType": "DURABLE",
+    "keyImages": [],
+    "lastModifiedDate": "2026-06-19T17:30:31.901Z",
+    "mainGameItemList": [],
+    "namespace": "89efe5924d3d467c839449ab6ab52e7f",
+    "releaseInfo": [
+      {
+        "appId": "GraphFormatter_4.21",
+        "compatibleApps": [
+          "UE_4.21"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "ebebfba9cea24cca9500fcdecec4d6fd",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Linux",
+          "Mac"
+        ],
+        "versionTitle": "1"
+      },
+      {
+        "appId": "GraphFormatter_4.22",
+        "compatibleApps": [
+          "UE_4.22"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "426d0fbcbd544c25b33a285eed1146b2",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "versionTitle": "2"
+      },
+      {
+        "appId": "GraphFormatter_4.23",
+        "compatibleApps": [
+          "UE_4.23"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "71b36e0e525b4011ab9fc669b7d18fea",
+        "platform": [
+          "Mac",
+          "Windows",
+          "Win32",
+          "Linux"
+        ],
+        "versionTitle": "3"
+      },
+      {
+        "appId": "GraphFormatter_4.24",
+        "compatibleApps": [
+          "UE_4.24"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "dbce6e94894044ca98fb442619a9cf0d",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Linux",
+          "Mac"
+        ],
+        "versionTitle": "4"
+      },
+      {
+        "appId": "GraphFormatter_4.25",
+        "compatibleApps": [
+          "UE_4.25"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "55b579e3fcb245fba6b333295b2b9afc",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Linux",
+          "Mac"
+        ],
+        "versionTitle": "5"
+      },
+      {
+        "appId": "GraphFormatter_4.26",
+        "compatibleApps": [
+          "UE_4.26"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "85d1219f0ec24069a5cbda951c9bba92",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Linux",
+          "Mac"
+        ],
+        "versionTitle": "ue4.26"
+      },
+      {
+        "appId": "GraphFormatter_4.27",
+        "compatibleApps": [
+          "UE_4.27"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "c7811b0eade043b5bd59c7719687c1b3",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "versionTitle": "ue4.27"
+      },
+      {
+        "appId": "GraphFormatter_5.0",
+        "compatibleApps": [
+          "UE_5.0"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "126eb1d58b63447e82053c984833078c",
+        "platform": [
+          "Windows",
+          "Linux",
+          "Mac"
+        ],
+        "versionTitle": "ue5.0"
+      },
+      {
+        "appId": "GraphFormatter_5.1",
+        "compatibleApps": [
+          "UE_5.1"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "70ea2ea347a44ef18d9933b9297c22ad",
+        "platform": [
+          "Windows",
+          "Linux",
+          "Mac"
+        ],
+        "versionTitle": "ue5.1"
+      },
+      {
+        "appId": "GraphFormatter_5.2",
+        "compatibleApps": [
+          "UE_5.2"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "e4790b28f4b34de8b2065fc95f03fadd",
+        "platform": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "versionTitle": "ue5.2"
+      },
+      {
+        "appId": "GraphFormatter_5.3",
+        "compatibleApps": [
+          "UE_5.3"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "c1f5eb82024a4ff594fe83e306ba9fd1",
+        "platform": [
+          "Windows",
+          "Linux",
+          "Mac"
+        ],
+        "versionTitle": "ue5.3"
+      },
+      {
+        "appId": "GraphFormatter_5.4",
+        "compatibleApps": [
+          "UE_5.4"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "c28d649abe814201bb62d221b89fdfaf",
+        "platform": [
+          "Linux",
+          "Mac",
+          "Windows"
+        ],
+        "versionTitle": "ue5.4"
+      },
+      {
+        "appId": "GraphFordd4ad039fff0V13",
+        "compatibleApps": [
+          "UE_5.5"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "9e8de4f7ef39446e8cee8c326638569b",
+        "platform": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "versionTitle": "UE5.5"
+      },
+      {
+        "appId": "GraphFore5ca2b5656d4V14",
+        "compatibleApps": [
+          "UE_5.6"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "39923c18da9345f894540e2f2c4fb683",
+        "platform": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "versionTitle": "ue5.6"
+      },
+      {
+        "appId": "GraphFordb08a965c7d3V15",
+        "compatibleApps": [
+          "UE_5.7"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "176d5d80162b4b018af78a05d6eafafb",
+        "platform": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "versionTitle": "UE5.7"
+      },
+      {
+        "appId": "GraphFor802180f1900aV16",
+        "compatibleApps": [
+          "UE_5.8"
+        ],
+        "dateAdded": "2026-06-19T04:16:26.617Z",
+        "id": "e46e7fdc86074543bc0251e2ef263edc",
+        "platform": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "versionTitle": "UE5.8"
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Graph Formatter",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

@@ -1,0 +1,1371 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "aonc16",
+        "isBase": true,
+        "totalAchievements": 30,
+        "totalXP": 1000
+      },
+      {
+        "achievementSetId": "b5o4o53",
+        "isBase": false,
+        "totalAchievements": 5,
+        "totalXP": 210
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the tutorial",
+          "lockedDisplayName": "First Journey",
+          "lockedIconId": "00-UI_ic_ach_finishTutorial_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/69720a8c311da312952ce8adc11fe918",
+          "name": "ACHIEVEMENT_00",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish the tutorial",
+          "unlockedDisplayName": "First Journey",
+          "unlockedIconId": "00-UI_ic_ach_finishTutorial.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/fbf1b083f07b5929f50ed126afd70368"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 10 online games",
+          "lockedDisplayName": "Team Effort",
+          "lockedIconId": "01-UI_ic_ach_10Multiplayer_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/fcb858bf1fc457f2e8470dc046f2a6b8",
+          "name": "ACHIEVEMENT_01",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win 10 online games",
+          "unlockedDisplayName": "Team Effort",
+          "unlockedIconId": "01-UI_ic_ach_10Multiplayer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/c4f95b0cf8a389e6d962326c57705ae3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 5 solo game",
+          "lockedDisplayName": "Terraformer",
+          "lockedIconId": "02-UI_ic_ach_5Solo_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/3988a9add0c9254d032fc5f6ee9e3f5e",
+          "name": "ACHIEVEMENT_02",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win 5 solo game",
+          "unlockedDisplayName": "Terraformer",
+          "unlockedIconId": "02-UI_ic_ach_5Solo.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/73dffd4b61eb7cb572a16b3242d47ebd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Place 5 City Tiles in a single game",
+          "lockedDisplayName": "New Home",
+          "lockedIconId": "03-UI_ic_ach_5CityTiles_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/23071729ff9bf484bba6e7e98c0f828e",
+          "name": "ACHIEVEMENT_03",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Place 5 City Tiles in a single game",
+          "unlockedDisplayName": "New Home",
+          "unlockedIconId": "03-UI_ic_ach_5CityTiles.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/0fcb38a50153baecc1dd99a8647f9643"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Place 12 Greenery Tiles in a single game",
+          "lockedDisplayName": "No Longer Red",
+          "lockedIconId": "04-UI_ic_ach_12GreeneryTiles_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/6f446aa81da6466b75b4e2a15f8b3fc0",
+          "name": "ACHIEVEMENT_04",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Place 12 Greenery Tiles in a single game",
+          "unlockedDisplayName": "No Longer Red",
+          "unlockedIconId": "04-UI_ic_ach_12GreeneryTiles.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/5f6f6082177c3bdf774b2a900e1b9a67"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Place all types of tiles at least once",
+          "lockedDisplayName": "Landlord",
+          "lockedIconId": "05-UI_ic_ach_allTiles_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/eba989b67ecb6af0b78d172d3a0b03a4",
+          "name": "ACHIEVEMENT_05",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Place all types of tiles at least once",
+          "unlockedDisplayName": "Landlord",
+          "unlockedIconId": "05-UI_ic_ach_allTiles.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/8e82ba76bb4b7eb681f86a8a54080eb5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win all 3 awards in a single game",
+          "lockedDisplayName": "Biggest Reward",
+          "lockedIconId": "06-UI_ic_ach_3Awards_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/d760db7398dbc64cbd91b9949b322b1e",
+          "name": "ACHIEVEMENT_06",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Win all 3 awards in a single game",
+          "unlockedDisplayName": "Biggest Reward",
+          "unlockedIconId": "06-UI_ic_ach_3Awards.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/9f1af2855432126e7d2821b95071521f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Claim all 3 milestones in a single game",
+          "lockedDisplayName": "Most Achievements",
+          "lockedIconId": "07-UI_ic_ach_3Milestones_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/cb2f90dbf52388a8a435c35d85411942",
+          "name": "ACHIEVEMENT_07",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Claim all 3 milestones in a single game",
+          "unlockedDisplayName": "Most Achievements",
+          "unlockedIconId": "07-UI_ic_ach_3Milestones.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/c1e93d9972b184e01b80679c8d16af8f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use all Standard Project in a single game",
+          "lockedDisplayName": "Variety Expert",
+          "lockedIconId": "08-UI_ic_ach_allStandardProject_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/c6d779775ace8ee95642c345d1074dd0",
+          "name": "ACHIEVEMENT_08",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Use all Standard Project in a single game",
+          "unlockedDisplayName": "Variety Expert",
+          "unlockedIconId": "08-UI_ic_ach_allStandardProject.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/77cccc77cd4cc72f4873441b1919cacb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play 30 cards in a single game",
+          "lockedDisplayName": "Project Manager",
+          "lockedIconId": "09-UI_ic_ach_30Cards_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/eaf9236aeca85ee50a08242dbc5cdd70",
+          "name": "ACHIEVEMENT_09",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Play 30 cards in a single game",
+          "unlockedDisplayName": "Project Manager",
+          "unlockedIconId": "09-UI_ic_ach_30Cards.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/a3f0a5a826f19de954610e66f0293ac6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pay for a card using only Steel or Titanium",
+          "lockedDisplayName": "It's a steal!",
+          "lockedIconId": "10-UI_ic_ach_stealTitanium_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/480302e18e5f98f7c30d9e8511f35c04",
+          "name": "ACHIEVEMENT_10",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pay for a card using only Steel or Titanium",
+          "unlockedDisplayName": "It's a steal!",
+          "unlockedIconId": "10-UI_ic_ach_stealTitanium.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/a169c9fe3132a952961ffe17de467c92"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a Terraforming Rating of 40 in a single game, before the end game",
+          "lockedDisplayName": "Changing the Planet",
+          "lockedIconId": "11-UI_ic_ach_40Rating_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/c3861be89186a7c9440e8e21b544a6cf",
+          "name": "ACHIEVEMENT_11",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a Terraforming Rating of 40 in a single game, before the end game",
+          "unlockedDisplayName": "Changing the Planet",
+          "unlockedIconId": "11-UI_ic_ach_40Rating.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/358fa5c1a84730a5afb9de3daff08afd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a production of M\u20ac of 10 or more in a single game",
+          "lockedDisplayName": "Prop-M Rover",
+          "lockedIconId": "12-UI_ic_ach_10Mc_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/5d69faea050473f617e7e4d3f08fdee0",
+          "name": "ACHIEVEMENT_12",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a production of M\u20ac of 10 or more in a single game",
+          "unlockedDisplayName": "Prop-M Rover",
+          "unlockedIconId": "12-UI_ic_ach_10Mc.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/19abb0fa281d47b0591728d916e69723"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a production of Steel of 10 or more in a single game",
+          "lockedDisplayName": "Spirit",
+          "lockedIconId": "13-UI_ic_ach_10Steal_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/56e77ebef5821161d0cfd86542fe1024",
+          "name": "ACHIEVEMENT_13",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a production of Steel of 10 or more in a single game",
+          "unlockedDisplayName": "Spirit",
+          "unlockedIconId": "13-UI_ic_ach_10Steal.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/9a4e27f370f293a953f2c2edd47618fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a production of Titanium of 10 or more in a single game",
+          "lockedDisplayName": "Opportunity",
+          "lockedIconId": "14-UI_ic_ach_10Titanium_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/399250239d6d50ecd29c86bd4810b45a",
+          "name": "ACHIEVEMENT_14",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a production of Titanium of 10 or more in a single game",
+          "unlockedDisplayName": "Opportunity",
+          "unlockedIconId": "14-UI_ic_ach_10Titanium.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/4405f52e4f1ba91eda516e93a0e3e87e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a production of Plants of 10 or more in a single game",
+          "lockedDisplayName": "Curiosity",
+          "lockedIconId": "15-UI_ic_ach_10Plants_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/08ea4a1266a96d57ae1ee648805f048c",
+          "name": "ACHIEVEMENT_15",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a production of Plants of 10 or more in a single game",
+          "unlockedDisplayName": "Curiosity",
+          "unlockedIconId": "15-UI_ic_ach_10Plants.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/bcd48fe829d1cf7e828e466221f220fa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a production of Energy of 10 or more in a single game",
+          "lockedDisplayName": "Beagle 2",
+          "lockedIconId": "16-UI_ic_ach_10Energy_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/edc8b8e573acc48bfd66e63b4cd2b159",
+          "name": "ACHIEVEMENT_16",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a production of Energy of 10 or more in a single game",
+          "unlockedDisplayName": "Beagle 2",
+          "unlockedIconId": "16-UI_ic_ach_10Energy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/6e055213ae5ad5f6a8d4f0684df5854d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a production of Heat of 10 or more in a single game",
+          "lockedDisplayName": "Sojourner",
+          "lockedIconId": "17-UI_ic_ach_10Heat_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/c7e46232cd04d32a6f6e9a33ed76126f",
+          "name": "ACHIEVEMENT_17",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a production of Heat of 10 or more in a single game",
+          "unlockedDisplayName": "Sojourner",
+          "unlockedIconId": "17-UI_ic_ach_10Heat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/6bb9a5d46c6f7e2020929568fed8b8e6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 10 resource on a single card in a single game",
+          "lockedDisplayName": "Collector",
+          "lockedIconId": "18-UI_ic_ach_10Resource_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/9f59e4d820ae91006678db363fa37701",
+          "name": "ACHIEVEMENT_18",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Collect 10 resource on a single card in a single game",
+          "unlockedDisplayName": "Collector",
+          "unlockedIconId": "18-UI_ic_ach_10Resource.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/57eed1df3c43001bf709098f1988ec38"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 15 Victory Points or more in a single game",
+          "lockedDisplayName": "Winner Winner Terraformer",
+          "lockedIconId": "19-UI_ic_ach_15Vp_off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/a70c1ae8ab9e97d1b2553b849f0d7e7f",
+          "name": "ACHIEVEMENT_19",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get 15 Victory Points or more in a single game",
+          "unlockedDisplayName": "Winner Winner Terraformer",
+          "unlockedIconId": "19-UI_ic_ach_15Vp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/4141228b6ad5d66c9d1b09b9f92f4033"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a Prelude game in solo mode",
+          "lockedDisplayName": "Acquired knowledge",
+          "lockedIconId": "20-UI_ic_DLC_WinPrelude_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/f2abf49b99c9d97dac9bf279d6158b73",
+          "name": "ACHIEVEMENT_20",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a Prelude game in solo mode",
+          "unlockedDisplayName": "Acquired knowledge",
+          "unlockedIconId": "20-UI_ic_DLC_WinPrelude.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/e2edbb4c51f318ea2894c9108fd7026a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "On Prelude, achieve a production of M$+20",
+          "lockedDisplayName": "Money money",
+          "lockedIconId": "21-UI_ic_DLC_20MProd_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/44f293de3e5820f659190ada95e088c0",
+          "name": "ACHIEVEMENT_21",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "On Prelude, achieve a production of M$+20",
+          "unlockedDisplayName": "Money money",
+          "unlockedIconId": "21-UI_ic_DLC_20MProd.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/9b1408c9141e91e11f31df1305368ea4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "On Prelude, be the originator of the last ocean and the last increase in temperature and oxygen levels in the same game",
+          "lockedDisplayName": "Final touch",
+          "lockedIconId": "22-UI_ic_DLC_FinalTouch_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/ff7fc9ee27cb56465a62af28644d28e1",
+          "name": "ACHIEVEMENT_22",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "On Prelude, be the originator of the last ocean and the last increase in temperature and oxygen levels in the same game",
+          "unlockedDisplayName": "Final touch",
+          "unlockedIconId": "22-UI_ic_DLC_FinalTouch.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/70d3d7fd24d3e61b76c0918559687c3f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "On Prelude, have a minimum production of 4 in everything",
+          "lockedDisplayName": "Self-sufficient",
+          "lockedIconId": "23-UI_ic_DLC_Prod4_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/753cdaa667d36b27417eabc0cec4b314",
+          "name": "ACHIEVEMENT_23",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "On Prelude, have a minimum production of 4 in everything",
+          "unlockedDisplayName": "Self-sufficient",
+          "unlockedIconId": "23-UI_ic_DLC_Prod4.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/c116e9c1cd2f63efccaab5224ecceca3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play all Prelude cards (corporation, prelude phase and game card) at least once",
+          "lockedDisplayName": "Frequent tester",
+          "lockedIconId": "24-UI_ic_DLC_AllCards_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/c923e8b3c19e24d070f90dea824565eb",
+          "name": "ACHIEVEMENT_24",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Play all Prelude cards (corporation, prelude phase and game card) at least once",
+          "unlockedDisplayName": "Frequent tester",
+          "unlockedIconId": "24-UI_ic_DLC_AllCards.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/635650dd19d0e188a8cf61b42cc42018"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a Hellas game and an Elysium game in solo mode",
+          "lockedDisplayName": "Hellenic Elysium",
+          "lockedIconId": "25-UI_ic_DLC_WinHE_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/0acfde76ff04c161d5786de99d79c1b4",
+          "name": "ACHIEVEMENT_25",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a Hellas game and an Elysium game in solo mode",
+          "unlockedDisplayName": "Hellenic Elysium",
+          "unlockedIconId": "25-UI_ic_DLC_WinHE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/a770141e1180b2ff2bd2e58e2593caa2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Validate 3 Miletones in a Hellas game AND in an Elysium game",
+          "lockedDisplayName": "Ultimate success",
+          "lockedIconId": "26-UI_ic_DLC_3Milestones_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/b6fb5674512ebfd521ec70a094d966c1",
+          "name": "ACHIEVEMENT_26",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Validate 3 Miletones in a Hellas game AND in an Elysium game",
+          "unlockedDisplayName": "Ultimate success",
+          "unlockedIconId": "26-UI_ic_DLC_3Milestones.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/c1158db60dad0b91fe284c01a00be8a5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win all 3 Awards in a Hellas game AND in an Elysium game",
+          "lockedDisplayName": "Grand champion",
+          "lockedIconId": "27-UI_ic_DLC_3Awards_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/f9db281417c79f394d3d7ca1cb3d3ac4",
+          "name": "ACHIEVEMENT_27",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Win all 3 Awards in a Hellas game AND in an Elysium game",
+          "unlockedDisplayName": "Grand champion",
+          "unlockedIconId": "27-UI_ic_DLC_3Awards.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/19173c0e460fcd4e4919c7ed82da6b9b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach a total score of 100 on Hellas or Elysium.",
+          "lockedDisplayName": "Master",
+          "lockedIconId": "28-UI_ic_DLC_100_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/70fa901f6474f759165009c94671da3e",
+          "name": "ACHIEVEMENT_28",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reach a total score of 100 on Hellas or Elysium.",
+          "unlockedDisplayName": "Master",
+          "unlockedIconId": "28-UI_ic_DLC_100.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/d2e656e12ca5fb40391e5b1f1b14fa20"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 10 Hellas OR Elysium games online",
+          "lockedDisplayName": "Determined",
+          "lockedIconId": "29-UI_ic_DLC_Win10_LOCK.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/d765e59e791c4d82ea17f8c391981700",
+          "name": "ACHIEVEMENT_29",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Win 10 Hellas OR Elysium games online",
+          "unlockedDisplayName": "Determined",
+          "unlockedIconId": "29-UI_ic_DLC_Win10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/65e9f2dd7b503daf555dc42cd8662ec3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Win a Venus Next game in solo mode.",
+          "lockedDisplayName": "Head in the clouds",
+          "lockedIconId": "30-locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/53233ccdb1ceb3342c3547d6ee61d207",
+          "name": "ACHIEVEMENT_30",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a Venus Next game in solo mode.",
+          "unlockedDisplayName": "Head in the clouds",
+          "unlockedIconId": "30-unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/fe326fb092537047578b020bdec2fbd7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish a Venus Next game after having built the Stratopolis and the Maxwell Base on their reserved slots.",
+          "lockedDisplayName": "The Shepherd's tiles",
+          "lockedIconId": "31-locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/4e57e3ee0ab6a442c3fb1e0c8bba50f4",
+          "name": "ACHIEVEMENT_31",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a Venus Next game after having built the Stratopolis and the Maxwell Base on their reserved slots.",
+          "unlockedDisplayName": "The Shepherd's tiles",
+          "unlockedIconId": "31-unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/5d08b17b7460fcc64e838c87607149ef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "In a single online Venus Next game, validate the new Hoverlord Milestone and the new Venuphile Reward, then win the game.",
+          "lockedDisplayName": "Venusian",
+          "lockedIconId": "32-locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/5fed1dfd1d19e8c693e642b34d101c14",
+          "name": "ACHIEVEMENT_32",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "In a single online Venus Next game, validate the new Hoverlord Milestone and the new Venuphile Reward, then win the game.",
+          "unlockedDisplayName": "Venusian",
+          "unlockedIconId": "32-unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/e95752fea6b20b94766c1b6a3daedda7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Play all Venus Next corporations at least once in online games.",
+          "lockedDisplayName": "Consultant",
+          "lockedIconId": "33-locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/b86580131b642f18fe8489a7c113db98",
+          "name": "ACHIEVEMENT_33",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Play all Venus Next corporations at least once in online games.",
+          "unlockedDisplayName": "Consultant",
+          "unlockedIconId": "33-unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/74d105cc01d9d574149d9b4e6b1f98c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Increase the Venus scale 100 times in all games, using the new standard Project or the cards.",
+          "lockedDisplayName": "Birth of Venus",
+          "lockedIconId": "34-locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/7e513eca7dbcd9ce6d6e94d05c1fc9df",
+          "name": "ACHIEVEMENT_34",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Increase the Venus scale 100 times in all games, using the new standard Project or the cards.",
+          "unlockedDisplayName": "Birth of Venus",
+          "unlockedIconId": "34-unlocked.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/5199b206e46947ebad5e5c282e95776f/25d726130e6c4fe68f88e71933bda955/icons/a13d3811a3f217d0bb76bea8247f315d"
+        }
+      }
+    ],
+    "namespace": "25d726130e6c4fe68f88e71933bda955",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 35,
+    "total_product_xp": 1210
+  },
+  "app_name": "582c8940f499450d9033840efe5937a6",
+  "app_title": "Terraforming Mars",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "582c8940f499450d9033840efe5937a6",
+      "asset_id": "582c8940f499450d9033840efe5937a6",
+      "build_version": "Windows_2.11.7.3459",
+      "catalog_item_id": "1737b72081d443c2916134b8f5ecd678",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "ad100d9c175c4c7ebb7dc60fbcee1232",
+        "update_type": "PATCH"
+      },
+      "namespace": "25d726130e6c4fe68f88e71933bda955",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567IzEcSfmM6sTkjd11UruvCklB",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-03-21T17:52:02.101Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "TerraformingMars"
+      }
+    },
+    "description": "Terraforming Mars",
+    "developer": "TWIN SAILS INTERACTIVE",
+    "developerId": "o-4x4bpaww55p5g3f6xpyqe2cneqxd5d",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2022-03-28T09:31:21.097Z",
+        "customAttributes": {},
+        "description": "Terraforming Mars",
+        "developer": "TWIN SAILS INTERACTIVE",
+        "developerId": "o-4x4bpaww55p5g3f6xpyqe2cneqxd5d",
+        "endOfSupport": false,
+        "entitlementName": "852bb745bded4150913fd702eb453f71",
+        "entitlementType": "EXECUTABLE",
+        "id": "852bb745bded4150913fd702eb453f71",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Terraforming Mars Terraforming Mars - Prelude Offer",
+            "height": 1440,
+            "md5": "b1fd92fbfe6ec24d6df4164a869bd04a",
+            "size": 416278,
+            "type": "DieselGameBox",
+            "uploadedDate": "2022-04-22T01:26:54.893Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-terraforming-mars--prelude-offer-1gvys.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Terraforming Mars Terraforming Mars - Prelude Offer",
+            "height": 1600,
+            "md5": "dd24b5d590688075622caa8d20ee04ab",
+            "size": 190018,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2022-04-05T14:46:37.020Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/download-terraforming-mars-terraforming-mars--prelude-offer-6lapy.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-10-23T08:42:32.473Z",
+        "mainGameItem": {
+          "id": "1737b72081d443c2916134b8f5ecd678",
+          "namespace": "25d726130e6c4fe68f88e71933bda955",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1737b72081d443c2916134b8f5ecd678",
+            "namespace": "25d726130e6c4fe68f88e71933bda955",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "25d726130e6c4fe68f88e71933bda955",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Terraforming Mars",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2022-03-28T09:32:17.536Z",
+        "customAttributes": {},
+        "description": "Terraforming Mars",
+        "developer": "TWIN SAILS INTERACTIVE",
+        "developerId": "o-4x4bpaww55p5g3f6xpyqe2cneqxd5d",
+        "endOfSupport": false,
+        "entitlementName": "311d96cb8d4748edacabeb99feb8fdd1",
+        "entitlementType": "EXECUTABLE",
+        "id": "311d96cb8d4748edacabeb99feb8fdd1",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Terraforming Mars Terraforming Mars - Hellas & Elysium Offer",
+            "height": 1440,
+            "md5": "25fe9a1ef42847ec896551a20a078569",
+            "size": 607198,
+            "type": "DieselGameBox",
+            "uploadedDate": "2022-04-22T00:38:02.508Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-terraforming-mars--hellas-and-elysium-offer-17aky.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Terraforming Mars Terraforming Mars - Hellas & Elysium Offer",
+            "height": 1600,
+            "md5": "3c9a2b34e2ceef00919244ba67083584",
+            "size": 315333,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2022-04-22T00:38:10.903Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/download-terraforming-mars-terraforming-mars--hellas-and-elysium-offer-5yp13.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-10-23T08:42:32.473Z",
+        "mainGameItem": {
+          "id": "1737b72081d443c2916134b8f5ecd678",
+          "namespace": "25d726130e6c4fe68f88e71933bda955",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1737b72081d443c2916134b8f5ecd678",
+            "namespace": "25d726130e6c4fe68f88e71933bda955",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "25d726130e6c4fe68f88e71933bda955",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Terraforming Mars",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-09-27T13:04:20.587Z",
+        "description": "Terraforming Mars - Venus Next",
+        "developer": "TWIN SAILS INTERACTIVE",
+        "developerId": "o-4x4bpaww55p5g3f6xpyqe2cneqxd5d",
+        "endOfSupport": false,
+        "entitlementName": "db607aaacee0491b9bebfc54dbcecec3",
+        "entitlementType": "EXECUTABLE",
+        "id": "db607aaacee0491b9bebfc54dbcecec3",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Terraforming Mars Terraforming Mars - Venus Next Offer",
+            "height": 1440,
+            "md5": "1588d69f82c1e96eb468f12130788b64",
+            "size": 267682,
+            "type": "DieselGameBox",
+            "uploadedDate": "2023-10-12T11:58:05.917Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-o4mve.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Terraforming Mars Terraforming Mars - Venus Next Offer",
+            "height": 1600,
+            "md5": "538a27f9e650bf0221cd175ff30a319f",
+            "size": 161909,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2023-10-12T11:58:08.740Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-bwxcw.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-10-23T08:42:32.473Z",
+        "mainGameItem": {
+          "id": "1737b72081d443c2916134b8f5ecd678",
+          "namespace": "25d726130e6c4fe68f88e71933bda955",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1737b72081d443c2916134b8f5ecd678",
+            "namespace": "25d726130e6c4fe68f88e71933bda955",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "25d726130e6c4fe68f88e71933bda955",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Terraforming Mars - Venus Next",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-04-17T10:17:53.880Z",
+        "description": "Original Promo Pack includes 7 cards: 3 corporations & 4 projects.",
+        "developer": "TWIN SAILS INTERACTIVE",
+        "developerId": "o-4x4bpaww55p5g3f6xpyqe2cneqxd5d",
+        "endOfSupport": false,
+        "entitlementName": "8a6f9bfa15bf424bb0310be1e491b805",
+        "entitlementType": "EXECUTABLE",
+        "id": "8a6f9bfa15bf424bb0310be1e491b805",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Terraforming Mars Terraforming Mars - Original Promo Pack Offer",
+            "height": 1440,
+            "md5": "320eedb2f92ae0e4b1142398aa8b9472",
+            "size": 520009,
+            "type": "DieselGameBox",
+            "uploadedDate": "2024-06-27T14:01:00.882Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-of97f.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Terraforming Mars Terraforming Mars - Original Promo Pack Offer",
+            "height": 1600,
+            "md5": "ddb34af2d7e775b8d66829b8efd1cb6e",
+            "size": 288242,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2024-06-27T14:01:00.740Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-1g385.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-10-23T08:42:32.473Z",
+        "mainGameItem": {
+          "id": "1737b72081d443c2916134b8f5ecd678",
+          "namespace": "25d726130e6c4fe68f88e71933bda955",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1737b72081d443c2916134b8f5ecd678",
+            "namespace": "25d726130e6c4fe68f88e71933bda955",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "25d726130e6c4fe68f88e71933bda955",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Terraforming Mars - Original Promo Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2024-04-17T10:18:17.275Z",
+        "description": "18 new projects, 2 new corporations and 3 variants of existing cards are added in this promo pack",
+        "developer": "TWIN SAILS INTERACTIVE",
+        "developerId": "o-4x4bpaww55p5g3f6xpyqe2cneqxd5d",
+        "endOfSupport": false,
+        "entitlementName": "55f9602a6fcc4419a8db4fb296976684",
+        "entitlementType": "EXECUTABLE",
+        "id": "55f9602a6fcc4419a8db4fb296976684",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Terraforming Mars Terraforming Mars - Big Box Promo Pack Offer",
+            "height": 1440,
+            "md5": "10d7032ef7e3f9ec8f7ddd4115fd11c3",
+            "size": 1636859,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-01-07T14:47:12.614Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-1v1kl.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Terraforming Mars Terraforming Mars - Big Box Promo Pack Offer",
+            "height": 1600,
+            "md5": "cd2a249e3a8e00536aba414baff8d8b8",
+            "size": 856159,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-01-07T14:47:12.740Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-vdlfi.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-10-23T08:42:32.473Z",
+        "mainGameItem": {
+          "id": "1737b72081d443c2916134b8f5ecd678",
+          "namespace": "25d726130e6c4fe68f88e71933bda955",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1737b72081d443c2916134b8f5ecd678",
+            "namespace": "25d726130e6c4fe68f88e71933bda955",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "25d726130e6c4fe68f88e71933bda955",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Terraforming Mars - Big Box Promo Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-10-28T11:49:09.076Z",
+        "description": "Establish outposts and trade with them to secure your hold on Mars in the Colonies DLC.",
+        "developer": "TWIN SAILS INTERACTIVE",
+        "developerId": "o-4x4bpaww55p5g3f6xpyqe2cneqxd5d",
+        "endOfSupport": false,
+        "entitlementName": "7d846da124514f1cbc623f159968f73c",
+        "entitlementType": "EXECUTABLE",
+        "id": "7d846da124514f1cbc623f159968f73c",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Terraforming Mars Terraforming Mars - Colonies Offer",
+            "height": 1440,
+            "md5": "6e3922aeb55a1febcf178f63902e536a",
+            "size": 450128,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-10-28T11:56:46.608Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-d5jsh.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Terraforming Mars Terraforming Mars - Colonies Offer",
+            "height": 1600,
+            "md5": "86c66de709faef8054ba76c6e923b144",
+            "size": 828407,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-10-28T11:56:47.284Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-df0p5.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-01-20T18:38:05.138Z",
+        "mainGameItem": {
+          "id": "1737b72081d443c2916134b8f5ecd678",
+          "namespace": "25d726130e6c4fe68f88e71933bda955",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "1737b72081d443c2916134b8f5ecd678",
+            "namespace": "25d726130e6c4fe68f88e71933bda955",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "25d726130e6c4fe68f88e71933bda955",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Terraforming Mars - Colonies",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "1737b72081d443c2916134b8f5ecd678",
+    "entitlementType": "EXECUTABLE",
+    "id": "1737b72081d443c2916134b8f5ecd678",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Terraforming Mars Offer",
+        "height": 1440,
+        "md5": "016643d3fcae743e0200ecbfc3637494",
+        "size": 1508293,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-10-23T12:10:42.705Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-7nzb0.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Terraforming Mars Offer",
+        "height": 1600,
+        "md5": "709a47c42f0970070d3b2b878c5f9d4d",
+        "size": 1023907,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-10-23T12:10:43.850Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/5199b206e46947ebad5e5c282e95776f/terraforming-mars-1rntb.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-11-12T09:07:16.213Z",
+    "mainGameItemList": [],
+    "namespace": "25d726130e6c4fe68f88e71933bda955",
+    "releaseInfo": [
+      {
+        "appId": "582c8940f499450d9033840efe5937a6",
+        "id": "e46baebb45614b389ad25e09fd831235",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Terraforming Mars",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

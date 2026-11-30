@@ -1,0 +1,313 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "4p9kdnj",
+        "isBase": true,
+        "totalAchievements": 8,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all hidden folks!",
+          "lockedDisplayName": "All Targets Found",
+          "lockedIconId": "alltargets-unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/46f0086ca444e9d74924763286af5247",
+          "name": "alltargetsfound",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Find all hidden folks!",
+          "unlockedDisplayName": "All Targets Found",
+          "unlockedIconId": "alltargets-achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/d2e6dd58fa01afe1da2e3ffed8b3ffe6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all targets in the On Tour areas!",
+          "lockedDisplayName": "On Tour Areas Completed",
+          "lockedIconId": "band-unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/56cceb36e04caab27806718003f74976",
+          "name": "bandthemecompleted",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Find all targets in the On Tour areas!",
+          "unlockedDisplayName": "On Tour Areas Completed",
+          "unlockedIconId": "band-achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/6c2397ab257ec1f288d68b69f81cb429"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all targets in the Beach areas!",
+          "lockedDisplayName": "Beach Areas Completed",
+          "lockedIconId": "beach-unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/3a12d28d3b2ee6777fe3192ddd29b067",
+          "name": "beachthemecompleted",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Find all targets in the Beach areas!",
+          "unlockedDisplayName": "Beach Areas Completed",
+          "unlockedIconId": "beach-achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/bc2df2e2afe943821dfd10b8af6cef22"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all targets in the City areas!",
+          "lockedDisplayName": "City Areas Completed",
+          "lockedIconId": "city-unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/cdaf4f1c0edf5997c3d48cb2fab988a6",
+          "name": "citythemecompleted",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Find all targets in the City areas!",
+          "unlockedDisplayName": "City Areas Completed",
+          "unlockedIconId": "city-achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/3b80bcdd24fadcec76a83efeaa107807"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all targets in the Dry Lands areas!",
+          "lockedDisplayName": "Dry Lands Areas Completed",
+          "lockedIconId": "desert-unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/1a9d1915c7e021828231119937d08e58",
+          "name": "drylandsthemecompleted",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Find all targets in the Dry Lands areas!",
+          "unlockedDisplayName": "Dry Lands Areas Completed",
+          "unlockedIconId": "desert-achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/db05b15f68938c836adf7e4a05245fd7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all targets in the Factory areas!",
+          "lockedDisplayName": "Factory Areas Completed",
+          "lockedIconId": "lab-unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/5394f53be3313b4f14328ca27b66a6ad",
+          "name": "factorythemecompleted",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Find all targets in the Factory areas!",
+          "unlockedDisplayName": "Factory Areas Completed",
+          "unlockedIconId": "lab-achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/fa6441fdee4eb020289bfa04a3b13ebb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all targets in the Forest areas!",
+          "lockedDisplayName": "Forest Areas Completed",
+          "lockedIconId": "forest-unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/e115f85a72b95a591b29367869e15a96",
+          "name": "forestthemecompleted",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Find all targets in the Forest areas!",
+          "unlockedDisplayName": "Forest Areas Completed",
+          "unlockedIconId": "forest-achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/5cc501a745734321d2057513b06bdf73"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all targets in the Snow areas!",
+          "lockedDisplayName": "Snow Areas Completed",
+          "lockedIconId": "snow-unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/80c31e339245a03ccdeac5d9f4cedf23",
+          "name": "snowthemecompleted",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Find all targets in the Snow areas!",
+          "unlockedDisplayName": "Snow Areas Completed",
+          "unlockedIconId": "snow-achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7bfd56b0586348dcb139945d9e59f988/b0545d64f90248208a5dd6f213f4dde7/icons/8c028615036983681ab4310e595411c4"
+        }
+      }
+    ],
+    "namespace": "b0545d64f90248208a5dd6f213f4dde7",
+    "platinum_rarity": {
+      "percent": 3
+    },
+    "total_achievements": 8,
+    "total_product_xp": 1000
+  },
+  "app_name": "886e934842de46bc8a65644e7d4fb75b",
+  "app_title": "Hidden Folks",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "886e934842de46bc8a65644e7d4fb75b",
+      "asset_id": "886e934842de46bc8a65644e7d4fb75b",
+      "build_version": "Windows-2.1.8-317",
+      "catalog_item_id": "007b050db0a949a3a9733ea0b207d9be",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "9e0aa90ce21d445580c87a7360414780"
+      },
+      "namespace": "b0545d64f90248208a5dd6f213f4dde7",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567TmOuoeRxYQouKWVW8WNWS6Gf",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-08-06T12:53:44.209Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "HiddenFolks"
+      }
+    },
+    "description": "Hidden Folks",
+    "developer": "Adriaan de Jongh",
+    "developerId": "o-88nexeqwyy2659vf59cc5ecw28888r",
+    "endOfSupport": false,
+    "entitlementName": "007b050db0a949a3a9733ea0b207d9be",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "007b050db0a949a3a9733ea0b207d9be",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Hidden Folks Offer",
+        "height": 1440,
+        "md5": "267cd0db4cbaa8734108c98bdf9ed7cf",
+        "size": 838399,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-11-19T10:06:20.493Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/7bfd56b0586348dcb139945d9e59f988/hidden-folks-1kph6.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Hidden Folks Offer",
+        "height": 1600,
+        "md5": "16f0a01c5ea8f0ed48986a1aeb748046",
+        "size": 266291,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-11-19T10:06:19.907Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/7bfd56b0586348dcb139945d9e59f988/hidden-folks-d4ks8.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-08-06T12:53:44.209Z",
+    "mainGameItemList": [],
+    "namespace": "b0545d64f90248208a5dd6f213f4dde7",
+    "releaseInfo": [
+      {
+        "appId": "886e934842de46bc8a65644e7d4fb75b",
+        "id": "f427e90375bc4ca2981f4427af0305e3",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Hidden Folks",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

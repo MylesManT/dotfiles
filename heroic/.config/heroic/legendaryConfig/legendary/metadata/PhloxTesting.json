@@ -1,0 +1,125 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "PhloxTesting",
+  "app_title": "Griftlands Experimental",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "PhloxTesting",
+      "asset_id": "PhloxTesting",
+      "build_version": "t-000018-486452-windows-08",
+      "catalog_item_id": "8659652f771744268585bdafa11abdd7",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "phlox",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2019-06-10T21:09:34.364Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudExcludeList": {
+        "type": "STRING",
+        "value": "*.dmp,log.txt,cache/,feedback/"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../Roaming/Klei/Griftlands_testing/{EpicID}/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Documents/Klei/Griftlands_testing/{EpicID}/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "GriftlandsTesting"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "true"
+      }
+    },
+    "description": "Griftlands Experimental",
+    "developer": "Klei Entertainment",
+    "developerId": "o-6v5su732w3tnzud9lque2m7s4qzvjx",
+    "endOfSupport": false,
+    "entitlementName": "8659652f771744268585bdafa11abdd7",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "8659652f771744268585bdafa11abdd7",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1152,
+        "md5": "481ac666655998506145ca7846597ff8",
+        "size": 1830669,
+        "type": "DieselGameBox",
+        "uploadedDate": "2019-07-09T19:05:25.952Z",
+        "url": "https://cdn1.epicgames.com/phlox/item/Experimental_Promo-2048x1152-481ac666655998506145ca7846597ff8.jpg",
+        "width": 2048
+      },
+      {
+        "height": 932,
+        "md5": "4e472e0cba4e7ed1da968c9f678e111e",
+        "size": 241146,
+        "type": "DieselGameBoxLogo",
+        "uploadedDate": "2019-07-09T19:05:34.241Z",
+        "url": "https://cdn1.epicgames.com/phlox/item/Experimental_Logo-1992x932-4e472e0cba4e7ed1da968c9f678e111e.png",
+        "width": 1992
+      },
+      {
+        "height": 1440,
+        "md5": "f060b2aa32c46556c078a8d3b04ffb67",
+        "size": 630821,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2019-11-27T19:58:38.562Z",
+        "url": "https://cdn1.epicgames.com/phlox/item/PhloxTesting-1280x1440-f060b2aa32c46556c078a8d3b04ffb67.png",
+        "width": 1280
+      }
+    ],
+    "lastModifiedDate": "2021-04-15T16:19:54.197Z",
+    "mainGameItemList": [],
+    "namespace": "phlox",
+    "releaseInfo": [
+      {
+        "appId": "PhloxTesting",
+        "compatibleApps": [],
+        "dateAdded": "2019-03-04T00:00:00.000Z",
+        "id": "0b8807147de2467d9f7705c64b482155",
+        "platform": [
+          "Windows",
+          "Mac"
+        ],
+        "releaseNote": "",
+        "versionTitle": ""
+      }
+    ],
+    "selfRefundable": true,
+    "status": "ACTIVE",
+    "title": "Griftlands Experimental",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

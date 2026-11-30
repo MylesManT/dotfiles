@@ -1,0 +1,924 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "23hega8",
+        "isBase": true,
+        "totalAchievements": 31,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover all stations in Albion.",
+          "lockedDisplayName": "The Clockwise Kingdom",
+          "lockedIconId": "locked_the-clockwise-kingdom.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/17952d4c04f0701a2fd06f5bdaaf0708",
+          "name": "ach_albion",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discovered all stations in Albion.",
+          "unlockedDisplayName": "The Clockwise Kingdom",
+          "unlockedIconId": "the-clockwise-kingdom.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/b12f4e55dd7e62a54f5a17c1511a8fde"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have 0 Crew, 0 Fuel, 0 Supplies, and Terror of 90 or more.",
+          "lockedDisplayName": "All Shall be Well",
+          "lockedIconId": "locked_all-shall-be-well.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/599b61779acf6cde46f5102448980dc6",
+          "name": "ach_allswell",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Had 0 Crew, 0 Fuel, 0 Supplies, and Terror of 90 or more.",
+          "unlockedDisplayName": "All Shall be Well",
+          "unlockedIconId": "all-shall-be-well.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/d89e49dbdb29a34cfdc44fa543080435"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Learn the Unassailable Founder's secret.",
+          "lockedDisplayName": "Fully Armed and Operational",
+          "lockedIconId": "locked_fully-armed-and-operational.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/ee46c3b2cc261d8e4fb1fc00a41f60c6",
+          "name": "ach_berr",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Learned the Unassailable Founder's secret.",
+          "unlockedDisplayName": "Fully Armed and Operational",
+          "unlockedIconId": "fully-armed-and-operational.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/fc61a5304f43fe2eb8e822a55af5811a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Return from a Weft of Unravelling Time.",
+          "lockedDisplayName": "Then and Back Again",
+          "lockedIconId": "locked_then-and-back-again.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/ae40547cc181e46340b68739fef23186",
+          "name": "ach_bilbo",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Returned from a Weft of Unravelling Time.",
+          "unlockedDisplayName": "Then and Back Again",
+          "unlockedIconId": "then-and-back-again.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/67eadf2160475e4d3e2b514473762cd3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover all stations in the Blue Kingdom.",
+          "lockedDisplayName": "The Districts of the Dead",
+          "lockedIconId": "locked_the-districts-of-the-dead.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/423ca915badcf23a928967fa24ea86fc",
+          "name": "ach_bk",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discovered all stations in the Blue Kingdom.",
+          "unlockedDisplayName": "The Districts of the Dead",
+          "unlockedIconId": "the-districts-of-the-dead.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/74841b9edac20ac956786e118282f88d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Decide the fate of Percy Blythe.",
+          "lockedDisplayName": "Blythe Spirits",
+          "lockedIconId": "locked_blythe-spirits.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/f7a23650f0543f3eb63eda9ec31a295b",
+          "name": "ach_blythe",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Decided the fate of Percy Blythe.",
+          "unlockedDisplayName": "Blythe Spirits",
+          "unlockedIconId": "blythe-spirits.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/47a4eae4fd675354f41c68ebe8af46c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Boatman's journey.",
+          "lockedDisplayName": "Tradition is the Democracy of the Dead",
+          "lockedIconId": "locked_tradition-is-the-democracy-of-the-dead.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/6e6e088e72334eabc26d83337b7d361e",
+          "name": "ach_boat",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Boatman's journey.",
+          "unlockedDisplayName": "Tradition is the Democracy of the Dead",
+          "unlockedIconId": "tradition-is-the-democracy-of-the-dead.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/b8e04ab8c3e80f6c0751671bf0aaddac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the quest for the Martyr-King's Cup.",
+          "lockedDisplayName": "Idylls of the King",
+          "lockedIconId": "locked_idylls-of-the-king.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/a4bed9c9aa0378079a53ac5815597eaf",
+          "name": "ach_cup",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed the quest for the Martyr-King's Cup.",
+          "unlockedDisplayName": "Idylls of the King",
+          "unlockedIconId": "idylls-of-the-king.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/c8deb46e7c96210abb91d4fb4f837a5b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hatch and adopt a certain lovable scamp, even if she keeps stealing your crew's fingers and toes.",
+          "lockedDisplayName": "Lavenders Blue, Lavenders Green",
+          "lockedIconId": "locked_lavenders-blue-lavenders-green.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/90032f82649a2d3aaf1d1097ac46f2b4",
+          "name": "ach_dilly",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hatched and adopted a certain lovable scamp, even though she steals your crew's fingers and toes.",
+          "unlockedDisplayName": "Lavenders Blue, Lavenders Green",
+          "unlockedIconId": "lavenders-blue-lavenders-green.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/2eae96498cd66b0f8f7def6c075e6475"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Launch a successful expedition into the Graveyard of Stars.",
+          "lockedDisplayName": "Where the Winds Wait",
+          "lockedIconId": "locked_where-the-winds-wait.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/12c7f8343616637e83a32c6ab11ea4a6",
+          "name": "ach_edge",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Launched a successful expedition into the Graveyard of Stars.",
+          "unlockedDisplayName": "Where the Winds Wait",
+          "unlockedIconId": "where-the-winds-wait.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/be5442c36309651d88869371cf26092b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover all stations in Eleutheria.",
+          "lockedDisplayName": "The Midnight Groves",
+          "lockedIconId": "locked_the-midnight-groves.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/323ce6b6f60eeb1ac2a4d8871b75a351",
+          "name": "ach_eleu",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discovered all stations in Eleutheria.",
+          "unlockedDisplayName": "The Midnight Groves",
+          "unlockedIconId": "the-midnight-groves.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/2054f72caf54d29c0ac7861832f24ff8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Retire to a life of fame, having written the Song of the Sky.",
+          "lockedDisplayName": "Writ Upon the Sky",
+          "lockedIconId": "locked_writ-upon-the-sky.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/b95ebc243704638a16b0687476a88606",
+          "name": "ach_fame",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Retired to a life of fame, having written the Song of the Sky.",
+          "unlockedDisplayName": "Writ Upon the Sky",
+          "unlockedIconId": "writ-upon-the-sky.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/652ce0829f6aaa475406f27a76c27c75"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Anger all the sky-gods at once.",
+          "lockedDisplayName": "An Enemy of All Gods",
+          "lockedIconId": "locked_an-enemy-of-all-gods.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/0da1e8f536ee3f6d3d0de3e0e71a583c",
+          "name": "ach_gods",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Angered all the sky-gods at once.",
+          "unlockedDisplayName": "An Enemy of All Gods",
+          "unlockedIconId": "an-enemy-of-all-gods.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/6649177c8512feefdc147be87b91eba6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Advance a captain to level 20.",
+          "lockedDisplayName": "Who are you in the Dark?",
+          "lockedIconId": "locked_who-are-you-in-the-dark.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/4d905ffda50964914b5ad106e808b507",
+          "name": "ach_level",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Advanced a captain to level 20.",
+          "unlockedDisplayName": "Who are you in the Dark?",
+          "unlockedIconId": "who-are-you-in-the-dark.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/6f84bfb2835e78253e870870084eb77d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pass your locomotive to a new captain in your lineage.",
+          "lockedDisplayName": "A New Lineage",
+          "lockedIconId": "locked_a-new-lineage.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/be970ad58bbeab7b1779e31a208ce736",
+          "name": "ach_lineage",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Passed your locomotive to a new captain in your lineage.",
+          "unlockedDisplayName": "A New Lineage",
+          "unlockedIconId": "a-new-lineage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/1c8c011995e3cde54c4306e6dd8e337e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be consumed by your nightmares.",
+          "lockedDisplayName": "Lose Yourself",
+          "lockedIconId": "locked_lose-yourself.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/d09683020bc50b0a13de85b30228bb10",
+          "name": "ach_nightmare",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Consumed by your nightmares.",
+          "unlockedDisplayName": "Lose Yourself",
+          "unlockedIconId": "lose-yourself.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/6c6c8043c8e1057a62c06ff908fbf6ed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Appoint a full complement of officers, including a Mascot.",
+          "lockedDisplayName": "A Full Complement",
+          "lockedIconId": "locked_a-full-complement.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/7a2ee802a0b0d062dd844a7e0766a7a8",
+          "name": "ach_officer",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Appointed a full complement of officers, including a Mascot.",
+          "unlockedDisplayName": "A Full Complement",
+          "unlockedIconId": "a-full-complement.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/84acc8ac62e3fe338ddd85536ed1bcc2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover all stations in the Reach.",
+          "lockedDisplayName": "The Garden of Heaven",
+          "lockedIconId": "locked_the-garden-of-heaven.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/cb9aea554b9d7b411964b2f3a1ef5de4",
+          "name": "ach_reach",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discovered all stations in the Reach.",
+          "unlockedDisplayName": "The Garden of Heaven",
+          "unlockedIconId": "the-garden-of-heaven.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/05907cdefd7ffa88857c062ea6e6b577"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit all four regions with a single captain.",
+          "lockedDisplayName": "A Whistle-Stop Tour",
+          "lockedIconId": "locked_a-whistle-stop-tour.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/5b612bf51aa40ea0a89a988c678eab7e",
+          "name": "ach_regions",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visited all four regions with a single captain.",
+          "unlockedDisplayName": "A Whistle-Stop Tour",
+          "unlockedIconId": "a-whistle-stop-tour.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/7a3c4ff56fd3f3eae844a16b5bbe4f4a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Continue a lineage to its seventh captain.",
+          "lockedDisplayName": "Unto the Seventh Generation",
+          "lockedIconId": "locked_unto-the-seventh-generation.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/d33433a2a0efd12c168f74c7d277f236",
+          "name": "ach_seven",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Continued a lineage to its seventh captain.",
+          "unlockedDisplayName": "Unto the Seventh Generation",
+          "unlockedIconId": "unto-the-seventh-generation.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/cdb3a23ebf267d28dcba74f757cbb2cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Possess a soul devoid of redeeming qualities.",
+          "lockedDisplayName": "A Soul the Devil Wouldn't Touch",
+          "lockedIconId": "locked_a-soul-the-devil-wouldnt-touch.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/a0d156bce61f2dd34f357013db9c7511",
+          "name": "ach_soul",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Possessed a soul devoid of redeeming qualities.",
+          "unlockedDisplayName": "A Soul the Devil Wouldn't Touch",
+          "unlockedIconId": "a-soul-the-devil-wouldnt-touch.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/d6c834e2ab4dc955284a50cc53645586"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become a valued agent of the Windward Company.",
+          "lockedDisplayName": "A Staunch Stovepipe",
+          "lockedIconId": "locked_a-staunch-stovepipe.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/ce33d14aa28d2a2e6c92a06ee78b5b04",
+          "name": "ach_stove",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Became a valued agent of the Windward Company.",
+          "unlockedDisplayName": "A Staunch Stovepipe",
+          "unlockedIconId": "a-staunch-stovepipe.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/e06ded30fe4a81ced98d00c41f3f816e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Restore the Clockwork Sun to its strength and its glory.",
+          "lockedDisplayName": "\u2014E SUN THE SUN THE SUN THE SUN TH\u2014",
+          "lockedIconId": "locked_THE-SUN.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/fe246657501ffce842a3a41a72412c79",
+          "name": "ach_sun",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Restored the Clockwork Sun to its strength and its glory.",
+          "unlockedDisplayName": "\u2014E SUN THE SUN THE SUN THE SUN TH\u2014",
+          "unlockedIconId": "THE-SUN.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/0f1d3ce52220b8c24bf9dd0f5d0b5d33"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become a hero to the Tacketies.",
+          "lockedDisplayName": "A True Tackety",
+          "lockedIconId": "locked_a-true-tackety.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/c20d0375afb3088c1612d09bd4039801",
+          "name": "ach_tack",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Became a hero to the Tacketies.",
+          "unlockedDisplayName": "A True Tackety",
+          "unlockedIconId": "a-true-tackety.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/7ddb5b0efed694289835e3b9b03ac778"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fly your locomotive beyond Death's Door and there meet your end.",
+          "lockedDisplayName": "This Service Will Terminate Here",
+          "lockedIconId": "locked_this-service-will-terminate-here.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/cc14d55668f6513170bc3a720063827a",
+          "name": "ach_terminate",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Flew your locomotive beyond Death's Door and there met your end.",
+          "unlockedDisplayName": "This Service Will Terminate Here",
+          "unlockedIconId": "this-service-will-terminate-here.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/9d96174c6a44de1d50bf509eb546613d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Succumb to your terror.",
+          "lockedDisplayName": "Off the Rails",
+          "lockedIconId": "locked_off-the-rails.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/ced79288d856aa018183901c3b83eab0",
+          "name": "ach_terror",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Succumbed to your terror.",
+          "unlockedDisplayName": "Off the Rails",
+          "unlockedIconId": "off-the-rails.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/6225b93e338e0ce34dd0f78f19ecfb4b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Learn the secret that the stars hide, and find a way to survive it.",
+          "lockedDisplayName": "The Stars are Dying",
+          "lockedIconId": "locked_the-stars-are-dying.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/90ae23afa74b736e7b420fa26b48a4cc",
+          "name": "ach_truth",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Learned the secret that the stars hide, and found a way to survive it.",
+          "unlockedDisplayName": "The Stars are Dying",
+          "unlockedIconId": "the-stars-are-dying.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/cf706cf7f24579e9f03e1e8ff1da33ab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upset the balance of power in the Reach.",
+          "lockedDisplayName": "The Fortunes of War",
+          "lockedIconId": "locked_the-fortunes-of-war.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/087ffbd9c74e8b9903d6aa0a50051f41",
+          "name": "ach_war",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upset the balance of power in the Reach.",
+          "unlockedDisplayName": "The Fortunes of War",
+          "unlockedIconId": "the-fortunes-of-war.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/313d7ea3abf5e6cc948d5731d7a05190"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Retire to a grand mansion with a hoard to make a dragon envious.",
+          "lockedDisplayName": "A Comfortable Retirement",
+          "lockedIconId": "locked_a-comfortable-retirement.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/747f65b8d9984e3baf8270184fc60a86",
+          "name": "ach_wealth",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Retired to a grand mansion with a hoard to make a dragon envious.",
+          "unlockedDisplayName": "A Comfortable Retirement",
+          "unlockedIconId": "a-comfortable-retirement.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/3090895ae654f01b9d1ce03a40519cba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Resolve Captain Whitlock's Legacy.",
+          "lockedDisplayName": "The Black Box",
+          "lockedIconId": "locked_the-black-box.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/df6c7441b527db1d0a4982f030c14bd4",
+          "name": "ach_whitlock",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Resolved Captain Whitlock's Legacy.",
+          "unlockedDisplayName": "The Black Box",
+          "unlockedIconId": "the-black-box.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/14c3a0f14896b8cf76dc173746c66cc4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect a Dog, a Pangolin, a Useless Cat, Diffident & Star-Smitten bats, a Cavy and a Ratronaut.",
+          "lockedDisplayName": "The Flying Zoo",
+          "lockedIconId": "locked_the-flying-zoo.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/da70affa463f9216808adab835e72424",
+          "name": "ach_zoo",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected a Dog, a Pangolin, a Useless Cat, Diffident & Star-Smitten bats, a Cavy and a Ratronaut.",
+          "unlockedDisplayName": "The Flying Zoo",
+          "unlockedIconId": "the-flying-zoo.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c940bf4524614968826999d859f79dbd/3f6f54e0f8164224b817d23075cbb2a8/icons/081fec2fa582c44b69c159aaa536aa9e"
+        }
+      }
+    ],
+    "namespace": "3f6f54e0f8164224b817d23075cbb2a8",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 31,
+    "total_product_xp": 1000
+  },
+  "app_name": "b979fad811c64939af282f5892049b50",
+  "app_title": "Sunless Skies: Sovereign Edition",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "b979fad811c64939af282f5892049b50",
+      "asset_id": "b979fad811c64939af282f5892049b50",
+      "build_version": "2.0.7.0",
+      "catalog_item_id": "6b74182c39e34bccb214741b5d6b54df",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "dc9dd62e565d467ba99f9ce78ae84379"
+      },
+      "namespace": "3f6f54e0f8164224b817d23075cbb2a8",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567FudsgEgRsa0bpaNV8jPSdWGz",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-07-31T10:33:43.843Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Failbetter Games/Sunless Skies/storage/characterrepository/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/unity.Failbetter Games.Sunless Skies/storage/characterrepository/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "SunlessSkies"
+      }
+    },
+    "description": "Sunless Skies: Sovereign Edition",
+    "developer": "Failbetter Games",
+    "developerId": "o-rtt3u6nfx2dlvv3zuwr53utk9gjz82",
+    "endOfSupport": false,
+    "entitlementName": "6b74182c39e34bccb214741b5d6b54df",
+    "entitlementType": "EXECUTABLE",
+    "id": "6b74182c39e34bccb214741b5d6b54df",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Sunless Skies Offer",
+        "height": 1440,
+        "md5": "1b7a962c1a40adf5861f24a873877cb4",
+        "size": 909101,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-02-08T17:45:29.647Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/c940bf4524614968826999d859f79dbd/sunless-skies-1fjw3.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Sunless Skies Offer",
+        "height": 1600,
+        "md5": "3160c264def757a72cb35dc580ce02c8",
+        "size": 2962724,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-02-08T17:46:03.663Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/c940bf4524614968826999d859f79dbd/sunless-skies-krvsq.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-06-16T12:25:36.464Z",
+    "mainGameItemList": [],
+    "namespace": "3f6f54e0f8164224b817d23075cbb2a8",
+    "releaseInfo": [
+      {
+        "appId": "b979fad811c64939af282f5892049b50",
+        "id": "26beb8c05dad49f0810ba89e23eeb7e6",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Sunless Skies: Sovereign Edition",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "815431f0287745e3b4ee89e22cb5975f"
+    },
+    "rev": 1
+  }
+}

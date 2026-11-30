@@ -1,0 +1,2583 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "5daee23",
+        "isBase": true,
+        "totalAchievements": 61,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Activate every Robo-Janitor prototype in Chasm 24",
+          "lockedDisplayName": "Animation & Sanitation",
+          "lockedIconId": "achievement_animation_and_sanitation_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/a7063c5f55fdfb434cd1669bccfed681",
+          "name": "ACHIEVEMENT_ACTIVATE_JANITORS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activate every Robo-Janitor prototype in Chasm 24",
+          "unlockedDisplayName": "Animation & Sanitation",
+          "unlockedIconId": "achievement_animation_and_sanitation.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/e8320bba807e9a35baa06a77c646e233"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have at least one of each type of ambulance fully upgraded in the same hospital.",
+          "lockedDisplayName": "Diversified Portaloo",
+          "lockedIconId": "ACHIEVEMENT_ALL_AMBULANCES_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/debdec854be3d85e6f017f57966a2a37",
+          "name": "ACHIEVEMENT_ALL_AMBULANCES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Have at least one of each type of ambulance fully upgraded in the same hospital.",
+          "unlockedDisplayName": "Diversified Portaloo",
+          "unlockedIconId": "ACHIEVEMENT_ALL_AMBULANCES.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/5c4c7f2fd5c39e2d7ab23ace5877a0ea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win every award in a single hospital",
+          "lockedDisplayName": "I'd Like To Thank My Mother",
+          "lockedIconId": "Achievement_PC_id_like_to_thank_my_mother_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/ec302bed222dc103ea9b4a08f3ced953",
+          "name": "ACHIEVEMENT_AWARD_WINNER",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Win every award in a single hospital",
+          "unlockedDisplayName": "I'd Like To Thank My Mother",
+          "unlockedIconId": "Achievement_PC_id_like_to_thank_my_mother.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/c349ffd2f617e27debeabe27775ebe24"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Send 100 cured patients through the Yesterizer in Clockwise-above-Thyme",
+          "lockedDisplayName": "Besterizer",
+          "lockedIconId": "ACHIEVEMENT_BESTERIZER_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/246a0011b7abb6e525112db6a307b3c0",
+          "name": "ACHIEVEMENT_BESTERIZER",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Send 100 cured patients through the Yesterizer in Clockwise-above-Thyme",
+          "unlockedDisplayName": "Besterizer",
+          "unlockedIconId": "ACHIEVEMENT_BESTERIZER.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/be70e02b7ea26eda438d5b48475ad433"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Capture 100 Ghosts",
+          "lockedDisplayName": "I. See. You.",
+          "lockedIconId": "Achievement_PC_i_see_you_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/6b4a6fbc640f07cf5aee8c4209e4e446",
+          "name": "ACHIEVEMENT_CAPTURE_GHOSTS",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Capture 100 Ghosts",
+          "unlockedDisplayName": "I. See. You.",
+          "unlockedIconId": "Achievement_PC_i_see_you.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/c57d0654de97fbeb13368cf85b90d59a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 20 patients in one trip with a Pantomobile.",
+          "lockedDisplayName": "It's a Wind-up",
+          "lockedIconId": "ACHIEVEMENT_CLOWN_CAR_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/ae2712ea20dbe64e56b9f20bc8a81d8f",
+          "name": "ACHIEVEMENT_CLOWN_CAR",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 20 patients in one trip with a Pantomobile.",
+          "unlockedDisplayName": "It's a Wind-up",
+          "unlockedIconId": "ACHIEVEMENT_CLOWN_CAR.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/6e20a0c26c34e4e757e182e15f1375c0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Run 50 Marketing Campaigns",
+          "lockedDisplayName": "Always Be Curing",
+          "lockedIconId": "Achievement_PC_always_be_curing_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/7f00a0dea5440c5e619bddfac7f06c03",
+          "name": "ACHIEVEMENT_COMPLETE_MARKETING",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Run 50 Marketing Campaigns",
+          "unlockedDisplayName": "Always Be Curing",
+          "unlockedIconId": "Achievement_PC_always_be_curing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/4ebf59ce643d8d2a322db3eb82a94b48"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 1 Star at each hospital in Culture Shock",
+          "lockedDisplayName": "Arts & Plaster Casts",
+          "lockedIconId": "ACHIEVEMENT_COMPLETE_REGION_10_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/89670f8a8fc3a0e18fdb228c58e11e4a",
+          "name": "ACHIEVEMENT_COMPLETE_REGION_10",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 1 Star at each hospital in Culture Shock",
+          "unlockedDisplayName": "Arts & Plaster Casts",
+          "unlockedIconId": "ACHIEVEMENT_COMPLETE_REGION_10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/cc7319e9e69e847c5605f4eb5741b860"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 1 Star at each hospital in A Stitch In Time",
+          "lockedDisplayName": "Days of Suture Past",
+          "lockedIconId": "ACHIEVEMENT_COMPLETE_REGION_11_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/31fd5bd202b4478952acf53ce37153e2",
+          "name": "ACHIEVEMENT_COMPLETE_REGION_11",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 1 Star at each hospital in A Stitch In Time",
+          "unlockedDisplayName": "Days of Suture Past",
+          "unlockedIconId": "ACHIEVEMENT_COMPLETE_REGION_11.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/ab5da2f88c5187be4f0c47eb41688d84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 1 Star at each hospital in Speedy Recovery",
+          "lockedDisplayName": "Intensive Car Unit",
+          "lockedIconId": "ACHIEVEMENT_COMPLETE_REGION_12_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/1ccce499f37b71e6a6708635a547ad74",
+          "name": "ACHIEVEMENT_COMPLETE_REGION_12",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 1 Star at each hospital in Speedy Recovery",
+          "unlockedDisplayName": "Intensive Car Unit",
+          "unlockedIconId": "ACHIEVEMENT_COMPLETE_REGION_12.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/819a27c6fd1896c07bbbe13e260dec4c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 1 Star at each hospital in the Pointy Mountains",
+          "lockedDisplayName": "High Altitude Health Service",
+          "lockedIconId": "Achievement_PC_high_altitude_health_service_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/65950820b7a56c6da1ecb62cdbe3c87e",
+          "name": "ACHIEVEMENT_COMPLETE_REGION_6",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 1 Star at each hospital in the Pointy Mountains",
+          "unlockedDisplayName": "High Altitude Health Service",
+          "unlockedIconId": "Achievement_PC_high_altitude_health_service.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/63e9319f38ff862be10191a328cca1d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 1 Star at each hospital on Pebberley Island",
+          "lockedDisplayName": "Busman's Holiday",
+          "lockedIconId": "Achievement_PC_busmans_holiday_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/1be3eaa11398af0f1a837ff44b1606ea",
+          "name": "ACHIEVEMENT_COMPLETE_REGION_7",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 1 Star at each hospital on Pebberley Island",
+          "unlockedDisplayName": "Busman's Holiday",
+          "unlockedIconId": "Achievement_PC_busmans_holiday.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/468fe67fdaa11e0ac146540953a50b91"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 1 Star at each hospital in Close Encounters",
+          "lockedDisplayName": "Stealthily Healthily",
+          "lockedIconId": "achievement_stealthy_healthy_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/cb439010352d4d3b68ff85ba6ef98ea5",
+          "name": "ACHIEVEMENT_COMPLETE_REGION_8",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 1 Star at each hospital in Close Encounters",
+          "unlockedDisplayName": "Stealthily Healthily",
+          "unlockedIconId": "achievement_stealthy_healthy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/0d62de3571a223b095edb03d98aa15b4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 1 Star at each hospital in Off The Grid",
+          "lockedDisplayName": "Vote Windsock",
+          "lockedIconId": "ACHIEVEMENT_COMPLETE_REGION_9_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/b0743058a2b91447ad98d648be6cb168",
+          "name": "ACHIEVEMENT_COMPLETE_REGION_9",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 1 Star at each hospital in Off The Grid",
+          "unlockedDisplayName": "Vote Windsock",
+          "unlockedIconId": "ACHIEVEMENT_COMPLETE_REGION_9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/64a0b41f0fa442c88b4b76293d922356"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 50 Research Projects",
+          "lockedDisplayName": "Well-Informed",
+          "lockedIconId": "Achievement_PC_well_informed_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/b249c1c9a8359b1bf48146874832e676",
+          "name": "ACHIEVEMENT_COMPLETE_RESEARCH",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 50 Research Projects",
+          "unlockedDisplayName": "Well-Informed",
+          "unlockedIconId": "Achievement_PC_well_informed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/08dad7079cdc42c63621c833fcb22e06"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Superbug Project \"Hair Removal\"",
+          "lockedDisplayName": "Icebreaker",
+          "lockedIconId": "Achievement_PC_icebreaker_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/362658e2abdbe2f0ad6bdfe0d6a754f4",
+          "name": "ACHIEVEMENT_COMPLETE_SUPERBUG_1",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Superbug Project \"Hair Removal\"",
+          "unlockedDisplayName": "Icebreaker",
+          "unlockedIconId": "Achievement_PC_icebreaker.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/a3fdfc971d20aa96dbb35330be3204ad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Superbug Project \"Learning Machine Learning\"",
+          "lockedDisplayName": "Strength in Numbers",
+          "lockedIconId": "Achievement_PC_strength_in_numbers_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/7c4b0ee6b70e59578c44642c37ce59ae",
+          "name": "ACHIEVEMENT_COMPLETE_SUPERBUG_5",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Superbug Project \"Learning Machine Learning\"",
+          "unlockedDisplayName": "Strength in Numbers",
+          "unlockedIconId": "Achievement_PC_strength_in_numbers.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/93bbd3995f117ca079be1ad46abefad0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 50 Research Nodes",
+          "lockedDisplayName": "Serial Collaborator",
+          "lockedIconId": "Achievement_PC_serial_collaborator_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/a188ce9e934d45f5dea0717b8d0d48a3",
+          "name": "ACHIEVEMENT_COMPLETE_SUPERBUG_NODES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 50 Research Nodes",
+          "unlockedDisplayName": "Serial Collaborator",
+          "unlockedIconId": "Achievement_PC_serial_collaborator.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/882cbc13fe34e2b49e5fbbcac65581d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cure a patient with Frogborne",
+          "lockedDisplayName": "Kissed by a Nurse",
+          "lockedIconId": "achievement_kissed_by_a_nurse_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/78675ebf8637f6290394c8ac286de7f9",
+          "name": "ACHIEVEMENT_CURE_FROGBORNE",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cure a patient with Frogborne",
+          "unlockedDisplayName": "Kissed by a Nurse",
+          "unlockedIconId": "achievement_kissed_by_a_nurse.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/5c61951f9e5634dd1feff43d1889b527"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cure 1 Patient",
+          "lockedDisplayName": "Give a Man a Hospital...",
+          "lockedIconId": "Achievement_PC_give_a_man_a_hospital_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/3790f4a2a118bc0b79071bf998055571",
+          "name": "ACHIEVEMENT_CURE_PATIENT",
+          "rarity": {
+            "percent": 87
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cure 1 Patient",
+          "unlockedDisplayName": "Give a Man a Hospital...",
+          "unlockedIconId": "Achievement_PC_give_a_man_a_hospital.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/490ca950076e95d39898a510a36b43ca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cure 1000 Patients",
+          "lockedDisplayName": "Teach a Man to Hospital...",
+          "lockedIconId": "Achievement_PC_teach_a_man_to_hospital_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/ae0cdb583de738e9dd0055e431638cee",
+          "name": "ACHIEVEMENT_CURE_PATIENTS_LARGE",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cure 1000 Patients",
+          "unlockedDisplayName": "Teach a Man to Hospital...",
+          "unlockedIconId": "Achievement_PC_teach_a_man_to_hospital.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/7feedc8689ac55baf22620135bac4710"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Get a Curing Spree on Topless Mountain",
+          "lockedDisplayName": "Curing Spree",
+          "lockedIconId": "Achievement_PC_curing_spree_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/02ff4b44d6d7323579a59afdaf8b20ce",
+          "name": "ACHIEVEMENT_CURING_SPREE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a Curing Spree on Topless Mountain",
+          "unlockedDisplayName": "Curing Spree",
+          "unlockedIconId": "Achievement_PC_curing_spree.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/76486ab4ef19aec66ffddde53c3db25e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Injure someone with an exploding machine",
+          "lockedDisplayName": "Generating Business",
+          "lockedIconId": "Achievement_PC_generating_business_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/4d961904759c625b339882e26c1c6209",
+          "name": "ACHIEVEMENT_EXPLOSION_INJURY",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Injure someone with an exploding machine",
+          "unlockedDisplayName": "Generating Business",
+          "unlockedIconId": "Achievement_PC_generating_business.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/9df5c6d52ae0bdc6ce80a4572fba7647"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Expose 50 Alien Infiltrators",
+          "lockedDisplayName": "Rose Amongst The Pigeons",
+          "lockedIconId": "achievement_rose_amongst_the_pigeons_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/23e044fa6493995ad3613b8e1d47b077",
+          "name": "ACHIEVEMENT_EXPOSE_ALIENS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Expose 50 Alien Infiltrators",
+          "unlockedDisplayName": "Rose Amongst The Pigeons",
+          "unlockedIconId": "achievement_rose_amongst_the_pigeons.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/3368a87accfe2849b7fbad01eda59bf1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Wave 42 on Topless Mountain",
+          "lockedDisplayName": "Life, the Universe and Everything",
+          "lockedIconId": "Achievement_PC_life_the_universe_and_everything_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/990b4fd0eedb4cffc275603b77d46abb",
+          "name": "ACHIEVEMENT_FINAL_WAVE_TOPLESS_MOUNTAIN",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Wave 42 on Topless Mountain",
+          "unlockedDisplayName": "Life, the Universe and Everything",
+          "unlockedIconId": "Achievement_PC_life_the_universe_and_everything.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/b096629af148914425ebee119061b1e5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve a high VIBE rating at Fitzpocket Academy",
+          "lockedDisplayName": "Good VIBErations",
+          "lockedIconId": "ACHIEVEMENT_GOOD_VIBE_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/5b2f8ee1808933ddb0c95f3d3f301099",
+          "name": "ACHIEVEMENT_GOOD_VIBE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Achieve a high VIBE rating at Fitzpocket Academy",
+          "unlockedDisplayName": "Good VIBErations",
+          "unlockedIconId": "ACHIEVEMENT_GOOD_VIBE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/e86d9a12ecfa1114f2c0b4fe89c262e2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Maximise your Green Energy capacity in Windsock",
+          "lockedDisplayName": "Greener Grass",
+          "lockedIconId": "ACHIEVEMENT_GREEN_ENERGY_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/6df39c2654feb5398b603152359059c7",
+          "name": "ACHIEVEMENT_GREEN_ENERGY",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Maximise your Green Energy capacity in Windsock",
+          "unlockedDisplayName": "Greener Grass",
+          "unlockedIconId": "ACHIEVEMENT_GREEN_ENERGY.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/98f7627e1bfe91efc80838947f20e392"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cure a patient in the Herb Garden",
+          "lockedDisplayName": "First Catch Your Plant",
+          "lockedIconId": "ACHIEVEMENT_HERB_GARDEN_CURE_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/2650eca63427e3ff9cb85613a563b905",
+          "name": "ACHIEVEMENT_HERB_GARDEN_CURE",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cure a patient in the Herb Garden",
+          "unlockedDisplayName": "First Catch Your Plant",
+          "unlockedIconId": "ACHIEVEMENT_HERB_GARDEN_CURE.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/2f20369d8dd6b406e46ec98cc8c3512f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have a Level 10 Hospital",
+          "lockedDisplayName": "Double Digits",
+          "lockedIconId": "Achievement_PC_double_digits_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/c6c32f56c5e5108cf47808e216f00843",
+          "name": "ACHIEVEMENT_HOSPITAL_LEVEL_1",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have a Level 10 Hospital",
+          "unlockedDisplayName": "Double Digits",
+          "unlockedIconId": "Achievement_PC_double_digits.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/5e529d3ef63d4d3020432b2f10d612f2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have a Level 20 Hospital",
+          "lockedDisplayName": "Double Double",
+          "lockedIconId": "Achievement_PC_double_double_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/e28a93c4ebb1d7b0d02c9087ab84bdf5",
+          "name": "ACHIEVEMENT_HOSPITAL_LEVEL_2",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Have a Level 20 Hospital",
+          "unlockedDisplayName": "Double Double",
+          "unlockedIconId": "Achievement_PC_double_double.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/87343e5fa1a065c290ea3e1f4a8bdd4b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Have a Level 5 De-lux Clinic at the Underlook Hotel",
+          "lockedDisplayName": "De-Lux Suite",
+          "lockedIconId": "Achievement_PC_de_lux_suite_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/fe02970231fa5d80e627f4e5a90353ef",
+          "name": "ACHIEVEMENT_LEVEL_5_DELUX_SUITE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have a Level 5 De-lux Clinic at the Underlook Hotel",
+          "unlockedDisplayName": "De-Lux Suite",
+          "unlockedIconId": "Achievement_PC_de_lux_suite.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/a815c495bb8c01b2383738ffff18cd2f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Receive the highest possible Eco Rating",
+          "lockedDisplayName": "Environmentally Friendliest",
+          "lockedIconId": "ACHIEVEMENT_MAX_ECO_RATING_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/c3511b367cd891df1354b398b4c9bbb4",
+          "name": "ACHIEVEMENT_MAX_ECO_RATING",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Receive the highest possible Eco Rating",
+          "unlockedDisplayName": "Environmentally Friendliest",
+          "unlockedIconId": "ACHIEVEMENT_MAX_ECO_RATING.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/197808fd2d85c4238d5204c222791ec8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Shoot 1 Monobeast",
+          "lockedDisplayName": "Low Brow",
+          "lockedIconId": "Achievement_PC_low_brow_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/8c41f513a297a1543f31a15f58915e5c",
+          "name": "ACHIEVEMENT_MONOBROW_SHOT",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Shoot 1 Monobeast",
+          "unlockedDisplayName": "Low Brow",
+          "unlockedIconId": "Achievement_PC_low_brow.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/6ca6fa205c764f3eacaee1c7ca890814"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Shoot 10 Monobeasts in a row without missing",
+          "lockedDisplayName": "High Brow",
+          "lockedIconId": "Achievement_PC_high_brow_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/0ab1a24966c8eb5da32bcae9d2245076",
+          "name": "ACHIEVEMENT_MONOBROW_SHOT_LARGE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Shoot 10 Monobeasts in a row without missing",
+          "unlockedDisplayName": "High Brow",
+          "unlockedIconId": "Achievement_PC_high_brow.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/a7fbeeb464241bdc32932629cb567f32"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a Multiplayer Challenge",
+          "lockedDisplayName": "Peer-Reviewed",
+          "lockedIconId": "Achievement_PC_peer_reviewed_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/ea075818b84d36853f3d398a360f8648",
+          "name": "ACHIEVEMENT_MULTIPLAYER_CHALLENGE",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a Multiplayer Challenge",
+          "unlockedDisplayName": "Peer-Reviewed",
+          "unlockedIconId": "Achievement_PC_peer_reviewed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/4de4c7c6f988da150969fd0dbea7e0e0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach $50,000,000 Organisation Value",
+          "lockedDisplayName": "JUMBO",
+          "lockedIconId": "Achievement_PC_jumbo_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/8ea9db74478cfda45c848f14c129ca2b",
+          "name": "ACHIEVEMENT_ORGANISATION_VALUE",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach $50,000,000 Organisation Value",
+          "unlockedDisplayName": "JUMBO",
+          "unlockedIconId": "Achievement_PC_jumbo.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/b21b8f76401ada5ce899185b74d00320"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete R.E.M.I. X versions of Hogsport, Lower Bullocks & Flottering",
+          "lockedDisplayName": "World 1",
+          "lockedIconId": "Achievement_PC_Remix_World1_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/e0d8f27d7ea40015df8fbc2c1947a98d",
+          "name": "ACHIEVEMENT_REMIX_REGION_1",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete R.E.M.I. X versions of Hogsport, Lower Bullocks & Flottering",
+          "unlockedDisplayName": "World 1",
+          "unlockedIconId": "Achievement_PC_Remix_World1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/d3a8e3b9aebac39667ef51f38bc82f79"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete R.E.M.I. X versions of Mitton University, Tumble & Flemington",
+          "lockedDisplayName": "World 2",
+          "lockedIconId": "ACHIEVEMENT_REMIX_REGION_2_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/0459f47c818dcbd14ad26611828d0c23",
+          "name": "ACHIEVEMENT_REMIX_REGION_2",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete R.E.M.I. X versions of Mitton University, Tumble & Flemington",
+          "unlockedDisplayName": "World 2",
+          "unlockedIconId": "ACHIEVEMENT_REMIX_REGION_2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/4796583af47ca1a8f64d1e5d90d03347"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Complete the \"Cheesier Gubbins\" Research Project in Swelbard",
+          "lockedDisplayName": "Now Even Cheesier",
+          "lockedIconId": "Achievement_PC_now_even_cheesier_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/65c4f965be2f6fe2799887ddb6a818c9",
+          "name": "ACHIEVEMENT_RESEARCH_CHEESY_GUBBINS",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the \"Cheesier Gubbins\" Research Project in Swelbard",
+          "unlockedDisplayName": "Now Even Cheesier",
+          "unlockedIconId": "Achievement_PC_now_even_cheesier.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/232e766d5c167315727681a53753dd82"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Wave 18 at Mudbury Festival",
+          "lockedDisplayName": "Sick-in-the-Mud",
+          "lockedIconId": "ACHIEVEMENT_SICK_IN_THE_MUD_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/515e5496741b437182049df6950f65b3",
+          "name": "ACHIEVEMENT_SICK_IN_THE_MUD",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Wave 18 at Mudbury Festival",
+          "unlockedDisplayName": "Sick-in-the-Mud",
+          "unlockedIconId": "ACHIEVEMENT_SICK_IN_THE_MUD.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/17b8fc9505e6b006d4c6359edb213ede"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 10,000 Kudosh",
+          "lockedDisplayName": "Two Point Bounty",
+          "lockedIconId": "Achievement_PC_two_point_bounty_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/7e834c12a0bc2ce022e5873efdb11515",
+          "name": "ACHIEVEMENT_SILVER",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 10,000 Kudosh",
+          "unlockedDisplayName": "Two Point Bounty",
+          "unlockedIconId": "Achievement_PC_two_point_bounty.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/36c6abc5420432709efa5f6108f7595a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 15 Gold Stars",
+          "lockedDisplayName": "County-Wide",
+          "lockedIconId": "Achievement_PC_county_wide_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/ca60dff79f66ae9e824d2c425ee00b9e",
+          "name": "ACHIEVEMENT_STARS_1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 15 Gold Stars",
+          "unlockedDisplayName": "County-Wide",
+          "unlockedIconId": "Achievement_PC_county_wide.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/cd29c558d3fe6a4d22b1b0a3a86db4b7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 108 Gold Stars",
+          "lockedDisplayName": "The (Seventh) New Gold Standard",
+          "lockedIconId": "ACHIEVEMENT_STARS_108_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/66a132beb42f56a5329b0e0ed9be1643",
+          "name": "ACHIEVEMENT_STARS_108",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn 108 Gold Stars",
+          "unlockedDisplayName": "The (Seventh) New Gold Standard",
+          "unlockedIconId": "ACHIEVEMENT_STARS_108.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/25a508bf1fc5f6e60a2e59feb73de806"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 30 Gold Stars",
+          "lockedDisplayName": "Inter-Countinental",
+          "lockedIconId": "Achievement_PC_inter_countinental_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/21d08d9eb2515c0cc83bc04d8143839b",
+          "name": "ACHIEVEMENT_STARS_2",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 30 Gold Stars",
+          "unlockedDisplayName": "Inter-Countinental",
+          "unlockedIconId": "Achievement_PC_inter_countinental.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/1102c95a64cd6e30d11ceee3d977ae08"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 45 Gold Stars",
+          "lockedDisplayName": "Pointy Mountain G.O.A.T",
+          "lockedIconId": "Achievement_PC_pointy_mountain_GOAT_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/8739dd5a57a7ea4be0b9e017f4c48ec6",
+          "name": "ACHIEVEMENT_STARS_3",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 45 Gold Stars",
+          "unlockedDisplayName": "Pointy Mountain G.O.A.T",
+          "unlockedIconId": "Achievement_PC_pointy_mountain_GOAT.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/2cd22799b273fc45f199f1b88a16eaa1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 54 Gold Stars",
+          "lockedDisplayName": "The New Gold Standard",
+          "lockedIconId": "Achievement_PC_the_new_gold_standard_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/975b2de7813c154373023b2d0f31a6f5",
+          "name": "ACHIEVEMENT_STARS_4",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Earn 54 Gold Stars",
+          "unlockedDisplayName": "The New Gold Standard",
+          "unlockedIconId": "Achievement_PC_the_new_gold_standard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/a01f9984b2655871ae5a7797736df8db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 63 Gold Stars",
+          "lockedDisplayName": "The (Second) New Gold Standard",
+          "lockedIconId": "Achievement_PC_the_second_new_gold_standard_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/6c570da1d8d4b76e3ecd18d30f07ff65",
+          "name": "ACHIEVEMENT_STARS_5",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Earn 63 Gold Stars",
+          "unlockedDisplayName": "The (Second) New Gold Standard",
+          "unlockedIconId": "Achievement_PC_the_second_new_gold_standard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/e68382bd4257213a25bb4eb92d89e6d3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 72 Gold Stars",
+          "lockedDisplayName": "The (Third) New Gold Standard",
+          "lockedIconId": "earn_72_gold_standard_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/63fbcd363f0a130058609413664428e9",
+          "name": "ACHIEVEMENT_STARS_6",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Earn 72 Gold Stars",
+          "unlockedDisplayName": "The (Third) New Gold Standard",
+          "unlockedIconId": "earn_72_gold_standard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/25d0deac7adf777d5cfd67ea9a2ae8d8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 81 Gold Stars",
+          "lockedDisplayName": "The (Fourth) New Gold Standard",
+          "lockedIconId": "ACHIEVEMENT_STARS_7_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/5ef10bdb11036cabb90a4cbd773ccb4e",
+          "name": "ACHIEVEMENT_STARS_7",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Earn 81 Gold Stars",
+          "unlockedDisplayName": "The (Fourth) New Gold Standard",
+          "unlockedIconId": "ACHIEVEMENT_STARS_7.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/7121fe18bba1e2a31a0a65e38b27ef14"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 90 Gold Stars",
+          "lockedDisplayName": "The (Fifth) New Gold Standard",
+          "lockedIconId": "ACHIEVEMENT_STARS_8_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/b0d639d621a817c8d7c981dd1d15aaad",
+          "name": "ACHIEVEMENT_STARS_8",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn 90 Gold Stars",
+          "unlockedDisplayName": "The (Fifth) New Gold Standard",
+          "unlockedIconId": "ACHIEVEMENT_STARS_8.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/74010308421d9163f13185ce0a57fd22"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 99 Gold Stars",
+          "lockedDisplayName": "The (Sixth) New Gold Standard",
+          "lockedIconId": "ACHIEVEMENT_STARS_9_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/b117405025921796da3f49a18598c548",
+          "name": "ACHIEVEMENT_STARS_9",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn 99 Gold Stars",
+          "unlockedDisplayName": "The (Sixth) New Gold Standard",
+          "unlockedIconId": "ACHIEVEMENT_STARS_9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/43b7e96c363f124303c1f126f736d0e7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cure 100 patients from time portals in a single year",
+          "lockedDisplayName": "Swiss Cheese Hospital",
+          "lockedIconId": "ACHIEVEMENT_TIME_CURE_100_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/cf0fb6f47c4f33fc6f7260a0476fa328",
+          "name": "ACHIEVEMENT_TIME_CURE_100",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cure 100 patients from time portals in a single year",
+          "unlockedDisplayName": "Swiss Cheese Hospital",
+          "unlockedIconId": "ACHIEVEMENT_TIME_CURE_100.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/a192dc0c5fe6cc4317fc2883c4f8705b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cure a patient with Lightheadedness, Beheadedness, Hotheadedness, and Byteheadedness in Clockwise-above-Thyme",
+          "lockedDisplayName": "De-Light Saving Time",
+          "lockedIconId": "ACHIEVEMENT_TIME_CURE_LIGHTHEADED_VARIANTS_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/b7e881b593354d4be491dfe9ea1bd0d4",
+          "name": "ACHIEVEMENT_TIME_CURE_LIGHTHEADED_VARIANTS",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cure a patient with Lightheadedness, Beheadedness, Hotheadedness, and Byteheadedness in Clockwise-above-Thyme",
+          "unlockedDisplayName": "De-Light Saving Time",
+          "unlockedIconId": "ACHIEVEMENT_TIME_CURE_LIGHTHEADED_VARIANTS.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/59f39bf6129edbfa7b8618654334570f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the top of every league table at once for 3 months",
+          "lockedDisplayName": "You Got All The Best Lines",
+          "lockedIconId": "ACHIEVEMENT_TOP_ALL_LEAGUES_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/7eb270fb8c097ba8301a2218bc9e4374",
+          "name": "ACHIEVEMENT_TOP_ALL_LEAGUES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the top of every league table at once for 3 months",
+          "unlockedDisplayName": "You Got All The Best Lines",
+          "unlockedIconId": "ACHIEVEMENT_TOP_ALL_LEAGUES.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/79eb76d75dd1200a4b4a47fefa951fea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Knock the socks off of Bartholomew F. Yeti",
+          "lockedDisplayName": "Furry Good Review",
+          "lockedIconId": "Achievement_PC_furry_good_review_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/d683177d85b926d876461697f53c7b4d",
+          "name": "ACHIEVEMENT_TOP_REVIEW_YETI",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Knock the socks off of Bartholomew F. Yeti",
+          "unlockedDisplayName": "Furry Good Review",
+          "unlockedIconId": "Achievement_PC_furry_good_review.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/9d82b84ff035342ca31f7a99b5fa9afb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Train a World-Class Psychiatrist",
+          "lockedDisplayName": "Jung at Heart",
+          "lockedIconId": "Achievement_PC_jung_at_heart_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/789367d7b41ef276d19b355540a8fa1b",
+          "name": "ACHIEVEMENT_TRAIN_PSYCHIATRIST",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Train a World-Class Psychiatrist",
+          "unlockedDisplayName": "Jung at Heart",
+          "unlockedIconId": "Achievement_PC_jung_at_heart.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/2685eba8ff354435a21046d09c4b3d6a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Train a World-Class Researcher",
+          "lockedDisplayName": "Dr Know",
+          "lockedIconId": "Achievement_PC_dr_know_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/8808d74ed943a5e4924b18c2b1ad5c2d",
+          "name": "ACHIEVEMENT_TRAIN_RESEARCHER",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Train a World-Class Researcher",
+          "unlockedDisplayName": "Dr Know",
+          "unlockedIconId": "Achievement_PC_dr_know.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/c033caa174e7c76d2e75f065f7be3e19"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Train Roderick Cushion to Level 5 at Plywood Studios",
+          "lockedDisplayName": "Character Development",
+          "lockedIconId": "ACHIEVEMENT_TRAIN_RODERICK_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/b20049205736ada48026f693aef603c0",
+          "name": "ACHIEVEMENT_TRAIN_RODERICK",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Train Roderick Cushion to Level 5 at Plywood Studios",
+          "unlockedDisplayName": "Character Development",
+          "unlockedIconId": "ACHIEVEMENT_TRAIN_RODERICK.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/9a10495af5cd4b925295aff81150e29b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Train a World-Class Surgeon",
+          "lockedDisplayName": "Cut Above",
+          "lockedIconId": "Achievement_PC_cut_above_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/3278bf272ea82a7db320d56ced40c19b",
+          "name": "ACHIEVEMENT_TRAIN_SURGEON",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Train a World-Class Surgeon",
+          "unlockedDisplayName": "Cut Above",
+          "unlockedIconId": "Achievement_PC_cut_above.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/3a49e83e800fcb254f1b1bd67052f7bc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock every plot in Overgrowth",
+          "lockedDisplayName": "Symbiosis",
+          "lockedIconId": "Achievement_PC_symbiosis_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/a74c4898dde8dd26f8be7273434b3e9a",
+          "name": "ACHIEVEMENT_UNLOCK_ALL_PLOTS_OVERGROWTH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every plot in Overgrowth",
+          "unlockedDisplayName": "Symbiosis",
+          "unlockedIconId": "Achievement_PC_symbiosis.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/83d96c805b80f896aee4d49bb1f2c299"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Conduct 25 Machine Upgrades",
+          "lockedDisplayName": "Bells & Whistles",
+          "lockedIconId": "Achievement_PC_bells_and_whistles_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/5ee3ac3db4842b30592b2bb62a25468d",
+          "name": "ACHIEVEMENT_UPGRADE_MACHINES",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Conduct 25 Machine Upgrades",
+          "unlockedDisplayName": "Bells & Whistles",
+          "unlockedIconId": "Achievement_PC_bells_and_whistles.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/eb819c8ea9864363acaeea6cba0232e1/0f4a572a3c1541319db70c3737d3a123/icons/2bd6fbc96457fcfd5f326c8676a88d54"
+        }
+      }
+    ],
+    "namespace": "0f4a572a3c1541319db70c3737d3a123",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 61,
+    "total_product_xp": 1000
+  },
+  "app_name": "4ad17ed617f44a4dbf7e8a960484c619",
+  "app_title": "Two Point Hospital",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "4ad17ed617f44a4dbf7e8a960484c619",
+      "asset_id": "4ad17ed617f44a4dbf7e8a960484c619",
+      "build_version": "1.3",
+      "catalog_item_id": "b8d3e844044f4770a8167990b3ac3427",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "0f4a572a3c1541319db70c3737d3a123",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-08-05T08:54:11.753Z",
+    "customAttributes": {
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "twopointhospital"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "0f4a572a3c1541319db70c3737d3a123"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Two Point Hospital",
+    "developer": "SEGA of Europe",
+    "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.743Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 1",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "b22a5823a696481c8e4226f594149281",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "b22a5823a696481c8e4226f594149281",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-211056",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.101Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-299013",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.101Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 1",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.735Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 2",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "7c892d9d8298490b925583e14dd3fbe0",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "7c892d9d8298490b925583e14dd3fbe0",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-388403",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:38.999Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-513773",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:38.999Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 2",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.741Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 3",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "9833edf74dd94a41940cf33eb9c1bc4e",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "9833edf74dd94a41940cf33eb9c1bc4e",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-179930",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.083Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-363031",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.083Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 3",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.746Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 4",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "b30663ecfc4b4d7081a14e7615eca4ff",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "b30663ecfc4b4d7081a14e7615eca4ff",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-372389",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.072Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-198684",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.072Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 4",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.726Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 5",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "63ced0c5a964420b8a71a7af4e65dbfd",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "63ced0c5a964420b8a71a7af4e65dbfd",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-47641",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.077Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-610478",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.077Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 5",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.750Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 6",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "b4bae3baec5942818f37f9838648d587",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "b4bae3baec5942818f37f9838648d587",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-49095",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.080Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-357760",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.080Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 6",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.723Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 7",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "388fd3be11d349178bf14bf887c0fc05",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "388fd3be11d349178bf14bf887c0fc05",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-859034",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.104Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-429666",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.104Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 7",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.755Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 8",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "bc58c01b422a443b889ee1bbe48d6b21",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "bc58c01b422a443b889ee1bbe48d6b21",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-324913",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.088Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-918683",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.088Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 8",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.728Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 9",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "6508cad40cd64794964df94821d7ca03",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "6508cad40cd64794964df94821d7ca03",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-66148",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.003Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-273044",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.003Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 9",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.732Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 10",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "752bd1e2805749bd861d9f48347f75de",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "752bd1e2805749bd861d9f48347f75de",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-653528",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.092Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-751008",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.092Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 10",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.720Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 11",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "3167efd11d744dc98614479b3146bd7f",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "3167efd11d744dc98614479b3146bd7f",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-577477",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.097Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-957217",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.097Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 11",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.713Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 12",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "162e780a2186428f95d9ccfad4f4d955",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "162e780a2186428f95d9ccfad4f4d955",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-591560",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.011Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-194535",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.011Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 12",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-05T08:54:11.752Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "th20v2 13",
+        "developer": "SEGA of Europe",
+        "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+        "endOfSupport": false,
+        "entitlementName": "b85c4ccb42c94a54b3c6b66506615d80",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "b85c4ccb42c94a54b3c6b66506615d80",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Two Point Hospital-780432",
+            "height": 1440,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-07-28T12:55:39.017Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s1-2560x1440-57cac778abd9.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Two Point Hospital-961250",
+            "height": 1600,
+            "md5": "7810e895485e11f704d4fee66e07af9c",
+            "size": 1,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-07-28T12:55:39.017Z",
+            "url": "https://cdn2.unrealengine.com/egs-twopointhospital-twopointstudios-s2-1200x1600-1a7b451c0213.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+        "mainGameItem": {
+          "id": "b8d3e844044f4770a8167990b3ac3427",
+          "namespace": "0f4a572a3c1541319db70c3737d3a123",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "b8d3e844044f4770a8167990b3ac3427",
+            "namespace": "0f4a572a3c1541319db70c3737d3a123",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0f4a572a3c1541319db70c3737d3a123",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "th20v2 13",
+        "unsearchable": true
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "b8d3e844044f4770a8167990b3ac3427",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "b8d3e844044f4770a8167990b3ac3427",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "ee16893556f141506d548b32d4cd23cc",
+        "size": 555613,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-02-13T15:30:12.514Z",
+        "url": "https://cdn1.epicgames.com/item/0f4a572a3c1541319db70c3737d3a123/tphWide_2560x1440-ee16893556f141506d548b32d4cd23cc",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "8bd004a67b677888a8a1510bde5aa586",
+        "size": 335189,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-02-13T15:30:19.022Z",
+        "url": "https://cdn1.epicgames.com/item/0f4a572a3c1541319db70c3737d3a123/tphTall_1200x1600-8bd004a67b677888a8a1510bde5aa586",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-08-11T14:40:39.737Z",
+    "mainGameItemList": [],
+    "namespace": "0f4a572a3c1541319db70c3737d3a123",
+    "releaseInfo": [
+      {
+        "appId": "4ad17ed617f44a4dbf7e8a960484c619",
+        "compatibleApps": [],
+        "id": "58b497c2001843ccaf72333cb2f6b527",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "selfRefundable": true,
+    "status": "ACTIVE",
+    "title": "Two Point Hospital",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

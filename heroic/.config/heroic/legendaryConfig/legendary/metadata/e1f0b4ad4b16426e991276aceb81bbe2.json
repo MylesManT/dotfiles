@@ -1,0 +1,779 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "83bl93p",
+        "isBase": true,
+        "totalAchievements": 26,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 500 components",
+          "lockedDisplayName": "Global Recycling",
+          "lockedIconId": "Achievements_MASTER_COMPONENTS_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/df8891fc84ed1485972850e98b6f7d1d",
+          "name": "MASTER_COMPONENTS",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Collect 500 components",
+          "unlockedDisplayName": "Global Recycling",
+          "unlockedIconId": "Achievements_MASTER_COMPONENTS_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/2b01e6dbc486d9ef0f2bece6afeb21ab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit all locations on Cigalo",
+          "lockedDisplayName": "Explorer",
+          "lockedIconId": "Achievements_MASTER_INTERESTPOINT_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/8cee6cb36df642d8475c1817f03ca74f",
+          "name": "MASTER_EXPLORATION",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Visit all locations on Cigalo",
+          "unlockedDisplayName": "Explorer",
+          "unlockedIconId": "Achievements_MASTER_INTERESTPOINT_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/9c592a39e62c2fdce205144cd0bd9435"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover all the points of interest",
+          "lockedDisplayName": "Completionist",
+          "lockedIconId": "Achievements_MASTER_EXPLORATION_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/cc4175100e9ff3d47e0b4437ce06dbc8",
+          "name": "MASTER_INTERESTPOINT",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Discover all the points of interest",
+          "unlockedDisplayName": "Completionist",
+          "unlockedIconId": "Achievements_MASTER_EXPLORATION_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/b275439e29d6d3f811a60946b663a1a7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy all signal jammers and reveal the entire map",
+          "lockedDisplayName": "Scouting",
+          "lockedIconId": "Achievements_MASTER_MAP_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/994bdcd34c9c78b01b075808e2757049",
+          "name": "MASTER_MAP",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Destroy all signal jammers and reveal the entire map",
+          "unlockedDisplayName": "Scouting",
+          "unlockedIconId": "Achievements_MASTER_MAP_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/f350bb0036c548921390c25fb2967c17"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Meet all characters",
+          "lockedDisplayName": "Ambassador",
+          "lockedIconId": "Achievements_MASTER_NPCS_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/9ea7cd8d2accc7339e881b74f5c5d2b0",
+          "name": "MASTER_NPCS",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Meet all characters",
+          "unlockedDisplayName": "Ambassador",
+          "unlockedIconId": "Achievements_MASTER_NPCS_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/886ef1d2f816546f74fe92fa9d6f4dbf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all the tasks given to Sauge",
+          "lockedDisplayName": "Community Service",
+          "lockedIconId": "Achievements_MASTER_QUESTS_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/237afdd83c962f66554ede200ceb9468",
+          "name": "MASTER_QUESTS",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete all the tasks given to Sauge",
+          "unlockedDisplayName": "Community Service",
+          "unlockedIconId": "Achievements_MASTER_QUESTS_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/e38f8980e7d26f0ba60afd76d00416cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all van cosmetics",
+          "lockedDisplayName": "New Look",
+          "lockedIconId": "Achievements_MASTER_VANITEMS_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/326be7c91cc3db1e21630cc717482fcc",
+          "name": "MASTER_VANITEMS",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock all van cosmetics",
+          "unlockedDisplayName": "New Look",
+          "unlockedIconId": "Achievements_MASTER_VANITEMS_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/f0fda8f884d4f9f1767937101c8a5b95"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use all springboards with the van",
+          "lockedDisplayName": "Suspension Test",
+          "lockedIconId": "Achievements_MASTER_VANJUMP_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/0658caf6cf834cfc3b53f9f94a3d8171",
+          "name": "MASTER_VANJUMP",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Use all springboards with the van",
+          "unlockedDisplayName": "Suspension Test",
+          "unlockedIconId": "Achievements_MASTER_VANJUMP_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/03106f8520636976805b8378519de04f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Step in the polluted sea",
+          "lockedDisplayName": "Questionable Waters",
+          "lockedIconId": "Achievements_MISC_DIRTYWATER_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/b19c2bdd6123b8050be9cb80160d1795",
+          "name": "MISC_DIRTYWATER",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Step in the polluted sea",
+          "unlockedDisplayName": "Questionable Waters",
+          "unlockedIconId": "Achievements_MISC_DIRTYWATER_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/01068fc5ae3ead3386921a7432bdbdef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Score a goal",
+          "lockedDisplayName": "Goal!!!",
+          "lockedIconId": "Achievements_MISC_GOAL_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/94f1c4dfdb29a86b60530b26e9f8fed7",
+          "name": "MISC_GOAL",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Score a goal",
+          "unlockedDisplayName": "Goal!!!",
+          "unlockedIconId": "Achievements_MISC_GOAL_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/011db7711d624145f424ceba43996bf4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play hopscotch",
+          "lockedDisplayName": "Heart of a Child",
+          "lockedIconId": "Achievements_MISC_HOPSCOTCH_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/5ce0791504c044409997d0964c153d42",
+          "name": "MISC_HOPSCOTCH",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play hopscotch",
+          "unlockedDisplayName": "Heart of a Child",
+          "unlockedIconId": "Achievements_MISC_HOPSCOTCH_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/37597fecce338ec1b24986d232868f2d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Climb on the giant Reineto's head",
+          "lockedDisplayName": "Toad's-eye View",
+          "lockedIconId": "Achievements_MISC_TOADHEAD_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/13d7848e47d434870fd3323bef195be5",
+          "name": "MISC_TOADHEAD",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Climb on the giant Reineto's head",
+          "unlockedDisplayName": "Toad's-eye View",
+          "unlockedIconId": "Achievements_MISC_TOADHEAD_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/57de00981c041ff50a1155c483e3d99b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect your first component",
+          "lockedDisplayName": "Recycling",
+          "lockedIconId": "Achievements_STATS_FIRSTCOMPONENT_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/290ca15b1858047bb04de4dd03e6146f",
+          "name": "STATS_FIRSTCOMPONENT",
+          "rarity": {
+            "percent": 52
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect your first component",
+          "unlockedDisplayName": "Recycling",
+          "unlockedIconId": "Achievements_STATS_FIRSTCOMPONENT_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/344b72e7a53450fef41d9b2f2bad412e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Yank 10 doors open with the grapple hook",
+          "lockedDisplayName": "Sensational Entrance",
+          "lockedIconId": "Achievements_STATS_GRAPPLEDOORS_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/82066cae5c4216b8602dc6618b75015d",
+          "name": "STATS_GRAPPLEDOORS",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Yank 10 doors open with the grapple hook",
+          "unlockedDisplayName": "Sensational Entrance",
+          "unlockedIconId": "Achievements_STATS_GRAPPLEDOORS_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/87e3030921acadd977ec2e369c4ea043"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make Sauge jump 100 times",
+          "lockedDisplayName": "Experienced Athlete",
+          "lockedIconId": "Achievements_STATS_SAUGEJUMPS_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/79bbda798cd7503e1ce72841737180b2",
+          "name": "STATS_SAUGEJUMPS",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make Sauge jump 100 times",
+          "unlockedDisplayName": "Experienced Athlete",
+          "unlockedIconId": "Achievements_STATS_SAUGEJUMPS_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/659ba56d856dff2b14079d82e8b60bc2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive 5km with the van",
+          "lockedDisplayName": "Van Driver",
+          "lockedIconId": "Achievements_STATS_VANDISTANCE_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/ed37ede5659b235fe6250ed84070a7a8",
+          "name": "STATS_VANDISTANCE",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive 5km with the van",
+          "unlockedDisplayName": "Van Driver",
+          "unlockedIconId": "Achievements_STATS_VANDISTANCE_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/c3a42edf343764e73b60f3e8d3ee38ab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend more than one second in the air with the van",
+          "lockedDisplayName": "Gliding",
+          "lockedIconId": "Achievements_STATS_VANJUMP_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/a42bd4d2d6ff5f9e98c8d3115edca9e2",
+          "name": "STATS_VANJUMP",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend more than one second in the air with the van",
+          "unlockedDisplayName": "Gliding",
+          "unlockedIconId": "Achievements_STATS_VANJUMP_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/96c567352feb99d20a00f8d923ec40cf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Achievements_Hidden.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/e64f3606bf323dfcab636757e490c43e",
+          "name": "STORY_CHOICEGARANCE",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Meet with Garance's consciousness",
+          "unlockedDisplayName": "The Source of the Signal",
+          "unlockedIconId": "Achievements_STORY_CHOICEGARANCE_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/9a3d1a49fdbd2523f4ba9b67a8fe71b4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Achievements_Hidden.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/1878bf4a1b5616954b7981247a670af0",
+          "name": "STORY_CHOICENEFLE",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Make the safe choice for both N\u00e8fle and Sauge",
+          "unlockedDisplayName": "Safe and Sound",
+          "unlockedIconId": "Achievements_STORY_CHOICENEFLE_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/6cada2c2e6a85b8284d79f889e7befcc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Achievements_Hidden.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/63eb636724d39af0b1a58374d9ab6854",
+          "name": "STORY_NORETURN",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Go look for N\u00e8fle inside the TARAASK with Rose",
+          "unlockedDisplayName": "Rescue Plan",
+          "unlockedIconId": "achievements_STORY_NORETURN_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/c38bc9147906eb3e2e431fddcc84d1ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Leave Space City and head to Cigalo",
+          "lockedDisplayName": "Mind the Gap",
+          "lockedIconId": "Achievements_STORY_STATIONEND_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/410985c1576fdda0503d53c3d772bd67",
+          "name": "STORY_STATIONEND",
+          "rarity": {
+            "percent": 85
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Leave Space City and head to Cigalo",
+          "unlockedDisplayName": "Mind the Gap",
+          "unlockedIconId": "Achievements_STORY_STATIONEND_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/5f6291136f2fe97792c103889846562d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Scan the surroundings with the antenna",
+          "lockedDisplayName": "Scanning",
+          "lockedIconId": "Achievements_STORY_USEANTENNA_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/f46b903ff8da11dec4949f679a52d159",
+          "name": "STORY_USEANTENNA",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Scan the surroundings with the antenna",
+          "unlockedDisplayName": "Scanning",
+          "unlockedIconId": "Achievements_STORY_USEANTENNA_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/6b252de5d330408f40bf6fbc491ad732"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Yank a door open with the grapple hook",
+          "lockedDisplayName": "Forced Entry",
+          "lockedIconId": "Achievements_STORY_USEGRAPPLE_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/778677eef90eb8e04d1a03cf0a4e67db",
+          "name": "STORY_USEGRAPPLE",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Yank a door open with the grapple hook",
+          "unlockedDisplayName": "Forced Entry",
+          "unlockedIconId": "Achievements_STORY_USEGRAPPLE_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/4a77541204f11ee6fa53b44874240731"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hack a device with the antenna",
+          "lockedDisplayName": "Cyber Intrusion",
+          "lockedIconId": "Achievements_STORY_USEHACK_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/cf678024d57ab5a32d1fe1f7a22caf65",
+          "name": "STORY_USEHACK",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hack a device with the antenna",
+          "unlockedDisplayName": "Cyber Intrusion",
+          "unlockedIconId": "Achievements_STORY_USEHACK_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/89a571d2c80f2dd4a4271952f291e3f6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Power a system with the grapple hook",
+          "lockedDisplayName": "Emergency Generator",
+          "lockedIconId": "Achievements_STORY_USEPOWERCABLE_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/34c49e38ae275f42086f89fe840e0b16",
+          "name": "STORY_USEPOWERCABLE",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Power a system with the grapple hook",
+          "unlockedDisplayName": "Emergency Generator",
+          "unlockedIconId": "Achievements_STORY_USEPOWERCABLE_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/a41c8c89bf86976efa56b64909e76b2e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a zipline with the motorized pulley",
+          "lockedDisplayName": "Learning the Ropes",
+          "lockedIconId": "Achievements_STORY_USEZIPLINE_Off.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/f87d5899696788e7b7a8ae9af8f7ef74",
+          "name": "STORY_USEZIPLINE",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use a zipline with the motorized pulley",
+          "unlockedDisplayName": "Learning the Ropes",
+          "unlockedIconId": "Achievements_STORY_USEZIPLINE_On.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/95b9a9a220e8483c8c1a70ad692de4b3/45b137b2ecd14e01a54b52e575f1632d/icons/ad195e4edadafcee6a11e704adcdad81"
+        }
+      }
+    ],
+    "namespace": "45b137b2ecd14e01a54b52e575f1632d",
+    "platinum_rarity": {
+      "percent": 0.7
+    },
+    "total_achievements": 26,
+    "total_product_xp": 1000
+  },
+  "app_name": "e1f0b4ad4b16426e991276aceb81bbe2",
+  "app_title": "Caravan SandWitch",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "e1f0b4ad4b16426e991276aceb81bbe2",
+      "asset_id": "e1f0b4ad4b16426e991276aceb81bbe2",
+      "build_version": "1.13.72.18",
+      "catalog_item_id": "9327ca5d08bb4af99017cb458c2f9396",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "49780b841100428aaef63750c71ccd26"
+      },
+      "namespace": "45b137b2ecd14e01a54b52e575f1632d",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567jbk3m1hQ4shhRXmQq6WiXn18",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-05-20T12:32:24.493Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "CaravanSandWitch"
+      }
+    },
+    "description": "Embark on a journey across vast landscapes in Caravan SandWitch, a captivating narrative-driven exploration adventure.",
+    "developer": "Plug In Digital SAS",
+    "developerId": "o-yw5ga5z854qs64ld82qey3dz2d7z32",
+    "endOfSupport": false,
+    "entitlementName": "9327ca5d08bb4af99017cb458c2f9396",
+    "entitlementType": "EXECUTABLE",
+    "id": "9327ca5d08bb4af99017cb458c2f9396",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Caravan SandWitch Offer",
+        "height": 1440,
+        "md5": "b8a285a80cb3d7f1b6b19ed6e33b3116",
+        "size": 975571,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-06-10T14:50:06.680Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/95b9a9a220e8483c8c1a70ad692de4b3/caravan-sandwitch-seyor.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Caravan SandWitch Offer",
+        "height": 1600,
+        "md5": "a2c17986a71e5cecc5f428987c0f3e5c",
+        "size": 944864,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-06-10T14:50:06.069Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/95b9a9a220e8483c8c1a70ad692de4b3/caravan-sandwitch-1jr1a.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-08-21T10:36:04.245Z",
+    "mainGameItemList": [],
+    "namespace": "45b137b2ecd14e01a54b52e575f1632d",
+    "releaseInfo": [
+      {
+        "appId": "e1f0b4ad4b16426e991276aceb81bbe2",
+        "id": "a6bd099f83da4b7da98ac694cf42a7eb",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Caravan SandWitch",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

@@ -1,0 +1,659 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "4lh7icm",
+        "isBase": true,
+        "totalAchievements": 20,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 25 donuts in Driftkhana.",
+          "lockedDisplayName": "Bacon Donuts",
+          "lockedIconId": "Locked_BaconDonuts.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/71aa7ff87692fda590cbdc221056422d",
+          "name": "ACH_BACON_DONUTS",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 25 donuts in Driftkhana.",
+          "unlockedDisplayName": "Bacon Donuts",
+          "unlockedIconId": "Unlocked_BaconDonuts.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/dcddb56dc0081576e54d37d7c6153685"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buzz the control tower in World 1.",
+          "lockedDisplayName": "Maverick",
+          "lockedIconId": "Locked_Maverick.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/9160378bdcc7e6bdc5d39934900435b8",
+          "name": "ACH_BUZZ_CONTROL_TOWER",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buzz the control tower in World 1.",
+          "unlockedDisplayName": "Maverick",
+          "unlockedIconId": "Unlocked_Maverick.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/2022f50e392864d4cb41a4e47b346121"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Smash 100 blocks in Driftkhana & MTN Drift Tracks.",
+          "lockedDisplayName": "Bring the Cubic Ruckus",
+          "lockedIconId": "Locked_BringtheCubicRuckus.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/601557d764822ee732d85db6a63bbdff",
+          "name": "ACH_CUBIC_RUCKUS",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Smash 100 blocks in Driftkhana & MTN Drift Tracks.",
+          "unlockedDisplayName": "Bring the Cubic Ruckus",
+          "unlockedIconId": "Unlocked_BringtheCubicRuckus.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/cc3091355d9f774c394918dd8dcc673b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Paint your car 20 times in Free-Roam.",
+          "lockedDisplayName": "Double Rainbow",
+          "lockedIconId": "Locked_DoubleRainbow.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/3cb6eb47fdff017c5ae3705a61cecf16",
+          "name": "ACH_DOUBLE_RAINBOW",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Paint your car 20 times in Free-Roam.",
+          "unlockedDisplayName": "Double Rainbow",
+          "unlockedIconId": "Unlocked_DoubleRainbow.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/dee0df9cb18aa59777b6adb442f23790"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a perfect drift line.",
+          "lockedDisplayName": "Drift Line Apprentice",
+          "lockedIconId": "Locked_DriftLineApprentice.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/56b908cbf41ca53da3ca3d14c2f8fcbf",
+          "name": "ACH_DRIFT_LINE_APPRENTICE",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a perfect drift line.",
+          "unlockedDisplayName": "Drift Line Apprentice",
+          "unlockedIconId": "Unlocked_DriftLineApprentice.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/2c13e2094758fc87037d01e7b2cba4be"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 10 perfect drift lines.",
+          "lockedDisplayName": "Drift Line Master",
+          "lockedIconId": "Locked_DriftLineMaster.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/1bcdc0f0c72bc14f1c58ef94fa84e97f",
+          "name": "ACH_DRIFT_LINE_MASTER",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete 10 perfect drift lines.",
+          "unlockedDisplayName": "Drift Line Master",
+          "unlockedIconId": "Unlocked_DriftLineMaster.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/b92d6e7c62c24b5fd4992b024c2badf3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Score over 500,000 points in a level.",
+          "lockedDisplayName": "Good Skills",
+          "lockedIconId": "Locked_GoodSkills.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/7dd54e3c30f91a001d897afbb30dbec4",
+          "name": "ACH_GOOD_SKILLS",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Score over 500,000 points in a level.",
+          "unlockedDisplayName": "Good Skills",
+          "unlockedIconId": "Unlocked_GoodSkills.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/249841517ce27679a3422cb495c0bff4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend 2 minutes airborne in Free-Roam.",
+          "lockedDisplayName": "Hoon Airlines",
+          "lockedIconId": "Locked_HoonAirlines.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/9b5c76ef8adb378768937bf44f3bc4cf",
+          "name": "ACH_HOON_AIRLINES",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend 2 minutes airborne in Free-Roam.",
+          "unlockedDisplayName": "Hoon Airlines",
+          "unlockedIconId": "Unlocked_HoonAirlines.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/0865bcef078190e8d0d69790783e688e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 95,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Score over 2,000,000 points in a level.",
+          "lockedDisplayName": "Insane Skills",
+          "lockedIconId": "Locked_InsaneSkills.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/e21721a97a8afc9cb3cadd4c23280074",
+          "name": "ACH_INSANE_SKILLS",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Score over 2,000,000 points in a level.",
+          "unlockedDisplayName": "Insane Skills",
+          "unlockedIconId": "Unlocked_InsaneSkills.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/c59fcefd96311aa9ccad117773bc1e90"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 5 donuts in Driftkhana.",
+          "lockedDisplayName": "Jelly Donuts",
+          "lockedIconId": "Locked_JellyDonuts.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/d2f38f1a2ff0e4301666cd517412835d",
+          "name": "ACH_JELLY_FILLED_DONUTS",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 donuts in Driftkhana.",
+          "unlockedDisplayName": "Jelly Donuts",
+          "unlockedIconId": "Unlocked_JellyDonuts.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/7ebfb5af389ed99c902a1f9736f85c2b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Score over 1,000,000 points in a level.",
+          "lockedDisplayName": "Mad Skills",
+          "lockedIconId": "Locked_MadSkills.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/944977b011b142808e4b603bec6eb94a",
+          "name": "ACH_MAD_SKILLS",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Score over 1,000,000 points in a level.",
+          "unlockedDisplayName": "Mad Skills",
+          "unlockedIconId": "Unlocked_MadSkills.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/02cfdaeb046084dfff28a4ee012de017"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 95,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed the game.",
+          "lockedDisplayName": "Master Drifter",
+          "lockedIconId": "Locked_MasterDrifter.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/616a8b28c37e520c19dcd622fb012f6c",
+          "name": "ACH_MASTER_DRIFTER",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed the game.",
+          "unlockedDisplayName": "Master Drifter",
+          "unlockedIconId": "Unlocked_MasterDrifter.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/024f0c51d64aeca52fbb477ab7153010"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock a midnight event.",
+          "lockedDisplayName": "Midnight Drifter",
+          "lockedIconId": "Locked_MidnightDrifter.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/cc5e878db4cc0df62f692370aabc0da6",
+          "name": "ACH_MIDNIGHT_DRIFTER",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock a midnight event.",
+          "unlockedDisplayName": "Midnight Drifter",
+          "unlockedIconId": "Unlocked_MidnightDrifter.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/adea96bc55eea547745b00c183eaace8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 95,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all 5 event challenges in a midnight event.",
+          "lockedDisplayName": "Midnight Master",
+          "lockedIconId": "Locked_MidnightMaster.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/78763f64b6a07477a64a4d47fb2af40a",
+          "name": "ACH_MIDNIGHT_MASTER",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all 5 event challenges in a midnight event.",
+          "unlockedDisplayName": "Midnight Master",
+          "unlockedIconId": "Unlocked_MidnightMaster.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/16772293bfd9403255c6f91d0d6e7a8b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach a 15x multiplier.",
+          "lockedDisplayName": "Multiplier Master",
+          "lockedIconId": "Locked_MultiplierMaster.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/2f3ffa6026e8e726afb501526d405207",
+          "name": "ACH_MULTIPLIER_MASTER",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach a 15x multiplier.",
+          "unlockedDisplayName": "Multiplier Master",
+          "unlockedIconId": "Unlocked_MultiplierMaster.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/5c8512b92290d4d426bf910545e9df06"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fall into the water 5 times.",
+          "lockedDisplayName": "Sake Bombs",
+          "lockedIconId": "Locked_SakeBombs.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/bd0f3083e7f7610ecb33a840ca0400e5",
+          "name": "ACH_SAKE_BOMBS",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fall into the water 5 times.",
+          "unlockedDisplayName": "Sake Bombs",
+          "unlockedIconId": "Unlocked_SakeBombs.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/4275819ed6b14e854e8bc870ca90e013"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 5 spin-zones in Driftkhana.",
+          "lockedDisplayName": "Spin Doctor",
+          "lockedIconId": "Locked_SpinDoctor.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/2fc4c774b7657747b6670c8a92f1ace2",
+          "name": "ACH_SPIN_DOCTOR",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 5 spin-zones in Driftkhana.",
+          "unlockedDisplayName": "Spin Doctor",
+          "unlockedIconId": "Unlocked_SpinDoctor.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/be554433d3a110e2030cbd65b4136e79"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all event challenges in the game.",
+          "lockedDisplayName": "The Completionist",
+          "lockedIconId": "Locked_TheCompletionist.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/3b0d850864b04b6b8de2dffd5aea4c21",
+          "name": "ACH_THE_COMPLETIONIST",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete all event challenges in the game.",
+          "unlockedDisplayName": "The Completionist",
+          "unlockedIconId": "Unlocked_TheCompletionist.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/f9ea7f0d4679d250affe5392718322c4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Do a 10 second continuous drift.",
+          "lockedDisplayName": "The Long Drift",
+          "lockedIconId": "Locked_TheLongDrift.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/5653f0da41cd11131daec06aae68b338",
+          "name": "ACH_THE_LONG_DRIFT",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Do a 10 second continuous drift.",
+          "unlockedDisplayName": "The Long Drift",
+          "unlockedIconId": "Unlocked_TheLongDrift.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/807b3d8c8dd89683fa3175e5e0164c96"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 25 spin-zones in Driftkhana.",
+          "lockedDisplayName": "Washing Machine",
+          "lockedIconId": "Locked_WashingMachine.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/30f044fc0cfbe077133f7e3377edbde0",
+          "name": "ACH_WASHING_MACHINE",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 25 spin-zones in Driftkhana.",
+          "unlockedDisplayName": "Washing Machine",
+          "unlockedIconId": "Unlocked_WashingMachine.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d0adc5e2b61948fa9a986082d174e14c/9d2f484bbec64aa8ad234b3199dcaf1c/icons/78768db3575452adeff439140efa4046"
+        }
+      }
+    ],
+    "namespace": "9d2f484bbec64aa8ad234b3199dcaf1c",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 20,
+    "total_product_xp": 1000
+  },
+  "app_name": "19927295d6e3467887d4e830d8c85963",
+  "app_title": "Absolute Drift",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "19927295d6e3467887d4e830d8c85963",
+      "asset_id": "19927295d6e3467887d4e830d8c85963",
+      "build_version": "Win_202306231055",
+      "catalog_item_id": "9f5250193e914b849201a40d21b30939",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "9d2f484bbec64aa8ad234b3199dcaf1c",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567xEmwrVa0fjLTxHaXR3dsN0zN",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2020-11-17T07:37:33.130Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Funselektor Labs Inc_/Absolute Drift/EOS_cloud"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/Funselektor Labs Inc_/Absolute Drift/EOS_cloud"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "AbsoluteDrift"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "9d2f484bbec64aa8ad234b3199dcaf1c"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Absolute Drift",
+    "developer": "Funselektor Labs INC",
+    "developerId": "o-t5l49f7rfs5msxanp53yay2r9em4q5",
+    "endOfSupport": false,
+    "entitlementName": "9f5250193e914b849201a40d21b30939",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "9f5250193e914b849201a40d21b30939",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1600,
+        "md5": "d61d185c1a25c41b211b497b89648832",
+        "size": 39788,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-02-09T20:13:45.182Z",
+        "url": "https://cdn1.epicgames.com/9d2f484bbec64aa8ad234b3199dcaf1c/item/EGS_AbsoluteDrift_FunselektorLabsInc_S2-1200x1600-d61d185c1a25c41b211b497b89648832.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1080,
+        "md5": "955a96c6e86c9bf5d0b5136f9c4639d6",
+        "size": 151831,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-02-09T20:13:53.298Z",
+        "url": "https://cdn1.epicgames.com/9d2f484bbec64aa8ad234b3199dcaf1c/item/EGS_AbsoluteDrift_FunselektorLabsInc_S5-1920x1080-955a96c6e86c9bf5d0b5136f9c4639d6.jpg",
+        "width": 1920
+      }
+    ],
+    "lastModifiedDate": "2022-05-24T13:42:09.570Z",
+    "mainGameItemList": [],
+    "namespace": "9d2f484bbec64aa8ad234b3199dcaf1c",
+    "releaseInfo": [
+      {
+        "appId": "19927295d6e3467887d4e830d8c85963",
+        "dateAdded": "2020-11-17T00:00:00.000Z",
+        "id": "cefde64e090541999218a7693dd0efd9",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Absolute Drift",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

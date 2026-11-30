@@ -1,0 +1,2678 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "39hlan0",
+        "isBase": true,
+        "totalAchievements": 89,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 1000 damage in one combo",
+          "lockedDisplayName": "A Ton of Damage",
+          "lockedIconId": "combat_maxDamage_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/4071d34109e7f98f8fb48850683f3e8a",
+          "name": "combat_maxDamage",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 1000 damage in one combo",
+          "unlockedDisplayName": "A Ton of Damage",
+          "unlockedIconId": "combat_maxDamage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/0a5714d2a5e3e945fbb9d65c91e3473e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Perfect 30 Fight Rooms",
+          "lockedDisplayName": "Slippery Hero",
+          "lockedIconId": "combat_perfectFights_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/fb994256f6d92e4f19ce14fdebc423a2",
+          "name": "combat_perfectFights",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Perfect 30 Fight Rooms",
+          "unlockedDisplayName": "Slippery Hero",
+          "unlockedIconId": "combat_perfectFights.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/42a5264c278a8dc8e6b21029502ed970"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Captured 5 Astral Spirits",
+          "lockedDisplayName": "Lost Spirits",
+          "lockedIconId": "combat_pinata_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/ecea5377c8ec87f155c17b2b49010c54",
+          "name": "combat_pinata",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Captured 5 Astral Spirits",
+          "unlockedDisplayName": "Lost Spirits",
+          "unlockedIconId": "combat_pinata.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/28d475e94fd7e9ebf02eaa4f5e0b5fb8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Summon a Zodiac to support you",
+          "lockedDisplayName": "Celestial Support",
+          "lockedIconId": "combat_summonZodiac_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/4612ce25f0991c09d144ade8fc06af39",
+          "name": "combat_summonZodiac",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Summon a Zodiac to support you",
+          "unlockedDisplayName": "Celestial Support",
+          "unlockedIconId": "combat_summonZodiac.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/aa9d6177ce5d324091a526e96e6f46ba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use your Signature Spell 500 times",
+          "lockedDisplayName": "Practice makes perfect",
+          "lockedIconId": "combat_useUspell_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/36f40e7c4ea41748883d1cb5fc1cd7a2",
+          "name": "combat_useUspell",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use your Signature Spell 500 times",
+          "unlockedDisplayName": "Practice makes perfect",
+          "unlockedIconId": "combat_useUspell.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/b2f9e8356d3b744f2f41dccbba65e85b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Ayla\u2019s ending",
+          "lockedDisplayName": "Making the Impossible",
+          "lockedIconId": "endings_ayla_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/4c5af8bb47bb35be91efc4616de51b64",
+          "name": "endings_ayla",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Ayla\u2019s ending",
+          "unlockedDisplayName": "Making the Impossible",
+          "unlockedIconId": "endings_ayla.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/f964e9e0e6bc96837ef4a5fd2bb30077"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Calie\u2019s ending",
+          "lockedDisplayName": "Time for Prosperity",
+          "lockedIconId": "endings_calie_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/94bf436cc568add7087138fba87095ab",
+          "name": "endings_calie",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Calie\u2019s ending",
+          "unlockedDisplayName": "Time for Prosperity",
+          "unlockedIconId": "endings_calie.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/0dc5e7ca3f7563662cd468bfbac7c324"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Kiran\u2019s ending",
+          "lockedDisplayName": "The Silver Scout",
+          "lockedIconId": "endings_kiran_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/4b7d5945ba65041efbb24efc80dec02f",
+          "name": "endings_kiran",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Kiran\u2019s ending",
+          "unlockedDisplayName": "The Silver Scout",
+          "unlockedIconId": "endings_kiran.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/51c4662b5824ad09759126d0d67dced1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Octave\u2019s ending",
+          "lockedDisplayName": "Escaping Destiny",
+          "lockedIconId": "endings_octave_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/1d9ada7e7cdcf4330c819ff4f80198f9",
+          "name": "endings_octave",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Octave\u2019s ending",
+          "unlockedDisplayName": "Escaping Destiny",
+          "unlockedIconId": "endings_octave.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/ea6c2be1642bedea1fa55a141ec3d286"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all items from an Itinerant Peddler",
+          "lockedDisplayName": "Jackpot",
+          "lockedIconId": "exploration_allShop_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/257c7cba4576fe07420c9c6c679936ed",
+          "name": "exploration_allShop",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy all items from an Itinerant Peddler",
+          "unlockedDisplayName": "Jackpot",
+          "unlockedIconId": "exploration_allShop.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/f341fbc1d3252a5eb8694b0e85384cdc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Equip an Astral Aura",
+          "lockedDisplayName": "Astral Wish",
+          "lockedIconId": "exploration_astralAura_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a62ce4f00302a038327b52547db036fd",
+          "name": "exploration_astralAura",
+          "rarity": {
+            "percent": 47
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Equip an Astral Aura",
+          "unlockedDisplayName": "Astral Wish",
+          "unlockedIconId": "exploration_astralAura.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/cdc2cc2db15b14615b47b3837f57ef01"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Equip an Astral Gambit",
+          "lockedDisplayName": "Astral Luck",
+          "lockedIconId": "exploration_astralGambit_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/cf16a0c6588c20ea070e5261cd954341",
+          "name": "exploration_astralGambit",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Equip an Astral Gambit",
+          "unlockedDisplayName": "Astral Luck",
+          "unlockedIconId": "exploration_astralGambit.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/c39d1d17878a570ba6a3357333804ab9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Trigger 12 dialogues on Benches",
+          "lockedDisplayName": "Time for Oneself",
+          "lockedIconId": "exploration_benchMax_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/20df57ab5b849e15e8fd46092e5647d2",
+          "name": "exploration_benchMax",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Trigger 12 dialogues on Benches",
+          "unlockedDisplayName": "Time for Oneself",
+          "unlockedIconId": "exploration_benchMax.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/43e5900827a5e0baf08e4c1e1840832c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain 5 Echoes in a run",
+          "lockedDisplayName": "Maximized Friendship",
+          "lockedIconId": "exploration_echoesMax_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/0835b54f3c3ed0a3df75908774c52323",
+          "name": "exploration_echoesMax",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Obtain 5 Echoes in a run",
+          "unlockedDisplayName": "Maximized Friendship",
+          "unlockedIconId": "exploration_echoesMax.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/26ceb56eb3ab4fcf0e3a7c4e5b1ae570"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Start 30 escape attempts",
+          "lockedDisplayName": "Perseverance",
+          "lockedIconId": "exploration_escapes_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/65fb9e65ed8f57de0a5581982ed9f7fd",
+          "name": "exploration_escapes",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Start 30 escape attempts",
+          "unlockedDisplayName": "Perseverance",
+          "unlockedIconId": "exploration_escapes.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/cd887358f74f7830d03692db6b7393c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Open 150 Key Chests",
+          "lockedDisplayName": "Key Master",
+          "lockedIconId": "exploration_maxKeyChests_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/3d7bc67aa48575e52b14746b84437c1e",
+          "name": "exploration_maxKeyChests",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Open 150 Key Chests",
+          "unlockedDisplayName": "Key Master",
+          "unlockedIconId": "exploration_maxKeyChests.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/256c573c1b0bcc5fa02e3d197a025b21"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach level 12",
+          "lockedDisplayName": "Zodiac Strength",
+          "lockedIconId": "exploration_maxLVL_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/21e3402f2d94141ad15fc5fb1a528567",
+          "name": "exploration_maxLVL",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach level 12",
+          "unlockedDisplayName": "Zodiac Strength",
+          "unlockedIconId": "exploration_maxLVL.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/c1a375b659c4a48acbf8340a2946f675"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain 1000 Quartz in a run",
+          "lockedDisplayName": "Wealthy Prisoner",
+          "lockedIconId": "exploration_maxMoney_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/8887eb7d66a0d8ff3f2a4d6bda5a065f",
+          "name": "exploration_maxMoney",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Obtain 1000 Quartz in a run",
+          "unlockedDisplayName": "Wealthy Prisoner",
+          "unlockedIconId": "exploration_maxMoney.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/c77c22fe564eda22f21300af4fdae30b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use 200 Stars in a run",
+          "lockedDisplayName": "Galaxy Owner",
+          "lockedIconId": "exploration_maxStars_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/9d7bad212ab71486f7d507cc5e152588",
+          "name": "exploration_maxStars",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use 200 Stars in a run",
+          "unlockedDisplayName": "Galaxy Owner",
+          "unlockedIconId": "exploration_maxStars.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/275f5e53a6418582bbb6a6a9ca1b6dec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "8 Stones of each type equipped simultaneously",
+          "lockedDisplayName": "Multi-Classed",
+          "lockedIconId": "exploration_maxStones_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/6142858e36b588100a09fa2777e5dcc0",
+          "name": "exploration_maxStones",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "8 Stones of each type equipped simultaneously",
+          "unlockedDisplayName": "Multi-Classed",
+          "unlockedIconId": "exploration_maxStones.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/d18e01dee212bc6b3d96acdb61fdc9b0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Meet Chamaeleon",
+          "lockedDisplayName": "Sneaky Ally",
+          "lockedIconId": "exploration_meetChamaeleon_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/f43ae71bbe650849110deead5901e74a",
+          "name": "exploration_meetChamaeleon",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet Chamaeleon",
+          "unlockedDisplayName": "Sneaky Ally",
+          "unlockedIconId": "exploration_meetChamaeleon.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/1879a61a486968e2d31621e6def39e9a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Equip a Zodiac spell in The Moon Room",
+          "lockedDisplayName": "Moon Testimony",
+          "lockedIconId": "exploration_moonRoom_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/cc89b6eb4226ea177a5fe3497ca357b5",
+          "name": "exploration_moonRoom",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Equip a Zodiac spell in The Moon Room",
+          "unlockedDisplayName": "Moon Testimony",
+          "unlockedIconId": "exploration_moonRoom.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/171b2e615836d62f78cefd0d3175466f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the Red Barrens",
+          "lockedDisplayName": "Scorching Heat",
+          "lockedIconId": "exploration_reachW2_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/44481b004c7d73f912f42f4f157da411",
+          "name": "exploration_reachW2",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the Red Barrens",
+          "unlockedDisplayName": "Scorching Heat",
+          "unlockedIconId": "exploration_reachW2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/5e29644e8134f539a34844a76ca21fac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the Coral Archipelago",
+          "lockedDisplayName": "Deep Water",
+          "lockedIconId": "exploration_reachW3_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/0658276a2a0c6a1cbf93c657a17283bd",
+          "name": "exploration_reachW3",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the Coral Archipelago",
+          "unlockedDisplayName": "Deep Water",
+          "unlockedIconId": "exploration_reachW3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/ce5742466d5d63898184c6cca25bc637"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the Crimson Highlands",
+          "lockedDisplayName": "Magnetic Storm",
+          "lockedIconId": "exploration_reachW4_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/f8b20795071b25d170a19ba25689b719",
+          "name": "exploration_reachW4",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the Crimson Highlands",
+          "unlockedDisplayName": "Magnetic Storm",
+          "unlockedIconId": "exploration_reachW4.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/de4fbdc3bb539c7c549a904fc54005f1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the Event Horizon",
+          "lockedDisplayName": "Almost out...",
+          "lockedIconId": "exploration_reachW5_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a7c862c84d759515206dbd29b4f3bfcf",
+          "name": "exploration_reachW5",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the Event Horizon",
+          "unlockedDisplayName": "Almost out...",
+          "unlockedIconId": "exploration_reachW5.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/233a3bbc0844283960f1322049802a4d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Save all Yalees from the Kingdom",
+          "lockedDisplayName": "Yalees Savior",
+          "lockedIconId": "exploration_savedYalees_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/2add7716ceb876bde1d0bf86087ea2e9",
+          "name": "exploration_savedYalees",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Save all Yalees from the Kingdom",
+          "unlockedDisplayName": "Yalees Savior",
+          "unlockedIconId": "exploration_savedYalees.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/16dccdb6eba584a67b1ad31896acece1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Equip 4 affinity gambits on a spell",
+          "lockedDisplayName": "Optimal Affinity",
+          "lockedIconId": "exploration_spellAffinity_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/589b2b4a3d26b72a9f5d1e8123730aca",
+          "name": "exploration_spellAffinity",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Equip 4 affinity gambits on a spell",
+          "unlockedDisplayName": "Optimal Affinity",
+          "unlockedIconId": "exploration_spellAffinity.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/229c06a8f32383d3a17193f6cf0ac9bd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade a spell to level 10",
+          "lockedDisplayName": "Precious Belongings",
+          "lockedIconId": "exploration_spellLevel_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a2978ccf2c30a72ef2c7fd9be3186204",
+          "name": "exploration_spellLevel",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade a spell to level 10",
+          "unlockedDisplayName": "Precious Belongings",
+          "unlockedIconId": "exploration_spellLevel.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/272bf3599524ddfffe7df1270e6da48f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Change a spell affinity in The Sun Room",
+          "lockedDisplayName": "Sun Testimony",
+          "lockedIconId": "exploration_sunRoom_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/d8b8b0418aff0f1abd4f5e1599517fab",
+          "name": "exploration_sunRoom",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Change a spell affinity in The Sun Room",
+          "unlockedDisplayName": "Sun Testimony",
+          "unlockedIconId": "exploration_sunRoom.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/829cf6c0cd10c58ae748986f1cfce45c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your Zodiac sign helps you 12 times",
+          "lockedDisplayName": "Guardian Angel",
+          "lockedIconId": "exploration_yourSign_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/873d0c396cfda55de1bfefd6bc92da5a",
+          "name": "exploration_yourSign",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your Zodiac sign helps you 12 times",
+          "unlockedDisplayName": "Guardian Angel",
+          "unlockedIconId": "exploration_yourSign.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/7e2653532df0b64647b68b38d5d05535"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Successfully complete a Zodiac challenge",
+          "lockedDisplayName": "Impressed Zodiacs",
+          "lockedIconId": "exploration_zodiacChallenge_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/d708136ecf4ef91066857ef0bf38ccce",
+          "name": "exploration_zodiacChallenge",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Successfully complete a Zodiac challenge",
+          "unlockedDisplayName": "Impressed Zodiacs",
+          "unlockedIconId": "exploration_zodiacChallenge.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/3770cd79cc73aed7f9fdc006497f08f5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 50% of Sire Bapy\u2019s achievements",
+          "lockedDisplayName": "Halfway Legend",
+          "lockedIconId": "garden_bapy_progress_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/7501db2e1313a95498e369919a267704",
+          "name": "garden_bapy_progress",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 50% of Sire Bapy\u2019s achievements",
+          "unlockedDisplayName": "Halfway Legend",
+          "unlockedIconId": "garden_bapy_progress.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/d97a8b245ac4638a02b279cc7bdc6cf0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all Auras from Barbecue",
+          "lockedDisplayName": "From the Stars",
+          "lockedIconId": "garden_barbecue_complete_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/c1a17054b04adf6b05c69c0a33baaec1",
+          "name": "garden_barbecue_complete",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all Auras from Barbecue",
+          "unlockedDisplayName": "From the Stars",
+          "unlockedIconId": "garden_barbecue_complete.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/5f35730089e2d8e1deba535cfdc3c354"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the Garden",
+          "lockedDisplayName": "Where it all started\u2026",
+          "lockedIconId": "garden_discover_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/58d498fa936a91d92650e25d984854d1",
+          "name": "garden_discover",
+          "rarity": {
+            "percent": 88
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the Garden",
+          "unlockedDisplayName": "Where it all started\u2026",
+          "unlockedIconId": "garden_discover.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/03ae1bee4ba7d57f50ac570f3d424e47"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the hidden nest in the Garden",
+          "lockedDisplayName": "Shhh\u2026",
+          "lockedIconId": "garden_findNest_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/cbf98160b441938b7e3ad8c8a27bb617",
+          "name": "garden_findNest",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find the hidden nest in the Garden",
+          "unlockedDisplayName": "Shhh\u2026",
+          "unlockedIconId": "garden_findNest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/e2322a80fd614738cc4c7c05d8fec6c9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all Oloon colors",
+          "lockedDisplayName": "Synesthesia",
+          "lockedIconId": "garden_oloon_complete_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/366bae6938dc7c45a1ccafec092281e6",
+          "name": "garden_oloon_complete",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all Oloon colors",
+          "unlockedDisplayName": "Synesthesia",
+          "unlockedIconId": "garden_oloon_complete.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/402f501029cda494f6bf89514ae54875"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all memory fragments for Papa Yalee",
+          "lockedDisplayName": "Grand Library",
+          "lockedIconId": "garden_papaYalee_complete_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/9ae52ce7213534e28e0a7a48d03a4e19",
+          "name": "garden_papaYalee_complete",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all memory fragments for Papa Yalee",
+          "unlockedDisplayName": "Grand Library",
+          "unlockedIconId": "garden_papaYalee_complete.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/c3143649d53684b023fb1bf206aed2cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all spells from the Peddler",
+          "lockedDisplayName": "Arsenal",
+          "lockedIconId": "garden_peddler_complete_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/cca43dca40de14713bd6677b0d9965e1",
+          "name": "garden_peddler_complete",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all spells from the Peddler",
+          "unlockedDisplayName": "Arsenal",
+          "unlockedIconId": "garden_peddler_complete.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/6fa411a1e5b36e160ab8ea5b2660b825"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Sire Bapy",
+          "lockedDisplayName": "Knightly Face",
+          "lockedIconId": "garden_unlock_bapy_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/bfae8142a06d6fa01ff563c7dbd26fa9",
+          "name": "garden_unlock_bapy",
+          "rarity": {
+            "percent": 34
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Sire Bapy",
+          "unlockedDisplayName": "Knightly Face",
+          "unlockedIconId": "garden_unlock_bapy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/11ed9794d7215fa1e1a08eb3ffb92688"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Barbecue",
+          "lockedDisplayName": "Stellar Face",
+          "lockedIconId": "garden_unlock_barbecue_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/d2d62818c70956b2e5086532c2905608",
+          "name": "garden_unlock_barbecue",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Barbecue",
+          "unlockedDisplayName": "Stellar Face",
+          "unlockedIconId": "garden_unlock_barbecue.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/15e40c792a359a1276b370f3101d1267"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Calie",
+          "lockedDisplayName": "The Gifted Artist",
+          "lockedIconId": "garden_unlock_calie_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/0f3f1a4e874c415d7be8366029abd40b",
+          "name": "garden_unlock_calie",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Calie",
+          "unlockedDisplayName": "The Gifted Artist",
+          "unlockedIconId": "garden_unlock_calie.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/615c062cd79c8a11b377793d909e457a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Octave",
+          "lockedDisplayName": "The Little Brother",
+          "lockedIconId": "garden_unlock_octave_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a276f9ff4014b4ea97eabd0ccda9e3a0",
+          "name": "garden_unlock_octave",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Octave",
+          "unlockedDisplayName": "The Little Brother",
+          "unlockedIconId": "garden_unlock_octave.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/ef57873656312492da86732aa5779049"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Oloon",
+          "lockedDisplayName": "Stylized Face",
+          "lockedIconId": "garden_unlock_oloon_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/e082a3879dbe2711949b5312e55949b6",
+          "name": "garden_unlock_oloon",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Oloon",
+          "unlockedDisplayName": "Stylized Face",
+          "unlockedIconId": "garden_unlock_oloon.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/8681c5a020fe7b8a05d58d866de0a006"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Papa Yalee",
+          "lockedDisplayName": "Friendly Face",
+          "lockedIconId": "garden_unlock_papaYalee_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/f6b8c39f19273f91e72a3ff74a57a528",
+          "name": "garden_unlock_papaYalee",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Papa Yalee",
+          "unlockedDisplayName": "Friendly Face",
+          "unlockedIconId": "garden_unlock_papaYalee.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/548fa77cf71c7620307ce03cc261c85f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the Peddler",
+          "lockedDisplayName": "Mysterious Face",
+          "lockedIconId": "garden_unlock_peddler_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/611f1a45024dabff4d3d953d06af54ce",
+          "name": "garden_unlock_peddler",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the Peddler",
+          "unlockedDisplayName": "Mysterious Face",
+          "unlockedIconId": "garden_unlock_peddler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/6c250bbca83de86a34834976bfa07fe1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Zim-Zim",
+          "lockedDisplayName": "Smiley Face",
+          "lockedIconId": "garden_unlock_zimzim_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/eb86cb0193cef5662b467e5d98e111eb",
+          "name": "garden_unlock_zimzim",
+          "rarity": {
+            "percent": 55
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Zim-Zim",
+          "unlockedDisplayName": "Smiley Face",
+          "unlockedIconId": "garden_unlock_zimzim.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/91d82d67b19e55a2058018ad055dc90a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all Zim-Zim abilities",
+          "lockedDisplayName": "Plants Infused",
+          "lockedIconId": "garden_zimzim_complete_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/049fd7f2e325105c0a0c8639dba07d59",
+          "name": "garden_zimzim_complete",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all Zim-Zim abilities",
+          "unlockedDisplayName": "Plants Infused",
+          "unlockedIconId": "garden_zimzim_complete.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/951c058d3b0abb52398ae8ddd607dbda"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Bodyboulder",
+          "lockedDisplayName": "Star Guardian Bodyboulder",
+          "lockedIconId": "miniboss_defeat_bodyboulder_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/36e3224fd204b746bb653ff9313e4976",
+          "name": "miniboss_defeat_bodyboulder",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Bodyboulder",
+          "unlockedDisplayName": "Star Guardian Bodyboulder",
+          "unlockedIconId": "miniboss_defeat_bodyboulder.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/2238c14754c176041f671c82e1dc6179"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Draco",
+          "lockedDisplayName": "Star Guardian Draco",
+          "lockedIconId": "miniboss_defeat_draco_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/1e16fce44462ac5226c1713f53505712",
+          "name": "miniboss_defeat_draco",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Draco",
+          "unlockedDisplayName": "Star Guardian Draco",
+          "unlockedIconId": "miniboss_defeat_draco.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/8808694e9474553a69502eaae9e99910"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Hydra",
+          "lockedDisplayName": "Star Guardian Hydra",
+          "lockedIconId": "miniboss_defeat_hydra_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a5a109d4c5b1a51d1d1b7369280c4cbd",
+          "name": "miniboss_defeat_hydra",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Hydra",
+          "unlockedDisplayName": "Star Guardian Hydra",
+          "unlockedIconId": "miniboss_defeat_hydra.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/b8e74486f92dc2053a6a3f3efe61e0a4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Lupus",
+          "lockedDisplayName": "Star Guardian Lupus",
+          "lockedIconId": "miniboss_defeat_lupus_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/d4c9bcda611a0c247b8ff534569ae47b",
+          "name": "miniboss_defeat_lupus",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Lupus",
+          "unlockedDisplayName": "Star Guardian Lupus",
+          "unlockedIconId": "miniboss_defeat_lupus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/7bef19e4467067fcb6ddfd555054c881"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 30 Star Guardians",
+          "lockedDisplayName": "Bane of the Star Guardians",
+          "lockedIconId": "miniboss_defeat_max_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/c56d690937cfd1d44f18c23d1bf55221",
+          "name": "miniboss_defeat_max",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat 30 Star Guardians",
+          "unlockedDisplayName": "Bane of the Star Guardians",
+          "unlockedIconId": "miniboss_defeat_max.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/e1f7c2d9de6754a491a31c8defab8057"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Monoceros",
+          "lockedDisplayName": "Star Guardian Monoceros",
+          "lockedIconId": "miniboss_defeat_monoceros_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/dd994633c9eb8ef2d25a01b8f9f8ede5",
+          "name": "miniboss_defeat_monoceros",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Monoceros",
+          "unlockedDisplayName": "Star Guardian Monoceros",
+          "unlockedIconId": "miniboss_defeat_monoceros.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/5f7d639177c3dbd742efd67444e2d72e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Pegasus",
+          "lockedDisplayName": "Star Guardian Pegasus",
+          "lockedIconId": "miniboss_defeat_pegasus_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/b839115553434ee8f9e7310771c90de4",
+          "name": "miniboss_defeat_pegasus",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Pegasus",
+          "unlockedDisplayName": "Star Guardian Pegasus",
+          "unlockedIconId": "miniboss_defeat_pegasus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/2a1279d0d861bf56c08fdfcad921a6a6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Praxis",
+          "lockedDisplayName": "Star Guardian Praxis",
+          "lockedIconId": "miniboss_defeat_praxis_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/6f0c0234560b0816b9d55406748ae1fe",
+          "name": "miniboss_defeat_praxis",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Praxis",
+          "unlockedDisplayName": "Star Guardian Praxis",
+          "unlockedIconId": "miniboss_defeat_praxis.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/3e62ce06577bc71c1e5fd4b16abbca06"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Sculptor",
+          "lockedDisplayName": "Star Guardian Sculptor",
+          "lockedIconId": "miniboss_defeat_sculptor_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/37f8e5fccc2d259946a0abb280d70fbf",
+          "name": "miniboss_defeat_sculptor",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Sculptor",
+          "unlockedDisplayName": "Star Guardian Sculptor",
+          "unlockedIconId": "miniboss_defeat_sculptor.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/3e246da67b2f6a43c641c3d2d6cfbe18"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Tasmos",
+          "lockedDisplayName": "Star Guardian Tasmos",
+          "lockedIconId": "miniboss_defeat_tasmos_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/8a1c4f8c0b01e79d64abca2fe3743599",
+          "name": "miniboss_defeat_tasmos",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Tasmos",
+          "unlockedDisplayName": "Star Guardian Tasmos",
+          "unlockedIconId": "miniboss_defeat_tasmos.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/91d6fba50dd9483c47539cc24f8b04a8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Activate all abilities of the Void Catalyst at once",
+          "lockedDisplayName": "Undecided Power",
+          "lockedIconId": "ng_allAtOnce_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/f54ade3cde8c48b60ac097587f1e1475",
+          "name": "ng_allAtOnce",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activate all abilities of the Void Catalyst at once",
+          "unlockedDisplayName": "Undecided Power",
+          "unlockedIconId": "ng_allAtOnce.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/2652e9af46f6e085ad3ccf3020e3c937"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Success an escape at Destiny Level 15+",
+          "lockedDisplayName": "Beyond Horizon",
+          "lockedIconId": "ng_difficult_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/77f004d192f9cba2ac3835af2eafc83c",
+          "name": "ng_difficult",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Success an escape at Destiny Level 15+",
+          "unlockedDisplayName": "Beyond Horizon",
+          "unlockedIconId": "ng_difficult.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/cad198b083f8050861e9a1db70efc79a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 100 Destiny Fragments",
+          "lockedDisplayName": "Bending Destiny",
+          "lockedIconId": "ng_fragments_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/49e9e2e7751f6d8dc998db1f27cffcd6",
+          "name": "ng_fragments",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect 100 Destiny Fragments",
+          "unlockedDisplayName": "Bending Destiny",
+          "unlockedIconId": "ng_fragments.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/afaa9818a5f0c2a702595e351640002c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade a spell to level 15",
+          "lockedDisplayName": "Pushing Limits",
+          "lockedIconId": "ng_maxLevel_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a22f3b95c9883557b6ff220558f79ab9",
+          "name": "ng_maxLevel",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Upgrade a spell to level 15",
+          "unlockedDisplayName": "Pushing Limits",
+          "unlockedIconId": "ng_maxLevel.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/8ce9236bff41db6b06df96f3cbadfd6d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the Path of Destiny",
+          "lockedDisplayName": "Sova\u2019s Secret Plan",
+          "lockedIconId": "ng_unlock_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/7aa71ca3ca0ad8787bdea2d15308bc0e",
+          "name": "ng_unlock",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock the Path of Destiny",
+          "unlockedDisplayName": "Sova\u2019s Secret Plan",
+          "unlockedIconId": "ng_unlock.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/643ccfe87813f155f5d6a155a406eec7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Aquarius",
+          "lockedDisplayName": "Aquarius",
+          "lockedIconId": "zodiacs_defeat_aquarius_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/9dc878c6011639827153a41e5feadc73",
+          "name": "zodiacs_defeat_aquarius",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Aquarius",
+          "unlockedDisplayName": "Aquarius",
+          "unlockedIconId": "zodiacs_defeat_aquarius.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/d7ca387bdabfb4d2a217df0a01b6484f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Aries",
+          "lockedDisplayName": "Aries",
+          "lockedIconId": "zodiacs_defeat_aries_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/712067587927d42ba7e41df31c4d280c",
+          "name": "zodiacs_defeat_aries",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Aries",
+          "unlockedDisplayName": "Aries",
+          "unlockedIconId": "zodiacs_defeat_aries.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/c85d88254c7c70665451b32d93efbb39"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Cancer",
+          "lockedDisplayName": "Cancer",
+          "lockedIconId": "zodiacs_defeat_cancer_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/b9c3ec5b09296d41838a24ce5deee03a",
+          "name": "zodiacs_defeat_cancer",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Cancer",
+          "unlockedDisplayName": "Cancer",
+          "unlockedIconId": "zodiacs_defeat_cancer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/0ff472ec2a47fc6a0326c4b9f2bdb5e4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Capricorn",
+          "lockedDisplayName": "Capricorn",
+          "lockedIconId": "zodiacs_defeat_capricorn_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/58f3eb6e3dee5af2b29f60996806e936",
+          "name": "zodiacs_defeat_capricorn",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Capricorn",
+          "unlockedDisplayName": "Capricorn",
+          "unlockedIconId": "zodiacs_defeat_capricorn.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/363cb51d277f35e22284f4eae6434100"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Gemini",
+          "lockedDisplayName": "Gemini",
+          "lockedIconId": "zodiacs_defeat_gemini_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/75b9eeac68dd38aa48fa6f8680230a60",
+          "name": "zodiacs_defeat_gemini",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Gemini",
+          "unlockedDisplayName": "Gemini",
+          "unlockedIconId": "zodiacs_defeat_gemini.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/12b45edc701cef3c515ef313c3a2ce52"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Leo",
+          "lockedDisplayName": "Leo",
+          "lockedIconId": "zodiacs_defeat_leo_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/24d123cfb4584d7dad03d43e2ad44cb5",
+          "name": "zodiacs_defeat_leo",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Leo",
+          "unlockedDisplayName": "Leo",
+          "unlockedIconId": "zodiacs_defeat_leo.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/bc6ab05f645fd56b98b194941616ca6c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Libra",
+          "lockedDisplayName": "Libra",
+          "lockedIconId": "zodiacs_defeat_libra_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/38841e4ba50c52085560017009096ebe",
+          "name": "zodiacs_defeat_libra",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Libra",
+          "unlockedDisplayName": "Libra",
+          "unlockedIconId": "zodiacs_defeat_libra.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/253da9871de4575fa528d6bf51082703"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Face The Master",
+          "lockedDisplayName": "The Master",
+          "lockedIconId": "zodiacs_defeat_ophiuchus_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/7030ed8208290c504743afe8590f537f",
+          "name": "zodiacs_defeat_ophiuchus",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Face The Master",
+          "unlockedDisplayName": "The Master",
+          "unlockedIconId": "zodiacs_defeat_ophiuchus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/0ea283760250fac7043e58ca92292c20"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Pisces",
+          "lockedDisplayName": "Pisces",
+          "lockedIconId": "zodiacs_defeat_pisces_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/120a12cdcfdb334c3ccd6f4fdfd63cef",
+          "name": "zodiacs_defeat_pisces",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Pisces",
+          "unlockedDisplayName": "Pisces",
+          "unlockedIconId": "zodiacs_defeat_pisces.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a0ddfba3c31eca0142602350daddefee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Sagittarius",
+          "lockedDisplayName": "Sagittarius",
+          "lockedIconId": "zodiacs_defeat_sagittarius_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/1394dd81b218d3d4ed98e23c21196d30",
+          "name": "zodiacs_defeat_sagittarius",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Sagittarius",
+          "unlockedDisplayName": "Sagittarius",
+          "unlockedIconId": "zodiacs_defeat_sagittarius.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/1f2bff302122ec8943c333b8702b8805"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Scorpio",
+          "lockedDisplayName": "Scorpio",
+          "lockedIconId": "zodiacs_defeat_scorpio_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/bcf3804f7c8e673af896880856c2783c",
+          "name": "zodiacs_defeat_scorpio",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Scorpio",
+          "unlockedDisplayName": "Scorpio",
+          "unlockedIconId": "zodiacs_defeat_scorpio.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/38c8d07a5f929b5ad438e04a41321bc1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Taurus",
+          "lockedDisplayName": "Taurus",
+          "lockedIconId": "zodiacs_defeat_taurus_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a6b8931656267c989635b1f757bd1ac6",
+          "name": "zodiacs_defeat_taurus",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Taurus",
+          "unlockedDisplayName": "Taurus",
+          "unlockedIconId": "zodiacs_defeat_taurus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/e03ebb15a5edceaf9133efe681a74109"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Virgo",
+          "lockedDisplayName": "Virgo",
+          "lockedIconId": "zodiacs_defeat_virgo_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/86c72fde7dc3b69f4a8a2afa66ed63f9",
+          "name": "zodiacs_defeat_virgo",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Virgo",
+          "unlockedDisplayName": "Virgo",
+          "unlockedIconId": "zodiacs_defeat_virgo.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/3e0c13c49a558657fbe23d768a188ad4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Aquarius at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Aquarius",
+          "lockedIconId": "zodiacs_trueForm_aquarius_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/79e5defb60d128787a5fba389b6f223c",
+          "name": "zodiacs_trueForm_aquarius",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Aquarius at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Aquarius",
+          "unlockedIconId": "zodiacs_trueForm_aquarius.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/c1ec2a404157995530e45456d0f2ceed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Aries at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Aries",
+          "lockedIconId": "zodiacs_trueForm_aries_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/375110fc0a457520d71b848a435a2708",
+          "name": "zodiacs_trueForm_aries",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Aries at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Aries",
+          "unlockedIconId": "zodiacs_trueForm_aries.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/80cf8e849617be12bc5c3317c69b7079"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Cancer at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Cancer",
+          "lockedIconId": "zodiacs_trueForm_cancer_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/271a73689bbb645872e94c4018d3df7e",
+          "name": "zodiacs_trueForm_cancer",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Cancer at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Cancer",
+          "unlockedIconId": "zodiacs_trueForm_cancer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/80d7477445091960c9dd4941ec23bef2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Capricorn at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Capricorn",
+          "lockedIconId": "zodiacs_trueForm_capricorn_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/aab8bbfc61dc24cb6fb21f19c20ff73b",
+          "name": "zodiacs_trueForm_capricorn",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Capricorn at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Capricorn",
+          "unlockedIconId": "zodiacs_trueForm_capricorn.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/0e3d234c96bc348e3c85e8edf030ace7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Gemini at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Gemini",
+          "lockedIconId": "zodiacs_trueForm_gemini_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/19c3f9cd75bf281f2a198c274d700212",
+          "name": "zodiacs_trueForm_gemini",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Gemini at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Gemini",
+          "unlockedIconId": "zodiacs_trueForm_gemini.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/b6209fa1199128121d6051009fa228ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Leo at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Leo",
+          "lockedIconId": "zodiacs_trueForm_leo_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/00b2af5601483f96113f32d0dd5b66b7",
+          "name": "zodiacs_trueForm_leo",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Leo at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Leo",
+          "unlockedIconId": "zodiacs_trueForm_leo.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/df80857e0c9b26b02734de16d8ccf310"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Libra at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Libra",
+          "lockedIconId": "zodiacs_trueForm_libra_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a49c99c8e7a9fafc11b47b918b5f5d4a",
+          "name": "zodiacs_trueForm_libra",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Libra at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Libra",
+          "unlockedIconId": "zodiacs_trueForm_libra.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/e9087e3a6e3dc2d5054fd452757ba842"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat The Master at Destiny Level 6+",
+          "lockedDisplayName": "Defeat The Master",
+          "lockedIconId": "zodiacs_trueForm_ophiuchus_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a7c9afa6bc7574b3a8678e04a877b82f",
+          "name": "zodiacs_trueForm_ophiuchus",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Defeat The Master at Destiny Level 6+",
+          "unlockedDisplayName": "Defeat The Master",
+          "unlockedIconId": "zodiacs_trueForm_ophiuchus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/fe1950d661fca630a953b3e167f2a84a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Pisces at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Pisces",
+          "lockedIconId": "zodiacs_trueForm_pisces_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/9ffab2d39b44e139249d4a915771e74e",
+          "name": "zodiacs_trueForm_pisces",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Pisces at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Pisces",
+          "unlockedIconId": "zodiacs_trueForm_pisces.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/9cdd28dcb8fb5ec1f5c178ae40b03900"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Sagittarius at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Sagittarius",
+          "lockedIconId": "zodiacs_trueForm_sagittarius_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/933dafc8049809a645ccb971e3f20cf2",
+          "name": "zodiacs_trueForm_sagittarius",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Sagittarius at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Sagittarius",
+          "unlockedIconId": "zodiacs_trueForm_sagittarius.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/c8599922507c54584cfafdddb617192b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Scorpio at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Scorpio",
+          "lockedIconId": "zodiacs_trueForm_scorpio_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/a3ae9a41587eee511e13018829595561",
+          "name": "zodiacs_trueForm_scorpio",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Scorpio at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Scorpio",
+          "unlockedIconId": "zodiacs_trueForm_scorpio.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/ac9de2e40a3852ae7d1c0aae219cca3b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Taurus at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Taurus",
+          "lockedIconId": "zodiacs_trueForm_taurus_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/2ce614da71aa38cbe1d04182492203e3",
+          "name": "zodiacs_trueForm_taurus",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Taurus at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Taurus",
+          "unlockedIconId": "zodiacs_trueForm_taurus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/f32b7d686a77dd5ef9a1dcda6b1789c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Virgo at Destiny Level 6+",
+          "lockedDisplayName": "Unleashed Virgo",
+          "lockedIconId": "zodiacs_trueForm_virgo_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/1ae79d8ba1588a6ecb0dcc53b92290d7",
+          "name": "zodiacs_trueForm_virgo",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Virgo at Destiny Level 6+",
+          "unlockedDisplayName": "Unleashed Virgo",
+          "unlockedIconId": "zodiacs_trueForm_virgo.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/974c8a587d714d8d9e0c3b0fefe61a35/0cb5817d554740e8bedf9ceea32522bd/icons/414419bb68fcd011b778d42c84c7fa6b"
+        }
+      }
+    ],
+    "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 89,
+    "total_product_xp": 1000
+  },
+  "app_name": "77f83ebadd0543ec938020fb68dc49bb",
+  "app_title": "Astral Ascent",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "77f83ebadd0543ec938020fb68dc49bb",
+      "asset_id": "77f83ebadd0543ec938020fb68dc49bb",
+      "build_version": "1405-win-release",
+      "catalog_item_id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "83ca1d1d0c4440b09d2e279367cd0fba",
+        "update_type": "PATCH"
+      },
+      "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567IAu2gRvTQEVOmkmSQHmo0V9O",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-02-25T11:04:00.404Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "aa_game.sav, aa_options.sav"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{UserSavedGames}/Astral Ascent/{EpicID}/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{AppData}/Astral Ascent/{EpicID}/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "AstralAscentuVPSi"
+      }
+    },
+    "description": "Choose one of four heroes and explore the Garden, an astral prison guarded by 12 powerful mystical bosses: the Zodiacs. Challenge them with dozens of unique spells and faithful friends by your side to unfold the story of this platform roguelite with lightning fast combat.",
+    "developer": "Hibernian Workshop",
+    "developerId": "o-9ltdw7y45c22c8mrbcz82bwps3hmzq",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-10T10:44:32.766Z",
+        "customAttributes": {},
+        "description": "Play as Arven, a relentless Ranger full of determination.",
+        "developer": "Hibernian Workshop",
+        "developerId": "o-9ltdw7y45c22c8mrbcz82bwps3hmzq",
+        "endOfSupport": false,
+        "entitlementName": "78c9dfd265954967b843b04c3e29bcec",
+        "entitlementType": "EXECUTABLE",
+        "id": "78c9dfd265954967b843b04c3e29bcec",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Astral Ascent Arven the Wolf Blade Offer",
+            "height": 1440,
+            "md5": "9e5e627f2d1dba5ecaef795c167b86fc",
+            "size": 461445,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-03-11T13:21:02.614Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-pwfup.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Astral Ascent Arven the Wolf Blade Offer",
+            "height": 1600,
+            "md5": "8b884e2169341e4fdaee1317e22a386e",
+            "size": 289959,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-03-11T13:21:02.653Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-oyx6l.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-09T15:05:06.849Z",
+        "mainGameItem": {
+          "id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+          "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+            "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Astral Ascent - Arven the Wolf Blade",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-02-25T16:36:15.993Z",
+        "customAttributes": {},
+        "description": "Play as Yamat, a powerful Breach Traveler who has been wandering through all of the astral prisons created by the Master to challenge the strongest fighters and prove herself.",
+        "developer": "Hibernian Workshop",
+        "developerId": "o-9ltdw7y45c22c8mrbcz82bwps3hmzq",
+        "endOfSupport": false,
+        "entitlementName": "d0d1c54b928d415e84ccff1fe2177ad0",
+        "entitlementType": "EXECUTABLE",
+        "id": "d0d1c54b928d415e84ccff1fe2177ad0",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Astral Ascent Yamat the Breach Traveler Offer",
+            "height": 1440,
+            "md5": "8544bbcea05e8b2aaca581444dab7830",
+            "size": 1413929,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-02-26T14:10:52.831Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-u7rif.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Astral Ascent Yamat the Breach Traveler Offer",
+            "height": 1600,
+            "md5": "80b42106146599c04e5c485167e5bdc8",
+            "size": 517276,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-02-26T16:51:10.818Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-neoco.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-09T15:05:06.849Z",
+        "mainGameItem": {
+          "id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+          "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+            "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Astral Ascent - Yamat the Breach Traveler",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-02-25T16:36:40.416Z",
+        "customAttributes": {},
+        "description": "New biomes, new enemies, and a new epic boss fight!",
+        "developer": "Hibernian Workshop",
+        "developerId": "o-9ltdw7y45c22c8mrbcz82bwps3hmzq",
+        "endOfSupport": false,
+        "entitlementName": "a315ce67389a437786d3b2a7996ed622",
+        "entitlementType": "EXECUTABLE",
+        "id": "a315ce67389a437786d3b2a7996ed622",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Astral Ascent The Outer Reaches Offer",
+            "height": 1440,
+            "md5": "315380409ec667755292ff70c05b4d7d",
+            "size": 2611839,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-02-27T10:27:06.410Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-ik9fc.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Astral Ascent The Outer Reaches Offer",
+            "height": 1600,
+            "md5": "28fd3772a47e2a97b2e0405c2cf74950",
+            "size": 1969504,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-02-27T10:27:06.275Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-12pbn.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-09T15:05:06.849Z",
+        "mainGameItem": {
+          "id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+          "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+            "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Astral Ascent - The Outer Reaches",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-02-25T16:37:03.081Z",
+        "customAttributes": {},
+        "description": "Content in partnership with One Voice. An animal-centered DLC to support shelters - 100% revenues are going to Charity.",
+        "developer": "Hibernian Workshop",
+        "developerId": "o-9ltdw7y45c22c8mrbcz82bwps3hmzq",
+        "endOfSupport": false,
+        "entitlementName": "eff7e693d26f433286aca06e3e3e5df7",
+        "entitlementType": "EXECUTABLE",
+        "id": "eff7e693d26f433286aca06e3e3e5df7",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Astral Ascent Celestial Haven Offer",
+            "height": 1440,
+            "md5": "f219affdfcaaee46aa0bd6f4f1b1845d",
+            "size": 2045835,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-02-26T16:57:42.142Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-155h0.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Astral Ascent Celestial Haven Offer",
+            "height": 1600,
+            "md5": "94d506cdf425ffd73e927dd395465f65",
+            "size": 890624,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-02-26T16:57:42.560Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-9w3a4.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-09-09T15:05:06.849Z",
+        "mainGameItem": {
+          "id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+          "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+            "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Astral Ascent - Celestial Haven",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "0b0faa4abae64b5f9d27e7b3eb44e161",
+    "entitlementType": "EXECUTABLE",
+    "id": "0b0faa4abae64b5f9d27e7b3eb44e161",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Astral Ascent Offer",
+        "height": 1440,
+        "md5": "d14bc92f606dd9afcf6e7b8dcfaf8af4",
+        "size": 4005542,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-02-26T16:50:33.203Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-p2qf6.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Astral Ascent Offer",
+        "height": 1600,
+        "md5": "cb5c8b9d5e3f9851b0687ff31d3febdd",
+        "size": 905375,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-02-26T16:50:32.186Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/974c8a587d714d8d9e0c3b0fefe61a35/astral-ascent-16zb9.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-09-11T12:46:04.874Z",
+    "mainGameItemList": [],
+    "namespace": "0cb5817d554740e8bedf9ceea32522bd",
+    "releaseInfo": [
+      {
+        "appId": "77f83ebadd0543ec938020fb68dc49bb",
+        "id": "5b6d6f84bffc47898c1fedbc076c18f7",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Astral Ascent",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "488539c7c7024c4594c5c1f242e49403"
+    },
+    "rev": 1
+  }
+}

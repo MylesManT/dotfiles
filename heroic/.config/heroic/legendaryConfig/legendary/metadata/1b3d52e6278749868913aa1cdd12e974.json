@@ -1,0 +1,795 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "ahkhcb7",
+        "isBase": true,
+        "totalAchievements": 25,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "Relic Monument",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all Relics and then pay a visit to the Relic Monument.",
+          "lockedDisplayName": "Relic Monument",
+          "lockedIconId": "AllRelics.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/177a2ad98cb003081fecec567789edb5",
+          "name": "AllRelics",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Collect all Relics and then pay a visit to the Relic Monument.",
+          "unlockedDisplayName": "Relic Monument",
+          "unlockedIconId": "AllRelics_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/0d3f3b6c9443366a37028d76dc0a9e4e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Barrel Blast",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Shoot 12 barrels in Secret Base Island.",
+          "lockedDisplayName": "Barrel Blast",
+          "lockedIconId": "BarrelBlast.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/cb609f924768db032f7658a5cd431cd4",
+          "name": "BarrelBlast",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Shoot 12 barrels in Secret Base Island.",
+          "unlockedDisplayName": "Barrel Blast",
+          "unlockedIconId": "Shared_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/6925ccc60a0a176960b5af3b5c0ee2a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Cannon Blast",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Shoot 50 cannon balls in Shipwreck Island.",
+          "lockedDisplayName": "Cannon Blast",
+          "lockedIconId": "CannonBlast.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/9d3b8976670c0e2e55ecaf2cbfc3a34a",
+          "name": "CannonBlast",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Shoot 50 cannon balls in Shipwreck Island.",
+          "unlockedDisplayName": "Cannon Blast",
+          "unlockedIconId": "Shared_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/6925ccc60a0a176960b5af3b5c0ee2a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Cowabunga!",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all stats for Turtle Island.",
+          "lockedDisplayName": "Cowabunga!",
+          "lockedIconId": "Cowabunga.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/fb04a89fec8eca8a6709a869b186d946",
+          "name": "Cowabunga",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all stats for Turtle Island.",
+          "unlockedDisplayName": "Cowabunga!",
+          "unlockedIconId": "Cowabunga_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/b19651f73d3f2e24a7333d0b6d7deff1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Crystal Clear",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all stats for Labyrinth Island.",
+          "lockedDisplayName": "Crystal Clear",
+          "lockedIconId": "CrystalClear.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/1130dcf694661493985ab0d7ccbb4211",
+          "name": "CrystalClear",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all stats for Labyrinth Island.",
+          "unlockedDisplayName": "Crystal Clear",
+          "unlockedIconId": "CrystalClear_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/90106263d15ab646ad1d437353d9665b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Escape Bermuda",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Help Milton to escape the Bermuda.",
+          "lockedDisplayName": "Escape Bermuda",
+          "lockedIconId": "EscapeBermuda.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/744242bd4fdb278c9ae17e73d2f3d037",
+          "name": "EscapeBermuda",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Help Milton to escape the Bermuda.",
+          "unlockedDisplayName": "Escape Bermuda",
+          "unlockedIconId": "EscapeBermuda_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/2880121939f4d521332224d936fcb683"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "Escape Master",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Help Milton to escape the Bermuda without opening a single Star Map.",
+          "lockedDisplayName": "Escape Master",
+          "lockedIconId": "EscapeMaster.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/6bee52b9e92762891829dd337a8a333d",
+          "name": "EscapeMaster",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Help Milton to escape the Bermuda without opening a single Star Map.",
+          "unlockedDisplayName": "Escape Master",
+          "unlockedIconId": "EscapeMaster_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/1681dd3d6587eda3ad4e8eb7c25d402b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Explorer",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pull up your explorer socks and complete the tutorial.",
+          "lockedDisplayName": "Explorer",
+          "lockedIconId": "Explorer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/4f98ffd6f5d4dab1b457055c19c08af1",
+          "name": "Explorer",
+          "rarity": {
+            "percent": 96
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pull up your explorer socks and complete the tutorial.",
+          "unlockedDisplayName": "Explorer",
+          "unlockedIconId": "Explorer_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/7c8c4104dd2c44be82067589767adb29"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Fire God",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the almighty Fire God and gain some new worshippers, Oonga Oonga!",
+          "lockedDisplayName": "Fire God",
+          "lockedIconId": "FireGod.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/dc7904752a702bad3825adb73f78ca8d",
+          "name": "FireGod",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat the almighty Fire God and gain some new worshippers, Oonga Oonga!",
+          "unlockedDisplayName": "Fire God",
+          "unlockedIconId": "FireGod_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/72c4331508f4215c3c8742e3ff6ca48b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Forager",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all Orbs in the Forest Island.",
+          "lockedDisplayName": "Forager",
+          "lockedIconId": "Forager.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/e752fd614520a1b0cea98dd2bc5e7d09",
+          "name": "Forager",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all Orbs in the Forest Island.",
+          "unlockedDisplayName": "Forager",
+          "unlockedIconId": "Forager_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/15a21c95f87eb83fc6db6470b53b265e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Here be treasure",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all stats for Shipwreck Island.",
+          "lockedDisplayName": "Here be treasure",
+          "lockedIconId": "HereBeTreasure.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/cc97d7e0fea1685bba147cc84285e1d8",
+          "name": "HereBeTreasure",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all stats for Shipwreck Island.",
+          "unlockedDisplayName": "Here be treasure",
+          "unlockedIconId": "HereBeTreasure_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/6910b504b5ffe8b9c785f7f491d529c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Hunter Gatherer",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all stats for Forest Island.",
+          "lockedDisplayName": "Hunter Gatherer",
+          "lockedIconId": "HunterGatherer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/166741b41bd98ddb9ef12b70fe21b18c",
+          "name": "HunterGatherer",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all stats for Forest Island.",
+          "unlockedDisplayName": "Hunter Gatherer",
+          "unlockedIconId": "HunterGatherer_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/97d850c56d74a60e2b1715a0792ee21e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Landlubber",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all Orbs in the Shipwreck Island.",
+          "lockedDisplayName": "Landlubber",
+          "lockedIconId": "Landlubber.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/c67cf452d5158da9474fc74431651de1",
+          "name": "Landlubber",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all Orbs in the Shipwreck Island.",
+          "unlockedDisplayName": "Landlubber",
+          "unlockedIconId": "Landlubber_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/2be85ccce0666556acda28a7725b39f4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "Liquid Levers",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Solve the tricky orange liquid levers puzzle in Secret Base Island.",
+          "lockedDisplayName": "Liquid Levers",
+          "lockedIconId": "LiquidLevers.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/5d859acf855c6f55f9ff3d7ae56ce522",
+          "name": "LiquidLevers",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Solve the tricky orange liquid levers puzzle in Secret Base Island.",
+          "unlockedDisplayName": "Liquid Levers",
+          "unlockedIconId": "LiquidLevers_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/2d08d7b2c4fb32ef41244386a0fe105f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Magma!",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all Orbs in the Lava Island.",
+          "lockedDisplayName": "Magma!",
+          "lockedIconId": "Magma.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/14f646530af0020ba8fba37dd724224c",
+          "name": "Magma",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all Orbs in the Lava Island.",
+          "unlockedDisplayName": "Magma!",
+          "unlockedIconId": "Magma_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/40bd3d0f651e878bf25dbceb40379116"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Master of Flames",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all stats for Lava Island.",
+          "lockedDisplayName": "Master of Flames",
+          "lockedIconId": "MasterOfFlames.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/4f74d110242f98a302e9eaf20510a2af",
+          "name": "MasterOfFlames",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all stats for Lava Island.",
+          "unlockedDisplayName": "Master of Flames",
+          "unlockedIconId": "MasterOfFlames_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/2f2f4b8dd106ce5d573940fb157cb131"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Orb Collector",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all Orbs in the Turtle Island.",
+          "lockedDisplayName": "Orb Collector",
+          "lockedIconId": "OrbCollector.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/037023c590ed5a7f7f2fb11b70f34aa5",
+          "name": "OrbCollector",
+          "rarity": {
+            "percent": 83
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all Orbs in the Turtle Island.",
+          "unlockedDisplayName": "Orb Collector",
+          "unlockedIconId": "OrbCollector_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/f766feac9db6d697fee87cfe3b3acbb9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Puffer Fish Party",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Inflate any puffer fish 10 times.",
+          "lockedDisplayName": "Puffer Fish Party",
+          "lockedIconId": "PufferFishParty.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/409ee55a50eb0f98bd706841bc34f8b7",
+          "name": "PufferFishParty",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Inflate any puffer fish 10 times.",
+          "unlockedDisplayName": "Puffer Fish Party",
+          "unlockedIconId": "Shared_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/6925ccc60a0a176960b5af3b5c0ee2a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Quack Attack",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Open the door to Quack's hut three times.",
+          "lockedDisplayName": "Quack Attack",
+          "lockedIconId": "QuackAttack.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/76cdcb4c1aac962a1e94047c69040ea0",
+          "name": "QuackAttack",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Open the door to Quack's hut three times.",
+          "unlockedDisplayName": "Quack Attack",
+          "unlockedIconId": "Shared_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/6925ccc60a0a176960b5af3b5c0ee2a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Secret Agent",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all Orbs in the Secret Base Island.",
+          "lockedDisplayName": "Secret Agent",
+          "lockedIconId": "SecretAgent.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/53b135f3c5a8c895f31f1a705ffe3129",
+          "name": "SecretAgent",
+          "rarity": {
+            "percent": 45
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all Orbs in the Secret Base Island.",
+          "unlockedDisplayName": "Secret Agent",
+          "unlockedIconId": "SecretAgent_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/048c2fac9f49215576faf845f3449957"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Sheep Herder",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sort the sheep into their correct pens within 200 seconds of the gate opening.",
+          "lockedDisplayName": "Sheep Herder",
+          "lockedIconId": "SheepHerder.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/cb93c573bcbfa5c3c8824639c3182cc4",
+          "name": "SheepHerder",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Sort the sheep into their correct pens within 200 seconds of the gate opening.",
+          "unlockedDisplayName": "Sheep Herder",
+          "unlockedIconId": "SheepHerder_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/3addc293f5da16b45428a96b82650635"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Skull Mountain",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the mine cart in Shipwreck Island.",
+          "lockedDisplayName": "Skull Mountain",
+          "lockedIconId": "SkullMountain.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/d4d8b27b3387e64d0ce74084411e71b0",
+          "name": "SkullMountain",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock the mine cart in Shipwreck Island.",
+          "unlockedDisplayName": "Skull Mountain",
+          "unlockedIconId": "SkullMountain_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/4d7e44ed8d7b1d7d0611add19216b950"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Super Sleuth",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all stats for Secret Base Island.",
+          "lockedDisplayName": "Super Sleuth",
+          "lockedIconId": "SuperSleuth.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/312d82407a548d40fd399403567c94d7",
+          "name": "SuperSleuth",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all stats for Secret Base Island.",
+          "unlockedDisplayName": "Super Sleuth",
+          "unlockedIconId": "SuperSleuth_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/17901dee6559831cf9698cee55dde136"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "The Kraken Challenge",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Vanquish the Kraken in 7 shots of the cannon.",
+          "lockedDisplayName": "The Kraken Challenge",
+          "lockedIconId": "TheKrakenChallenge.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/3d6c0262b66261139e5f12db3ac69a43",
+          "name": "TheKrakenChallenge",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Vanquish the Kraken in 7 shots of the cannon.",
+          "unlockedDisplayName": "The Kraken Challenge",
+          "unlockedIconId": "TheKrakenChallenge_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/9295f7eeb79d04b966bca22b6884b615"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "Tile Champion",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the tile sliding puzzle in Labyrinth Island within 14 moves.",
+          "lockedDisplayName": "Tile Champion",
+          "lockedIconId": "TileChampion.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/e7dd9788f9db35020a97230edea86101",
+          "name": "TileChampion",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete the tile sliding puzzle in Labyrinth Island within 14 moves.",
+          "unlockedDisplayName": "Tile Champion",
+          "unlockedIconId": "TileChampion_Locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/77dba99a6e6245d19bb2fb552cb7590c/0558e58003aa447a8ace48c3a0d53b54/icons/895d921b2a51be6773b7e3f7ecfd5138"
+        }
+      }
+    ],
+    "namespace": "0558e58003aa447a8ace48c3a0d53b54",
+    "platinum_rarity": {
+      "percent": 0.6
+    },
+    "total_achievements": 25,
+    "total_product_xp": 1000
+  },
+  "app_name": "1b3d52e6278749868913aa1cdd12e974",
+  "app_title": "Down in Bermuda",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "1b3d52e6278749868913aa1cdd12e974",
+      "asset_id": "1b3d52e6278749868913aa1cdd12e974",
+      "build_version": "1.8.5.635.win64",
+      "catalog_item_id": "e059859c0aef407e81320c78ed08f57a",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "update_type": "PATCH"
+      },
+      "namespace": "0558e58003aa447a8ace48c3a0d53b54",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567CO1tERoDRpt37YjB2f0PqV4n",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-03-27T21:54:15.913Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Yak and Co/Down in Bermuda/epic/cloud/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/co.yakand.epic.downinbermuda/cloud/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "DownInBermuda"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "0558e58003aa447a8ace48c3a0d53b54"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "An unnatural storm leaves an adventurous aviator stranded for decades within the infamous Bermuda. Overcome creatures of the deep and unravel the islands secrets in search for a way back home.",
+    "developer": "Yak & Co",
+    "developerId": "o-pc4ubv4cz3zqmbu63wfgl4akadwkde",
+    "endOfSupport": false,
+    "entitlementName": "e059859c0aef407e81320c78ed08f57a",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "e059859c0aef407e81320c78ed08f57a",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "d97c45eccd46e98d4178d0d9881948eb",
+        "size": 871293,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-01-13T12:05:11.099Z",
+        "url": "https://cdn1.epicgames.com/0558e58003aa447a8ace48c3a0d53b54/item/EGS_DowninBermuda_YakCo_S1-2560x1440-d97c45eccd46e98d4178d0d9881948eb.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "dba8b5c164bae127a679160dc88ae3fd",
+        "size": 607263,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-01-13T12:05:13.901Z",
+        "url": "https://cdn1.epicgames.com/0558e58003aa447a8ace48c3a0d53b54/item/EGS_DowninBermuda_YakCo_S2-1200x1600-dba8b5c164bae127a679160dc88ae3fd.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-03-30T20:31:09.609Z",
+    "mainGameItemList": [],
+    "namespace": "0558e58003aa447a8ace48c3a0d53b54",
+    "releaseInfo": [
+      {
+        "appId": "1b3d52e6278749868913aa1cdd12e974",
+        "id": "42dc3b060d3546618e5d80d1e21c590e",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Down in Bermuda",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "bc2bf4a65cdd4a93aee71825fdec013c"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,1045 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8d6a56o",
+        "isBase": true,
+        "totalAchievements": 36,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get all Medals",
+          "lockedDisplayName": "Perfectionist",
+          "lockedIconId": "Achievement_Gray_All_Medals.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/c64cf5c6620c850fdcc01aec5569b2b6",
+          "name": "achievement_all_medals",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You got all Medals",
+          "unlockedDisplayName": "Perfectionist",
+          "unlockedIconId": "Achievement_All_Medals.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/85e06778c72f4370e5d530b56b7db210"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get all Medals on any Mission",
+          "lockedDisplayName": "Mission Accomplished",
+          "lockedIconId": "Achievement_Gray_All_Medals_Stage.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/88247527eb05ded8e3ddbc732e17d52e",
+          "name": "achievement_all_medals_stage",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got all Medals on any Mission",
+          "unlockedDisplayName": "Mission Accomplished",
+          "unlockedIconId": "Achievement_All_Medals_Stage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/6477cd106999d700699f06d430cb6944"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect every Plasma container in the game",
+          "lockedDisplayName": "We Need More Plasma",
+          "lockedIconId": "Achievement_Gray_All_Plasma.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/0a1d27531c9a63140e2d4bf3e888658c",
+          "name": "achievement_all_plasma",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You collected every Plasma container in the game",
+          "unlockedDisplayName": "We Need More Plasma",
+          "unlockedIconId": "Achievement_All_Plasma.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/e4795a2b9bc73bb55d6bd1ce68cde5f7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 6 speed upgrades in one Mission",
+          "lockedDisplayName": "Now You See Me...",
+          "lockedIconId": "Achievement_Gray_All_Speed.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/83a1587c164f0d4fbe3590e9389c28b6",
+          "name": "achievement_all_speed",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got 6 Speed upgrades in one Mission",
+          "unlockedDisplayName": "Now You See Me...",
+          "unlockedIconId": "Achievement_All_Speed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/c8ac007bf3d23cf164becb51beee7a9b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy every asteroid in Asteroids",
+          "lockedDisplayName": "Let's Sample These Rocks",
+          "lockedIconId": "Achievement_Gray_Asteroids_All_Rocks.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/bc15b820f7191e1e661f10ca875f9981",
+          "name": "achievement_asteroids_all_rocks",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You destroyed every asteroid in Asteroids",
+          "unlockedDisplayName": "Let's Sample These Rocks",
+          "unlockedIconId": "Achievement_Asteroids_All_Rocks.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/653e448f0b34c88648a7d9327024cb26"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Onslaught in Boss Rush mode",
+          "lockedDisplayName": "Who's Next",
+          "lockedIconId": "Achievement_Gray_Boss_Rush.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/ab15d6c476986b2b03dd395004f74df8",
+          "name": "achievement_boss_rush",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat Onslaught in Boss Rush mode",
+          "unlockedDisplayName": "Who's Next",
+          "unlockedIconId": "Achievement_Boss_Rush.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/032271a2da5d6794555c184e08d5a84c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Crypto without touching a bubble",
+          "lockedDisplayName": "Bubble Trouble",
+          "lockedIconId": "Achievement_Gray_Crypto_No_Bubble.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/b433989d0b74e733d48c5f061e500b91",
+          "name": "achievement_crypto_no_bubble",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You beat Crypto without touching a bubble",
+          "unlockedDisplayName": "Bubble Trouble",
+          "unlockedIconId": "Achievement_Crypto_No_Bubble.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/3eb4656c14a4326666b2c6f157370da9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Achievement_Gray_Damage.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/45a0a46de2ced6597757b5e36080715e",
+          "name": "achievement_damage",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You took 220 % damage or more",
+          "unlockedDisplayName": "Sunday Driver",
+          "unlockedIconId": "Achievement_Damage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/7cacff7b04f1b3a33ffc51e8195b57a8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Avoid any wind element in Draconia on Veteran difficulty or higher",
+          "lockedDisplayName": "Airtime",
+          "lockedIconId": "Achievement_Gray_Draconia_Airtime.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/8ce7f0661ab75788c6aafd393c26c61b",
+          "name": "achievement_draconia_airtime",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You avoided any wind element on Veteran or higher",
+          "unlockedDisplayName": "Airtime",
+          "unlockedIconId": "Achievement_Draconia_Airtime.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/bc43ed572b38142d20ace8c8ec8b1b8f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fully upgrade the Titan",
+          "lockedDisplayName": "Spotless",
+          "lockedIconId": "Achievement_Gray_Fully_Upgraded.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/dd919b9c247e5f64236ebc73863cefda",
+          "name": "achievement_fully_upgraded",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You fully upgraded the Titan",
+          "unlockedDisplayName": "Spotless",
+          "unlockedIconId": "Achievement_Fully_Upgraded.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/4c0a2b83beeace33f51a43e835b39473"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stay unharmed in Hyperspace \u03b2 without using a Shield",
+          "lockedDisplayName": "Hard to get",
+          "lockedIconId": "Achievement_Gray_Hyper_b_No_Shield.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/e80b9332658b929fbb02bf4f7372126f",
+          "name": "achievement_hyper_b_no_shield",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You stayed unharmed in Hyperspace \u03b2 without using a Shield",
+          "unlockedDisplayName": "Hard to get",
+          "unlockedIconId": "Achievement_Hyper_b_No_Shield.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/d2b785a93333cecce43e3c514060948b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy every enemy and object in Hyperspace \u03b3",
+          "lockedDisplayName": "Total Destruction",
+          "lockedIconId": "Achievement_Gray_Hyper_y_Destruction.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/32fcd85b560d3cc226a92bc51976bda9",
+          "name": "achievement_hyper_y_destruction",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You destroyed every enemy and object in Hyperspace \u03b3",
+          "unlockedDisplayName": "Total Destruction",
+          "unlockedIconId": "Achievement_Hyper_y_Destruction.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/f17afa0d3e6a5894eeabe383456726ce"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 5,000 Kills",
+          "lockedDisplayName": "I Mean Business",
+          "lockedIconId": "Achievement_Gray_Kill_1000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/321d6d3b3743d7b9485ff1e99d7968a2",
+          "name": "achievement_kill",
+          "rarity": {
+            "percent": 44
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You destroyed 5,000 enemies",
+          "unlockedDisplayName": "I Mean Business",
+          "unlockedIconId": "Achievement_Kill_1000.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/3671a0d5e18867ec834db253630a2568"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 20,000 Kills",
+          "lockedDisplayName": "Extinction",
+          "lockedIconId": "Achievement_Gray_Kill_10000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/c2b483315cac4b65bc7ede34f133bc5a",
+          "name": "achievement_kill_mega",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "You destroyed 20,000 enemies",
+          "unlockedDisplayName": "Extinction",
+          "unlockedIconId": "Achievement_Kill_10000.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/3b0bc6fe639438342a448c4ce62dd710"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 10,000 Kills",
+          "lockedDisplayName": "You Asked For It",
+          "lockedIconId": "Achievement_Gray_Kill_5000.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/61093ba2d2da39d5c2533a6c710f69df",
+          "name": "achievement_kill_more",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You destroyed 10,000 enemies",
+          "unlockedDisplayName": "You Asked For It",
+          "unlockedIconId": "Achievement_Kill_5000.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/5fe8d5d852d94c54fb8ea576b5f39e4a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Krillis on Master without the help of a Wingman",
+          "lockedDisplayName": "Take A Break",
+          "lockedIconId": "Achievement_Gray_Krillis_No_Sidekick.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/7e30fe7145b436bdffffc1dfce42990f",
+          "name": "achievement_krilis_no_sidekick",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You beat Krillis on Master without the help of a Wingman",
+          "unlockedDisplayName": "Take A Break",
+          "unlockedIconId": "Achievement_Krillis_No_Sidekick.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/7c4f5b2363a5ba3ac7ef3b74db0d1f05"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get to Master difficulty on any Mission",
+          "lockedDisplayName": "The Real Deal",
+          "lockedIconId": "Achievement_Gray_Master_Stage.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/b6df92f6621319c1a79c9a07d00bde53",
+          "name": "achievement_master_stage",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got to Master difficulty on any Mission",
+          "unlockedDisplayName": "The Real Deal",
+          "unlockedIconId": "Achievement_Master_Stage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/530d20b324f22b9495f8274dcf6a8030"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill Mega Brain and rid the galaxy of the Exodon",
+          "lockedDisplayName": "Savior",
+          "lockedIconId": "Achievement_Gray_Mega_Brain_Savior.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/3e81011509e9043f08af5ce3f114914a",
+          "name": "achievement_mega_brain_savior",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You killed Mega Brain and rid the galaxy of the Exodon",
+          "unlockedDisplayName": "Savior",
+          "unlockedIconId": "Achievement_Mega_Brain_Savior.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/ac2211e8c560eb9f3da95c25419b7c0a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reveal the entire map",
+          "lockedDisplayName": "Navigator",
+          "lockedIconId": "Achievement_Gray_Navigator.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/dd109da4d74085c096d6df4e32356a52",
+          "name": "achievement_navigator",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You revealed the entire map",
+          "unlockedDisplayName": "Navigator",
+          "unlockedIconId": "Achievement_Navigator.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/71a21501dbe73566982b6ab1178929c5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat a stage without collecting any GP with the Titan",
+          "lockedDisplayName": "Anti Capitalist",
+          "lockedIconId": "Achievement_Gray_No_GP.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/c4f5eccad839828336ab8760c5a0bb0b",
+          "name": "achievement_no_gp",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You beat a stage without collecting any GP with the Titan",
+          "unlockedDisplayName": "Anti Capitalist",
+          "unlockedIconId": "Achievement_No_GP.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/434a46a58f3236bc3c6cff83650bae74"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock and fight aside all Wingmen",
+          "lockedDisplayName": "Best Pals",
+          "lockedIconId": "Achievement_Gray_Played_All_Sidekicks.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/27c0d8ad684883e31919f453eab2b171",
+          "name": "achievement_played_all_sidekicks",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You unlocked and fought aside all wingmen",
+          "unlockedDisplayName": "Best Pals",
+          "unlockedIconId": "Achievement_Played_All_Sidekicks.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/6bab4e576202cff932c1d1f83e02c5eb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "In Rha, stay over lava for 100 seconds without getting burned",
+          "lockedDisplayName": "Feel The Heat",
+          "lockedIconId": "Achievement_Gray_Pyrex_Heat.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/21f568e1d15ecd9372a64f3d99610091",
+          "name": "achievement_pyrex_heattime",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You stayed over lava for 100 seconds without getting burned",
+          "unlockedDisplayName": "Feel The Heat",
+          "unlockedIconId": "Achievement_Pyrex_Heat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/97dceb32bf7c54f8c129cd2c18fbda43"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Roast 10,000 enemies with Redwing",
+          "lockedDisplayName": "Exodon BBQ",
+          "lockedIconId": "Achievement__Gray_Coop_Redwing.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/457c27652c15e576e95e16883d231022",
+          "name": "achievement_redwing",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You roasted 10,000 enemies with Redwing",
+          "unlockedDisplayName": "Exodon BBQ",
+          "unlockedIconId": "Achievement_Coop_Redwing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/673c284660b2a0d43534ee53ec271f18"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get an S ranking on any level",
+          "lockedDisplayName": "All At Once",
+          "lockedIconId": "Achievement_Gray_S_Rank.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/7301355a8fa3f9b8e0edde4932b09c56",
+          "name": "achievement_s_rank",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got an S ranking",
+          "unlockedDisplayName": "All At Once",
+          "unlockedIconId": "Achievement_S_Rank.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/e2a0955d2fa5f752579285bdd7c66caa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get an S ranking on any level at Master difficulty",
+          "lockedDisplayName": "Efficiency Master",
+          "lockedIconId": "Achievement_Gray_S_Rank_Master.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/4a057ddb8310488aa5d2369cd7d4f96d",
+          "name": "achievement_s_rank_master",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got an S ranking at Master difficulty",
+          "unlockedDisplayName": "Efficiency Master",
+          "unlockedIconId": "Achievement_S_Rank_Master.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/e7dafffc6745f457c647cb3a9ffdbdce"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Break all Stunballs without getting stunned in Hyperspace \u03b1",
+          "lockedDisplayName": "Shock Treatment",
+          "lockedIconId": "Achievement_Gray_Shock_Treatment.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/de7d6b5fca58e1b5f7c9019dee18a59b",
+          "name": "achievement_shock_treatment",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You broke all Stunballs without getting stunned in Hyperspace \u03b1",
+          "unlockedDisplayName": "Shock Treatment",
+          "unlockedIconId": "Achievement_Shock_Treatment.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/748f01a6872ec2cc72f166cd711fba47"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get to the boss without losing your Wingman 50 times",
+          "lockedDisplayName": "Tag Team",
+          "lockedIconId": "Achievement_Gray_Sidekick_Survive_100.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/bf1e2fcad0f44c70eecf594c152e0e74",
+          "name": "achievement_sidekick_survive",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got to the boss without losing your Wingman 50 times",
+          "unlockedDisplayName": "Tag Team",
+          "unlockedIconId": "Achievement_Sidekick_Survive_100.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/587ae3593846a1befb2dec870fe580c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Achievement_Gray_Special_Waster.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/f26b257b67d7c611a778c3e3973e1779",
+          "name": "achievement_special_waster",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You used 8 Special Abilities with the Titan in one Mission",
+          "unlockedDisplayName": "Show of Force",
+          "unlockedIconId": "Achievement_Special_Waster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/f38adf00b2ddd151c535bf352b700a2c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 200,000 GP in total",
+          "lockedDisplayName": "My Precious",
+          "lockedIconId": "Achievement_Gray_100000GP.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/259e09a089fb3bff2c25523aadb3bd90",
+          "name": "achievement_spend_mega",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You collected 200,000 GP in total",
+          "unlockedDisplayName": "My Precious",
+          "unlockedIconId": "Achievement_100000GP.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/3a81a4e7b11a3dc411bed36f6279cbb8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 666m in Survival Simulation 7",
+          "lockedDisplayName": "Surviving Hell",
+          "lockedIconId": "Achievement_Gray_Survival.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/9cd2092bd789fa9748fa0d51cc13d55d",
+          "name": "achievement_survival",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You reached 666m in Survival Simulation 7",
+          "unlockedDisplayName": "Surviving Hell",
+          "unlockedIconId": "Achievement_Survival.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/de00c799df85096cbad2d78ad878dbf9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stun 5,000 enemies with Thexter",
+          "lockedDisplayName": "Buzz Buzz",
+          "lockedIconId": "Achievement_Gray_Coop_Thexter.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/8c2d740d1931dab8aa6d6fd2a3dfaee8",
+          "name": "achievement_thexter",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You stunned 5,000 enemies with Thexter",
+          "unlockedDisplayName": "Buzz Buzz",
+          "unlockedIconId": "Achievement_Coop_Thexter.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/601848a35e9c042d3b873ad95c6d676e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Tibula on Master without using any Special Abilities",
+          "lockedDisplayName": "I Can Do Without",
+          "lockedIconId": "Achievement_Gray_Tibula_No_Specials.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/5920eefc7e427b224e60c543a23c3011",
+          "name": "achievement_tibula_no_specials",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You beat Tibula on Master without using any Special Abilities",
+          "unlockedDisplayName": "I Can Do Without",
+          "unlockedIconId": "Achievement_Tibula_No_Specials.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/dc379a5f9d8856d6589041ba2eea0bc8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hit 1,000 enemies behind you with Trex",
+          "lockedDisplayName": "Blind spot",
+          "lockedIconId": "Achievement_Gray_Coop_T_Rex.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/952d7cfd9e2c67336cfba37178b75fa3",
+          "name": "achievement_trex",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You hit 1,000 enemies behind you with Trex",
+          "unlockedDisplayName": "Blind spot",
+          "unlockedIconId": "Achievement_Coop_T_Rex.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/34231e1dba99661ad2908b1548636cab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get to the boss without getting your Wingman hit",
+          "lockedDisplayName": "Looking Out For Each Other",
+          "lockedIconId": "Achievement_Gray_Unharmed_Sidekick.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/60f775d4309f7508a4d0f47022eebb79",
+          "name": "achievement_unharmed_sidekick",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got to the boss without getting your Wingman hit",
+          "unlockedDisplayName": "Looking Out For Each Other",
+          "unlockedIconId": "Achievement_Unharmed_Sidekick.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/03e65edd3d6a090bd604089774d29f44"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get the 2x GP multiplier in Rha on Master difficulty",
+          "lockedDisplayName": "Can't Touch This",
+          "lockedIconId": "Achievement_Gray_Unharmed_Stage.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/a684eb0e548eaf37341f40cbefd25140",
+          "name": "achievement_unharmed_stage",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got the 2x GP multiplier in Rha on Master difficulty",
+          "unlockedDisplayName": "Can't Touch This",
+          "unlockedIconId": "Achievement_Unharmed_Stage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/39f477a32eb7756c131fbc10fbb1fa26"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Max any Upgrade on the Titan",
+          "lockedDisplayName": "Shiny",
+          "lockedIconId": "Achievement_Gray_Upgrade_Maxed.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/74305fbab23279d29c6995dfcd3252cf",
+          "name": "achievement_upgrade_maxed",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You maxed any Upgrade on the Titan",
+          "unlockedDisplayName": "Shiny",
+          "unlockedIconId": "Achievement_Upgrade_Maxed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/866f5f0834324794a87759b5f4854636/5ffdf739f9b549ebba9caf3596e7c632/icons/2ff97da5f30bb8e7049a6249ea8ace88"
+        }
+      }
+    ],
+    "namespace": "5ffdf739f9b549ebba9caf3596e7c632",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 36,
+    "total_product_xp": 1000
+  },
+  "app_name": "4c94a9ec733d40ccb0da37f43f0f9592",
+  "app_title": "Hyper Echelon",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "4c94a9ec733d40ccb0da37f43f0f9592",
+      "asset_id": "4c94a9ec733d40ccb0da37f43f0f9592",
+      "build_version": "1.1.2+3",
+      "catalog_item_id": "cb564ab363c54fe09f4a9239496be766",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "da9d77ca4b484b6f8fcb7077b2dda87c",
+        "update_type": "PATCH"
+      },
+      "namespace": "5ffdf739f9b549ebba9caf3596e7c632",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi45674W8ldrelKGr2SK9uhUzEkCSj",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-12-08T21:58:50.226Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "HyperEchelon6vYY3"
+      }
+    },
+    "description": "Hyper Echelon",
+    "developer": "GangoGames LLC",
+    "developerId": "o-hrj7tn4ffs795kjgezf26eh8m57uzj",
+    "endOfSupport": false,
+    "entitlementName": "cb564ab363c54fe09f4a9239496be766",
+    "entitlementType": "EXECUTABLE",
+    "id": "cb564ab363c54fe09f4a9239496be766",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Hyper Echelon Offer",
+        "height": 1440,
+        "md5": "addf57a2fa572b5acccc77c59579d2bd",
+        "size": 1372024,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-12-01T21:08:51.967Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/866f5f0834324794a87759b5f4854636/hyper-echelon-11ykz.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Hyper Echelon Offer",
+        "height": 1600,
+        "md5": "2e8ce7c75d40754c4328bf25bca7c600",
+        "size": 393855,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-12-01T21:08:55.313Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/866f5f0834324794a87759b5f4854636/hyper-echelon-d1y9v.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-12-08T21:58:50.226Z",
+    "mainGameItemList": [],
+    "namespace": "5ffdf739f9b549ebba9caf3596e7c632",
+    "releaseInfo": [
+      {
+        "appId": "4c94a9ec733d40ccb0da37f43f0f9592",
+        "id": "13a0183b1ee846d8842290127c951e6c",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Hyper Echelon",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "e2ed5cea21b94e2fa0b37a60b955c6f7"
+    },
+    "rev": 1
+  }
+}

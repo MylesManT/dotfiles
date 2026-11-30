@@ -1,0 +1,928 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "ag48e8e",
+        "isBase": true,
+        "totalAchievements": 30,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Woodworm",
+          "lockedDisplayName": "Woodworm",
+          "lockedIconId": "07_Woodworm_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/a61a63593da272b425bcd518f7af6c9f",
+          "name": "Cervotoc",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Woodworm",
+          "unlockedDisplayName": "Woodworm",
+          "unlockedIconId": "07_Woodworm_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/8e82179cc305d47c2fc8419f8d7997b9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cicadas",
+          "lockedDisplayName": "Cicadas",
+          "lockedIconId": "12_Cicadas_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/09a654dc4ff79c9e30edf1c0bf4dc4f0",
+          "name": "Cikady",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cicadas",
+          "unlockedDisplayName": "Cicadas",
+          "unlockedIconId": "12_Cicadas_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/f65f1af7c772f2ea997f099060b8c21c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Distilled Spirits",
+          "lockedDisplayName": "Distilled Spirits",
+          "lockedIconId": "25_Distilled_Spirits_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/ba06e5bb11b94aeba408f9d263be83dd",
+          "name": "Destilat",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Distilled Spirits",
+          "unlockedDisplayName": "Distilled Spirits",
+          "unlockedIconId": "25_Distilled_Spirits_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/da5ad71c8e6b66567f9006dd2d43a6fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Young Spirits",
+          "lockedDisplayName": "Young Spirits",
+          "lockedIconId": "23_Young_Spirits_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/740014bc51d9edf584b0c53840b14567",
+          "name": "Dusici",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Young Spirits",
+          "unlockedDisplayName": "Young Spirits",
+          "unlockedIconId": "23_Young_Spirits_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/b3cd9f5e48848ee698850d03447b18a6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Four Flutes",
+          "lockedDisplayName": "Four Flutes",
+          "lockedIconId": "26_Four_Flutes_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/e78c6e17c51f57bca60b1379f760a24d",
+          "name": "Fletny",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Four Flutes",
+          "unlockedDisplayName": "Four Flutes",
+          "unlockedIconId": "26_Four_Flutes_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/38f39131e49b0ab780673435248aabc3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mushrooms",
+          "lockedDisplayName": "Mushrooms",
+          "lockedIconId": "30_Mushrooms_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/fe4c1ac5149b69c9b4f58eab73c034b9",
+          "name": "Houby",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mushrooms",
+          "unlockedDisplayName": "Mushrooms",
+          "unlockedIconId": "30_Mushrooms_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/63e285862d55770a48dde8ebb24a1d7d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Jing Jang",
+          "lockedDisplayName": "Jing Jang",
+          "lockedIconId": "10_Jingjang_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/7cf7cbc34a053e0f89aecb397c4aaf1b",
+          "name": "Jing",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Jing Jang",
+          "unlockedDisplayName": "Jing Jang",
+          "unlockedIconId": "10_Jingjang_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/4a953fe9f503186f688e2c6114f1da69"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Chamois",
+          "lockedDisplayName": "Chamois",
+          "lockedIconId": "03_Chamois_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/0eab8bdde82e4e7bf52610dbd7225870",
+          "name": "Kamzik",
+          "rarity": {
+            "percent": 52
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Chamois",
+          "unlockedDisplayName": "Chamois",
+          "unlockedIconId": "03_Chamois_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/eb77ba9fbdec689bd683644c778979a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spiral Smoke",
+          "lockedDisplayName": "Spiral Smoke",
+          "lockedIconId": "13_Spiral_Smoke_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/16174134694e83d52cbb6c9880f04319",
+          "name": "Kour",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spiral Smoke",
+          "unlockedDisplayName": "Spiral Smoke",
+          "unlockedIconId": "13_Spiral_Smoke_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/223ed552eb371aab99e8361be763e038"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Crab Pyramid",
+          "lockedDisplayName": "Crab Pyramid",
+          "lockedIconId": "19_Crab_Pyramid_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/5d47138e5026e95a91a9b058a8806b95",
+          "name": "KrabiPyramida",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Crab Pyramid",
+          "unlockedDisplayName": "Crab Pyramid",
+          "unlockedIconId": "19_Crab_Pyramid_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/ba717c475e1a6f2450c57c40077a1a0a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Knife",
+          "lockedDisplayName": "Knife",
+          "lockedIconId": "02_Knife_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/08c5ac1fe0a50d17ef821bf1a0636188",
+          "name": "Kudla",
+          "rarity": {
+            "percent": 60
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Knife",
+          "unlockedDisplayName": "Knife",
+          "unlockedIconId": "02_Knife_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/6c0c96ac0b4f62d1935baa2263670f23"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Blossoms",
+          "lockedDisplayName": "Blossoms",
+          "lockedIconId": "01_Blossoms_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/7e9ef7796957b9d7300c13552b7ea81e",
+          "name": "Kvitky",
+          "rarity": {
+            "percent": 45
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Blossoms",
+          "unlockedDisplayName": "Blossoms",
+          "unlockedIconId": "01_Blossoms_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/9fbe388247bf1add1d3e590224f598ca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Mimicking Parrot",
+          "lockedDisplayName": "Mimicking Parrot",
+          "lockedIconId": "16_Mimicking_Parrot_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/6d3b3ead2de29e1b44f7d8677acf655c",
+          "name": "MluviciPapouch",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Mimicking Parrot",
+          "unlockedDisplayName": "Mimicking Parrot",
+          "unlockedIconId": "16_Mimicking_Parrot_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/a19d2b7228740db92dbd7ba1ef5a4b8b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Singing Mouse",
+          "lockedDisplayName": "Singing Mouse",
+          "lockedIconId": "24_Singing_Mouse_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/09891d9075a354a89234aeb16336674b",
+          "name": "Myska",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Singing Mouse",
+          "unlockedDisplayName": "Singing Mouse",
+          "unlockedIconId": "24_Singing_Mouse_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/7e6500cc6e37ca9a97233644ff87a2a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cave Bats",
+          "lockedDisplayName": "Cave Bats",
+          "lockedIconId": "22_Cave_Bats_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/09cca51940e97d62ec731baff5673b3e",
+          "name": "Netopyrci",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cave Bats",
+          "unlockedDisplayName": "Cave Bats",
+          "unlockedIconId": "22_Cave_Bats_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/4eed87dd96d20c4b718c0d5933551c63"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Liana Bats",
+          "lockedDisplayName": "Liana Bats",
+          "lockedIconId": "09_Liana_Bats_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/2b01df423051299e31eb188a087cbec8",
+          "name": "Netopyrek",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Liana Bats",
+          "unlockedDisplayName": "Liana Bats",
+          "unlockedIconId": "09_Liana_Bats_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/6395e8af3b8095dd45b6cd79eafec610"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Dog",
+          "lockedDisplayName": "Dog",
+          "lockedIconId": "05_Dog_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/657e651940bbfc37c97099ac1db93b3c",
+          "name": "Pejsek",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Dog",
+          "unlockedDisplayName": "Dog",
+          "unlockedIconId": "05_Dog_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/de29be15f84486396ff0d1cc8c21a25d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hermit Crabs",
+          "lockedDisplayName": "Hermit Crabs",
+          "lockedIconId": "18_Hermit_Crabs_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/0c099b7346c06486d910766664200bcb",
+          "name": "Poustevnik",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hermit Crabs",
+          "unlockedDisplayName": "Hermit Crabs",
+          "unlockedIconId": "18_Hermit_Crabs_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/fb1fb642c0d27a1818174853c595d7e6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cosmic Ring",
+          "lockedDisplayName": "Cosmic Ring",
+          "lockedIconId": "29_Cosmic_Ring_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/985ac7893794fb6c09a78c352bb71749",
+          "name": "Prstenec",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Cosmic Ring",
+          "unlockedDisplayName": "Cosmic Ring",
+          "unlockedIconId": "29_Cosmic_Ring_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/79cf5b1780d27d4d0c57529ff329a8e7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Goldfish",
+          "lockedDisplayName": "Goldfish",
+          "lockedIconId": "06_Goldfish_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/b62b4654c5d25a75c99fc68bbb45e63e",
+          "name": "Rybka",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Goldfish",
+          "unlockedDisplayName": "Goldfish",
+          "unlockedIconId": "06_Goldfish_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/7361e3533b2facca161faad33c982660"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Owl",
+          "lockedDisplayName": "Owl",
+          "lockedIconId": "28_Owl_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/e50c2b3a18dbc2aa49514afe64a36bb7",
+          "name": "Sova",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Owl",
+          "unlockedDisplayName": "Owl",
+          "unlockedIconId": "28_Owl_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/806cf324ce40a92541b9c7c3290f6bd6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sleeping Parrot",
+          "lockedDisplayName": "Sleeping Parrot",
+          "lockedIconId": "17_Sleeping_Parrot_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/23e25b90b91fe342b1f378864199d5fd",
+          "name": "SpiciPapouch",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sleeping Parrot",
+          "unlockedDisplayName": "Sleeping Parrot",
+          "unlockedIconId": "17_Sleeping_Parrot_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/68f857bbc1e0df99330a0d3ccf1bf820"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sputnik",
+          "lockedDisplayName": "Sputnik",
+          "lockedIconId": "21_Sputnik_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/5efd7d02859440cb0a9a1c3dd3d38039",
+          "name": "Sputnik2",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sputnik",
+          "unlockedDisplayName": "Sputnik",
+          "unlockedIconId": "21_Sputnik_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/f19efd595879e90b4f19a3020a8c1e11"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Centipede",
+          "lockedDisplayName": "Centipede",
+          "lockedIconId": "20_Centipede_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/55f38407269f778451387c67b5488b0b",
+          "name": "Stonozka",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Centipede",
+          "unlockedDisplayName": "Centipede",
+          "unlockedIconId": "20_Centipede_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/515e4fd3b2c4da66b1e6b54d6605f152"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sprouting Tree",
+          "lockedDisplayName": "Sprouting Tree",
+          "lockedIconId": "15_Sprouting_Tree_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/3ddfbfe5328ae7cf0fdf461ab7afd299",
+          "name": "Strom",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sprouting Tree",
+          "unlockedDisplayName": "Sprouting Tree",
+          "unlockedIconId": "15_Sprouting_Tree_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/da6a728183d7fb5ecd0e51a8f87d98d8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Saint Termite",
+          "lockedDisplayName": "Saint Termite",
+          "lockedIconId": "11_Saint_Termite_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/1f3d1e65ca7f5aa00962f59a8f37cdcd",
+          "name": "Termit",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Saint Termite",
+          "unlockedDisplayName": "Saint Termite",
+          "unlockedIconId": "11_Saint_Termite_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/457a375ca69a704070243459874b93c3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Shem Is Home",
+          "lockedDisplayName": "Shem Is Home",
+          "lockedIconId": "27_Shem_Is_Home_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/82c4f66d25524dec62983a6e92da71fd",
+          "name": "Truhlice",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Shem Is Home",
+          "unlockedDisplayName": "Shem Is Home",
+          "unlockedIconId": "27_Shem_Is_Home_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/11e69588076eabd89f8f3be776ccd6a0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Rockheads",
+          "lockedDisplayName": "Rockheads",
+          "lockedIconId": "04_Rockheads_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/d484d56983fd3de36aa2a4c135fdcba0",
+          "name": "Xicht",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Rockheads",
+          "unlockedDisplayName": "Rockheads",
+          "unlockedIconId": "04_Rockheads_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/b42296556b4fef5f0a507368829985e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Goldbug",
+          "lockedDisplayName": "Goldbug",
+          "lockedIconId": "08_Goldbug_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/3773e058fa83d59cef57f89dcde508e2",
+          "name": "Zelvak",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Goldbug",
+          "unlockedDisplayName": "Goldbug",
+          "unlockedIconId": "08_Goldbug_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/e4fd8263493bef420d6be55f858a8bbd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Dancing Fungus",
+          "lockedDisplayName": "Dancing Fungus",
+          "lockedIconId": "14_Dancing_Fungus_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/f99fc970df78668e6c417353f306f261",
+          "name": "ZpivajiciHouba",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Dancing Fungus",
+          "unlockedDisplayName": "Dancing Fungus",
+          "unlockedIconId": "14_Dancing_Fungus_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b2c854d46f0f46de8b14e1178b7e85fc/c62d7481ae1744dab7310c8f4e1e9548/icons/9c8702fdaba8b710f178fa094ee721e7"
+        }
+      }
+    ],
+    "namespace": "c62d7481ae1744dab7310c8f4e1e9548",
+    "platinum_rarity": {
+      "percent": 3
+    },
+    "total_achievements": 30,
+    "total_product_xp": 1000
+  },
+  "app_name": "a73d06279eb649328c867d5352fc7c72",
+  "app_title": "Samorost 3",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "a73d06279eb649328c867d5352fc7c72",
+      "asset_id": "a73d06279eb649328c867d5352fc7c72",
+      "build_version": "3.0.1-x64",
+      "catalog_item_id": "0694714a54bd4a5280b26b105a5e25fd",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "e5b9f28e166c4248bbf0c2ffb0f4b576"
+      },
+      "namespace": "c62d7481ae1744dab7310c8f4e1e9548",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567fpFNQqcO3r7TMxX1ZBM2nLh9",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-03-12T15:03:28.029Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../Roaming/amanitadesign.samorost3/Local Store/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "Samorost3"
+      }
+    },
+    "description": "Samorost 3 follows a curious space gnome who uses the powers of a magic flute to travel across the cosmos in search of its mysterious origins. Visit nine unique and alien worlds teeming with colorful challenges, creatures and surprises to discover.",
+    "developer": "Amanita Design s.r.o.",
+    "developerId": "o-9yx3b8bxbr9g2r3z7ahpmgphp2d5kh",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2023-06-01T11:03:10.078Z",
+        "description": "Samorost 3 Soundtrack + Art Book_DigitalExtraAudience",
+        "developer": "Amanita Design s.r.o.",
+        "developerId": "o-9yx3b8bxbr9g2r3z7ahpmgphp2d5kh",
+        "endOfSupport": false,
+        "entitlementName": "9a272b8849954d09a5276516640c4f8d",
+        "entitlementType": "AUDIENCE",
+        "id": "9a272b8849954d09a5276516640c4f8d",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2025-10-22T07:17:46.237Z",
+        "mainGameItem": {
+          "id": "0694714a54bd4a5280b26b105a5e25fd",
+          "namespace": "c62d7481ae1744dab7310c8f4e1e9548",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "0694714a54bd4a5280b26b105a5e25fd",
+            "namespace": "c62d7481ae1744dab7310c8f4e1e9548",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "c62d7481ae1744dab7310c8f4e1e9548",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Samorost 3 Soundtrack + Art Book_DigitalExtraAudience",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "0694714a54bd4a5280b26b105a5e25fd",
+    "entitlementType": "EXECUTABLE",
+    "id": "0694714a54bd4a5280b26b105a5e25fd",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Samorost 3 Offer",
+        "height": 1440,
+        "md5": "d71d3126218fddb5b6f7c97a581df1b0",
+        "size": 614887,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-03-20T11:10:46.820Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b2c854d46f0f46de8b14e1178b7e85fc/samorost-3-anmgw.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Samorost 3 Offer",
+        "height": 1600,
+        "md5": "4609a8f147d42b3a89ad8cf7b7a7086d",
+        "size": 903008,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-03-20T11:10:47.225Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b2c854d46f0f46de8b14e1178b7e85fc/samorost-3-572y7.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-10-22T07:17:46.237Z",
+    "mainGameItemList": [],
+    "namespace": "c62d7481ae1744dab7310c8f4e1e9548",
+    "releaseInfo": [
+      {
+        "appId": "a73d06279eb649328c867d5352fc7c72",
+        "id": "0c4bf4c40c9948ddba6e28097f460cf4",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Samorost 3",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

@@ -1,0 +1,605 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "80pp9kj",
+        "isBase": true,
+        "totalAchievements": 19,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the tutorial",
+          "lockedDisplayName": "Forward to the Past",
+          "lockedIconId": "tutorial_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/58b4f485b57ac51ef7771966cb37909a",
+          "name": "CompleteTutorial",
+          "rarity": {
+            "percent": 75
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the tutorial",
+          "unlockedDisplayName": "Forward to the Past",
+          "unlockedIconId": "tutorial.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/14b85e6d8c62d888e4bf640867e80f69"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Earth Lord Atlas",
+          "lockedDisplayName": "Party like a Rock Star",
+          "lockedIconId": "earthboss_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/ebd3a96abb9b15f8ad6633435979045e",
+          "name": "DefeatEarthBoss",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Earth Lord Atlas",
+          "unlockedDisplayName": "Party like a Rock Star",
+          "unlockedIconId": "earthboss.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/0337eaec807880e420f17c3019d598c8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Master Sura",
+          "lockedDisplayName": "Wizard of Legend",
+          "lockedIconId": "finalboss_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/660a7fb67d4810a124f84dbfeacf0caa",
+          "name": "DefeatFinalBoss",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat Master Sura",
+          "unlockedDisplayName": "Wizard of Legend",
+          "unlockedIconId": "finalboss.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/a398f6b839ad396829b2054f70d45b50"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Flame Empress Zeal",
+          "lockedDisplayName": "Feel the Burn",
+          "lockedIconId": "fireboss_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/f0ce1e3ada1f7c421a834c16fd421034",
+          "name": "DefeatFireBoss",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Flame Empress Zeal",
+          "unlockedDisplayName": "Feel the Burn",
+          "unlockedIconId": "fireboss.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/9e2a990518d72efce01e054981e6a588"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Frost Queen Freiya",
+          "lockedDisplayName": "Breaking the Ice",
+          "lockedIconId": "iceboss_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/d3f8d425084063208add1016d34be280",
+          "name": "DefeatIceBoss",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Frost Queen Freiya",
+          "unlockedDisplayName": "Breaking the Ice",
+          "unlockedIconId": "iceboss.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/b4c78f3cd190cad54eb3ff79e40cb44f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Taffy 5 times",
+          "lockedDisplayName": "Happy Birthday!",
+          "lockedIconId": "pinata_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/ae4344c360a0bbb7fcf14385dc461f11",
+          "name": "DefeatPinata",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Taffy 5 times",
+          "unlockedDisplayName": "Happy Birthday!",
+          "unlockedIconId": "pinata.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/6376a10313fd6c92bd74f73c6b8c3bca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy 99 paintings during the Chaos Trials",
+          "lockedDisplayName": "Iconoclast",
+          "lockedIconId": "painting99_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/5618ed839e1264ed47c5c6044c9ebff6",
+          "name": "DestroyPaintings",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroy 99 paintings during the Chaos Trials",
+          "unlockedDisplayName": "Iconoclast",
+          "unlockedIconId": "painting99.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/932a6b2dadf402dcf3e8aae1258bb861"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Land a 50 hit combo on any boss",
+          "lockedDisplayName": "ULTRAAAAA!",
+          "lockedIconId": "boss_50_combo_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/3b85e1aa5a1c990bd3440d8cbfaa9835",
+          "name": "HitSpellCombo",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Land a 50 hit combo on any boss",
+          "unlockedDisplayName": "ULTRAAAAA!",
+          "unlockedIconId": "boss_50_combo.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/b7446b9d4e97f7598c7cc4fabfecc4c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hold 4 cursed relics",
+          "lockedDisplayName": "Danger is My Middle Name",
+          "lockedIconId": "curse4_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/38f6ad08ec965a28673d05b13b4755b5",
+          "name": "HoldFourCursed",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Hold 4 cursed relics",
+          "unlockedDisplayName": "Danger is My Middle Name",
+          "unlockedIconId": "curse4.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/6dce9f3d1f06d02c7d42b97ce061e59b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 160,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hold 999 chaos gems at one time",
+          "lockedDisplayName": "Truly Outrageous",
+          "lockedIconId": "gem_max_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/49a0a110064d3c103d9083dbdda4cca3",
+          "name": "MaxGems",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Hold 999 chaos gems at one time",
+          "unlockedDisplayName": "Truly Outrageous",
+          "unlockedIconId": "gem_max.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/4c16073b944e6e866a9f6f15c123a341"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat a council member without taking damage",
+          "lockedDisplayName": "Flawless Victory",
+          "lockedIconId": "boss_perfect_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/44bf044528d36818e58db5d38bb4ca76",
+          "name": "PerfectBoss",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat a council member without taking damage",
+          "unlockedDisplayName": "Flawless Victory",
+          "unlockedIconId": "boss_perfect.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/8c69516e3b652de3c40973becf8f5f80"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 160,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear the Chaos Trials in 25 mins",
+          "lockedDisplayName": "Gotta Go Fast",
+          "lockedIconId": "speedrun_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/1e4e9be0d41920475f3e404663a3503f",
+          "name": "SpeedRun",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Clear the Chaos Trials in 25 mins",
+          "unlockedDisplayName": "Gotta Go Fast",
+          "unlockedIconId": "speedrun.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/673a9bc5b7e4667517b03df77e62cf4b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enter the Chaos Trials in co-op mode",
+          "lockedDisplayName": "Best Friends Forever",
+          "lockedIconId": "coop_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/a8a9d8e8db9e8c4c86aadb0c57c5e80e",
+          "name": "StartCoopRun",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enter the Chaos Trials in co-op mode",
+          "unlockedDisplayName": "Best Friends Forever",
+          "unlockedIconId": "coop.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/44bff9c57ddd5b0f69a1fa2470e82c0f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 99 arcana",
+          "lockedDisplayName": "Heart of the Cards",
+          "lockedIconId": "arcana99_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/0a1fb2d421db402253b0175ecb505df7",
+          "name": "UnlockAllArcana",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock 99 arcana",
+          "unlockedDisplayName": "Heart of the Cards",
+          "unlockedIconId": "arcana99.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/d11dac147f6a2492df4588ec08762acf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 9 outfits",
+          "lockedDisplayName": "I Make This Look Good",
+          "lockedIconId": "alloutfits_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/63c28cd5bdf3894325785bb3c221a031",
+          "name": "UnlockAllOutfits",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock 9 outfits",
+          "unlockedDisplayName": "I Make This Look Good",
+          "unlockedIconId": "alloutfits.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/9f644b4bcf363d1352a9a6965c54397f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 99 relics",
+          "lockedDisplayName": "All the Things!",
+          "lockedIconId": "relic99_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/c766e64d82b71c822233209b32382d59",
+          "name": "UnlockAllRelics",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock 99 relics",
+          "unlockedDisplayName": "All the Things!",
+          "unlockedIconId": "relic99.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/b5d14489613d7980f7647fb00ad80491"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 50 arcana",
+          "lockedDisplayName": "The Turn",
+          "lockedIconId": "arcana50_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/873cf833d34a6748d1a75ad4f8d25a6c",
+          "name": "UnlockHalfArcana",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock 50 arcana",
+          "unlockedDisplayName": "The Turn",
+          "unlockedIconId": "arcana50.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/80701e453d8c01ba6c957759418218a5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 50 relics",
+          "lockedDisplayName": "Indie Collector",
+          "lockedIconId": "relic50_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/83fdc92b9c0006984851261fa4afd6a6",
+          "name": "UnlockHalfRelics",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock 50 relics",
+          "unlockedDisplayName": "Indie Collector",
+          "unlockedIconId": "relic50.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/0d33bfbe6840fad2de95e6ed1bd4251c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 3 Chaos Arcana",
+          "lockedDisplayName": "Ordered Chaos",
+          "lockedIconId": "chaos3_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/d01bb822ea3f333d924dfe3e685c6ce3",
+          "name": "UnlockThreeChaos",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock 3 Chaos Arcana",
+          "unlockedDisplayName": "Ordered Chaos",
+          "unlockedIconId": "chaos3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b1d735eb93de4c6da325aa9a6db9a5a5/194cda74f9024d67860202683a3dab18/icons/ba362576a7a924832bf9c000f83ebeff"
+        }
+      }
+    ],
+    "namespace": "194cda74f9024d67860202683a3dab18",
+    "platinum_rarity": {
+      "percent": 0.4
+    },
+    "total_achievements": 19,
+    "total_product_xp": 1000
+  },
+  "app_name": "89443d0c5afa4ef586c72445c0399a8b",
+  "app_title": "Wizard of Legend",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "89443d0c5afa4ef586c72445c0399a8b",
+      "asset_id": "89443d0c5afa4ef586c72445c0399a8b",
+      "build_version": "1.23.4a",
+      "catalog_item_id": "24cb36289be34527b528cda87cdc925c",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "3ddf885f15c845e08a9f585a175958cf"
+      },
+      "namespace": "194cda74f9024d67860202683a3dab18",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-12-18T20:10:01.537Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "GameData.gd,\nGameDataChaos.gd,\nGameSettings.gd"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Contingent99/Wizard of Legend/{EpicID}/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "WizardofLegend"
+      }
+    },
+    "description": "Wizard of Legend is a no-nonsense, action-packed take on wizardry that emphasizes precise movements and smart comboing of spells in a rogue-like dungeon crawler that features over a hundred unique spells and relics!",
+    "developer": "Good Games Group",
+    "developerId": "o-r3zdgsbnfhk2d6r5s6ztvluv5y6rau",
+    "endOfSupport": false,
+    "entitlementName": "24cb36289be34527b528cda87cdc925c",
+    "entitlementType": "EXECUTABLE",
+    "id": "24cb36289be34527b528cda87cdc925c",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Wizard of Legend Offer",
+        "height": 1440,
+        "md5": "cd096b43fcb321b119a954660dab9dac",
+        "size": 3838779,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-10-28T20:25:24.777Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b1d735eb93de4c6da325aa9a6db9a5a5/wizard-of-legend-13r1z.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Wizard of Legend Offer",
+        "height": 1600,
+        "md5": "94dc8e9f4d8141e5291c145861412597",
+        "size": 2796845,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-10-28T20:25:26.075Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b1d735eb93de4c6da325aa9a6db9a5a5/wizard-of-legend-tkwu2.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-06-05T13:24:26.350Z",
+    "mainGameItemList": [],
+    "namespace": "194cda74f9024d67860202683a3dab18",
+    "releaseInfo": [
+      {
+        "appId": "89443d0c5afa4ef586c72445c0399a8b",
+        "id": "5185601538b9405aa4be626d35ceab8e",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Wizard of Legend",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

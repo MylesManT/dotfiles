@@ -1,0 +1,19 @@
+[Desktop Entry]
+Categories=Network;Chat;InstantMessaging;Application;
+Comment[en_CA]=Unofficial Microsoft Teams client for Linux.
+Comment=Unofficial Microsoft Teams client for Linux.
+Exec=teams-for-linux --gtk-version=3 %U --window.minimized
+GenericName[en_CA]=Teams
+GenericName=Teams
+Icon=teams-for-linux
+MimeType=
+Name[en_CA]=Microsoft Teams for Linux
+Name=Microsoft Teams for Linux
+Path=
+StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+Version=0.1.9
+X-KDE-SubstituteUID=false
+X-KDE-Username=

@@ -1,0 +1,2113 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "3ib2d0i",
+        "isBase": true,
+        "totalAchievements": 50,
+        "totalXP": 1000
+      },
+      {
+        "achievementSetId": "5gi7jl2",
+        "isBase": false,
+        "totalAchievements": 3,
+        "totalXP": 75
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Acquire every perk.",
+          "lockedDisplayName": "Jack of All Trades",
+          "lockedIconId": "media_40.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/e97d1ecc2e87e5bb39530dc704321077",
+          "name": "aquire_every_perk",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Acquired every perk.",
+          "unlockedDisplayName": "Jack of All Trades",
+          "unlockedIconId": "media_40.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/e97d1ecc2e87e5bb39530dc704321077"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all wingsuit challenges.",
+          "lockedDisplayName": "It's a Bird!",
+          "lockedIconId": "media_20.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/58be40bace139f311f16c7e6e0aca0d4",
+          "name": "beat_all_wingsuit_challenges",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all wingsuit challenges.",
+          "unlockedDisplayName": "It's a Bird!",
+          "unlockedIconId": "media_20.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/58be40bace139f311f16c7e6e0aca0d4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Secret Achievement",
+          "lockedDisplayName": "Quality Time",
+          "lockedIconId": "media_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/e7338e6f19b123d0b3c505560d46876f",
+          "name": "beat_loyalty_missions",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed all loyalty missions.",
+          "unlockedDisplayName": "Quality Time",
+          "unlockedIconId": "media_47.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/21a7de56de176a214c883045961ef4fb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Complete the Wanted job in Sunshine Springs.",
+          "lockedDisplayName": "Producer Credit",
+          "lockedIconId": "media_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/2d5617d7a422b72b7e228f7c7ec5351f",
+          "name": "bfhj_complete_mission_1_collectible",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Wanted job in Sunshine Springs.",
+          "unlockedDisplayName": "Producer Credit",
+          "unlockedIconId": "ms_stiff.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/d9a174d6cecf7437a29305367d5ff6e9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Complete preparations for the Sunshine Springs heist.",
+          "lockedDisplayName": "Face Off",
+          "lockedIconId": "media_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/f311544654ef5bf3f7adef04f7ba1901",
+          "name": "bfhj_complete_mission_2_collectible",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed preparations for the Sunshine Springs heist.",
+          "unlockedDisplayName": "Face Off",
+          "unlockedIconId": "ms_chris.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/45eba1b57a754fd9d489a6918ddfd05b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Complete the Sunshine Springs heist.",
+          "lockedDisplayName": "Hazardous Heist",
+          "lockedIconId": "media_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/4890509d5f824a3285023ae66c66847a",
+          "name": "bfhj_complete_mission_3_collectible",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Sunshine Springs heist.",
+          "unlockedDisplayName": "Hazardous Heist",
+          "unlockedIconId": "ms_caper.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/a99b90022eaf794d599e3d68d544533d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy 1 item from every store.",
+          "lockedDisplayName": "Shopping Spree",
+          "lockedIconId": "media_42.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/42ac7a027f0c56db02df61ee5d01b91d",
+          "name": "buy_1_thing_from_every_store",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Bought 1 item from every store.",
+          "unlockedDisplayName": "Shopping Spree",
+          "unlockedIconId": "media_42.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/42ac7a027f0c56db02df61ee5d01b91d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pulled out of a car by a pedestrian.",
+          "lockedDisplayName": "Hijacked",
+          "lockedIconId": "media_1.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/74d55d0a937daba353c355c0ca4e6e15",
+          "name": "car_jacked_by_a_ped",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pulled out of a car by a pedestrian.",
+          "unlockedDisplayName": "Hijacked",
+          "unlockedIconId": "media_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/74d55d0a937daba353c355c0ca4e6e15"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain 85 items in the Collectibles app.",
+          "lockedDisplayName": "The Collector",
+          "lockedIconId": "media_43.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/0d6a63647ed40b3a563c52667ebccc98",
+          "name": "collect_high_amount_hero_props",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Obtained 85 items in the Collectibles app.",
+          "unlockedDisplayName": "The Collector",
+          "unlockedIconId": "media_43.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/0d6a63647ed40b3a563c52667ebccc98"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain 5 items in the Collectibles app.",
+          "lockedDisplayName": "Finders Keepers",
+          "lockedIconId": "media_49.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/5c44fc6e420885f2c605d76b972cf6bb",
+          "name": "collect_low_amount_hero_props",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Obtained 5 items in the Collectibles app.",
+          "unlockedDisplayName": "Finders Keepers",
+          "unlockedIconId": "media_49.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/5c44fc6e420885f2c605d76b972cf6bb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Sing karaoke with the Saints.",
+          "lockedDisplayName": "We could go home, or\u2026",
+          "lockedIconId": "media_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/8ef4742f7b3142efb4e89dc70b1909d7",
+          "name": "complet_epilogue_mission",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Sang karaoke with the Saints.",
+          "unlockedDisplayName": "We could go home, or\u2026",
+          "unlockedIconId": "media_12.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/9842b6a5daadd38eb74c97455973ee54"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all jobs on the Wanted app.",
+          "lockedDisplayName": "The Professional",
+          "lockedIconId": "media_34.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/56c0ff40c9a387b0c5c079818127f709",
+          "name": "complete_all_of_wanted",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all jobs on the Wanted app.",
+          "unlockedDisplayName": "The Professional",
+          "unlockedIconId": "media_34.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/56c0ff40c9a387b0c5c079818127f709"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all Side Hustles.",
+          "lockedDisplayName": "Always Be Hustling",
+          "lockedIconId": "media_30.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/24b1417e6b8af618d1496e894fe5c50d",
+          "name": "complete_all_side_hustles",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all Side Hustles.",
+          "unlockedDisplayName": "Always Be Hustling",
+          "unlockedIconId": "media_30.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/24b1417e6b8af618d1496e894fe5c50d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 25 challenges.",
+          "lockedDisplayName": "Challenge Accepted",
+          "lockedIconId": "media_31.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/8c3e5a575bc926e52d567ef3f871fa07",
+          "name": "complete_challenge_packs",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 25 challenges.",
+          "unlockedDisplayName": "Challenge Accepted",
+          "unlockedIconId": "media_31.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/8c3e5a575bc926e52d567ef3f871fa07"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Showdown.",
+          "lockedDisplayName": "Showdown",
+          "lockedIconId": "media_22.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/0b333f23fc07dc1c06fb007d63f6af55",
+          "name": "complete_final_mission",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed Showdown.",
+          "unlockedDisplayName": "Showdown",
+          "unlockedIconId": "media_22.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/0b333f23fc07dc1c06fb007d63f6af55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a Side Hustle.",
+          "lockedDisplayName": "The Side Job",
+          "lockedIconId": "media_29.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/8c9f6f4d31a09bc55b4fe32928186093",
+          "name": "complete_first_side_hustle",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed a Side Hustle.",
+          "unlockedDisplayName": "The Side Job",
+          "unlockedIconId": "media_29.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/8c9f6f4d31a09bc55b4fe32928186093"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a job on the Wanted app.",
+          "lockedDisplayName": "Wet Work",
+          "lockedIconId": "media_33.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/19a670ae92ec497d27ad33ef74566073",
+          "name": "complete_first_wanted_mission",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed a job on the Wanted app.",
+          "unlockedDisplayName": "Wet Work",
+          "unlockedIconId": "media_33.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/19a670ae92ec497d27ad33ef74566073"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete First F#@!ing Day.",
+          "lockedDisplayName": "First F#@!ing Day",
+          "lockedIconId": "media_23.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/5bf44ff0c5f8131bab7d5ef561c3c36b",
+          "name": "complete_mission_1",
+          "rarity": {
+            "percent": 74
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed First F#@!ing Day.",
+          "unlockedDisplayName": "First F#@!ing Day",
+          "unlockedIconId": "media_23.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/5bf44ff0c5f8131bab7d5ef561c3c36b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Customize a vehicle.",
+          "lockedDisplayName": "Tune Up",
+          "lockedIconId": "media_10.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/843603f6adf7b22b09ddc53ed9754dca",
+          "name": "customize_a_vehicle",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Customized a vehicle.",
+          "unlockedDisplayName": "Tune Up",
+          "unlockedIconId": "media_10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/843603f6adf7b22b09ddc53ed9754dca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Customize a weapon.",
+          "lockedDisplayName": "Optimized",
+          "lockedIconId": "media_9.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/a39efae486ff9ff3e0316ad126cb039c",
+          "name": "customize_a_weapon",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Customized a weapon.",
+          "unlockedDisplayName": "Optimized",
+          "unlockedIconId": "media_9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/a39efae486ff9ff3e0316ad126cb039c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Customize a weapon, a vehicle, clothing item, and your skin with a Cutting Edge material.",
+          "lockedDisplayName": "Statement Pieces",
+          "lockedIconId": "media_45.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/fcede8b5e9923856c10e7dd83538db77",
+          "name": "cutting_edge_materials",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Customized a weapon, a vehicle, clothing item, and your skin with a Cutting Edge material.",
+          "unlockedDisplayName": "Statement Pieces",
+          "unlockedIconId": "media_45.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/fcede8b5e9923856c10e7dd83538db77"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat all members of the Idols Collective.",
+          "lockedDisplayName": "Chaos Tamer",
+          "lockedIconId": "media_5.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/278a0d4078e3b034348ee2118d016681",
+          "name": "defeat_the_collective",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated all members of the Idols Collective.",
+          "unlockedDisplayName": "Chaos Tamer",
+          "unlockedIconId": "media_5.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/278a0d4078e3b034348ee2118d016681"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy a car with Pugnus Sanctus Dei.",
+          "lockedDisplayName": "Bonus Round",
+          "lockedIconId": "media_7.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/d2f7ed0dfe9fc4ce16bbf3ee9544fad4",
+          "name": "destroy_car_with_fist_cannon",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroyed a car with Pugnus Sanctus Dei.",
+          "unlockedDisplayName": "Bonus Round",
+          "unlockedIconId": "media_7.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/d2f7ed0dfe9fc4ce16bbf3ee9544fad4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 10 Crimes of Opportunity.",
+          "lockedDisplayName": "Untouchable",
+          "lockedIconId": "media_44.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/829aa1785bf3d545d3b85d5c50e89d6e",
+          "name": "disorganized_crime_instaces",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 10 Crimes of Opportunity.",
+          "unlockedDisplayName": "Untouchable",
+          "unlockedIconId": "media_44.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/829aa1785bf3d545d3b85d5c50e89d6e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Perform a barrel roll.",
+          "lockedDisplayName": "The Spins",
+          "lockedIconId": "media_19.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/6cb0323af2f4140834201fc3ae298768",
+          "name": "do_a_barrel_roll",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Performed a barrel roll.",
+          "unlockedDisplayName": "The Spins",
+          "unlockedIconId": "media_19.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/6cb0323af2f4140834201fc3ae298768"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Criminal Empire Tier 2.",
+          "lockedDisplayName": "A Young Empire",
+          "lockedIconId": "media_35.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/0c83c3574b3434c141683f40b13a56dd",
+          "name": "empire_tier_2",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked Criminal Empire Tier 2.",
+          "unlockedDisplayName": "A Young Empire",
+          "unlockedIconId": "media_35.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/0c83c3574b3434c141683f40b13a56dd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Criminal Empire Tier 3.",
+          "lockedDisplayName": "Power Players",
+          "lockedIconId": "media_36.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/ef8745b04be34b3e767729a8e5c14943",
+          "name": "empire_tier_3",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked Criminal Empire Tier 3.",
+          "unlockedDisplayName": "Power Players",
+          "unlockedIconId": "media_36.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/ef8745b04be34b3e767729a8e5c14943"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Criminal Empire Tier 4.",
+          "lockedDisplayName": "Masters of Santo Ileso",
+          "lockedIconId": "media_37.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/6627d6aea1499d3564ad3dea09e619b3",
+          "name": "empire_tier_4",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked Criminal Empire Tier 4.",
+          "unlockedDisplayName": "Masters of Santo Ileso",
+          "unlockedIconId": "media_37.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/6627d6aea1499d3564ad3dea09e619b3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Unlock Criminal Empire Tier 5.",
+          "lockedDisplayName": "A Golden Age",
+          "lockedIconId": "media_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/a931c89a67e28c3e40fe093bc27ad4ba",
+          "name": "empire_tier_5",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked Criminal Empire Tier 5.",
+          "unlockedDisplayName": "A Golden Age",
+          "unlockedIconId": "media_38.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/e0a45fe7c631e37106d5724e0ce5baa1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Place a criminal venture.",
+          "lockedDisplayName": "Landlord",
+          "lockedIconId": "media_41.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/42fb3609aba61803e6493b549f6efa0e",
+          "name": "first_building_placed",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Placed a criminal venture.",
+          "unlockedDisplayName": "Landlord",
+          "unlockedIconId": "media_41.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/42fb3609aba61803e6493b549f6efa0e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a criminal venture.",
+          "lockedDisplayName": "Work Ethic",
+          "lockedIconId": "media_32.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/1ed18ebf09d2ba6937af8ca645d2beee",
+          "name": "fully_complete_a_building",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed a criminal venture.",
+          "unlockedDisplayName": "Work Ethic",
+          "unlockedIconId": "media_32.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/1ed18ebf09d2ba6937af8ca645d2beee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fully upgrade a vehicle.",
+          "lockedDisplayName": "The Mechanic",
+          "lockedIconId": "media_17.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/66dd603fb44dea8d6d8dcc6f4b6b3508",
+          "name": "fully_upgrade_1_vehicle",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fully upgraded a vehicle.",
+          "unlockedDisplayName": "The Mechanic",
+          "unlockedIconId": "media_17.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/66dd603fb44dea8d6d8dcc6f4b6b3508"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fully upgrade a weapon.",
+          "lockedDisplayName": "Kitted Out",
+          "lockedIconId": "media_4.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/db92ef6036d52de94ce250887c9e22b3",
+          "name": "fully_upgrade_a_weapon",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fully upgraded a weapon.",
+          "unlockedDisplayName": "Kitted Out",
+          "unlockedIconId": "media_4.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/db92ef6036d52de94ce250887c9e22b3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Secret Achievement",
+          "lockedDisplayName": "Et tu?",
+          "lockedIconId": "media_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/947124a50b4ba76cf8d84d586eb57587",
+          "name": "get_betrayed",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Betrayed by a friend.",
+          "unlockedDisplayName": "Et tu?",
+          "unlockedIconId": "media_11.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/64ce25724282c5c529f6655167e68f6d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Get fired.",
+          "lockedDisplayName": "Performance Review",
+          "lockedIconId": "media_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/154e9390e8363e0fab30bb71180d9e7c",
+          "name": "get_fired",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got fired.",
+          "unlockedDisplayName": "Performance Review",
+          "unlockedIconId": "media_24.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/9f5532dfba687faa5ce88a051993006f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the maximum level.",
+          "lockedDisplayName": "Took It to The Limit",
+          "lockedIconId": "media_39.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/f54c6f2f80930c5be2109cb21be6be4f",
+          "name": "hit_max_level",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the maximum level.",
+          "unlockedDisplayName": "Took It to The Limit",
+          "unlockedIconId": "media_39.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/f54c6f2f80930c5be2109cb21be6be4f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Refill the boost bar 3 times in a row with Infinite Boost.",
+          "lockedDisplayName": "Free Refills",
+          "lockedIconId": "media_16.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/06b3ce8e420d8b73e624453da884a804",
+          "name": "infinite_boost_refill",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Refilled the boost bar 3 times in a row with Infinite Boost.",
+          "unlockedDisplayName": "Free Refills",
+          "unlockedIconId": "media_16.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/06b3ce8e420d8b73e624453da884a804"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat a miniboss from each faction.",
+          "lockedDisplayName": "Picking Fights",
+          "lockedIconId": "media_3.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/fa49d0774fd5eae40767d0f84027986f",
+          "name": "kill_each_faction_miniboss",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated a miniboss from each faction.",
+          "unlockedDisplayName": "Picking Fights",
+          "unlockedIconId": "media_3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/fa49d0774fd5eae40767d0f84027986f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill an enemy with a towed object.",
+          "lockedDisplayName": "Wrecking Ball",
+          "lockedIconId": "media_14.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/d4e43246c03f60b1d27c3abd5b1be0c6",
+          "name": "kill_enemy_with_tetherd_object",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed an enemy with a towed object.",
+          "unlockedDisplayName": "Wrecking Ball",
+          "unlockedIconId": "media_14.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/d4e43246c03f60b1d27c3abd5b1be0c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill a tank driver with the Quantum Aperture.",
+          "lockedDisplayName": "Armor Piercing",
+          "lockedIconId": "media_6.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/d739502337b84cc1d3dd4271f05fbb48",
+          "name": "kill_tank_driver_with_rail",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed a tank driver with the Quantum Aperture.",
+          "unlockedDisplayName": "Armor Piercing",
+          "unlockedIconId": "media_6.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/d739502337b84cc1d3dd4271f05fbb48"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Name your criminal empire.",
+          "lockedDisplayName": "Making a Name",
+          "lockedIconId": "media_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/7f5e6379960a57c5aefc7169d08259ff",
+          "name": "name_the_saints",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Named your criminal empire.",
+          "unlockedDisplayName": "Making a Name",
+          "unlockedIconId": "media_25.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/ff12bcd82d5e61521e5bbf569f687d6d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 5 districts in Santo Ileso.",
+          "lockedDisplayName": "Neighborly",
+          "lockedIconId": "media_26.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/1b60fa2cc4a261381659f917b5f43cbf",
+          "name": "one_third_purple",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 5 districts in Santo Ileso.",
+          "unlockedDisplayName": "Neighborly",
+          "unlockedIconId": "media_26.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/1b60fa2cc4a261381659f917b5f43cbf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Own 100 different pieces of clothing.",
+          "lockedDisplayName": "Closet Space",
+          "lockedIconId": "media_46.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/f7a5b6efda29cad25019db27bfe2a047",
+          "name": "own_100_pieces_of_clothing",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Own 100 different pieces of clothing.",
+          "unlockedDisplayName": "Closet Space",
+          "unlockedIconId": "media_46.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/f7a5b6efda29cad25019db27bfe2a047"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Prank a co-op partner.",
+          "lockedDisplayName": "Prankster",
+          "lockedIconId": "media_13.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/ed554428d00cf82b254a4e15ab50dee5",
+          "name": "prank_coop_partner",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pranked a co-op partner.",
+          "unlockedDisplayName": "Prankster",
+          "unlockedIconId": "media_13.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/ed554428d00cf82b254a4e15ab50dee5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy 2 Emotes.",
+          "lockedDisplayName": "Smooth Moves",
+          "lockedIconId": "media_48.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/bb8adbf373b689c86edef4e341a3603c",
+          "name": "purchase_2_emotes",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Bought 2 Emotes.",
+          "unlockedDisplayName": "Smooth Moves",
+          "unlockedIconId": "media_48.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/bb8adbf373b689c86edef4e341a3603c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Perform a quadruple backflip with Super Air Control.",
+          "lockedDisplayName": "A Car Named Simone",
+          "lockedIconId": "media_15.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/a58fe93e8314d91bfca4158137c7464c",
+          "name": "quadruple_backflip",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Performed a quadruple backflip with Super Air Control.",
+          "unlockedDisplayName": "A Car Named Simone",
+          "unlockedIconId": "media_15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/a58fe93e8314d91bfca4158137c7464c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the photo scavenger hunt.",
+          "lockedDisplayName": "Tourist",
+          "lockedIconId": "media_21.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/635a7ca34aea43263f94dbfb59ffaae3",
+          "name": "route_66_attractions",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the photo scavenger hunt.",
+          "unlockedDisplayName": "Tourist",
+          "unlockedIconId": "media_21.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/635a7ca34aea43263f94dbfb59ffaae3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stagger an enemy with a vending machine.",
+          "lockedDisplayName": "Food for Thought",
+          "lockedIconId": "media_2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/f6d9fdef5a445acd4859f369e395e129",
+          "name": "staggered_by_vending_machine",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Staggered an enemy with a vending machine.",
+          "unlockedDisplayName": "Food for Thought",
+          "unlockedIconId": "media_2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/f6d9fdef5a445acd4859f369e395e129"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 10 districts in Santo Ileso.",
+          "lockedDisplayName": "Community Outreach",
+          "lockedIconId": "media_27.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/5d44682fec1865478abc588f823d6e4a",
+          "name": "two_thirds_purple",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 10 districts in Santo Ileso.",
+          "unlockedDisplayName": "Community Outreach",
+          "unlockedIconId": "media_27.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/5d44682fec1865478abc588f823d6e4a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all vehicle special upgrades.",
+          "lockedDisplayName": "Heard You Like Wheels",
+          "lockedIconId": "media_18.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/76a6c3c5f63d33c9bbaefeb1d332ebea",
+          "name": "unlock_all_vehicle_specials",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked all vehicle special upgrades.",
+          "unlockedDisplayName": "Heard You Like Wheels",
+          "unlockedIconId": "media_18.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/76a6c3c5f63d33c9bbaefeb1d332ebea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hit a launched pi\u00f1ata with the Pi\u00f1ata Stick.",
+          "lockedDisplayName": "Fiesta Time",
+          "lockedIconId": "media_8.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/8704317bc0f8c0b783adb22e17293add",
+          "name": "use_pinata_stick_on_pinata_bomb",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hit a launched pi\u00f1ata with the Pi\u00f1ata Stick.",
+          "unlockedDisplayName": "Fiesta Time",
+          "unlockedIconId": "media_8.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/8704317bc0f8c0b783adb22e17293add"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Open the Style app for the first time.",
+          "lockedDisplayName": "To The Nines",
+          "lockedIconId": "media_50.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/ce086671cb5d9a4a04b264decfbc8e47",
+          "name": "use_profile_app",
+          "rarity": {
+            "percent": 49
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Opened the Style app for the first time.",
+          "unlockedDisplayName": "To The Nines",
+          "unlockedIconId": "media_50.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/ce086671cb5d9a4a04b264decfbc8e47"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all 15 districts in Santo Ileso.",
+          "lockedDisplayName": "All Mine",
+          "lockedIconId": "media_28.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/616d3a9192ab221cc99e1edddaa75afe",
+          "name": "whole_map_purple",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed all 15 districts in Santo Ileso.",
+          "unlockedDisplayName": "All Mine",
+          "unlockedIconId": "media_28.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e9b00dcbdbed48278bebb3cfeb08a454/0d23bb77ee2f45b7a571bde68caddb09/icons/616d3a9192ab221cc99e1edddaa75afe"
+        }
+      }
+    ],
+    "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 53,
+    "total_product_xp": 1075
+  },
+  "app_name": "Cormorant",
+  "app_title": "Saints Row",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "Cormorant",
+      "asset_id": "Cormorant",
+      "build_version": "Manor_Wrapper_Update_RC1_CL4735700-230829_0259UTC",
+      "catalog_item_id": "d5326cb42d704158bab2dc1629295838",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567EfKBNWDUcsGDunacE3RkrunD",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2019-08-15T17:29:47.111Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{InstallDir}/sr5/_cloudfolder/saves/SR/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "SaintsRow"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "OwnershipToken": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "0d23bb77ee2f45b7a571bde68caddb09"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Saints Row",
+    "developer": "Plaion",
+    "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2022-06-21T21:00:11.288Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Saints Row - Chicken Ned\u2019s Nuggets DLC",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "d4aea781eea944ad996d733e2bbe3156",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "d4aea781eea944ad996d733e2bbe3156",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-10-04T14:59:01.741Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Saints Row - Chicken Ned\u2019s Nuggets DLC",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2022-06-21T20:57:43.265Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Saints Row - Expansion Pass",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "80217c89a75340db9d14e30b2f7095c1",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "80217c89a75340db9d14e30b2f7095c1",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-10-04T14:59:01.717Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Saints Row - Expansion Pass",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2022-06-21T20:54:00.910Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Saints Row - Idols Anarchy Pack DLC",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "c679b683c49746a8add6226da7e319ee",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "c679b683c49746a8add6226da7e319ee",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-08-18T09:54:30.523Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Saints Row - Idols Anarchy Pack DLC",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2022-06-21T20:54:54.054Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Saints Row - Saints Criminal Customs DLC",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "bb6368e6b10548719ffb061e80475f7e",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "bb6368e6b10548719ffb061e80475f7e",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-08-18T09:54:30.540Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Saints Row - Saints Criminal Customs DLC",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2022-06-21T20:59:10.468Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Saints Row - the Tac Pack DLC",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "917655e108f64595a33f6cc12c4c446a",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "917655e108f64595a33f6cc12c4c446a",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-10-04T14:59:01.727Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Saints Row - the Tac Pack DLC",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2022-06-21T20:55:45.709Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Saints Row - Los Panteros American Muscle Bundle DLC",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "011d70a697e4446eae2834cf65ee8aa3",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "011d70a697e4446eae2834cf65ee8aa3",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-10-04T14:59:01.669Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Saints Row - Los Panteros American Muscle Bundle DLC",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-01-13T15:23:48.605Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Dead Island 2 FREE PACK",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "746c9c7ba29e4a81a14d4f4baf484df4",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "746c9c7ba29e4a81a14d4f4baf484df4",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-04-10T19:42:03.837Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Dead Island 2 FREE PACK",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-01-13T15:29:33.000Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Sunshine Springs Expansion",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "2f305422031746448ee8d9086ac9e1c0",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "2f305422031746448ee8d9086ac9e1c0",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-10-04T14:59:01.686Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Sunshine Springs Expansion",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-01-13T15:40:31.462Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Mr. Poop FREE PACK",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "ffe5a0e0637744868fc547e15a529ad4",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "ffe5a0e0637744868fc547e15a529ad4",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-01-13T15:40:31.462Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Mr. Poop FREE PACK",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-01-13T15:42:40.026Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Boot Hill Expansion",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "ad43e78021924d3bb318e2979abfa008",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "ad43e78021924d3bb318e2979abfa008",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-10-04T14:59:01.734Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Boot Hill Expansion",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-01-13T15:44:35.191Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Dustfaire Expansion",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "6883a612ce594b9eb8e6b059e7d7dab0",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "6883a612ce594b9eb8e6b059e7d7dab0",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-10-04T14:59:01.701Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Dustfaire Expansion",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-10-11T08:50:34.744Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          }
+        },
+        "description": "Hexy Halloween Cosmetic Pack",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "8c2e74c66f2446b294eaf3640dd63140",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "8c2e74c66f2446b294eaf3640dd63140",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-10-25T14:25:19.233Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Hexy Halloween Cosmetic Pack",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2023-10-11T08:50:34.677Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "Hexy Halloween Cosmetic Pack audience",
+        "developer": "Plaion",
+        "developerId": "o-jskfz28ywm2l56px6h9rlxplaysrtl",
+        "endOfSupport": false,
+        "entitlementName": "c4482190ec754f0dac85bef201363118",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "c4482190ec754f0dac85bef201363118",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2023-11-01T15:50:36.139Z",
+        "mainGameItem": {
+          "id": "d5326cb42d704158bab2dc1629295838",
+          "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d5326cb42d704158bab2dc1629295838",
+            "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Hexy Halloween Cosmetic Pack audience",
+        "unsearchable": true
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "d5326cb42d704158bab2dc1629295838",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "d5326cb42d704158bab2dc1629295838",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "1ba560d3f228fe5c7341777a6ac9abb7",
+        "size": 850816,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-08-06T22:54:51.096Z",
+        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_SaintsRow_DeepSilverVolition_S1_2560x1440-1ba560d3f228fe5c7341777a6ac9abb7",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "d95f6c911a764ad44302f021a3174a24",
+        "size": 393777,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-08-06T22:54:47.436Z",
+        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_SaintsRow_DeepSilverVolition_S2_1200x1600-d95f6c911a764ad44302f021a3174a24",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2024-02-02T14:30:51.118Z",
+    "mainGameItemList": [],
+    "namespace": "0d23bb77ee2f45b7a571bde68caddb09",
+    "releaseInfo": [
+      {
+        "appId": "Cormorant",
+        "dateAdded": "2019-08-20T00:00:00.000Z",
+        "id": "2451ba642f5c492b8359285babaa151d",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "status": "ACTIVE",
+    "title": "Saints Row",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

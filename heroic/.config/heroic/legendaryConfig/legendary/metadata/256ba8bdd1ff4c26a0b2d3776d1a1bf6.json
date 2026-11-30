@@ -1,0 +1,1581 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "4hj6d86",
+        "isBase": true,
+        "totalAchievements": 27,
+        "totalXP": 1000
+      },
+      {
+        "achievementSetId": "6j5ggkc",
+        "isBase": false,
+        "totalAchievements": 20,
+        "totalXP": 750
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-27_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/c3e77bf438556e91eb7383485b550e49",
+          "name": "ALL_TROPHIES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Collect all trophies",
+          "unlockedDisplayName": "It's over, Jacob!",
+          "unlockedIconId": "PSN_Achievement-27_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/947f64bb0efc106e1cd53533ef0926e3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Purchase all weapons and upgrades",
+          "lockedDisplayName": "Armed to the Teeth",
+          "lockedIconId": "PSN_Achievement-ArmedToTheTeeth_256X256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/963fd2f6ecbea0cbe6eeb51f3f74436a",
+          "name": "ALL_WEAPONS_AND_UPGRADES",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase all weapons and upgrades",
+          "unlockedDisplayName": "Armed to the Teeth",
+          "unlockedIconId": "PSN_Achievement-ArmedToTheTeeth_256X256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/cde8b1c45a263669599eeb683b7f317b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stab five blind enemies in the back",
+          "lockedDisplayName": "Giving Back",
+          "lockedIconId": "PSN_Achievement-12_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/60e5136baa3502d7a97db6c59bac3bdc",
+          "name": "BACKSTAB_BLIND",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stab five blind enemies in the back",
+          "unlockedDisplayName": "Giving Back",
+          "unlockedIconId": "PSN_Achievement-12_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/5b830b376afd8f9933842d4e57788ef3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-2_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/864a2ca2ae9767d7ae541798bcfad93d",
+          "name": "BUY_ALL_WEAPONS",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Fully Upgrade One Weapon",
+          "unlockedDisplayName": "You Need a Gun",
+          "unlockedIconId": "PSN_Achievement-2_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/67768b642063877d3aa8f4980ee1d8cb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Destroy all Hammer Crates on the Factory Floor",
+          "lockedDisplayName": "Don't Let It Mellow",
+          "lockedIconId": "PSN_Achievement-47_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/fe4d272ad0138c7d2eb3364500a4f00e",
+          "name": "DESTROY_FACTORY_CRATES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroy all Hammer Crates on the Factory Floor",
+          "unlockedDisplayName": "Don't Let It Mellow",
+          "unlockedIconId": "PSN_Achievement-47_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/905efa38c90dbaf42759dfc5228aa328"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-15_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/c1a2f07086cc6089a9395d6ba90f4f49",
+          "name": "DISARM_ENEMY",
+          "rarity": {
+            "percent": 74
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use melee or ranged weapons to take both arms off a living enemy",
+          "unlockedDisplayName": "Flesh Wound",
+          "unlockedIconId": "PSN_Achievement-15_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/a9e843ac4f70e9c5eb960bf7f22bd542"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Dismember 100 limbs in Riot Mode",
+          "lockedDisplayName": "I am the Danger",
+          "lockedIconId": "PSN_Achievement-IAmTheDanger_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/3f401826b03dec95b51a9ce009e8c7ff",
+          "name": "DISMEMBER_100",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Dismember 100 limbs in Riot Mode",
+          "unlockedDisplayName": "I am the Danger",
+          "unlockedIconId": "PSN_Achievement-IAmTheDanger__256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/7b5b108f92a17c8a3fe77e4e99803594"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-4_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/da07d0a344c2eb44609a814a3324b8c9",
+          "name": "FIND_ALL_BIOS",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Harvest and read all implant bios",
+          "unlockedDisplayName": "Grim Reaper",
+          "unlockedIconId": "PSN_Achievement-4_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/3afe5b9ecbed9058f51bd312bae64845"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Find all 8 Protocol Data Drives",
+          "lockedDisplayName": "Information Overload",
+          "lockedIconId": "PSN_Achievement-42_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/056a4f4fab8bdf3dde71b3f7a85a246a",
+          "name": "FIND_ALL_DATA_DRIVES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find all 8 Protocol Data Drives",
+          "unlockedDisplayName": "Information Overload",
+          "unlockedIconId": "PSN_Achievement-42_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/f9c4928bf3ba6d00cd199682163ec11d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Locate the Escape Pod",
+          "lockedDisplayName": "This Isn't About Escape",
+          "lockedIconId": "PSN_Achievement-44_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/c172b0bde5d0dc2d9181aae5229224de",
+          "name": "FIND_ESCAPE_POD",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Locate the Escape Pod",
+          "unlockedDisplayName": "This Isn't About Escape",
+          "unlockedIconId": "PSN_Achievement-44_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/95ea44a378908cc3c7b8eb266a1e7367"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish Game in Contagion Mode",
+          "lockedDisplayName": "Glutton for Punishment",
+          "lockedIconId": "PSN_Achievement-GluttonForPunishment_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/7875ba746e9bd8ca9cec8d0551b26f58",
+          "name": "FINISH_CONTAGION",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Finish Game in Contagion Mode",
+          "unlockedDisplayName": "Glutton for Punishment",
+          "unlockedIconId": "PSN_Achievement-GluttonForPunishment_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/10ed220cf5a654ddca653d69524f6ac7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish Game in Contagion Mode Without Dying",
+          "lockedDisplayName": "You Belong Here",
+          "lockedIconId": "PSN_Achievement-YouBelongHere_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/813e9131714e4b1965d9b40622b70d53",
+          "name": "FINISH_CONTAGION_NO_DEATH",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Finish Game in Contagion Mode Without Dying",
+          "unlockedDisplayName": "You Belong Here",
+          "unlockedIconId": "PSN_Achievement-YouBelongHere_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/6493ad3a30bdc6102a391ff3a0beaeb3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish Final Transmission",
+          "lockedDisplayName": "One Last Job",
+          "lockedIconId": "PSN_Achievement-41_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/519d08360f92bbc616540a79ff58ef32",
+          "name": "FINISH_DLC4",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Finish Final Transmission",
+          "unlockedDisplayName": "One Last Job",
+          "unlockedIconId": "PSN_Achievement-41_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/0c484d1e2f693d39bd524a79d1f31431"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-3_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/9fc39f2b75bcdea5af510d11bc623d0a",
+          "name": "FINISH_GAME",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Beat the game on any difficulty",
+          "unlockedDisplayName": "I Do Belong Here",
+          "unlockedIconId": "PSN_Achievement-1_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/f48484e8c820d6fdc742c0c0b873a474"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-3_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/9fc39f2b75bcdea5af510d11bc623d0a",
+          "name": "FINISH_GAME_HARD",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Beat the game on Maximum Security difficulty",
+          "unlockedDisplayName": "The Protocol is About Life",
+          "unlockedIconId": "PSN_Achievement-3_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/d11d8225cd707e4b381e361e17eb8493"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish Game in Hardcore Mode",
+          "lockedDisplayName": "Recidivist",
+          "lockedIconId": "PSN_Achievement-HC_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/392da8b874d81849fa96a41df84fb2a6",
+          "name": "FINISH_GAME_HARDCORE",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish Game in Hardcore Mode",
+          "unlockedDisplayName": "Recidivist",
+          "unlockedIconId": "PSN_Achievement-HC_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/41fa8b0c1b7fa090111a1cf9697aa7ee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish Game in Hardcore Mode NG+",
+          "lockedDisplayName": "Lifer",
+          "lockedIconId": "PSN_Achievement-HCPlus_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/ce8366140261d4c3b8dbe5d598dc9f84",
+          "name": "FINISH_GAME_HARDCORE_PLUS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish Game in Hardcore Mode NG+",
+          "unlockedDisplayName": "Lifer",
+          "unlockedIconId": "PSN_Achievement-HCPlus_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/0a6aa68792e614bdfded36c3183d61d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Finish New Game Plus Mode",
+          "lockedDisplayName": "Parole Denied",
+          "lockedIconId": "PSN_Achievement-NGPlus_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/32ec7f06f9cf63eada32e5e029995f22",
+          "name": "FINISH_NEW_GAME_PLUS",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish New Game Plus Mode",
+          "unlockedDisplayName": "Parole Denied",
+          "unlockedIconId": "PSN_Achievement-NGPlus_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/58458db0f37169916e70c01fadd27146"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete Riot Mode for the first time",
+          "lockedDisplayName": "Instigator",
+          "lockedIconId": "PSN_Achievement-Instigator_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/9cc21859e7eac084fec0b874908685b2",
+          "name": "FINISH_RIOT_MODE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Riot Mode for the first time",
+          "unlockedDisplayName": "Instigator",
+          "unlockedIconId": "PSN_Achievement-Instigator__256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/f1b6edc3d98ba51707119dbe0fc03e9c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Complete Wave 50",
+          "lockedDisplayName": "Big Game Hunter",
+          "lockedIconId": "PSN_Achievement-BigGameHunter_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/a7d44699160217c51d5c132bc571c195",
+          "name": "FINISH_WAVE_50",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete Wave 50",
+          "unlockedDisplayName": "Big Game Hunter",
+          "unlockedIconId": "PSN_Achievement-BigGameHunter__256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/09abbf3b76afa2a147bf5505ef2f9cd9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-6_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/cc0f646f24c760fe745f354708c68a54",
+          "name": "GRP_25_ENEMIES",
+          "rarity": {
+            "percent": 41
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Grab twenty-five enemies with the GRP",
+          "unlockedDisplayName": "Get a Grip",
+          "unlockedIconId": "PSN_Achievement-6_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/7ee04edcb63ab098c6e6ac7f2e897563"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-9_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/294717f0d4c7cf4e0711b049ff4689cc",
+          "name": "GRP_MELEE_KILL",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Kill an enemy via GRP and a melee combo",
+          "unlockedDisplayName": "In Striking Distance",
+          "unlockedIconId": "PSN_Achievement-9_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/07a20e1bd4370c2835bbbbdd587cd7fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-8_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/eadba0f5cbf655be2155fb7ae283fb5c",
+          "name": "KILL_2HEAD",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Take down the two-head",
+          "unlockedDisplayName": "Two Heads Are Better Than One",
+          "unlockedIconId": "PSN_Achievement-8_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/4440596b96c7a5173c9a6c92f5e3de84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Kill a Two-Head with a Hazard",
+          "lockedDisplayName": "Bear Trap",
+          "lockedIconId": "PSN_Achievement-BearTrap__256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/988c7d295482d21083175d20cddb2938",
+          "name": "KILL_2HEAD_HAZARD",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill a Two-Head with a Hazard",
+          "unlockedDisplayName": "Bear Trap",
+          "unlockedIconId": "PSN_Achievement-BearTrap__256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/59c4519fb7ac7c42fc4ea803a386e8b6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Killed your first Biobot!",
+          "lockedDisplayName": "Keep Fighting",
+          "lockedIconId": "PSN_Achievement-45_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/fe973caae9e7de5f6492316e6966a90a",
+          "name": "KILL_BIOBOT",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed your first Biobot!",
+          "unlockedDisplayName": "Keep Fighting",
+          "unlockedIconId": "PSN_Achievement-45_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/f2d9934997223ef0b215dc830c6062a2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-16_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/ddb11268dd2583a68d11d593e90357e6",
+          "name": "KILL_MANY_WITH_HAZARD",
+          "rarity": {
+            "percent": 50
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill ten enemies with environmental hazards",
+          "unlockedDisplayName": "Chew 'Em Up",
+          "unlockedIconId": "PSN_Achievement-16_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/dafb604f07eded4bc51ac1b94dc39504"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-7_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/b7137ce5752a54350171582a21409b81",
+          "name": "KILL_ROBOT",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Take down a security robot",
+          "unlockedDisplayName": "Terminated",
+          "unlockedIconId": "PSN_Achievement-7_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/ff1467c7a23a79365e098647528b2cea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-17_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/de9947297f316b077652b5f25cf5ae88",
+          "name": "KILL_WITH_GRP_HAZARD",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use GRP to kill an enemy by throwing them into an environmental hazard",
+          "unlockedDisplayName": "Workplace Hazard",
+          "unlockedIconId": "PSN_Achievement-17_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/967187e9e97c1291b434ba3fc850c2a1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Obtain the Kinetic Hammer",
+          "lockedDisplayName": "It's Time",
+          "lockedIconId": "PSN_Achievement-46_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/781287f3d2b88a55686f2a5b14adf46e",
+          "name": "KINETIC_HAMMER",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Obtain the Kinetic Hammer",
+          "unlockedDisplayName": "It's Time",
+          "unlockedIconId": "PSN_Achievement-46_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/98a7230bfcaf0dc009f402d7939fc0a0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Solve any Security Lock System in less than 7 seconds",
+          "lockedDisplayName": "Quick Pick",
+          "lockedIconId": "PSN_Achievement-43_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/d163ce6b24e22e21ba46bf56599681e8",
+          "name": "LOCK_UNDER_7SEC",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Solve any Security Lock System in less than 7 seconds",
+          "unlockedDisplayName": "Quick Pick",
+          "unlockedIconId": "PSN_Achievement-43_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/74181a26cc2804154a8a26d64d4735d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Survive five consecutive waves without spending any Credits",
+          "lockedDisplayName": "Hoard Mode",
+          "lockedIconId": "PSN_Achievement-HordeMode_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/a6990bd2d75822fe1cf95ce07cce74b8",
+          "name": "NOSPEND_2ROUNDS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive five consecutive waves without spending any Credits",
+          "unlockedDisplayName": "Hoard Mode",
+          "unlockedIconId": "PSN_Achievement-HordeMode__256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/dffd5f99a73128420eb169c2418110e0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-5_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/d948e8882032afa79ded14916ec303c5",
+          "name": "PERFECT_DODGE_GRUNT",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Uncover the mystery of Kallipolis",
+          "unlockedDisplayName": "The Commonality",
+          "unlockedIconId": "PSN_Achievement-5_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/9b7c629c53dad9a25dba7de8c990535b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-14_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/79aac9267895c52a4ce13468816b326c",
+          "name": "PERFECT_DODGE_MULTIPLE",
+          "rarity": {
+            "percent": 39
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Perfect dodge five times",
+          "unlockedDisplayName": "Float Like A Butterfly",
+          "unlockedIconId": "PSN_Achievement-14_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/7c48d93da8c7f58ec22d2a6477276a37"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Print a weapon upgrade",
+          "lockedDisplayName": "Reforged",
+          "lockedIconId": "PSN_Achievement-11_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/c23a211b0f253dbecba152d7bc1f8555",
+          "name": "PRINT_UPGRADE",
+          "rarity": {
+            "percent": 42
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Print a weapon upgrade",
+          "unlockedDisplayName": "Reforged",
+          "unlockedIconId": "PSN_Achievement-11_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/c7b12ee391fe6092263462eeb7d759f2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Print a weapon for the first time",
+          "lockedDisplayName": "Paper Jams",
+          "lockedIconId": "PSN_Achievement-10_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/25d9e875b601e20a7a694daeb7e2ad26",
+          "name": "PRINT_WEAPON",
+          "rarity": {
+            "percent": 51
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Print a weapon for the first time",
+          "unlockedDisplayName": "Paper Jams",
+          "unlockedIconId": "PSN_Achievement-10_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/8507855035e1311121a8124d1ff47de9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Use the Power-up 10 times",
+          "lockedDisplayName": "Subject Alpha",
+          "lockedIconId": "PSN_Achievement-Catch_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/de75c992c8f2df999101d0e2ea7171cd",
+          "name": "RIOT_10_POWERUPS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use the Power-up 10 times",
+          "unlockedDisplayName": "Subject Alpha",
+          "unlockedIconId": "PSN_Achievement-Catch_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/ccdc6acde1a9913b33ea715c7f08337d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-13_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/bbc2246548cd8869892cc73e3210ab86",
+          "name": "SHARE_PHOTO",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take a photo using photo mode",
+          "unlockedDisplayName": "Mugshot",
+          "unlockedIconId": "PSN_Achievement-13_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/90528a68a4732baf8b66da481092f8cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Spend 20,000 Credits",
+          "lockedDisplayName": "Big Spender",
+          "lockedIconId": "PSN_Achievement-BigSpender__256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/a9750e0c7b2c03dc106fb0237adede5a",
+          "name": "SPEND_20000",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend 20,000 Credits",
+          "unlockedDisplayName": "Big Spender",
+          "unlockedIconId": "PSN_Achievement-BigSpender__256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/d1cabda78c67e8a9fd138f8269b15d2f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-18_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/ad47f26078b342533d4205b7a2d718f1",
+          "name": "STORY_COLDOPEN",
+          "rarity": {
+            "percent": 83
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find the Outer Way boarding craft",
+          "unlockedDisplayName": "The Outer Way",
+          "unlockedIconId": "PSN_Achievement-18_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/1c434d7b10bd31864976ac51ea302efe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-20_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/041511e1c2442cab4fc57e40dc332ccb",
+          "name": "STORY_ESCAPE",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activate the SHU",
+          "unlockedDisplayName": "If the SHU Fits...",
+          "unlockedIconId": "PSN_Achievement-20_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/afbcefb9169739b2905946ba0ace75bd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-21_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/3c096b226e5dfa76cc2b3169c930cf63",
+          "name": "STORY_HABITAT",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive the pipeslide",
+          "unlockedDisplayName": "Without A Paddle",
+          "unlockedIconId": "PSN_Achievement-21_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/327ad55524b80d373cb7173a6c201b02"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-23_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/5ae6d55bfb7c261c0fbc96f4f7d5df51",
+          "name": "STORY_HANGAR",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the Hangar flight deck",
+          "unlockedDisplayName": "In the Pipe, Five by Five",
+          "unlockedIconId": "PSN_Achievement-23_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/2746be5df443c7c58dc10ef195d18de5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-25_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/0dfe6d44b5c9e62e6351d9ccf3e1a43f",
+          "name": "STORY_MINETOWN",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find the source",
+          "unlockedDisplayName": "What Lies Beneath",
+          "unlockedIconId": "PSN_Achievement-25_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/89953369ebdf0635b5a083e83edce3f8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-19_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/ef6828cd592ae55e58511ffc45565264",
+          "name": "STORY_OUTBREAK",
+          "rarity": {
+            "percent": 77
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Elias gives Jacob a shiv",
+          "unlockedDisplayName": "Desperate Times",
+          "unlockedIconId": "PSN_Achievement-19_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/5ef15f2febd1301df3e76ca6c25d3ab4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-22_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/d2034806646e5f71bfdf9839d525579a",
+          "name": "STORY_SNOWCAT",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Return to the crashed ship",
+          "unlockedDisplayName": "Crash Site",
+          "unlockedIconId": "PSN_Achievement-22_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/f4ba0782891d569dbd687c384f14faf9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-26_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/9695d42995247632af1791f6b8462cb8",
+          "name": "STORY_TOWER",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get thrown back into original cell",
+          "unlockedDisplayName": "Full Circle",
+          "unlockedIconId": "PSN_Achievement-26_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/01c6854b90900c061334dbfa8dd01cc6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "PSN_Achievement-24_256x256_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/a7baa2e2a4de9e1857a8134f360f9008",
+          "name": "STORY_TUNNELS",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Restore power to the old facility",
+          "unlockedDisplayName": "Power Up",
+          "unlockedIconId": "PSN_Achievement-24_256x256_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/cc1afd157b8f408bb1a0591c67127808/6b0541b5d9aa476cbf407643ab3b1d7d/icons/4a2117d6c18fa7b6aefe2a786b52a24b"
+        }
+      }
+    ],
+    "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 47,
+    "total_product_xp": 1750
+  },
+  "app_name": "256ba8bdd1ff4c26a0b2d3776d1a1bf6",
+  "app_title": "The Callisto Protocol",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "256ba8bdd1ff4c26a0b2d3776d1a1bf6",
+      "asset_id": "256ba8bdd1ff4c26a0b2d3776d1a1bf6",
+      "build_version": "1.16.0.0-1.71290.0.712379",
+      "catalog_item_id": "96571224db9a4dae8414e06050230e51",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi45676kGYTPltFdXifmdk0NyaJQB4",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-06-08T18:10:36.854Z",
+    "customAttributes": {
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "TheCallistoProtocol"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "OwnershipToken": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "6b0541b5d9aa476cbf407643ab3b1d7d"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "The Callisto Protocol",
+    "developer": "KRAFTON, Inc.",
+    "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2022-10-27T20:13:01.588Z",
+        "customAttributes": {},
+        "description": "Season Pass Audience",
+        "developer": "KRAFTON, Inc.",
+        "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+        "endOfSupport": false,
+        "entitlementName": "fa0b16cf0c4c43259f703fa9dc356f5e",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "fa0b16cf0c4c43259f703fa9dc356f5e",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2023-12-20T23:59:37.053Z",
+        "mainGameItem": {
+          "id": "96571224db9a4dae8414e06050230e51",
+          "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "96571224db9a4dae8414e06050230e51",
+            "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Season Pass Audience",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2022-10-27T20:08:31.898Z",
+        "customAttributes": {},
+        "description": "Outer Way Skin Audience",
+        "developer": "KRAFTON, Inc.",
+        "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+        "endOfSupport": false,
+        "entitlementName": "cff9a9f20d1044f3b848a6a588a74572",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "cff9a9f20d1044f3b848a6a588a74572",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2023-12-20T23:59:36.888Z",
+        "mainGameItem": {
+          "id": "96571224db9a4dae8414e06050230e51",
+          "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "96571224db9a4dae8414e06050230e51",
+            "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Outer Way Skin Audience",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2022-10-27T20:09:56.934Z",
+        "customAttributes": {},
+        "description": "DLC 2 Bundle Audience",
+        "developer": "KRAFTON, Inc.",
+        "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+        "endOfSupport": false,
+        "entitlementName": "2b300c75007b48e1b35674302fd2e72f",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "2b300c75007b48e1b35674302fd2e72f",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2023-12-20T23:59:36.873Z",
+        "mainGameItem": {
+          "id": "96571224db9a4dae8414e06050230e51",
+          "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "96571224db9a4dae8414e06050230e51",
+            "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "DLC 2 Bundle Audience",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2022-10-27T20:11:53.728Z",
+        "customAttributes": {},
+        "description": "Riot Bundle Audience",
+        "developer": "KRAFTON, Inc.",
+        "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+        "endOfSupport": false,
+        "entitlementName": "f87633f6793e4025a45d4c9b49cc32f0",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "f87633f6793e4025a45d4c9b49cc32f0",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2023-12-20T23:59:36.892Z",
+        "mainGameItem": {
+          "id": "96571224db9a4dae8414e06050230e51",
+          "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "96571224db9a4dae8414e06050230e51",
+            "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Riot Bundle Audience",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2022-10-27T20:12:44.644Z",
+        "customAttributes": {},
+        "description": "Story DLC Bundle Audience",
+        "developer": "KRAFTON, Inc.",
+        "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+        "endOfSupport": false,
+        "entitlementName": "66e0de9a4e224a52b2f0a83cf72ac88f",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "66e0de9a4e224a52b2f0a83cf72ac88f",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2023-12-20T23:59:36.880Z",
+        "mainGameItem": {
+          "id": "96571224db9a4dae8414e06050230e51",
+          "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "96571224db9a4dae8414e06050230e51",
+            "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Story DLC Bundle Audience",
+        "unsearchable": true
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "96571224db9a4dae8414e06050230e51",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "96571224db9a4dae8414e06050230e51",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "b99bb2275f932ed9beedefff5ced3baa",
+        "size": 1048150,
+        "type": "DieselGameBox",
+        "uploadedDate": "2022-06-10T21:00:05.827Z",
+        "url": "https://cdn1.epicgames.com/item/6b0541b5d9aa476cbf407643ab3b1d7d/EGS_TheCallistoProtocol_StrikingDistanceStudios_S1_2560x1440-b99bb2275f932ed9beedefff5ced3baa",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "1e31eacc92833279f5b7a8d07cd3826c",
+        "size": 1045299,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-06-10T21:00:10.152Z",
+        "url": "https://cdn1.epicgames.com/item/6b0541b5d9aa476cbf407643ab3b1d7d/EGS_TheCallistoProtocol_StrikingDistanceStudios_S2_1200x1600-1e31eacc92833279f5b7a8d07cd3826c",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2023-06-26T18:16:36.085Z",
+    "mainGameItemList": [],
+    "namespace": "6b0541b5d9aa476cbf407643ab3b1d7d",
+    "releaseInfo": [
+      {
+        "appId": "256ba8bdd1ff4c26a0b2d3776d1a1bf6",
+        "id": "b84f45f0e9794e54bea17af60d9c5e23",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "The Callisto Protocol",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

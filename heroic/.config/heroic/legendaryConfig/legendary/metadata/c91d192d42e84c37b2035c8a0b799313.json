@@ -1,0 +1,1304 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "75343h6",
+        "isBase": true,
+        "totalAchievements": 46,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "View Credits.",
+          "lockedDisplayName": "Thanks For Playing",
+          "lockedIconId": "thanks_for_play_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/efed253709c79216595abf0aa718eb3f",
+          "name": "Achi_11001",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "View Credits.",
+          "unlockedDisplayName": "Thanks For Playing",
+          "unlockedIconId": "thanks_for_play.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/aa1417dbf6a6d47777f4c2cd3491c51e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use \"Shielder\" to complete the game.",
+          "lockedDisplayName": "Shield Master",
+          "lockedIconId": "ship_shield_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/97392f8e471b918a138f99afec04ac62",
+          "name": "Achi_12001",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use \"Shielder\" to complete the game.",
+          "unlockedDisplayName": "Shield Master",
+          "unlockedIconId": "ship_shield.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/4b17de546729335500472c947e564e3e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use \u201cSpacewalker\" to complete the game.",
+          "lockedDisplayName": "Space Master",
+          "lockedIconId": "ship_space_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/6336af946d8e9caadc91aa8ec85d2760",
+          "name": "Achi_12002",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use \u201cSpacewalker\" to complete the game.",
+          "unlockedDisplayName": "Space Master",
+          "unlockedIconId": "ship_space.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/42d1a8602d8d2e897abe74d4a6044dd0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use \"Spectra\" to complete the game.",
+          "lockedDisplayName": "Color Master",
+          "lockedIconId": "ship_spectrum_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/2b008dd44d4a5b13b56a08542bffc515",
+          "name": "Achi_12003",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use \"Spectra\" to complete the game.",
+          "unlockedDisplayName": "Color Master",
+          "unlockedIconId": "ship_spectrum.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/fb31151c77bd4bc60174157e17a7db35"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use 5 different pilots to complete the game.",
+          "lockedDisplayName": "Rookie",
+          "lockedIconId": "polit_5_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/8061731c4d967f9895cd91ff00a2cb7d",
+          "name": "Achi_13001",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use 5 different pilots to complete the game.",
+          "unlockedDisplayName": "Rookie",
+          "unlockedIconId": "polit_5.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/7d82eba5d84e935dae7a0e6924403f5a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use 15 different pilots to complete the game.",
+          "lockedDisplayName": "Junior",
+          "lockedIconId": "polit_15_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/0f8170f1d8b163b59507f74d3d5a9891",
+          "name": "Achi_13002",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use 15 different pilots to complete the game.",
+          "unlockedDisplayName": "Junior",
+          "unlockedIconId": "polit_15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/44ee2d0eb41448dd5fa20d27224b6ad9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use 25 different pilots to complete the game.",
+          "lockedDisplayName": "Expert",
+          "lockedIconId": "polit_25_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/21ace113b30bcce81b00f8661e57aacd",
+          "name": "Achi_13003",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use 25 different pilots to complete the game.",
+          "unlockedDisplayName": "Expert",
+          "unlockedIconId": "polit_25.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/3cf6e8fda866a9214aa570960cbfe24d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game with only Common Units equipped.",
+          "lockedDisplayName": "A Common Day",
+          "lockedIconId": "common_unit_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/176fa7b1beacf8d6c27538b43fa7f011",
+          "name": "Achi_13004",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game with only Common Units equipped.",
+          "unlockedDisplayName": "A Common Day",
+          "unlockedIconId": "common_unit.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/59f0a78aa0845d102034f3303f234a1c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game with only Attack Units equipped.",
+          "lockedDisplayName": "Berserker",
+          "lockedIconId": "all_attack_unit_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/c7f2c597c6167c5dde7390a55f5b1830",
+          "name": "Achi_13005",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game with only Attack Units equipped.",
+          "unlockedDisplayName": "Berserker",
+          "unlockedIconId": "all_attack_unit.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/d9a6f838e9735a1c7f05e32ac1b31c71"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Dongdong, Dumpling, Gingin, and Coffee to complete the game.",
+          "lockedDisplayName": "Developer Team !Use Dongdong",
+          "lockedIconId": "mathtide_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/b52224fd2b7d1f2ab9c72f23cd409862",
+          "name": "Achi_13006",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Dongdong, Dumpling, Gingin, and Coffee to complete the game.",
+          "unlockedDisplayName": "Developer Team",
+          "unlockedIconId": "mathtide.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/65d0028583ab6a6ea9a09cff42675046"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game without using Temporary retreat.",
+          "lockedDisplayName": "Unstoppable",
+          "lockedIconId": "no_retreat_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/0ce0b351fbc85b9819ff25eebb63e92d",
+          "name": "Achi_13007",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game without using Temporary retreat.",
+          "unlockedDisplayName": "Unstoppable",
+          "unlockedIconId": "no_retreat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/c2755d73658e784115ee104d452dab6f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game within 20 minutes.",
+          "lockedDisplayName": "In a Hurry",
+          "lockedIconId": "short_time_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/7c16394482c6cf419dda9de4fdea355f",
+          "name": "Achi_13008",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game within 20 minutes.",
+          "unlockedDisplayName": "In a Hurry",
+          "unlockedIconId": "short_time.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/f6917a4f3f58fb9b3ee0c3fc5af50bef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game with 1 HP left.",
+          "lockedDisplayName": "Thrilling Adventure",
+          "lockedIconId": "hp_1_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/01461a07c08e6d3a24b589a549464025",
+          "name": "Achi_13009",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game with 1 HP left.",
+          "unlockedDisplayName": "Thrilling Adventure",
+          "unlockedIconId": "hp_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/8400105add4c9b9fdb754859c70b8c47"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game in Difficulty Level 8.",
+          "lockedDisplayName": "Advanced VIII",
+          "lockedIconId": "advance_8_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/92af292952385b3345bc8f9c2298a748",
+          "name": "Achi_13010",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game in Difficulty Level 8.",
+          "unlockedDisplayName": "Advanced VIII",
+          "unlockedIconId": "advance_8.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/98467303910a9bdd33096b8a12b7a1c4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game in Difficulty Level 9.",
+          "lockedDisplayName": "Advanced IX",
+          "lockedIconId": "advance_9_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/91f3f6fb324cf727e676a9955aa664ac",
+          "name": "Achi_13011",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game in Difficulty Level 9.",
+          "unlockedDisplayName": "Advanced IX",
+          "unlockedIconId": "advance_9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/7b63be6b01a5bbfc8e10d551378c0248"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Boss Battles.",
+          "lockedDisplayName": "Invincible",
+          "lockedIconId": "legend_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/276a32122170987b39f8f5208fda25f0",
+          "name": "Achi_14001",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Boss Battles.",
+          "unlockedDisplayName": "Invincible",
+          "unlockedIconId": "legend.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/ba156fda374ddaf9cb97277954803d22"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reroll pilots for 100 times.",
+          "lockedDisplayName": "Dice Master",
+          "lockedIconId": "dice_master_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/461970a39759b523e350a2d1ce407fce",
+          "name": "Achi_15001",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reroll pilots for 100 times.",
+          "unlockedDisplayName": "Dice Master",
+          "unlockedIconId": "dice_master.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/5be4667dd314812f79e02d58ec6d2e7e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat \"Moon Shadow\".",
+          "lockedDisplayName": "Best Rookie",
+          "lockedIconId": "boss_moon_shadow_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/6da956bf1c86ba56fb8932eb059e6532",
+          "name": "Achi_16001",
+          "rarity": {
+            "percent": 65
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat \"Moon Shadow\".",
+          "unlockedDisplayName": "Best Rookie",
+          "unlockedIconId": "boss_moon_shadow.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/c8dacc6068c256951277ec714d337c1b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat \"Order\".",
+          "lockedDisplayName": "I Call the Shots!",
+          "lockedIconId": "boss_order_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/bfbdc72eec69ec3f77b5777f3df9756d",
+          "name": "Achi_16002",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat \"Order\".",
+          "unlockedDisplayName": "I Call the Shots!",
+          "unlockedIconId": "boss_order.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/0563935090dfe1cc60f5390898f74f2c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat \"Cicada Wing\".",
+          "lockedDisplayName": "Actuary!",
+          "lockedIconId": "boss_cicada_wing_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/fbe9f55613e6d80458b356c9ce96817b",
+          "name": "Achi_16003",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat \"Cicada Wing\".",
+          "unlockedDisplayName": "Actuary!",
+          "unlockedIconId": "boss_cicada_wing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/69c295e9cb4f1ff5bbe5c400ab19db0b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat \"Destructor\".",
+          "lockedDisplayName": "My Unit!",
+          "lockedIconId": "boss_destroyer_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/ab2e7c1fb8f523fb715bf66a96778bfe",
+          "name": "Achi_16004",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat \"Destructor\".",
+          "unlockedDisplayName": "My Unit!",
+          "unlockedIconId": "boss_destroyer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/331da4fd7f2329f9b189bddebafe68c4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat \"X-Bird\".",
+          "lockedDisplayName": "Artifact Ineffective!",
+          "lockedIconId": "boss_X_bird_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/2c29e0ce5b3473ec1ec6e21915a4391b",
+          "name": "Achi_16005",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat \"X-Bird\".",
+          "unlockedDisplayName": "Artifact Ineffective!",
+          "unlockedIconId": "boss_X_bird.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/a2dcc135685df02944af7c1d6d4531b1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat \"Apocalypse\".",
+          "lockedDisplayName": "Beat the Scriptwriter!",
+          "lockedIconId": "boss_apocalypse_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/75ed50621e6170ab911f6088a572a091",
+          "name": "Achi_16006",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat \"Apocalypse\".",
+          "unlockedDisplayName": "Beat the Scriptwriter!",
+          "unlockedIconId": "boss_apocalypse.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/52d73f3764d01d09cb52e1c170334fb8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the final boss in the 1st turn.",
+          "lockedDisplayName": "Easy Game",
+          "lockedIconId": "easy_game_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/66e1878681b76af86f59c6b319daebfb",
+          "name": "Achi_16007",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the final boss in the 1st turn.",
+          "unlockedDisplayName": "Easy Game",
+          "unlockedIconId": "easy_game.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/abc04defcad91bef6812e90a68e45602"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat \"Tombs\".",
+          "lockedDisplayName": "Death of the Dead!",
+          "lockedIconId": "boss_tomb_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/0b593e5ffd4fc61f6dbcdf9e1fd444cc",
+          "name": "Achi_16008",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat \"Tombs\".",
+          "unlockedDisplayName": "Death of the Dead!",
+          "unlockedIconId": "boss_tomb.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/cf39b64d4befe203289df458fefe25f2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat \"Endbringer\".",
+          "lockedDisplayName": "The End? Or a Beginning?",
+          "lockedIconId": "boss_math_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/1f7fdf716d229a5dfb88c9711df7b5de",
+          "name": "Achi_16009",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat \"Endbringer\".",
+          "unlockedDisplayName": "The End? Or a Beginning?",
+          "unlockedIconId": "boss_math.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/4f8e6c895a1563e2104033ae04cc2e55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Gain 30 Treasures in a single run.",
+          "lockedDisplayName": "That's too Many!",
+          "lockedIconId": "treasure_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/35cb5e04d11d490850ac091fdfbcbd57",
+          "name": "Achi_17001",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Gain 30 Treasures in a single run.",
+          "unlockedDisplayName": "That's too Many!",
+          "unlockedIconId": "treasure.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/f4d20365c614211f432f7c4120e76446"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Own 100 Star Coins.",
+          "lockedDisplayName": "Tycoon",
+          "lockedIconId": "rich_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/1b04754fda76034f51c0ab13eea5b0ed",
+          "name": "Achi_17002",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Own 100 Star Coins.",
+          "unlockedDisplayName": "Tycoon",
+          "unlockedIconId": "rich.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/1897c99cdf5b62dda30ea5638b4fd0f1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Own 3 identical Units.",
+          "lockedDisplayName": "Why Always You?",
+          "lockedIconId": "same_unit_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/f05dc10338ea4b5282ec4fcbd9284b29",
+          "name": "Achi_17004",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Own 3 identical Units.",
+          "unlockedDisplayName": "Why Always You?",
+          "unlockedIconId": "same_unit.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/a592fae47390ab486d8bb4d9ecf5a13e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase all items in a shop.",
+          "lockedDisplayName": "Make Way for the VIP",
+          "lockedIconId": "buy_all_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/744faff0dd606412e14bc1152c5df397",
+          "name": "Achi_17005",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase all items in a shop.",
+          "unlockedDisplayName": "Make Way for the VIP",
+          "unlockedIconId": "buy_all.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/a8664011a7292d6933c8c2bb75518f7d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Own only 1 Point Energy Resource or Color Energy Resource.",
+          "lockedDisplayName": "Only One",
+          "lockedIconId": "one_material_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/1f19453b03e86bd894958d5547f6949e",
+          "name": "Achi_17006",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Own only 1 Point Energy Resource or Color Energy Resource.",
+          "unlockedDisplayName": "Only One",
+          "unlockedIconId": "one_material.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/5dc6c51e50c62895fa7f0a4ee4f4e7c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Equip a Unit with 6 slots.",
+          "lockedDisplayName": "Oops! You Found the Limit",
+          "lockedIconId": "slot_6_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/f62beb8d00f59ddb0aa2a8de532f5d2e",
+          "name": "Achi_18001",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Equip a Unit with 6 slots.",
+          "unlockedDisplayName": "Oops! You Found the Limit",
+          "unlockedIconId": "slot_6.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/8f9e5faeb1a13425f418a452216267fc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The battle lasts for 10 turns.",
+          "lockedDisplayName": "Tough Opponent",
+          "lockedIconId": "turn_10_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/a2fd2597840f5a319350e03277eb9ee2",
+          "name": "Achi_19001",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "The battle lasts for 10 turns.",
+          "unlockedDisplayName": "Tough Opponent",
+          "unlockedIconId": "turn_10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/10c03fe38fbaaa55a4acf93b4bd80a2f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Perish with the enemy together.",
+          "lockedDisplayName": "You Call it a Defeat?",
+          "lockedIconId": "perish_together_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/bff426bba8008f6a6e43d99f5de5bcaf",
+          "name": "Achi_19002",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Perish with the enemy together.",
+          "unlockedDisplayName": "You Call it a Defeat?",
+          "unlockedIconId": "perish_together.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/3ba05661ca434ca26c83f90020b8c7f6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The highest Strength in a single lane reaches 150 during the showdown.",
+          "lockedDisplayName": "Blinding Light",
+          "lockedIconId": "strength_150_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/e51d5d68b522b46c301c3eb254fd6e89",
+          "name": "Achi_19003",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "The highest Strength in a single lane reaches 150 during the showdown.",
+          "unlockedDisplayName": "Blinding Light",
+          "unlockedIconId": "strength_150.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/ec3abf9f814382e1242f1cc98109b06b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deal 100 non-showdown damage in a battle.",
+          "lockedDisplayName": "No Mercy",
+          "lockedIconId": "damage_100_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/a0590db2417dd6e19a8f971be701c1b1",
+          "name": "Achi_20001",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deal 100 non-showdown damage in a battle.",
+          "unlockedDisplayName": "No Mercy",
+          "unlockedIconId": "damage_100.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/5cde1c56e3bd348f00285f91d7ae90d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Load 15 Energy in 1 turn.",
+          "lockedDisplayName": "Gimme More",
+          "lockedIconId": "load_15_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/7043a04bf785654368d843800dcdce05",
+          "name": "Achi_21001",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Load 15 Energy in 1 turn.",
+          "unlockedDisplayName": "Gimme More",
+          "unlockedIconId": "load_15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/b2ca8b3fead931277a0e283060e37306"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Generate 10 Energy via Units in 1 turn.",
+          "lockedDisplayName": "Everlasting",
+          "lockedIconId": "generate_15_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/6eab333d18f2c6cf5e3ee4887c67bca4",
+          "name": "Achi_21002",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Generate 10 Energy via Units in 1 turn.",
+          "unlockedDisplayName": "Everlasting",
+          "unlockedIconId": "generate_15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/27b64de96ff86d6b0f89bb59acd5fe8b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Consume 3 Fuel in 1 turn.",
+          "lockedDisplayName": "Leaking Oil",
+          "lockedIconId": "fuel_3_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/611402c267384ea916b357013e9c3aa0",
+          "name": "Achi_21003",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Consume 3 Fuel in 1 turn.",
+          "unlockedDisplayName": "Leaking Oil",
+          "unlockedIconId": "fuel_3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/52f7ae2e6d12b04c00742d599f53d936"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Initiate 6 times in 1 turn.",
+          "lockedDisplayName": "Mouse Durability -6",
+          "lockedIconId": "mouse_click_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/e42febe603d2dd93d89ebc63cc09eda9",
+          "name": "Achi_21004",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Initiate 6 times in 1 turn.",
+          "unlockedDisplayName": "Mouse Durability -6",
+          "unlockedIconId": "mouse_click.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/b9165074f4b3efb91478a17c61994736"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy 5 Units in 1 turn.",
+          "lockedDisplayName": "Destroy Everything!",
+          "lockedIconId": "destroy_6_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/b4775b96cde9b92b5c9f2373136424bd",
+          "name": "Achi_21005",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroy 5 Units in 1 turn.",
+          "unlockedDisplayName": "Destroy Everything!",
+          "unlockedIconId": "destroy_6.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/19b9599f6690f644a10ff046f6d2ecdb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have an Attack Unit with 50 or more Power.",
+          "lockedDisplayName": "Just You Wait! Until I Reach 50 Power!",
+          "lockedIconId": "power_50_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/a0e7c0d4ec543644e0e850bce5791d1e",
+          "name": "Achi_21006",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have an Attack Unit with 50 or more Power.",
+          "unlockedDisplayName": "Just You Wait! Until I Reach 50 Power!",
+          "unlockedIconId": "power_50.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/e2cf17438f1d3e066dcee412b88ef5c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have 6 [Orange-Blue-White] Energy in hand.",
+          "lockedDisplayName": "Dazzling and Dazzling",
+          "lockedIconId": "tricolor_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/fc604b539912b57ea4a2b73d9aff7123",
+          "name": "Achi_21007",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have 6 [Orange-Blue-White] Energy in hand.",
+          "unlockedDisplayName": "Dazzling and Dazzling",
+          "unlockedIconId": "tricolor.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/7f4079458d4157bba3e30c6e324eae25"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Dismantler - Dumbby to defeat \"Turbo\".",
+          "lockedDisplayName": "Beat'em Up",
+          "lockedIconId": "turn_break_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/48be778c2f9df4e2dbb82a29f2b6d8fe",
+          "name": "Achi_22001",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use Dismantler - Dumbby to defeat \"Turbo\".",
+          "unlockedDisplayName": "Beat'em Up",
+          "unlockedIconId": "turn_break.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/88f0f083ba7e52570567dc446c488b91"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "During a Showdown against \"21-Point\", you have three lanes' Strength all reaching 21 points.",
+          "lockedDisplayName": "God of Gamblers",
+          "lockedIconId": "blackjack_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/93d5a6e50b68114ba70e23eafb465d91",
+          "name": "Achi_22002",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "During a Showdown against \"21-Point\", you have three lanes' Strength all reaching 21 points.",
+          "unlockedDisplayName": "God of Gamblers",
+          "unlockedIconId": "blackjack.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/efe4a9331990f8a118021298748715e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat \"One Punch\" in the 1st turn.",
+          "lockedDisplayName": "Serious Punch!",
+          "lockedIconId": "one_punch_unlock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/d910cc28ca9fd57f79d3d6d51b3f2416",
+          "name": "Achi_22003",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat \"One Punch\" in the 1st turn.",
+          "unlockedDisplayName": "Serious Punch!",
+          "unlockedIconId": "one_punch.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/142bbd5f45fb4cf7a61b301d8a3b9900/52b71983d55a48c899abbc022b380c1c/icons/02436aecec62d434047ac510e5322a25"
+        }
+      }
+    ],
+    "namespace": "52b71983d55a48c899abbc022b380c1c",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 46,
+    "total_product_xp": 1000
+  },
+  "app_name": "c91d192d42e84c37b2035c8a0b799313",
+  "app_title": "LONESTAR",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "c91d192d42e84c37b2035c8a0b799313",
+      "asset_id": "c91d192d42e84c37b2035c8a0b799313",
+      "build_version": "1.0.10.00",
+      "catalog_item_id": "4467d2a0c7294d5cb8004559c96fca8d",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "4c55464eeaa94009929e1aada309347b",
+        "update_type": "MINOR"
+      },
+      "namespace": "52b71983d55a48c899abbc022b380c1c",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-01-10T06:35:53.555Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "LONESTARuBxQC"
+      }
+    },
+    "description": "LONESTAR is a strategic Roguelike spaceship deckbuilder. As a bounty hunter, you will capture criminals scattered across the universe. Win the shockwave battle to gain rewards and vacations. Find treasures, customize spaceships, unlock talents, defeat the felons and be a legend!",
+    "developer": "Thermite Games",
+    "developerId": "o-c4wvnkapw72ewsv6plkytlbc5f46nb",
+    "endOfSupport": false,
+    "entitlementName": "4467d2a0c7294d5cb8004559c96fca8d",
+    "entitlementType": "EXECUTABLE",
+    "id": "4467d2a0c7294d5cb8004559c96fca8d",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "LONESTAR Offer",
+        "height": 1440,
+        "md5": "0703302bd4ea64d4fb44f8050e463a8b",
+        "size": 670497,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-05-15T07:07:15.883Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/142bbd5f45fb4cf7a61b301d8a3b9900/lonestar-165ym.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download LONESTAR Offer",
+        "height": 1600,
+        "md5": "a7931a64a3a5908b0a467bbe171bc061",
+        "size": 421061,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-05-15T07:07:16.639Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/142bbd5f45fb4cf7a61b301d8a3b9900/lonestar-i1pfu.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-05-29T22:36:59.667Z",
+    "mainGameItemList": [],
+    "namespace": "52b71983d55a48c899abbc022b380c1c",
+    "releaseInfo": [
+      {
+        "appId": "c91d192d42e84c37b2035c8a0b799313",
+        "id": "206dbd96d40c4bbcabd58e39739ca4a6",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "LONESTAR",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "88140071d7b14198ab7884405661a7d4"
+    },
+    "rev": 1
+  }
+}

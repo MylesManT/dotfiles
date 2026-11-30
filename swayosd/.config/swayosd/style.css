@@ -1,0 +1,24 @@
+@import "../../.cache/wal/colors-waybar.css";
+
+window#osd {
+    background: alpha(@background, 0.85);
+    border: 2px solid @color1;
+    border-radius: 12px;
+}
+
+window#osd label {
+    color: @foreground;
+}
+
+window#osd image {
+    color: @color2;
+}
+
+window#osd progressbar trough {
+    background: @color1;
+}
+
+window#osd progressbar progress {
+    background: @color2;
+}
+

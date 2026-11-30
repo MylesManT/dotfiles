@@ -1,0 +1,44 @@
+# Appearance & Layout
+font=JetBrainsMono Nerd Font 10
+width=350
+height=150
+margin=15
+padding=15
+border-size=2
+border-radius=8
+icons=1
+max-icon-size=48
+anchor=top-right
+layer=overlay
+
+# Dynamic Pywal Colors
+background-color={background}ee
+text-color={foreground}ff
+border-color={color4}ff
+progress-color=over {color2}ff
+
+# Behavior & Timing
+default-timeout=5000
+ignore-timeout=0
+max-history=5
+sort=-time
+
+# Mouse Click Actions
+on-button-left=invoke-default-action
+on-button-middle=none
+on-button-right=dismiss
+
+# Urgency Overrides
+[urgency=low]
+border-color={color8}ff
+default-timeout=3000
+
+[urgency=normal]
+border-color={color4}ff
+default-timeout=5000
+
+[urgency=critical]
+border-color={color1}ff
+text-color={color1}ff
+default-timeout=0
+

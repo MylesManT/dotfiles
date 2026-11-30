@@ -1,0 +1,599 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "7e96e7l",
+        "isBase": true,
+        "totalAchievements": 18,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have a Slammer destroy an enemy",
+          "lockedDisplayName": "Slam-KABAM",
+          "lockedIconId": "achievement_locked_combat_slammer_friendly_fire.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/7584e9a43e012f1034809abdd758f9e4",
+          "name": "combat_slammer_friendly_fire",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have a Slammer destroy an enemy",
+          "unlockedDisplayName": "Slam-KABAM",
+          "unlockedIconId": "achievement_unlocked_combat_slammer_friendly_fire.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/5ba5c502dc346a0384c1310cdd64b780"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a Thought Block to kill an enemy",
+          "lockedDisplayName": "Heavy Thoughts",
+          "lockedIconId": "achievement_locked_combat_thought_block_friendly_fire.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/3c3171b9b71f1dae8c4d1fac8548cefe",
+          "name": "combat_thought_block_friendly_fire",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use a Thought Block to kill an enemy",
+          "unlockedDisplayName": "Heavy Thoughts",
+          "unlockedIconId": "achievement_unlocked_combat_thought_block_friendly_fire.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/54aa7835d88befcb4304a501039f4765"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Listen through the entire work-life-balance argument in Conviction Lane",
+          "lockedDisplayName": "Patient Listener",
+          "lockedIconId": "achievement_locked_fluff_arguing_opinions_conviction_lane.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/442c0130237c55bcc6168e47d05daa65",
+          "name": "fluff_arguing_opinions_conviction_lane",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Listen through the entire work-life-balance argument in Conviction Lane",
+          "unlockedDisplayName": "Patient Listener",
+          "unlockedIconId": "achievement_unlocked_fluff_arguing_opinions_conviction_lane.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/011ff417a3fa193c044ec5a9e24441d1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enjoy some cerebrum cider in Principle Square",
+          "lockedDisplayName": "A heavy thinker",
+          "lockedIconId": "achievement_locked_fluff_cerebrum_cider_priciple_square.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/6839144def55275ce2e757b5f198a3c1",
+          "name": "fluff_cerebrum_cider_priciple_square",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enjoy some cerebrum cider in Principle Square",
+          "unlockedDisplayName": "A heavy thinker",
+          "unlockedIconId": "achievement_unlocked_fluff_cerebrum_cider_priciple_square.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/f6f8de7a11d0f9b9bb161777bcd0e781"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get hit in the head by a Coco Bulb",
+          "lockedDisplayName": "Ouch, that hurt!",
+          "lockedIconId": "achievement_locked_fluff_hit_by_coco_bulb.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/7816a60a9f7e356903b6611dfaad202c",
+          "name": "fluff_hit_by_coco_bulb",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get hit in the head by a Coco Bulb",
+          "unlockedDisplayName": "Ouch, that hurt!",
+          "unlockedIconId": "achievement_unlocked_fluff_hit_by_coco_bulb.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/ac848bcc9e439227f4c9822e8f3e9c0b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfill the wishes of the Worker Opinion in Principle Square",
+          "lockedDisplayName": "Whac-a-worker",
+          "lockedIconId": "achievement_locked_fluff_hit_worker_priciple_square.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/b55d69491531538487872e158f61402c",
+          "name": "fluff_hit_worker_priciple_square",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill the wishes of the Worker Opinion in Principle Square",
+          "unlockedDisplayName": "Whac-a-worker",
+          "unlockedIconId": "achievement_unlocked_fluff_hit_worker_priciple_square.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/fbdb174d0947ccb6e70c010b8aa01984"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the entire Ethics Maze without taking any wrong turns",
+          "lockedDisplayName": "You're a-MAZE-ing!",
+          "lockedIconId": "achievement_locked_fluff_no_wrong_turns_ethics_maze.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/a52cec0635f050969b980b1d02f90d0a",
+          "name": "fluff_no_wrong_turns_ethics_maze",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete the entire Ethics Maze without taking any wrong turns",
+          "unlockedDisplayName": "You're a-MAZE-ing!",
+          "unlockedIconId": "achievement_unlocked_fluff_no_wrong_turns_ethics_maze.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/bacf4d25a2a8c6a20ba4275a920709ce"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Score a goal in Principle Square",
+          "lockedDisplayName": "GOAAAAAAAAAL!",
+          "lockedIconId": "achievement_locked_fluff_score_goal.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/cff7b13768c387a2befdbf77d9064afa",
+          "name": "fluff_score_goal",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Score a goal in Principle Square",
+          "unlockedDisplayName": "GOAAAAAAAAAL!",
+          "unlockedIconId": "achievement_unlocked_fluff_score_goal.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/3457fcbcdd253da431c157cf9d5c53b1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all memories",
+          "lockedDisplayName": "Come full circle",
+          "lockedIconId": "achievement_locked_shards_all_remembranes.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/fa1559a4c84783332bc86d6e04f9f89a",
+          "name": "shards_all_remembranes",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock all memories",
+          "unlockedDisplayName": "Come full circle",
+          "unlockedIconId": "achievement_unlocked_shards_all_remembranes.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/13249b0603c676d305fcfcc6e9ebd84f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 120,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get all Remembrane Shards in every level",
+          "lockedDisplayName": "Memory Completionist",
+          "lockedIconId": "achievement_locked_shards_all_shards_all_levels.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/c5450964b844ddc930e3fe77ab96ef59",
+          "name": "shards_all_shards_all_levels",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Get all Remembrane Shards in every level",
+          "unlockedDisplayName": "Memory Completionist",
+          "unlockedIconId": "achievement_unlocked_shards_all_shards_all_levels.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/3746a6ff352c6e9b366e50b4bded1620"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock your first memory",
+          "lockedDisplayName": "Remembering of the past",
+          "lockedIconId": "achievement_locked_shards_one_remembrane.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/ae2ac4bf7b74b8b59fb580d8131cd0b0",
+          "name": "shards_one_remembrane",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock your first memory",
+          "unlockedDisplayName": "Remembering of the past",
+          "unlockedIconId": "achievement_unlocked_shards_one_remembrane.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/7c3b5ac182a15a46dfb0642f328237a1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deal with The Jester in Conviction Lane",
+          "lockedDisplayName": "Fight like an idiot",
+          "lockedIconId": "achievement_locked_story_conviction_lane.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/9bb6525c378ee55f234deb3817cf902b",
+          "name": "story_conviction_lane",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Deal with The Jester in Conviction Lane",
+          "unlockedDisplayName": "Fight like an idiot",
+          "unlockedIconId": "achievement_unlocked_story_conviction_lane.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/a290f380b85832db9b472b23e650e594"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Dance with The Jester in The Moral Compass Core",
+          "lockedDisplayName": "Dance like an idiot",
+          "lockedIconId": "achievement_locked_story_dance_off.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/36254f7486441547a15e967ef4e9f582",
+          "name": "story_dance_off",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Dance with The Jester in The Moral Compass Core",
+          "unlockedDisplayName": "Dance like an idiot",
+          "unlockedIconId": "achievement_unlocked_story_dance_off.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/df28d1b410fd6ab6d1c72afd336858a9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 120,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game",
+          "lockedDisplayName": "I'm Back at the Surface now",
+          "lockedIconId": "achievement_locked_story_end_credits.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/748e9bcc37f69a84fd1341d6aa087b5d",
+          "name": "story_end_credits",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete the game",
+          "unlockedDisplayName": "I'm Back at the Surface now",
+          "unlockedIconId": "achievement_unlocked_story_end_credits.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/f97458060dd7557e52d41b4bd60fdb16"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Ethics Maze",
+          "lockedDisplayName": "Repair the Mind Validation Machine",
+          "lockedIconId": "achievement_locked_story_ethics_maze.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/1863f4b3ed5cf40266a1f67504ec5c65",
+          "name": "story_ethics_maze",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete the Ethics Maze",
+          "unlockedDisplayName": "Repair the Mind Validation Machine",
+          "unlockedIconId": "achievement_unlocked_story_ethics_maze.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/84d1cc803d46a57d7c706800a0dc8dbd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Encounter The Jester in Limbic Uplands",
+          "lockedDisplayName": "Flee like an idiot",
+          "lockedIconId": "achievement_locked_story_jester_land.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/bb580d3e18961eb4454af033011af169",
+          "name": "story_jester_land",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Encounter The Jester in Limbic Uplands",
+          "unlockedDisplayName": "Flee like an idiot",
+          "unlockedIconId": "achievement_unlocked_story_jester_land.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/69312453e0b446584d59371e59e34d60"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Nightmare in Outer Cerebrum",
+          "lockedDisplayName": "Black Hog Down",
+          "lockedIconId": "achievement_locked_story_outer_cerebrum.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/31471241d85205711b6bc7f0b2ac5d96",
+          "name": "story_outer_cerebrum",
+          "rarity": {
+            "percent": 51
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat the Nightmare in Outer Cerebrum",
+          "unlockedDisplayName": "Black Hog Down",
+          "unlockedIconId": "achievement_unlocked_story_outer_cerebrum.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/07acec3991d8bacebfd3557eec8a10d3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Solve the crime in Principle Square",
+          "lockedDisplayName": "Elementary, My Dear Dusty",
+          "lockedIconId": "achievement_locked_story_principle_square.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/c97b0198202389af5240ab6efa64dc17",
+          "name": "story_principle_square",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Solve the crime in Principle Square",
+          "unlockedDisplayName": "Elementary, My Dear Dusty",
+          "unlockedIconId": "achievement_unlocked_story_principle_square.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/dd3cd36c07864e8398375e00372711cd/109a4631336a475ca4e4a8a51cc6fe69/icons/9ecb02a559410745cc48e9079b372a30"
+        }
+      }
+    ],
+    "namespace": "109a4631336a475ca4e4a8a51cc6fe69",
+    "platinum_rarity": {
+      "percent": 0.7
+    },
+    "total_achievements": 18,
+    "total_product_xp": 1000
+  },
+  "app_name": "37f5a526914b4eaaa86d32820e162aa0",
+  "app_title": "Figment 2: Creed Valley",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "37f5a526914b4eaaa86d32820e162aa0",
+      "asset_id": "37f5a526914b4eaaa86d32820e162aa0",
+      "build_version": "1.1.2c",
+      "catalog_item_id": "527156be25ad44289bc3b30e98ef9e7d",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "update_type": "MINOR"
+      },
+      "namespace": "109a4631336a475ca4e4a8a51cc6fe69",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567JzQkCTC4qV7MrjbeOeyqduOF",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-03-04T19:07:26.213Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "Figment2CreedValley"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "109a4631336a475ca4e4a8a51cc6fe69"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Figment 2: Creed Valley is an action-adventure game set in the human mind. Nightmares are spreading chaos and have overrun once-peaceful lands. Join Dusty, The Mind\u2019s courage, as you make your way through puzzles, musical boss fights and unique environments.",
+    "developer": "Bedtime Digital Games ApS",
+    "developerId": "o-bdq65kgy9hhkz5n4gkjlyt3uju86hw",
+    "endOfSupport": false,
+    "entitlementName": "527156be25ad44289bc3b30e98ef9e7d",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "527156be25ad44289bc3b30e98ef9e7d",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "c799fc78fe47bda5cf8a1bb205ca134f",
+        "size": 979105,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-12-15T22:19:24.680Z",
+        "url": "https://cdn1.epicgames.com/item/109a4631336a475ca4e4a8a51cc6fe69/figment2_wide_2560x1440-c799fc78fe47bda5cf8a1bb205ca134f",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "aee3edb65954908fbacadc5dbbfbed4e",
+        "size": 989076,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-12-15T22:19:30.072Z",
+        "url": "https://cdn1.epicgames.com/item/109a4631336a475ca4e4a8a51cc6fe69/Figment2_Tall_1200x1600-aee3edb65954908fbacadc5dbbfbed4e",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-06-23T17:27:19.264Z",
+    "mainGameItemList": [],
+    "namespace": "109a4631336a475ca4e4a8a51cc6fe69",
+    "releaseInfo": [
+      {
+        "appId": "37f5a526914b4eaaa86d32820e162aa0",
+        "id": "fdf805ed41854e37a7a5e2a163286ece",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Figment 2: Creed Valley",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

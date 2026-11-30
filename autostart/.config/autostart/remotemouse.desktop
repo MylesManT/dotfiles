@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Remote Mouse
+Exec=/home/myles/Applications/RemoteMouse-x86_64.AppImage --no-browser
+Terminal=false
+X-GNOME-Autostart-enabled=true
+Comment=Runs the Remote Mouse service quietly in the background after login, so phones can connect anytime

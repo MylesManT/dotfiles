@@ -1,0 +1,2230 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "m0injl",
+        "isBase": true,
+        "totalAchievements": 52,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Install a Threadripper 1920x and a GTX 1080 or GTX 1080ti.",
+          "lockedDisplayName": "1920x1080",
+          "lockedIconId": "cacea4afb2b1411f845d5e0c1c72786f1c56b699.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/12f67dd984fd3d219830ce2146687ad1",
+          "name": "1920X1080",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Install a Threadripper 1920x and a GTX 1080 or GTX 1080ti.",
+          "unlockedDisplayName": "1920x1080",
+          "unlockedIconId": "c8bfa61ccca6955f0c2066825d06b06476b33241.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/de37664007c8e5acf06eaa6fe04f6f90"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pair an AMD CPU with a NVIDIA GPU.",
+          "lockedDisplayName": "The Best of Both Worlds",
+          "lockedIconId": "885b10e1b75a574e0b48305b18df94f2bd3d8e6f.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/7f5889cf0d025a10242913a68e51d3d9",
+          "name": "AMD_NVIDIA",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pair an AMD CPU with a NVIDIA GPU.",
+          "unlockedDisplayName": "The Best of Both Worlds",
+          "unlockedIconId": "391181ed290aa29ae907e650d9b9ed7420e53d0a.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/8ed03e5acfb775c53de4de7e029482a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Break your CPU.",
+          "lockedDisplayName": "Overvolted",
+          "lockedIconId": "b4da5a3a9581fc2a5b11355802ba7b243d9bff79.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/efe9921caeb04e755d165f8222cc4a73",
+          "name": "BRICK",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Break your CPU.",
+          "unlockedDisplayName": "Overvolted",
+          "unlockedIconId": "b4fb0f6e80a0bbca81f13f7afe20e8b23cf35566.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/d23896d8a27c49b376db84ea7798ff46"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get into $3000 of debt.",
+          "lockedDisplayName": "I'm broke, Uncle!",
+          "lockedIconId": "4c122ad8f4b7b950d64dd695aaa3afd24d88f9ea.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/97ae9984b0dccd648b37bfe8ad391d8a",
+          "name": "BROKE",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get into $3000 of debt.",
+          "unlockedDisplayName": "I'm broke, Uncle!",
+          "unlockedIconId": "5fd873f9f6c5495ecabf30fee1277cf6308b3064.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/8c8147e2d5f75af95122613efa510154"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "BSOD a computer 10 times from overclocking.",
+          "lockedDisplayName": "If you fail the first time...",
+          "lockedIconId": "74a4fa6ac6541c1579894e97c621e4111f2c2937.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/f66cc6710020dfc2561e30d099a96002",
+          "name": "BSOD",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "BSOD a computer 10 times from overclocking.",
+          "unlockedDisplayName": "If you fail the first time...",
+          "unlockedIconId": "f43b33bf603299f6189c0e003d42d0d9efb87715.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/e6c2cc33821109620d886e98d44104e9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy the second workbench.",
+          "lockedDisplayName": "Double trouble",
+          "lockedIconId": "b4dd5b482932c236bdac4a4ed2093b2da93e7c1e.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/f3c2750a0d71fb1561084bc88208b823",
+          "name": "BUILD_1",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy the second workbench.",
+          "unlockedDisplayName": "Double trouble",
+          "unlockedIconId": "c17a9cd02ff075aa343e350fa24ce5308f110b8e.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/47369ab2da76bb11809ceabae12e6337"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy the third workbench.",
+          "lockedDisplayName": "Triple threat",
+          "lockedIconId": "815047707c6db43f8688b4eed1f63383fc307aa5.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/4d634f1b4cc174a378e0af3f55edafc4",
+          "name": "BUILD_2",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy the third workbench.",
+          "unlockedDisplayName": "Triple threat",
+          "unlockedIconId": "5b00e7de4944a363724c41a123c4089ff17fb854.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/f07cc9970d0183427264ed14ef1f1ea2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy the storage cupboard.",
+          "lockedDisplayName": "Keeping things neat",
+          "lockedIconId": "c7a2f0d48e1aecc625ff53ec8cad8e5e0003c559.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/edc5bb78e3c5bc2e7e86c4f587c74907",
+          "name": "BUILD_3",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy the storage cupboard.",
+          "unlockedDisplayName": "Keeping things neat",
+          "unlockedIconId": "3b1ff7800f2feb576c28ef3e2f322d2d5ee82f82.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/3cd723ba7c30251afe62ac2154657425"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "$1,000 in the bank.",
+          "lockedDisplayName": "Back in the black",
+          "lockedIconId": "ffa43050d45789b54073e62304d5a7d396f80912.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/564dd57c82065a1a3c68e1dfaac75ac5",
+          "name": "CASH_1",
+          "rarity": {
+            "percent": 41
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "$1,000 in the bank.",
+          "unlockedDisplayName": "Back in the black",
+          "unlockedIconId": "daba44d78e115b373ee122911474514344681d4d.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/083b5ebfed03fc64b037c65984b8ab99"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "$10,000 in the bank.",
+          "lockedDisplayName": "Seems you're pretty good at this",
+          "lockedIconId": "07399c2ea607a5a3a03744b990fd75e0aced1792.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/7c1195a819fb18784d7b8492523cfecd",
+          "name": "CASH_2",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "$10,000 in the bank.",
+          "unlockedDisplayName": "Seems you're pretty good at this",
+          "unlockedIconId": "9735959d515315e09eca5bc6844073c256d668a6.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/eb56fc7a62f35c9751fced8f00ef2479"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "$100,000 in the bank.",
+          "lockedDisplayName": "You rock at this!",
+          "lockedIconId": "d3a7d373a2fc8e8fb7f7a542b34ca87768665067.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/ccfa91ddf02d3c82d3c47e868570aa46",
+          "name": "CASH_3",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "$100,000 in the bank.",
+          "unlockedDisplayName": "You rock at this!",
+          "unlockedIconId": "37b83cfddcfed40b81983dc490483355d1e6c130.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/03c0b4ce74ae77f674b792f9e11263bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "$1,000,000 in the bank.",
+          "lockedDisplayName": "Maybe you should try something else?",
+          "lockedIconId": "a9617396feabd5f09f1bc62a37f82055bf5c7595.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/4fc42ef205b8ce8bf6b53794ac82edd6",
+          "name": "CASH_4",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "$1,000,000 in the bank.",
+          "unlockedDisplayName": "Maybe you should try something else?",
+          "unlockedIconId": "724097e5aaa8ff852b4c59d717c4e34fa9c20d1a.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/1bff6deacb1c438015dec9162db1a965"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Build a PC with parts costing more than $10k and have it boot to desktop.",
+          "lockedDisplayName": "But can it run Crysis?",
+          "lockedIconId": "5c2c284d7a44f17de04f00d864c73e14a61cf0b8.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/021de79fb58900fa450b2737651cfaf3",
+          "name": "CRYSIS",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Build a PC with parts costing more than $10k and have it boot to desktop.",
+          "unlockedDisplayName": "But can it run Crysis?",
+          "unlockedIconId": "b8bab37d8d24607496c3df69f40967ae3540e816.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/a0580a28165d11e075674cdcdfa9d520"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Get to the year 2029.",
+          "lockedDisplayName": "Hasta La Vista, Baby.",
+          "lockedIconId": "4aa79e715f9e9b016b59c6dab3a35135e51386ef.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/5200402057248d2cca84729dbda77992",
+          "name": "DATE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get to the year 2029.",
+          "unlockedDisplayName": "Hasta La Vista, Baby.",
+          "unlockedIconId": "db364a045c5c53cb20e861da577435177a22a35c.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/d27ec0238fb0d6c7dc45f1420f8280a0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Get more than 50 items in a single delivery.",
+          "lockedDisplayName": "Amazonian",
+          "lockedIconId": "76803e4ee07063ba09c7030ecf890633365a3439.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/8bb9460bf34d47c71ba45ef1ea4d3f79",
+          "name": "DELIVERY",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get more than 50 items in a single delivery.",
+          "unlockedDisplayName": "Amazonian",
+          "unlockedIconId": "bfa39aa8ade8bb38216144c94bac8ba9029df17e.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/674407c75e6a758c859d64b08b2ace40"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have 100 GPUs in your inventory.",
+          "lockedDisplayName": "So you're the reason why the prices are so high?",
+          "lockedIconId": "e3742ab8793309804fb9fcfb6f9a61e3f74858ae.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/e37cc991721cadd48c5efe7ca4c40a13",
+          "name": "GPUS",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have 100 GPUs in your inventory.",
+          "unlockedDisplayName": "So you're the reason why the prices are so high?",
+          "unlockedIconId": "5774bc3be44aa1dc6f24611b5a81371f8969e666.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/8131b17cf8e168d6f3d800e7fd7f4412"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete How To Build A PC mode",
+          "lockedDisplayName": "Get your wings",
+          "lockedIconId": "d1d68f440b59187f0b80d1cda2e1aad6027f5a4e.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/dd406bdc1a14c352f6453c5ab3e9c270",
+          "name": "HBPC",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete How To Build A PC mode",
+          "unlockedDisplayName": "Get your wings",
+          "unlockedIconId": "05a533e15c7a0d3d45e3df28d2d2965c94a4f9d4.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/3723888c0bddc6fdf54e7ea85149e32c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Get through HBPC mode in less than 150 seconds.",
+          "lockedDisplayName": "Wow to build a PC!",
+          "lockedIconId": "9f57064d402d4d52be134cca5a1f98e636d34fcf.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/9bf4fe183214df392a58a2d524e0ca17",
+          "name": "HBPC_TIME",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get through HBPC mode in less than 150 seconds.",
+          "unlockedDisplayName": "Wow to build a PC!",
+          "unlockedIconId": "e6b0cde1c9355c33800b5172092749cd8f18662e.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/96dbedabe496fdf997d68ae57c13c99f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have every possible part in your inventory.",
+          "lockedDisplayName": "Hoarder",
+          "lockedIconId": "b9c88f6f4d63b067c8fb8d562360907ffbe0aad2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/e7e4fd1491b2520445ed477e7aff02aa",
+          "name": "HOARDER",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have every possible part in your inventory.",
+          "unlockedDisplayName": "Hoarder",
+          "unlockedIconId": "c9b21b1f808048995e3e79e919e57bf590023e9c.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/d0202a98c04668462bd5e2f43002a646"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Have inventory worth $200,000 in career mode.",
+          "lockedDisplayName": "Sitting on a fortune",
+          "lockedIconId": "9cdaea7b3414a0b73007b01287e07b76f7d6241f.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/2d75c7ab62f9e23f682de9140f51e7e5",
+          "name": "INVENTORY",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have inventory worth $200,000 in career mode.",
+          "unlockedDisplayName": "Sitting on a fortune",
+          "unlockedIconId": "f72731763a95539df6d2e67a3b15017628554411.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/2bad3b9d8f8be218e416dbdf632f6b9a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 10 jobs in a single playthrough.",
+          "lockedDisplayName": "That's what I'm talking about",
+          "lockedIconId": "0e00523cda6d9dd7a4fded33d2bf3a5152623dfd.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/dded2e77da018548f32ffe4f7d7106f5",
+          "name": "JOBS_1",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 10 jobs in a single playthrough.",
+          "unlockedDisplayName": "That's what I'm talking about",
+          "unlockedIconId": "ffe376a5dd50f0b6f229a89badf8130991ac02e3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/fef746d0406621c202793d69f4087993"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 30 jobs in a single playthrough.",
+          "lockedDisplayName": "Smashing it",
+          "lockedIconId": "1ffbd5db764182d0a459eeaab28754c046c4360f.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/ad65b081dfd033c9d4eacb3d10924de3",
+          "name": "JOBS_2",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 30 jobs in a single playthrough.",
+          "unlockedDisplayName": "Smashing it",
+          "unlockedIconId": "83e25e5c297f3c97f58122a3f414d563936cf50b.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/46d50c15688e852500e3a4e02558dd61"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 100 jobs in a single playthrough.",
+          "lockedDisplayName": "Taking care of business",
+          "lockedIconId": "e494a1fb9758d43afc6258ab2095a80a40547815.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/bfd7d008596fafaac6d403e4de29adab",
+          "name": "JOBS_3",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 100 jobs in a single playthrough.",
+          "unlockedDisplayName": "Taking care of business",
+          "unlockedIconId": "5ee6d28607047e413f334397000efa22cadf2d72.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/933427a081a81c762912a66b68ed3022"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 200 jobs in a single playthrough.",
+          "lockedDisplayName": "Work ethic 101",
+          "lockedIconId": "4a372b98ec303be6bcd0134d7ce271ad64e8783d.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/792589671cb1d98c25824893acd8b7ba",
+          "name": "JOBS_4",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete 200 jobs in a single playthrough.",
+          "unlockedDisplayName": "Work ethic 101",
+          "unlockedIconId": "f629d0b31628abdf55c85d904d046a0c9ca86e08.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/5d0c1dd0f414ea50d628062b56c551ad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 500 jobs in a single playthrough.",
+          "lockedDisplayName": "Wow, you really like PCs",
+          "lockedIconId": "fb81449c558688e2127f587f01b528df331bf9c8.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/4db22eb971ff343b7a64b00722286221",
+          "name": "JOBS_5",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete 500 jobs in a single playthrough.",
+          "unlockedDisplayName": "Wow, you really like PCs",
+          "unlockedIconId": "f27da06b17edc7935a35c90ec770e458a612885e.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/67e73ed77ca2d457a2f23e766ca5ea5e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get to level 6.",
+          "lockedDisplayName": "From humble beginnings...",
+          "lockedIconId": "ae63f5df023d5290f958626a0a0ebf50c165ca39.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/426dae3371007861fdf7e2e1b97df2ac",
+          "name": "LEVEL_1",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get to level 6.",
+          "unlockedDisplayName": "From humble beginnings...",
+          "unlockedIconId": "ea4792b04c49554a1a2425ece945870db4a630ee.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/ceaee1143edfa804ef3bcda67c8336a4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get to level 12.",
+          "lockedDisplayName": "Things are under control",
+          "lockedIconId": "8c05c49f09d5e2bf096ac01156af67e82923cebf.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/b5efc58ea53672ee3af1271d622da365",
+          "name": "LEVEL_2",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get to level 12.",
+          "unlockedDisplayName": "Things are under control",
+          "unlockedIconId": "87e0ece18f091c4ff6914c9e2d92fbdf54b27b1c.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/8740eba9950a41ee566df640be9af11f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get to level 18.",
+          "lockedDisplayName": "Building momentum",
+          "lockedIconId": "edda058b4441e67290ad5a0bdd2b66943422f04a.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/9a833642d38f0cb8f3c118504c70d60e",
+          "name": "LEVEL_3",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Get to level 18.",
+          "unlockedDisplayName": "Building momentum",
+          "unlockedIconId": "9b63b730823021088f61e1718dec5d844d1bf5f6.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/ac4bafdbba0426d3fa621cfac782ec19"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get to level 24.",
+          "lockedDisplayName": "Mr big business",
+          "lockedIconId": "0f4ad35cc6564096cd8427a906ebf411bd3a41a8.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/b3dfbc8d48047b191c96082af86af6cc",
+          "name": "LEVEL_4",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Get to level 24.",
+          "unlockedDisplayName": "Mr big business",
+          "unlockedIconId": "e347495323ba4cbdb75318e896896efcbeef4b60.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/5dcbfb71c5b7bc039e7785e3d4a93e51"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get to level 30.",
+          "lockedDisplayName": "Mister Big",
+          "lockedIconId": "1c21b5b5ed9bf1dbc7759e61b46dc693db803892.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/f66015ba29ec4844aaca702cbc8b3f7f",
+          "name": "LEVEL_5",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Get to level 30.",
+          "unlockedDisplayName": "Mister Big",
+          "unlockedIconId": "40915d78d7cb7c867fdda651719047159afa7147.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/e6f1e5c68f860d4980fb704225be86dc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Try to use the monitor without plugging in the PC.",
+          "lockedDisplayName": "You need to plug it in...",
+          "lockedIconId": "c33d30d9be5e16f4515b24dcdb86fbbf0d543337.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/fb9b7d08f640845f5c32a4023378e22b",
+          "name": "MONITOR",
+          "rarity": {
+            "percent": 51
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Try to use the monitor without plugging in the PC.",
+          "unlockedDisplayName": "You need to plug it in...",
+          "unlockedIconId": "c7dbdfb74030cf9a68011ea9888a5c68cd5e3a66.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/2c626554ec520b36f6dd6e104ca1e0eb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Forget to apply thermal paste to the CPU.",
+          "lockedDisplayName": "Easy to forget",
+          "lockedIconId": "63a0a1005af15f68be9dd6500a5a546af630c304.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/4f16044911d7506b3d658e08f522a2f4",
+          "name": "NO_PASTE",
+          "rarity": {
+            "percent": 48
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Forget to apply thermal paste to the CPU.",
+          "unlockedDisplayName": "Easy to forget",
+          "unlockedIconId": "ab28877b71151efa9ca12bd001c2f6b234a7dfc7.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/efe4df39cf62d787cda3fd6f093292b2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a score of 5000 on your office PC.",
+          "lockedDisplayName": "Show off",
+          "lockedIconId": "96efd04aea4788cea3324df0504228baa6c6e432.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/b6b391abffeb898557b3af7566e178e7",
+          "name": "OPC_BM_1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a score of 5000 on your office PC.",
+          "unlockedDisplayName": "Show off",
+          "unlockedIconId": "c1d5d058fa27546f92c08665f74cdccdb2bce647.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/c7acda16a8e80692e827885f98399d65"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a score of 10000 on your office PC.",
+          "lockedDisplayName": "Lead by example",
+          "lockedIconId": "ff27e3e22b81095884f0b17dbcd2938b28c38975.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/9587c386c2e3c4e27a926257c572aa29",
+          "name": "OPC_BM_2",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a score of 10000 on your office PC.",
+          "unlockedDisplayName": "Lead by example",
+          "unlockedIconId": "128cbaaf53947e9fd3a89dcf5212b193c3960dfc.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/95d9c719776a582a08014663f7c15e2d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a score of 20000 on your office PC.",
+          "lockedDisplayName": "Blow 'em away",
+          "lockedIconId": "d637f50be1f511f3b3e7ac74550e4ec3e18b1f0a.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/b9ddb2c56dea413ef090f27b3cf968d7",
+          "name": "OPC_BM_3",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a score of 20000 on your office PC.",
+          "unlockedDisplayName": "Blow 'em away",
+          "unlockedIconId": "cbcfbda7b393d6774aaa53e67a98d65361b13cde.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/729777f359959ca53cd36b102890bdb8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make your office PC as purple as possible.",
+          "lockedDisplayName": "The Stuart Morton Award for Purpleness",
+          "lockedIconId": "1a5f1ef24385513f41f9a8ab1509e1b2c80bc1a7.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/42c08d2beeb47071a51c16c9c3df8e46",
+          "name": "OPC_PURPLE",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make your office PC as purple as possible.",
+          "unlockedDisplayName": "The Stuart Morton Award for Purpleness",
+          "unlockedIconId": "27f202f112e1d4867344c36a08b7963c371c8178.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/b5ce667a0470b033c1fe6d92d7e5589e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Custom water cool your office PC.",
+          "lockedDisplayName": "Getting your feet wet",
+          "lockedIconId": "c4a81f3da50fe770b9cbd9fa2b49b6b083c07258.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/aaac2c0b0b0088ef17f3836a3349ddf5",
+          "name": "OPC_WC",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Custom water cool your office PC.",
+          "unlockedDisplayName": "Getting your feet wet",
+          "unlockedIconId": "84a0bc13ed6405d73ea8c7376e087ac9aa23431f.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/f28c71b2140c199178c2f20498f14cd4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get exactly the requested 3DMark score.",
+          "lockedDisplayName": "Perfection",
+          "lockedIconId": "b4384765691d48aece8e3a0e130675330c432263.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/93b4de5f29aa26e128db6c23fd1bf7f4",
+          "name": "PERFECTION",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get exactly the requested 3DMark score.",
+          "unlockedDisplayName": "Perfection",
+          "unlockedIconId": "46e979a5c6a1c3e08a2ff3b8663e838bc867b03d.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/97f2cf55149252ff718739a2b60e6d8d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play some internet radio in the music player.",
+          "lockedDisplayName": "My favourite feature...",
+          "lockedIconId": "aa21cf95767d34680bb9fc65ed45fcb9890f1694.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/ad5db15d8855e37f992f1045b4a4ea9d",
+          "name": "PLAY_INET",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play some internet radio in the music player.",
+          "unlockedDisplayName": "My favourite feature...",
+          "unlockedIconId": "ce1a286b1e0a4c8356c8a24a4d416c14fcfb9128.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/ad1c8c8039d742bca8af7dced846c36c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play some of your own music in the music player.",
+          "lockedDisplayName": "Your music sucks",
+          "lockedIconId": "32365a953720b4c8046d634140b3f67e9b581ef6.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/7e9dbf0e4a1e6f357dae4475643f9538",
+          "name": "PLAY_MUSIC",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play some of your own music in the music player.",
+          "unlockedDisplayName": "Your music sucks",
+          "unlockedIconId": "409a50c3494da057ea38ce63dadf0999a1dc1a7d.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/823776cb573b981c3c65196311ef816d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create a water cooling loop with 5 or more radiators.",
+          "lockedDisplayName": "Going loopy",
+          "lockedIconId": "f1302af1e8151aa67aab3a07dc09831c5ae73264.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/10605082255c06a82e00ee97dd18202b",
+          "name": "RADS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Create a water cooling loop with 5 or more radiators.",
+          "unlockedDisplayName": "Going loopy",
+          "unlockedIconId": "e430f25e670f595161fdc75adf1237f7759dc77f.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/4e765842a61b77b94ca5e6ffa2448a10"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get out of a $2500 debt.",
+          "lockedDisplayName": "Building isn't cheap!",
+          "lockedIconId": "3d001ebddeaadee2a3e7cd6de81dca1a07befb13.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/b8fa842cf0dfeb5ea33ad89d80d3b534",
+          "name": "REPAY",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get out of a $2500 debt.",
+          "unlockedDisplayName": "Building isn't cheap!",
+          "unlockedIconId": "408cb3c34af7b395074d4f14345de72f689dbc34.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/ead246febf0f6e9027c7612dc1c5cea2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy 51prct of the company stock from Uncle Tim.",
+          "lockedDisplayName": "Majority Shareholder",
+          "lockedIconId": "0ecb64487436dba808b4a35d0d567cc504b6cc54.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/63bd013ff62f74f85c2df23432877720",
+          "name": "SHARES_1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy 51prct of the company stock from Uncle Tim.",
+          "unlockedDisplayName": "Majority Shareholder",
+          "unlockedIconId": "46b5c743e1591dcf8f55cb4b5e9b0d3ccb938ae6.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/557a94ca6d07294c6d96f059ca8cfcfc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all of the company stock from Uncle Tim.",
+          "lockedDisplayName": "Owner",
+          "lockedIconId": "af4128dd96b2027ecf9a4b7107249899d0fb782e.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/364a2fb2736aa317ddb8b7049ff2ae3e",
+          "name": "SHARES_2",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Buy all of the company stock from Uncle Tim.",
+          "unlockedDisplayName": "Owner",
+          "unlockedIconId": "ed1671cac90a2465b71b9294c01224ce0a7fa1e2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/8d9d89764ff598643f63c5126f5d9a95"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Skip work 7 days in a row.",
+          "lockedDisplayName": "Calling in Sick",
+          "lockedIconId": "9c1d04745d93faacee8dac51dcaaa1ce9f6c521c.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/012b6287122523d1972355582415cda1",
+          "name": "SICK",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Skip work 7 days in a row.",
+          "unlockedDisplayName": "Calling in Sick",
+          "unlockedIconId": "9567ed40222f57f7cbfff2ae72b59773e8a66eb7.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/39f49ba7421d29838e2fad1ce6fecbac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a 4 star rating.",
+          "lockedDisplayName": "Customer satisfaction",
+          "lockedIconId": "4967cbfb30b61dda1a404c5a7822c62e6227d105.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/f56c93af72ce8b96a744c976952102a1",
+          "name": "STARS_1",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a 4 star rating.",
+          "unlockedDisplayName": "Customer satisfaction",
+          "unlockedIconId": "1f40c9a88a6b47bfe0094444703f134cc35e6e45.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/120ce87a2ddd58d361b17da5da902fe4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a 4.5 star rating.",
+          "lockedDisplayName": "Bending over backwards",
+          "lockedIconId": "b3aac09a987268165229861397e590a69a119fe9.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/ef85fa126e715b97f159929def13c9e8",
+          "name": "STARS_2",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Get a 4.5 star rating.",
+          "unlockedDisplayName": "Bending over backwards",
+          "unlockedIconId": "39d9f59539888418edc6d78b90d3618f817dcfc6.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/75bcc5ab4a5b44823afa0e73c5789235"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a 5 star rating.",
+          "lockedDisplayName": "Customer's ALWAYS right.",
+          "lockedIconId": "21e101592395c07c81065f04ba5b16dfd779c1e8.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/ed9fa3a05b3459c84a7a3a987e04d815",
+          "name": "STARS_3",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Get a 5 star rating.",
+          "unlockedDisplayName": "Customer's ALWAYS right.",
+          "unlockedIconId": "b85fef07a29af73ecd7bc5110625dc4c03548185.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/8f5f5eff22f3468fa5551771406fc868/icons/bdc1e692fe17b725fad0143aa7fb87c8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make a PC with full tower case, AIO cooler, at least 1 RGB fan, Maximum RAM supported for the motherboard, any 1080 Ti or even SLI, but use a Celeron.",
+          "lockedDisplayName": "Stop it",
+          "lockedIconId": "082c1968a0e17b3c17294e7d04c95e51c26b5f18.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/9ff0b8a926d407767c43f988211a80e4",
+          "name": "STOP_IT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make a PC with full tower case, AIO cooler, at least 1 RGB fan, Maximum RAM supported for the motherboard, any 1080 Ti or even SLI, but use a Celeron.",
+          "unlockedDisplayName": "Stop it",
+          "unlockedIconId": "31dd4c9fb79352b0f7c5cec69736401f110ba58c.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/7a3a9dd7ed553d0667b3e424854a7151"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Install a GTX 1080Ti in your office machine.",
+          "lockedDisplayName": "Treat yourself - GPU",
+          "lockedIconId": "cf96226ae0392b9bccc38f253c95cd57872d0e6c.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/a01f60e5d3982142cb6d019ea649cbcf",
+          "name": "TREAT_1",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Install a GTX 1080Ti in your office machine.",
+          "unlockedDisplayName": "Treat yourself - GPU",
+          "unlockedIconId": "71e48ec0708a87e83430885a28ff9754646798c0.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/f904ba868df0d04fdde12c3a73e20893"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Install a Threadripper CPU in your office machine.",
+          "lockedDisplayName": "Treat yourself - CPU",
+          "lockedIconId": "6a424da2ad69e62e7efcf92ace123762287d9d56.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/36cebb46dfdcaec9e032b9ba546218a0",
+          "name": "TREAT_2",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Install a Threadripper CPU in your office machine.",
+          "unlockedDisplayName": "Treat yourself - CPU",
+          "unlockedIconId": "deb5e52a7b55ed2918fe76da0d249b1bb81b2d58.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/b8785cc7b05866d318bbbe65af9d8642"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Install 128GB of RAM in your office machine.",
+          "lockedDisplayName": "Treat yourself - RAM",
+          "lockedIconId": "54be5e56a9d4a59cc4eee71977358f68dd2db305.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/ddf5ec9ee8b008f0a5c4817f946dc404",
+          "name": "TREAT_3",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Install 128GB of RAM in your office machine.",
+          "unlockedDisplayName": "Treat yourself - RAM",
+          "unlockedIconId": "0d080331d9c59f48b1cfd2fd4eb91dfb2de5dcdb.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b038aaf194d496f982fba05fc5e61ff/8f5f5eff22f3468fa5551771406fc868/icons/e1b9ab577ca8c93623f2aa70b297c1c0"
+        }
+      }
+    ],
+    "namespace": "8f5f5eff22f3468fa5551771406fc868",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 52,
+    "total_product_xp": 1000
+  },
+  "app_name": "ab277c0995e945d2b2c50c46883627f1",
+  "app_title": "PC Building Simulator",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "ab277c0995e945d2b2c50c46883627f1",
+      "asset_id": "ab277c0995e945d2b2c50c46883627f1",
+      "build_version": "v1.15.4_91",
+      "catalog_item_id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "1d5f269fb00d4190b456ae211b8ed471"
+      },
+      "namespace": "8f5f5eff22f3468fa5551771406fc868",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567xSELMSaswE9ZwaJIceAzlYJJ",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2021-03-12T15:28:23.957Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{InstallDir}/Saves/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "PCBuildingSimulator"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "8f5f5eff22f3468fa5551771406fc868"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "PC Building Simulator",
+    "developer": "The Irregular Corporation",
+    "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2021-04-13T02:35:23.004Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "RepublicOfGamers"
+          }
+        },
+        "description": "Republic of Gamers Workshop",
+        "developer": "The Irregular Corporation",
+        "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+        "endOfSupport": false,
+        "entitlementName": "77c7a2897058462aae6eefe83026a40c",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "77c7a2897058462aae6eefe83026a40c",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "ae0dde49ce21ca2a5798a68dbd1276c8",
+            "size": 970798,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-10-06T02:36:15.707Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_RepublicofGamersWorkshop_TheIrregularCorporation_DLC_S1_2560x1440-ae0dde49ce21ca2a5798a68dbd1276c8",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "5a8fc927f8cc089296cf1d27a277dda4",
+            "size": 838285,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-10-06T02:36:19.843Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_RepublicofGamersWorkshop_TheIrregularCorporation_DLC_S2_1200x1600-5a8fc927f8cc089296cf1d27a277dda4",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2021-10-26T17:35:40.748Z",
+        "mainGameItem": {
+          "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+          "namespace": "8f5f5eff22f3468fa5551771406fc868",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+            "namespace": "8f5f5eff22f3468fa5551771406fc868",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8f5f5eff22f3468fa5551771406fc868",
+        "releaseInfo": [
+          {
+            "appId": "97902386c4284bf3a95ec557c6d57e96",
+            "dateAdded": "2021-03-12T00:00:00.000Z",
+            "id": "8a1b5d0698d34a2faeabf8795a353a80",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Republic of Gamers Workshop",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2021-04-13T02:34:42.845Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "EsportsExpansion"
+          }
+        },
+        "description": "Esports Expansion",
+        "developer": "The Irregular Corporation",
+        "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+        "endOfSupport": false,
+        "entitlementName": "b855981be1694d6c89069e66ad4515a9",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "b855981be1694d6c89069e66ad4515a9",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "e0b805c2b361668b6788cd551af45c0d",
+            "size": 937776,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-10-06T02:34:27.434Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_EsportsExpansion_TheIrregularCorporation_DLC_S1_2560x1440-e0b805c2b361668b6788cd551af45c0d",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "12501f144083706df1d465690a0c1efc",
+            "size": 601682,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-10-06T02:34:31.758Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_EsportsExpansion_TheIrregularCorporation_DLC_S2_1200x1600-12501f144083706df1d465690a0c1efc",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2021-10-28T01:52:03.944Z",
+        "mainGameItem": {
+          "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+          "namespace": "8f5f5eff22f3468fa5551771406fc868",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+            "namespace": "8f5f5eff22f3468fa5551771406fc868",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8f5f5eff22f3468fa5551771406fc868",
+        "releaseInfo": [
+          {
+            "appId": "dbd1ed3a99924598bea0dce9c01c9e07",
+            "dateAdded": "2021-03-12T00:00:00.000Z",
+            "id": "8a1b5d0698d34a2faeabf8795a353a80",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Esports Expansion",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2021-04-13T02:35:40.370Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "NZXT"
+          }
+        },
+        "description": "NZXT Workshop",
+        "developer": "The Irregular Corporation",
+        "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+        "endOfSupport": false,
+        "entitlementName": "c6765bfb3ee24c1cb3db8fab12137b32",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "c6765bfb3ee24c1cb3db8fab12137b32",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "33aa561fa210c2dd4b920a234a3e0eeb",
+            "size": 969299,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-10-06T02:37:14.135Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_NZXTWorkshop_TheIrregularCorporation_DLC_S1_2560x1440-33aa561fa210c2dd4b920a234a3e0eeb",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "9fd04df0c51ec976527da02bae78cdac",
+            "size": 837662,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-10-06T02:37:17.324Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_NZXTWorkshop_TheIrregularCorporation_DLC_S2_1200x1600-9fd04df0c51ec976527da02bae78cdac",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2021-10-26T17:35:40.779Z",
+        "mainGameItem": {
+          "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+          "namespace": "8f5f5eff22f3468fa5551771406fc868",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+            "namespace": "8f5f5eff22f3468fa5551771406fc868",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8f5f5eff22f3468fa5551771406fc868",
+        "releaseInfo": [
+          {
+            "appId": "0e6aa7fa0ec044a095fb681af30b2223",
+            "dateAdded": "2021-03-12T00:00:00.000Z",
+            "id": "8a1b5d0698d34a2faeabf8795a353a80",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "NZXT Workshop",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2021-04-13T02:36:36.048Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "EVGA"
+          }
+        },
+        "description": "EVGA Workshop",
+        "developer": "The Irregular Corporation",
+        "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+        "endOfSupport": false,
+        "entitlementName": "6cde9b366e114740a4354f18e478bf64",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "6cde9b366e114740a4354f18e478bf64",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "ea8eece58bf4f6afdb2f73331e7e2164",
+            "size": 831027,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-10-06T02:40:03.204Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_EVGAWorkshop_TheIrregularCorporation_DLC_S1_2560x1440-ea8eece58bf4f6afdb2f73331e7e2164",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "3ae9f80727f7e176b7b6b3a865342e48",
+            "size": 838256,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-10-06T02:40:06.551Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_EVGAWorkshop_TheIrregularCorporation_DLC_S2_1200x1600-3ae9f80727f7e176b7b6b3a865342e48",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2021-10-26T17:35:40.745Z",
+        "mainGameItem": {
+          "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+          "namespace": "8f5f5eff22f3468fa5551771406fc868",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+            "namespace": "8f5f5eff22f3468fa5551771406fc868",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8f5f5eff22f3468fa5551771406fc868",
+        "releaseInfo": [
+          {
+            "appId": "14a277091a444f208cb70a6bab2b2a38",
+            "dateAdded": "2021-03-12T00:00:00.000Z",
+            "id": "8a1b5d0698d34a2faeabf8795a353a80",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "EVGA Workshop",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2021-08-19T16:46:44.209Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "OverclockedEditionContent"
+          }
+        },
+        "description": "Overclocked Edition Content",
+        "developer": "The Irregular Corporation",
+        "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+        "endOfSupport": false,
+        "entitlementName": "e2d9600e8fa34c418a98942e176118c0",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "e2d9600e8fa34c418a98942e176118c0",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "c56208970c67fab4dadad53f6b2db5d3",
+            "size": 974068,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-10-06T02:41:18.929Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_OverclockedEditionContent_TheIrregularCorporation_DLC_S1_2560x1440-c56208970c67fab4dadad53f6b2db5d3",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "20dddf91963b2d928b9717db030c51c0",
+            "size": 823240,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-10-06T02:41:23.383Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_OverclockedEditionContent_TheIrregularCorporation_DLC_S2_1200x1600-20dddf91963b2d928b9717db030c51c0",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2021-10-26T17:35:40.790Z",
+        "mainGameItem": {
+          "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+          "namespace": "8f5f5eff22f3468fa5551771406fc868",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+            "namespace": "8f5f5eff22f3468fa5551771406fc868",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8f5f5eff22f3468fa5551771406fc868",
+        "releaseInfo": [
+          {
+            "appId": "c03cad69a4b14147ba24ead01394c65e",
+            "compatibleApps": [],
+            "dateAdded": "2021-03-12T00:00:00.000Z",
+            "id": "5b1969b3c0324f08ab8571eb0a4890bf",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Overclocked Edition Content",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2021-04-13T02:36:19.150Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "AORUS"
+          }
+        },
+        "description": "AORUS Workshop",
+        "developer": "The Irregular Corporation",
+        "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+        "endOfSupport": false,
+        "entitlementName": "c9b5a739844f495a99916edf9fc8ec37",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "c9b5a739844f495a99916edf9fc8ec37",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "15c2beb48396aa4dbf405f4b2666a45f",
+            "size": 979617,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-10-06T02:39:17.870Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_AORUSWorkshop_TheIrregularCorporation_DLC_S1_2560x1440-15c2beb48396aa4dbf405f4b2666a45f",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "04b71a8b06fab4e533ff8b0c504f48c3",
+            "size": 844552,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-10-06T02:39:22.524Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_AORUSWorkshop_TheIrregularCorporation_DLC_S2_1200x1600-04b71a8b06fab4e533ff8b0c504f48c3",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2021-10-26T17:35:40.782Z",
+        "mainGameItem": {
+          "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+          "namespace": "8f5f5eff22f3468fa5551771406fc868",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+            "namespace": "8f5f5eff22f3468fa5551771406fc868",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8f5f5eff22f3468fa5551771406fc868",
+        "releaseInfo": [
+          {
+            "appId": "964b418878ec4bf29990c3ef47c068bb",
+            "dateAdded": "2021-03-12T00:00:00.000Z",
+            "id": "8a1b5d0698d34a2faeabf8795a353a80",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "AORUS Workshop",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2021-04-13T02:35:01.890Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "RazerWorkshop"
+          }
+        },
+        "description": "Razer Workshop",
+        "developer": "The Irregular Corporation",
+        "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+        "endOfSupport": false,
+        "entitlementName": "5638a48b320640cb8dde0bc5dc1dcefc",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "5638a48b320640cb8dde0bc5dc1dcefc",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "0b44e7e1105ce508152690a123366f4a",
+            "size": 970333,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-10-06T02:35:28.968Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_RazerWorkshop_TheIrregularCorporation_DLC_S1_2560x1440-0b44e7e1105ce508152690a123366f4a",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "7a5fccaf5da9dc1636a7c5609285a00d",
+            "size": 839092,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-10-06T02:35:32.341Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_RazerWorkshop_TheIrregularCorporation_DLC_S2_1200x1600-7a5fccaf5da9dc1636a7c5609285a00d",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2021-10-26T17:35:40.736Z",
+        "mainGameItem": {
+          "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+          "namespace": "8f5f5eff22f3468fa5551771406fc868",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+            "namespace": "8f5f5eff22f3468fa5551771406fc868",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8f5f5eff22f3468fa5551771406fc868",
+        "releaseInfo": [
+          {
+            "appId": "7b8c78ac344d4000a4e33066d3905493",
+            "dateAdded": "2021-03-12T00:00:00.000Z",
+            "id": "8a1b5d0698d34a2faeabf8795a353a80",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Razer Workshop",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2021-04-13T02:35:59.278Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "OverclockersUK"
+          }
+        },
+        "description": "Overclockers UK Workshop",
+        "developer": "The Irregular Corporation",
+        "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+        "endOfSupport": false,
+        "entitlementName": "41504555440e420a94b70f78f8affc07",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "41504555440e420a94b70f78f8affc07",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "0df95c31ba02748209fd7cfe457c7982",
+            "size": 972891,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-10-06T02:38:10.048Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_OverclockersUKWorkshop_TheIrregularCorporation_DLC_S1_2560x1440-0df95c31ba02748209fd7cfe457c7982",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "67ee974b8473b4efb3c1715159ca9efc",
+            "size": 840561,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-10-06T02:38:21.477Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_OverclockersUKWorkshop_TheIrregularCorporation_DLC_S2_1200x1600-67ee974b8473b4efb3c1715159ca9efc",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2021-10-26T17:35:40.733Z",
+        "mainGameItem": {
+          "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+          "namespace": "8f5f5eff22f3468fa5551771406fc868",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+            "namespace": "8f5f5eff22f3468fa5551771406fc868",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8f5f5eff22f3468fa5551771406fc868",
+        "releaseInfo": [
+          {
+            "appId": "d6790658385b48a0b531ff83e92d7f08",
+            "dateAdded": "2021-03-12T00:00:00.000Z",
+            "id": "8a1b5d0698d34a2faeabf8795a353a80",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Overclockers UK Workshop",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "public"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2021-08-16T15:22:44.667Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "FractalDesign"
+          }
+        },
+        "description": "Fractal Design Workshop",
+        "developer": "The Irregular Corporation",
+        "developerId": "o-h3rhw2ntexmcgx44cv2pdje5bz3nqh",
+        "endOfSupport": false,
+        "entitlementName": "8df5ac1bd2af424c9aba9d554d239d69",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "8df5ac1bd2af424c9aba9d554d239d69",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "93c4e606f6693d6ed5c2ce67fb189a3c",
+            "size": 974481,
+            "type": "DieselGameBox",
+            "uploadedDate": "2021-10-06T02:40:42.253Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_FractalDesignWorkshop_TheIrregularCorporation_DLC_S1_2560x1440-93c4e606f6693d6ed5c2ce67fb189a3c",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "673b6747d9180db484e158a0957b1ea4",
+            "size": 822968,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2021-10-06T02:40:45.375Z",
+            "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_FractalDesignWorkshop_TheIrregularCorporation_DLC_S2_1200x1600-673b6747d9180db484e158a0957b1ea4",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2021-10-26T17:35:40.754Z",
+        "mainGameItem": {
+          "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+          "namespace": "8f5f5eff22f3468fa5551771406fc868",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+            "namespace": "8f5f5eff22f3468fa5551771406fc868",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "8f5f5eff22f3468fa5551771406fc868",
+        "releaseInfo": [
+          {
+            "appId": "69ae9743c6ae4668a6f6631a525f6e67",
+            "compatibleApps": [],
+            "dateAdded": "2021-03-12T00:00:00.000Z",
+            "id": "e0477cf06f2a4fcb9d972588061dcb7e",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Fractal Design Workshop",
+        "unsearchable": true
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "63e4593b6a4949e78ff5fa2a2aa2bf47",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "053592d64b04adff6734a480dcead96d",
+        "size": 939324,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-10-27T22:37:37.881Z",
+        "url": "https://cdn1.epicgames.com/item/8f5f5eff22f3468fa5551771406fc868/EGS_PCBuildingSimulator_TheIrregularCorporation_S1_2560x1440-053592d64b04adff6734a480dcead96d",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "aff87a5534769574ce1ccc6e24772b4c",
+        "size": 594249,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-10-27T22:37:41.709Z",
+        "url": "https://cdn1.epicgames.com/item/8f5f5eff22f3468fa5551771406fc868/EGS_PCBuildingSimulator_TheIrregularCorporation_S2_1200x1600-aff87a5534769574ce1ccc6e24772b4c",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2021-11-03T21:17:29.766Z",
+    "mainGameItemList": [],
+    "namespace": "8f5f5eff22f3468fa5551771406fc868",
+    "releaseInfo": [
+      {
+        "appId": "ab277c0995e945d2b2c50c46883627f1",
+        "dateAdded": "2021-03-12T15:30:14.075Z",
+        "id": "17c481931d5a497dad5fd1a4ce0e013d",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "PC Building Simulator",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

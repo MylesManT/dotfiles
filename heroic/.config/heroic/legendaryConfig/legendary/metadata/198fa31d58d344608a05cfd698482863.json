@@ -1,0 +1,579 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "999i30o",
+        "isBase": true,
+        "totalAchievements": 18,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect everything from the gachapon machines",
+          "lockedDisplayName": "Collector",
+          "lockedIconId": "CollectorUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/e0bcd6a10abda7bb4db1648ee7a551ae",
+          "name": "ACH_COLLECTOR",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Collect everything from the gachapon machines",
+          "unlockedDisplayName": "Collector",
+          "unlockedIconId": "CollectorAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/61fc408d8060712fbfe2dafc4f3e9aa7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 15 enemies with doors without dying",
+          "lockedDisplayName": "Door Stuck",
+          "lockedIconId": "DoorStuckUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/932240e9ce97fdc7547f7e00baeab59a",
+          "name": "ACH_DOOR_STUCK",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Kill 15 enemies with doors without dying",
+          "unlockedDisplayName": "Door Stuck",
+          "unlockedIconId": "DoorStuckAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/f2cbe142499558b596ff80f2cd1bae50"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Order the ANIMAL drink at the bar",
+          "lockedDisplayName": "Exegesis",
+          "lockedIconId": "ExegesisUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/9342729f918e1448d4dc9ca7c50b5604",
+          "name": "ACH_EXEGESIS",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Order the ANIMAL drink at the bar",
+          "unlockedDisplayName": "Exegesis",
+          "unlockedIconId": "ExegesisAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/16570f4f11b11dac0db36d4f2809fb00"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Go fishing",
+          "lockedDisplayName": "Fisherman",
+          "lockedIconId": "FishermanUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/f52c75f511179a1324f4fa16a9be9c46",
+          "name": "ACH_FISHERMAN",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Go fishing",
+          "unlockedDisplayName": "Fisherman",
+          "unlockedIconId": "FishermanAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/546994863fcc76e00e4a5437bc710fb8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Vault over 50 times",
+          "lockedDisplayName": "Freerunner",
+          "lockedIconId": "FreerunnerUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/b6b806b1d5a16796ddec529484da9bf2",
+          "name": "ACH_FREERUNNER",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Vault over 50 times",
+          "unlockedDisplayName": "Freerunner",
+          "unlockedIconId": "FreerunnerAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/153ba292f79f0f814903b0cb506e8549"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all guns",
+          "lockedDisplayName": "Full Arsenal",
+          "lockedIconId": "FullArsenalUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/d20f06978f0ed1035403edf7adb359fc",
+          "name": "ACH_FULL_ARSENAL",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Collect all guns",
+          "unlockedDisplayName": "Full Arsenal",
+          "unlockedIconId": "FullArsenalAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/78f704ba4d20b85c836780d88fc5874d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 50 enemies with grenades",
+          "lockedDisplayName": "Grenadier",
+          "lockedIconId": "GrenadierUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/1929609bf1b8c5e84799e584983d4351",
+          "name": "ACH_GRENADIER",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Kill 50 enemies with grenades",
+          "unlockedDisplayName": "Grenadier",
+          "unlockedIconId": "GrenadierAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/abd20c91b93d93f882e637697af6101e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill an enemy with a thrown magazine",
+          "lockedDisplayName": "Heads Up",
+          "lockedIconId": "HeadsUpUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/aebac6a13c9a81f612a7353a919f57d1",
+          "name": "ACH_HEADS_UP",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Kill an enemy with a thrown magazine",
+          "unlockedDisplayName": "Heads Up",
+          "unlockedIconId": "HeadsUpAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/7f906ab8516339b17f35ae2be565b9e9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear a run on Impossible Mode",
+          "lockedDisplayName": "Achieving the Impossible",
+          "lockedIconId": "ImpossibleUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/61e1147ee5282fe657415ee0cb348fbe",
+          "name": "ACH_IMPOSSIBLE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Clear a run on Impossible Mode",
+          "unlockedDisplayName": "Achieving the Impossible",
+          "unlockedIconId": "ImpossibleAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/4f1775ffd9da87876e4b1fa317e9a6f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all drinks",
+          "lockedDisplayName": "Investor",
+          "lockedIconId": "InvestorUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/6d3e59c9cfc197e2a48dfecb75019454",
+          "name": "ACH_INVESTOR",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock all drinks",
+          "unlockedDisplayName": "Investor",
+          "unlockedIconId": "InvestorAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/06ff0ebdae58552e9ebee1c5b9a41279"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play fetch",
+          "lockedDisplayName": "Man's Best Friend",
+          "lockedIconId": "MansBestFriendUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/f1e2a23a9f69994c22c0c6362ac0f32b",
+          "name": "ACH_MANS_BEST_FRIEND",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Play fetch",
+          "unlockedDisplayName": "Man's Best Friend",
+          "unlockedIconId": "MansBestFriendAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/4de6bb3b2396f8288954f9d7c4b31583"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 50 enemies with kunai",
+          "lockedDisplayName": "Ninja",
+          "lockedIconId": "NinjaUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/f9576923a4bf8bc8ab6805337b87f94d",
+          "name": "ACH_NINJA",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Kill 50 enemies with kunai",
+          "unlockedDisplayName": "Ninja",
+          "unlockedIconId": "NinjaAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/471f0513bbf301d59e994c5351d51603"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear a room without using Focus",
+          "lockedDisplayName": "No Time",
+          "lockedIconId": "NoTimeUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/5c8aa92bbb338176ce2e6725998cf1e0",
+          "name": "ACH_NO_TIME",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Clear a room without using Focus",
+          "unlockedDisplayName": "No Time",
+          "unlockedIconId": "NoTimeAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/9ba95717a7772435725bd29215e4ceba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear a room by only kicking",
+          "lockedDisplayName": "Slappers Only",
+          "lockedIconId": "SlappersOnlyUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/760670543ea251375a2a77019cf46217",
+          "name": "ACH_SLAPPERS_ONLY",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Clear a room by only kicking",
+          "unlockedDisplayName": "Slappers Only",
+          "unlockedIconId": "SlappersOnlyAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/e8efc0c042d4848de48eec245bdf659e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Clear a full run without taking any drinks",
+          "lockedDisplayName": "Sober",
+          "lockedIconId": "SoberUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/dfafe461984b2116d38b6c6c627ee508",
+          "name": "ACH_SOBER",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Clear a full run without taking any drinks",
+          "unlockedDisplayName": "Sober",
+          "unlockedIconId": "SoberAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/02a6b605ee4e964a4d0023572193faf4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Roll over 100 times",
+          "lockedDisplayName": "Sonic",
+          "lockedIconId": "SonicUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/2ea01e30eb1b5c5da5488960df599270",
+          "name": "ACH_SONIC",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Roll over 100 times",
+          "unlockedDisplayName": "Sonic",
+          "unlockedIconId": "SonicAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/d0da90f9ad270bdc7310f858599dafe4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy the Heart",
+          "lockedDisplayName": "Unmasked",
+          "lockedIconId": "UnmaskedUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/9b1402835bbf507551280f9fc660f72e",
+          "name": "ACH_UNMASKED",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Destroy the Heart",
+          "unlockedDisplayName": "Unmasked",
+          "unlockedIconId": "UnmaskedAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/019da53f1d7921dea0e025e57a7e5bf9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Die for the first time",
+          "lockedDisplayName": "Welcome to the Mansion",
+          "lockedIconId": "WelcomeUnachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/68bfffe3a07699408fe2075a8b71f30f",
+          "name": "ACH_WELCOME",
+          "rarity": {
+            "percent": 69
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Die for the first time",
+          "unlockedDisplayName": "Welcome to the Mansion",
+          "unlockedIconId": "WelcomeAchieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f6da0031691c4d94a6e21255b18c1710/dfe95c9009f548b0b167b3d65cc91979/icons/2cf04d0595d2b7cbe434564b032e7a49"
+        }
+      }
+    ],
+    "namespace": "dfe95c9009f548b0b167b3d65cc91979",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 18,
+    "total_product_xp": 1000
+  },
+  "app_name": "198fa31d58d344608a05cfd698482863",
+  "app_title": "OTXO",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "198fa31d58d344608a05cfd698482863",
+      "asset_id": "198fa31d58d344608a05cfd698482863",
+      "build_version": "v1.121_eos_live",
+      "catalog_item_id": "a92b2157d5374f14a3388ba09312f825",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "2e2772c391414163bc6b1ea0eb68fdb1"
+      },
+      "namespace": "dfe95c9009f548b0b167b3d65cc91979",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567VNeAXzj69pZ13hYs6IAB1hwS",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-12-01T09:43:51.500Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/OTXO_Release/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "OTXOad6q1"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "1000"
+      }
+    },
+    "description": "Enter an inexplicable, abstract mansion to rescue a loved one in this fast-paced, brutal, and dark roguelite filled with precise but savage gunplay and time-bending slow motion. Face your inner demons and unveil the secrets of the Mansion.",
+    "developer": "Super Rare Games",
+    "developerId": "o-yvapl36dm22ue7g8fraw6za6mqfbgt",
+    "endOfSupport": false,
+    "entitlementName": "a92b2157d5374f14a3388ba09312f825",
+    "entitlementType": "EXECUTABLE",
+    "id": "a92b2157d5374f14a3388ba09312f825",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "OTXO Offer",
+        "height": 1440,
+        "md5": "6d583012a288b1325ff4d8f7a1e00803",
+        "size": 3079745,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-10-13T13:47:55.510Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/f6da0031691c4d94a6e21255b18c1710/otxo-1ug6e.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download OTXO Offer",
+        "height": 1600,
+        "md5": "736f348eae1085018ff98ee825a2388d",
+        "size": 1604241,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-10-13T13:47:58.836Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/f6da0031691c4d94a6e21255b18c1710/otxo-17o1j.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-12-01T09:43:51.500Z",
+    "mainGameItemList": [],
+    "namespace": "dfe95c9009f548b0b167b3d65cc91979",
+    "releaseInfo": [
+      {
+        "appId": "198fa31d58d344608a05cfd698482863",
+        "id": "8ff53280708e4a27814c5de0ac3a934e",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "OTXO",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

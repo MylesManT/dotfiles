@@ -1,0 +1,640 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "pnik57",
+        "isBase": true,
+        "totalAchievements": 18,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the maximum Backstabber level",
+          "lockedDisplayName": "Knives Out!",
+          "lockedIconId": "Ach_KnivesOut1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/4db38db9f60fe57af47838fdad161d3d",
+          "name": "MAX_BACKSTABER",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the maximum Backstabber level",
+          "unlockedDisplayName": "Knives Out!",
+          "unlockedIconId": "Ach_KnivesOut1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/5195d22aa88d9567e0c799c79db67b5b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the maximum Cook level",
+          "lockedDisplayName": "Masterchef",
+          "lockedIconId": "Ach_Masterchef1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/b5855acd52cef980a2dbf8f399e33360",
+          "name": "MAX_BRUTE",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the maximum Cook level",
+          "unlockedDisplayName": "Masterchef",
+          "unlockedIconId": "Ach_Masterchef1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/f7ebb363a5c6cd3ae1ee6efc058af5a5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the maximum Cleaver level",
+          "lockedDisplayName": "Leave It To Cleaver!",
+          "lockedIconId": "Ach_LeaveItToCleaver1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/e12000a7fcc27d2bc2588603134a5e01",
+          "name": "MAX_CLEAVER",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the maximum Cleaver level",
+          "unlockedDisplayName": "Leave It To Cleaver!",
+          "unlockedIconId": "Ach_LeaveItToCleaver1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/fbaa244155c2938e4e9d889be7255ecc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach maximum Cutter level",
+          "lockedDisplayName": "The Legendary Captain Cutter",
+          "lockedIconId": "Ach_Betrayed1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/ed580d0416aa26472ff00d717b48c449",
+          "name": "MAX_CUTTER",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach maximum Cutter level",
+          "unlockedDisplayName": "The Legendary Captain Cutter",
+          "unlockedIconId": "Ach_Betrayed1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/90e6fc12d4d5c31c358cae11d1f38c55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all Crew upgrades",
+          "lockedDisplayName": "All Decked Out",
+          "lockedIconId": "Ach_AllDeckedOut1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/2d5aa580c4879d94d80e7646eec2a083",
+          "name": "MAX_HUB_CREW",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Buy all Crew upgrades",
+          "unlockedDisplayName": "All Decked Out",
+          "unlockedIconId": "Ach_AllDeckedOut1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/ddf94eb48ba0d7f59efde7ce7e5ec7e1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all Equipment upgrades",
+          "lockedDisplayName": "Quartermaster",
+          "lockedIconId": "Ach_Quartermaster1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/70b931bbaf87a4e3be5cad8c1952465a",
+          "name": "MAX_HUB_EQUIPMENT",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Buy all Equipment upgrades",
+          "unlockedDisplayName": "Quartermaster",
+          "unlockedIconId": "Ach_Quartermaster1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/a35a3565fdb2602295bb9d73b53e4ac8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all Sea Monsters upgrades",
+          "lockedDisplayName": "Rise of the Sea Shepherd",
+          "lockedIconId": "Ach_RiseoftheSeaShepherd1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/1d125603785330f2181f0e88bb2fd998",
+          "name": "MAX_HUB_MONSTER",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Buy all Sea Monsters upgrades",
+          "unlockedDisplayName": "Rise of the Sea Shepherd",
+          "unlockedIconId": "Ach_RiseoftheSeaShepherd1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/eef5419046f4d96fec15360c25a0e7d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all Ship upgrades",
+          "lockedDisplayName": "Priority Shipping",
+          "lockedIconId": "Ach_PriorityShipping1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/7f51cace4ea3d95f88c0b05133502a9e",
+          "name": "MAX_HUB_SHIP",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Buy all Ship upgrades",
+          "unlockedDisplayName": "Priority Shipping",
+          "unlockedIconId": "Ach_PriorityShipping1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/206301b11b5df436619c726cc4c9242d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the maximum Musketeer level",
+          "lockedDisplayName": "Dead shot",
+          "lockedIconId": "Ach_Deadshot1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/76974c241982a400a8194187c7b88692",
+          "name": "MAX_RIFLEMAN",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the maximum Musketeer level",
+          "unlockedDisplayName": "Dead shot",
+          "unlockedIconId": "Ach_Deadshot1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/0019f9242920525aa534778853041bd0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the maximum Spearmaiden level",
+          "lockedDisplayName": "That's the Spear-it!",
+          "lockedIconId": "Ach_ThatstheSpearit1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/6f5c6fcd308f41dad5b90fda99532b67",
+          "name": "MAX_SPEARMAIDEN",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the maximum Spearmaiden level",
+          "unlockedDisplayName": "That's the Spear-it!",
+          "unlockedIconId": "Ach_ThatstheSpearit1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/c1f03556d563387d846f564ba247ad3e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the maximum Grappler level",
+          "lockedDisplayName": "He's Flippin' Brilliant!",
+          "lockedIconId": "Ach_HesFlippinBrilliant1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/19708213b1a67c188b640bc3ba46bd6a",
+          "name": "MAX_WRESTLER",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the maximum Grappler level",
+          "unlockedDisplayName": "He's Flippin' Brilliant!",
+          "unlockedIconId": "Ach_HesFlippinBrilliant1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/c6132301ce4e7568b4f95ba24e71b964"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Act I on any tier",
+          "lockedDisplayName": "A Rogue Reborn",
+          "lockedIconId": "Ach_ARogueReborn1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/1f8a2c0185478fbab5e56a24de949c9d",
+          "name": "WIN_ACT_1",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Act I on any tier",
+          "unlockedDisplayName": "A Rogue Reborn",
+          "unlockedIconId": "Ach_ARogueReborn1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/48a2a64037857e8248e93e3eb860b16b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Act II on any tier",
+          "lockedDisplayName": "Heart of Glass",
+          "lockedIconId": "Ach_HeartofGlass1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/59072c9ba005bf89ad8b1ce2be75a385",
+          "name": "WIN_ACT_2",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Act II on any tier",
+          "unlockedDisplayName": "Heart of Glass",
+          "unlockedIconId": "Ach_HeartofGlass1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/bb55fc0639e419b76d6f17dabd6c8526"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Act III on any tier",
+          "lockedDisplayName": "Plunder and Ruin!",
+          "lockedIconId": "Ach_PlunderandRuin1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/538ebe37e3cd1a87b811b704cc81f8f0",
+          "name": "WIN_ACT_3",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Act III on any tier",
+          "unlockedDisplayName": "Plunder and Ruin!",
+          "unlockedIconId": "Ach_PlunderandRuin1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/b411efaac0afc4388f9d8039b3aa2480"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Blackbone on difficulty level Heroic III",
+          "lockedDisplayName": "Rising Tide",
+          "lockedIconId": "Ach_RisingTide1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/4fb8b2c0a80afba939077c03844bf647",
+          "name": "WIN_ENDLESS_1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat Blackbone on difficulty level Heroic III",
+          "unlockedDisplayName": "Rising Tide",
+          "unlockedIconId": "Ach_RisingTide1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/19cb7ecc5e45f2d9403ce7107a68a612"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Blackbone on difficulty level Ultimate V",
+          "lockedDisplayName": "An Eye for an Eye!",
+          "lockedIconId": "Ach_AnEyeforanEye1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/748d88ba7f799df2b6a633c753d49959",
+          "name": "WIN_ENDLESS_2",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat Blackbone on difficulty level Ultimate V",
+          "unlockedDisplayName": "An Eye for an Eye!",
+          "unlockedIconId": "Ach_AnEyeforanEye1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/119245a0bbcef446f0ca864afc00054b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 90,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Blackbone on difficulty level Ultimate IX",
+          "lockedDisplayName": "Terror of the Seas!",
+          "lockedIconId": "Ach_TerroroftheSeas1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/1a841d3a8f4d2fe46b3130042aaa8528",
+          "name": "WIN_ENDLESS_3",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat Blackbone on difficulty level Ultimate IX",
+          "unlockedDisplayName": "Terror of the Seas!",
+          "unlockedIconId": "Ach_TerroroftheSeas1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/b91fa2ff54591b8227caad5c6e2dfac0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Prologue on any tier",
+          "lockedDisplayName": "Betrayed",
+          "lockedIconId": "Ach_ARogueReborn1_256_Grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/1f8a2c0185478fbab5e56a24de949c9d",
+          "name": "WIN_PROLOGUE",
+          "rarity": {
+            "percent": 75
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Prologue on any tier",
+          "unlockedDisplayName": "Betrayed",
+          "unlockedIconId": "Ach_ARogueReborn1_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0432328c147947ce8ac177a88ce06cc0/898ae428ada149888c1cdd97aaa29845/icons/48a2a64037857e8248e93e3eb860b16b"
+        }
+      }
+    ],
+    "namespace": "898ae428ada149888c1cdd97aaa29845",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 18,
+    "total_product_xp": 1000
+  },
+  "app_name": "f65f1282d47945d0a2462c9590ff810b",
+  "app_title": "Rogue Waters",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "f65f1282d47945d0a2462c9590ff810b",
+      "asset_id": "f65f1282d47945d0a2462c9590ff810b",
+      "build_version": "1.0.15.3319",
+      "catalog_item_id": "0d3aba9d5d934d5b93cd380756f6cdf9",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "f4a736d4b6474a14b0f1a48026d97fb3",
+        "update_type": "PATCH"
+      },
+      "namespace": "898ae428ada149888c1cdd97aaa29845",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-04-26T17:08:22.709Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Ice Code Games/RogueWaters/Saves/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "RogueWatersVHDyb"
+      }
+    },
+    "description": "Rogue Waters is a tactical, turn-based rogue-lite set in a pirate world overtaken by a terrible curse.",
+    "developer": "Tripwire Interactive",
+    "developerId": "o-2baznhy8tfh7fmyb55ul656v7ggt7r",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-06-04T16:07:53.450Z",
+        "description": "Dead in the Water",
+        "developer": "Tripwire Interactive",
+        "developerId": "o-2baznhy8tfh7fmyb55ul656v7ggt7r",
+        "endOfSupport": false,
+        "entitlementName": "359522caf787474c8ddaff9c56ac926f",
+        "entitlementType": "EXECUTABLE",
+        "id": "359522caf787474c8ddaff9c56ac926f",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Rogue Waters Dead in the Water Offer",
+            "height": 1440,
+            "md5": "ea660cef18df442d84a38287e1f6a7ee",
+            "size": 1005035,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-06-03T18:07:05.266Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/0432328c147947ce8ac177a88ce06cc0/rogue-waters-1cy1n.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Rogue Waters Dead in the Water Offer",
+            "height": 1600,
+            "md5": "43fe2cdb67564689d2bb25acfef22ad8",
+            "size": 1306318,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-06-03T18:07:02.079Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/0432328c147947ce8ac177a88ce06cc0/rogue-waters-q2f87.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-06-04T16:07:53.450Z",
+        "mainGameItem": {
+          "id": "0d3aba9d5d934d5b93cd380756f6cdf9",
+          "namespace": "898ae428ada149888c1cdd97aaa29845",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "0d3aba9d5d934d5b93cd380756f6cdf9",
+            "namespace": "898ae428ada149888c1cdd97aaa29845",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "898ae428ada149888c1cdd97aaa29845",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Dead in the Water",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "0d3aba9d5d934d5b93cd380756f6cdf9",
+    "entitlementType": "EXECUTABLE",
+    "id": "0d3aba9d5d934d5b93cd380756f6cdf9",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Rogue Waters Offer",
+        "height": 1440,
+        "md5": "739eae410d93a8813887e065be548c44",
+        "size": 764134,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-08-01T14:25:39.912Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/0432328c147947ce8ac177a88ce06cc0/rogue-waters-3skhe.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Rogue Waters Offer",
+        "height": 1600,
+        "md5": "f52acfdda1b22d5e72483a98ed29fe2f",
+        "size": 866336,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-08-01T14:25:40.037Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/0432328c147947ce8ac177a88ce06cc0/rogue-waters-1l89a.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-06-04T16:07:53.865Z",
+    "mainGameItemList": [],
+    "namespace": "898ae428ada149888c1cdd97aaa29845",
+    "releaseInfo": [
+      {
+        "appId": "f65f1282d47945d0a2462c9590ff810b",
+        "id": "81e0e6671df944dcadf56a1a105442ea",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Rogue Waters",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "fca0cca92bbd428cbcd16d9e981ccddb"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,839 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "7oh7228",
+        "isBase": true,
+        "totalAchievements": 18,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game on Expert difficulty",
+          "lockedDisplayName": "Above and Beyond",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/6f45f04688b89ec67a1e5d965edf7ac5",
+          "name": "achiv_above",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete the game on Expert difficulty",
+          "unlockedDisplayName": "Above and Beyond",
+          "unlockedIconId": "27347b8bb2566a33cb46a732e05ef81712152078.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/39bd6b6e136f4a52162d49accb40ce1a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for reaching high experience level (any team member)",
+          "lockedDisplayName": "Advanced Certification Medal",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/a21ba38a13985eb9358693f002516569",
+          "name": "achiv_advanced",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for reaching high experience level (any team member)",
+          "unlockedDisplayName": "Advanced Certification Medal",
+          "unlockedIconId": "dc7f3fbecda0319413493d01ceea136b84ed4032.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/09a3564e69550d8edefa1ddbee8127e5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for gaining 100 reputation points on one duty",
+          "lockedDisplayName": "Community Policing Medal",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/0b22ce6c9990944b5832a64ff9d3b8f8",
+          "name": "achiv_community",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for gaining 100 reputation points on one duty",
+          "unlockedDisplayName": "Community Policing Medal",
+          "unlockedIconId": "941f89824687995efb3846e0949ec6332aeaa8a7.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/2730cde287c58c12299496a72b6ab72a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for keeping the roads safe (Resolve 50 driving reports)",
+          "lockedDisplayName": "Safe Driving Medal",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/e815ee6d23a70d5ab2867456a44c8930",
+          "name": "achiv_driving",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for keeping the roads safe (Resolve 50 driving reports)",
+          "unlockedDisplayName": "Safe Driving Medal",
+          "unlockedIconId": "722f9566d9f1c5e6a6b4ea08fa4f7dd7e80aa0e2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/520d12e35c8cac691b2f441aa2f54dee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/1c7dad189aca8b05525a9c2b72969bd8",
+          "name": "achiv_field",
+          "rarity": {
+            "percent": 73
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded after finishing the training",
+          "unlockedDisplayName": "Field Training Officer Medal",
+          "unlockedIconId": "80e0be25a3389f5e264509a2b1f77dd5cb3d1744.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/05323fba9c144a9c1356078312e38618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for resolving 50 fire or technical cases.",
+          "lockedDisplayName": "Exemplary Fire Service Medal",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/1a270029db38ce323a1a1bc29ddb9b1a",
+          "name": "achiv_fires",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for resolving 50 fire or technical cases.",
+          "unlockedDisplayName": "Exemplary Fire Service Medal",
+          "unlockedIconId": "491afc2c9aaea2df801314bf6735032faf9f83ea.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/bd6280d9a31798dd371cfe7b9cdbdfd2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded to those wounded or killed while serving",
+          "lockedDisplayName": "Purple Heart",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/a4fbc3303186629a5fc0b6e85d1dc737",
+          "name": "achiv_heart",
+          "rarity": {
+            "percent": 37
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded to those wounded or killed while serving",
+          "unlockedDisplayName": "Purple Heart",
+          "unlockedIconId": "a4d00c89587416521adea08d1cf113abfa07b987.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/38aa19734279b4e7c975b5198e657e08"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for finishing the campaign",
+          "lockedDisplayName": "Medal of Honor",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/b34f78c5eaedaa3666fea7d8567c77a1",
+          "name": "achiv_honor",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for finishing the campaign",
+          "unlockedDisplayName": "Medal of Honor",
+          "unlockedIconId": "e70639386ddbf76ee68714af54088ec1b3e20f0e.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/6576a5ac5566023371e42d6ae26e5fdb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Single City Run",
+          "lockedDisplayName": "Honorary Citizenship",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/316f1265fb29a90e629b253ecb465841",
+          "name": "achiv_honorary",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete the Single City Run",
+          "unlockedDisplayName": "Honorary Citizenship",
+          "unlockedIconId": "3abc4566f0e9476bc5e0a5333b46a134e3d56dcf.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/388c1fb7ad4b4c934fd1b79d0b6db538"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for working in 15 different cities.",
+          "lockedDisplayName": "International Service Medal",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/f8d3343519095eaf42991a864c86e0b7",
+          "name": "achiv_intern",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for working in 15 different cities.",
+          "unlockedDisplayName": "International Service Medal",
+          "unlockedIconId": "781820e44b11f7330bc843429b1924ceea1b05ff.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/1818e3eec601f1f2b1f47696b83a5b2a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for saving a life by giving proper first aid instructions",
+          "lockedDisplayName": "Lifesaving Medal",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/da7631250511a9f0fdf5314d332daf52",
+          "name": "achiv_lifesaving",
+          "rarity": {
+            "percent": 41
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for saving a life by giving proper first aid instructions",
+          "unlockedDisplayName": "Lifesaving Medal",
+          "unlockedIconId": "7ddb24623894a88ca9f92b862542f7b580aca6e2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/2aa36ff74b0dfc2ee2ed8f8759578e75"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for saving 50 people by driving them to a hospital.",
+          "lockedDisplayName": "Exemplary Medical Service Medal",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/a6d24528002b800fb84e4f2ca2683ebc",
+          "name": "achiv_meds",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for saving 50 people by driving them to a hospital.",
+          "unlockedDisplayName": "Exemplary Medical Service Medal",
+          "unlockedIconId": "2d19f9ddd1a25d491b3f8170c4f5fd75a26fc12b.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/1b2ff4e82a0cf44b54dbbb723f9fc7fc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for long service (30 duties)",
+          "lockedDisplayName": "Medal of Meritorious Service",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/5e9cfd06756e42969687fdfc69e2c76d",
+          "name": "achiv_meritorius",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for long service (30 duties)",
+          "unlockedDisplayName": "Medal of Meritorious Service",
+          "unlockedIconId": "7395bddf523ed299a301d8e766c139a19003510f.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/72523c4a1052e2c959f0920dd4903d28"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a duty without overtime on Hard/Expert difficulty",
+          "lockedDisplayName": "Perfect Time Manager",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/dad1afd1f5165e295b25fc69556250f7",
+          "name": "achiv_overtime",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete a duty without overtime on Hard/Expert difficulty",
+          "unlockedDisplayName": "Perfect Time Manager",
+          "unlockedIconId": "achiv_overtime.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/9211f7d7777e7d72650a34ce49715f50"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/cd920357ccb8d3bdbfefb326026bb222",
+          "name": "achiv_sacrefice",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for resolving a case despite death of your team member",
+          "unlockedDisplayName": "Sacrifice Medal",
+          "unlockedIconId": "50084c0ca9b9ef66a61786b3cd16e64406cf2e45.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/ddb0999eb6f6d199e48e615ab326df55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for a sense of humor ;)",
+          "lockedDisplayName": "Order of Smile",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/26f71079f5f816a8c91db957ff20a2f3",
+          "name": "achiv_smile",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Awarded for a sense of humor ;)",
+          "unlockedDisplayName": "Order of Smile",
+          "unlockedIconId": "1b004e6d33c7c016066622772963998487f55020.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/306706ba14452bfefcc9e0e63b27ae12"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for special tactical skills (gather 3 police teams before shooting starts)",
+          "lockedDisplayName": "Tactical Squad Service Medal",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/2dfc9d213ba296efa3ac1c3ff2469581",
+          "name": "achiv_tactical",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Awarded for special tactical skills (gather 3 police teams before shooting starts)",
+          "unlockedDisplayName": "Tactical Squad Service Medal",
+          "unlockedIconId": "38dc90045a08726a141b735c393ab72d5193bb70.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/05193bf15dc9ff85adb526793ec08c6e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awarded for finishing 3 duties in a row without any death or major mistakes (less than -3 reputation)",
+          "lockedDisplayName": "Medal of Valor",
+          "lockedIconId": "d4e30d5a9f4174fabbc4da5862fef2786dc135a0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/93c43181b99469a03ff09aeb3174706d",
+          "name": "achiv_valor",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Awarded for finishing 3 duties in a row without any death or major mistakes (less than -3 reputation)",
+          "unlockedDisplayName": "Medal of Valor",
+          "unlockedIconId": "a37f9caac90061b7d43eff59feb356ecd6a51776.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c06cc46c27954f55974e9e7a4f3b3849/d923c737f0d243ccab407605ea40d39e/icons/d1415aa82e4d22e1a848ac04d990dad7"
+        }
+      }
+    ],
+    "namespace": "d923c737f0d243ccab407605ea40d39e",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 18,
+    "total_product_xp": 1000
+  },
+  "app_name": "a7594e61a4f24e6d9495ea959749598e",
+  "app_title": "911 Operator",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "a7594e61a4f24e6d9495ea959749598e",
+      "asset_id": "a7594e61a4f24e6d9495ea959749598e",
+      "build_version": "1.59.25",
+      "catalog_item_id": "d173657a4a504d9eb5a10c53c4626f29",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "b69f60f382a243f3aa2754eb5208c70a"
+      },
+      "namespace": "d923c737f0d243ccab407605ea40d39e",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567ijzKKEdl9ZFV5HPPKNat5zmw",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-06-27T13:48:44.358Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "OperatorNdmQG"
+      }
+    },
+    "description": "A game about the difficult work of people that manage emergency services. Answer incoming calls and react properly - give first aid instructions, advise, dispatch the correct number of firemen/police/ambulances, or sometimes - just ignore the call. Play on ANY CITY in the world!",
+    "developer": "Games Operators S.A.",
+    "developerId": "o-8dv8wz77w8tqnymmm8e99p28eny7kg",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-08-23T13:08:32.980Z",
+        "description": "Additional 2 equipment 2 vehicles and 3 calls",
+        "developer": "Games Operators S.A.",
+        "developerId": "o-8dv8wz77w8tqnymmm8e99p28eny7kg",
+        "endOfSupport": false,
+        "entitlementName": "dcf037ef86544dc5b80496e0a36b301e",
+        "entitlementType": "EXECUTABLE",
+        "id": "dcf037ef86544dc5b80496e0a36b301e",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "911 Operator 911 Operator - First Response Offer",
+            "height": 1440,
+            "md5": "95f8beba7bb00481275c76a4b18f05ce",
+            "size": 1010871,
+            "type": "DieselGameBox",
+            "uploadedDate": "2023-08-24T11:47:09.518Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-puxch.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download 911 Operator 911 Operator - First Response Offer",
+            "height": 1600,
+            "md5": "5ee4c465f36e85c538ec9d5e6d9d3d8c",
+            "size": 601924,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2023-08-24T11:47:08.203Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-1y80t.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-03-05T10:50:24.475Z",
+        "mainGameItem": {
+          "id": "d173657a4a504d9eb5a10c53c4626f29",
+          "namespace": "d923c737f0d243ccab407605ea40d39e",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d173657a4a504d9eb5a10c53c4626f29",
+            "namespace": "d923c737f0d243ccab407605ea40d39e",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "d923c737f0d243ccab407605ea40d39e",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "911 Operator - First Response",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-07-07T14:04:26.584Z",
+        "customAttributes": {},
+        "description": "Use the new search mechanic and face a fire streak and a snowstorm. Make use of new equipment and vehicles. Answer 12 exciting calls and solve 24 incidents that you haven't encountered before.",
+        "developer": "Games Operators S.A.",
+        "developerId": "o-8dv8wz77w8tqnymmm8e99p28eny7kg",
+        "endOfSupport": false,
+        "entitlementName": "90bba2acef814134b550a5f7e0a07f5a",
+        "entitlementType": "EXECUTABLE",
+        "id": "90bba2acef814134b550a5f7e0a07f5a",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "911 Operator 911 Operator - Search & Rescue Offer",
+            "height": 1440,
+            "md5": "3d5efabc056890bb42a1eab63c9fa6cf",
+            "size": 1149560,
+            "type": "DieselGameBox",
+            "uploadedDate": "2023-08-24T12:05:49.606Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-1dk6a.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download 911 Operator 911 Operator - Search & Rescue Offer",
+            "height": 1600,
+            "md5": "b8ef8c19129f0c00b55ca95d49c40d63",
+            "size": 662632,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2023-08-24T12:05:51.811Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-1iebh.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-03-05T10:50:24.475Z",
+        "mainGameItem": {
+          "id": "d173657a4a504d9eb5a10c53c4626f29",
+          "namespace": "d923c737f0d243ccab407605ea40d39e",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d173657a4a504d9eb5a10c53c4626f29",
+            "namespace": "d923c737f0d243ccab407605ea40d39e",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "d923c737f0d243ccab407605ea40d39e",
+        "releaseInfo": [
+          {
+            "appId": "dfbe5b68cf6a49d68e3a819cca5e5cae",
+            "id": "b1d4ccded12d4c1a9238c20f41cab011",
+            "platform": [
+              "Windows",
+              "Win32"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "911 Operator - Search & Rescue",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-07-06T19:40:00.971Z",
+        "customAttributes": {},
+        "description": "A new expansion called Every Life Matters brings new challenges, features, vehicles and equipment.",
+        "developer": "Games Operators S.A.",
+        "developerId": "o-8dv8wz77w8tqnymmm8e99p28eny7kg",
+        "endOfSupport": false,
+        "entitlementName": "273c7831fc3440e5b07317a9ce730a0f",
+        "entitlementType": "EXECUTABLE",
+        "id": "273c7831fc3440e5b07317a9ce730a0f",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "911 Operator 911 Operator - Every Life Matters Offer",
+            "height": 1440,
+            "md5": "c11242da5e3c888e7428c10089b2dd64",
+            "size": 1451675,
+            "type": "DieselGameBox",
+            "uploadedDate": "2023-08-24T12:17:06.638Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-dg6i5.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download 911 Operator 911 Operator - Every Life Matters Offer",
+            "height": 1600,
+            "md5": "de631e50818418415a5cd03701aa5e2e",
+            "size": 722549,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2023-08-24T12:17:08.880Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-uoqgg.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-03-05T10:50:24.475Z",
+        "mainGameItem": {
+          "id": "d173657a4a504d9eb5a10c53c4626f29",
+          "namespace": "d923c737f0d243ccab407605ea40d39e",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d173657a4a504d9eb5a10c53c4626f29",
+            "namespace": "d923c737f0d243ccab407605ea40d39e",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "d923c737f0d243ccab407605ea40d39e",
+        "releaseInfo": [
+          {
+            "appId": "4e390f923d6240bab11621d1e7c6a99e",
+            "id": "28b00e4bce6e42ffa2e2be0879c642a0",
+            "platform": [
+              "Windows",
+              "Win32"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "911 Operator - Every Life Matters",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2023-07-03T12:46:07.107Z",
+        "customAttributes": {},
+        "description": "Additional 8 vehicles and 6 equipment types",
+        "developer": "Games Operators S.A.",
+        "developerId": "o-8dv8wz77w8tqnymmm8e99p28eny7kg",
+        "endOfSupport": false,
+        "entitlementName": "4bf035b559444aeeb523a89230a10569",
+        "entitlementType": "EXECUTABLE",
+        "id": "4bf035b559444aeeb523a89230a10569",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "911 Operator 911 Operator - Special Resources Offer",
+            "height": 1440,
+            "md5": "4ce1c3887ab129af37d502061e18d9b0",
+            "size": 874914,
+            "type": "DieselGameBox",
+            "uploadedDate": "2023-08-24T11:59:51.769Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-87mx1.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download 911 Operator 911 Operator - Special Resources Offer",
+            "height": 1600,
+            "md5": "62b4a3a8f4d9b60a7f86654518d411f5",
+            "size": 515903,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2023-08-24T11:59:48.955Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-1o1y1.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-03-05T10:50:24.475Z",
+        "mainGameItem": {
+          "id": "d173657a4a504d9eb5a10c53c4626f29",
+          "namespace": "d923c737f0d243ccab407605ea40d39e",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "d173657a4a504d9eb5a10c53c4626f29",
+            "namespace": "d923c737f0d243ccab407605ea40d39e",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "d923c737f0d243ccab407605ea40d39e",
+        "releaseInfo": [
+          {
+            "appId": "51738cac52224ac2acc1b4d8267115f7",
+            "id": "d7a0716fbd7e4695a2c01bf6ff3c53a7",
+            "platform": [
+              "Windows",
+              "Win32"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "911 Operator - Special Resources",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "d173657a4a504d9eb5a10c53c4626f29",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "d173657a4a504d9eb5a10c53c4626f29",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "911 Operator Offer",
+        "height": 1440,
+        "md5": "e152c243be945a65a96377a2b7203bb3",
+        "size": 747117,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-07-12T15:28:37.649Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-22ohi.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download 911 Operator Offer",
+        "height": 1600,
+        "md5": "f75d1ee831a4baa84e11b55d9c245dc0",
+        "size": 968820,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-07-12T15:28:28.058Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/c06cc46c27954f55974e9e7a4f3b3849/911-operator-1jtcf.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-04-16T15:25:07.913Z",
+    "mainGameItemList": [],
+    "namespace": "d923c737f0d243ccab407605ea40d39e",
+    "releaseInfo": [
+      {
+        "appId": "a7594e61a4f24e6d9495ea959749598e",
+        "id": "bdfa9a9ff14449b7b6f686340be78fa9",
+        "platform": [
+          "Windows",
+          "Win32"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "911 Operator",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

@@ -1,0 +1,16 @@
+{
+  "theme": "builtin://nostalgia",
+  "languages": {
+    "nushell": {
+      "extensions": [
+        "nu"
+      ],
+      "lsp": {
+        "command": "nu",
+        "args": [
+          "--lsp"
+        ]
+      }
+    }
+  }
+}

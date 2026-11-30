@@ -1,0 +1,993 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "31m760m",
+        "isBase": true,
+        "totalAchievements": 34,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Activate 50% of All Experiments",
+          "lockedDisplayName": "Scientist",
+          "lockedIconId": "23_Scientist_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/d73f65368983d4038fca2a8a2436c791",
+          "name": "ActivateAllExperiments",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activate 50% of All Experiments",
+          "unlockedDisplayName": "Scientist",
+          "unlockedIconId": "23_Scientist_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/31d9d0e3274746503fd1fdb88c37443f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat the Berserker",
+          "lockedDisplayName": "Jailbird",
+          "lockedIconId": "00_Jailbird_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/88153ce2b4c5e0f25654f66b170fbd85",
+          "name": "BerserkerDefeated",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Berserker",
+          "unlockedDisplayName": "Jailbird",
+          "unlockedIconId": "00_Jailbird_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/67fdfc52cf82c74dfcaccdb388442ab3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Sell/Recycle Currency at the Payroll Self-Service Portal",
+          "lockedDisplayName": "Reduce, Reuse",
+          "lockedIconId": "06_ReduceReuse_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/f753b350aa27db17882c863d0579d716",
+          "name": "CurrencyRecycle",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sell/Recycle Currency at the Payroll Self-Service Portal",
+          "unlockedDisplayName": "Reduce, Reuse",
+          "unlockedIconId": "06_ReduceReuse_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/6cf4ff850ea19291684a7e21dee02265"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat All Rivals",
+          "lockedDisplayName": "Foehunter",
+          "lockedIconId": "19_FoeHunter_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/e26056e5d766d5a88db31caaef6a3fac",
+          "name": "DefeatAllRivals",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat All Rivals",
+          "unlockedDisplayName": "Foehunter",
+          "unlockedIconId": "19_FoeHunter_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/785819b705503e7301c8a75c52f87f30"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat All Zombie Rivals",
+          "lockedDisplayName": "Undeadly",
+          "lockedIconId": "18_Undeadly_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/6dbb5547fd009970ec3dc99afb798257",
+          "name": "DefeatAllZombies",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat All Zombie Rivals",
+          "unlockedDisplayName": "Undeadly",
+          "unlockedIconId": "18_Undeadly_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/1251f8800a8453b83d4c546e193109db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Your Last Corpse",
+          "lockedDisplayName": "Man In The Mirror",
+          "lockedIconId": "12_ManInTheMirror_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/e3a0037cbf551483167250e6fd2e9ce2",
+          "name": "DefeatLastCorpse",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Your Last Corpse",
+          "unlockedDisplayName": "Man In The Mirror",
+          "unlockedIconId": "12_ManInTheMirror_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/4d4a089594c4d40733e5b63cbf19300d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat a Rival With a Remote Attack",
+          "lockedDisplayName": "Tech Savvy",
+          "lockedIconId": "22_TechSavvy_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/8976c01601e21177980581361abf1e90",
+          "name": "DefeatRivalWithAttack",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat a Rival With a Remote Attack",
+          "unlockedDisplayName": "Tech Savvy",
+          "unlockedIconId": "22_TechSavvy_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/dc5aa086e2d4eb6faecd133a05996530"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape via The Escape Pod",
+          "lockedDisplayName": "Pod Complex",
+          "lockedIconId": "03_PodComplex_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/cc69bd9aca8c34879e990765c2b6eb9b",
+          "name": "Escape",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape via The Escape Pod",
+          "unlockedDisplayName": "Pod Complex",
+          "unlockedIconId": "03_PodComplex_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/ea02eca81171f837fdeecac93f84ff70"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the Escape Pod Without Rivals Being Able to Catch Up",
+          "lockedDisplayName": "Keep Up!",
+          "lockedIconId": "17_KeepUp_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/08a8a16403bb3d6141ac46fd1d2fab20",
+          "name": "EscapeNoRivalsClose",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the Escape Pod Without Rivals Being Able to Catch Up",
+          "unlockedDisplayName": "Keep Up!",
+          "unlockedIconId": "17_KeepUp_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/f946c1789162760f3d1b44d553de66f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach Level 5 With an Experiment",
+          "lockedDisplayName": "Advanced Chemistry",
+          "lockedIconId": "24_AdvancedChemistry_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/4e929dc16361806ca04de5054161cbd9",
+          "name": "ExperimentMaxLevel",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Level 5 With an Experiment",
+          "unlockedDisplayName": "Advanced Chemistry",
+          "unlockedIconId": "24_AdvancedChemistry_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/aeaa04e13f6d4244f4e35282619f16c0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a Run in Under 20 Minutes",
+          "lockedDisplayName": "Gotta Go Fast!",
+          "lockedIconId": "07_GottaGoFast_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/51603906ccb2882bfe551fca2800de14",
+          "name": "FinishRunFast",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete a Run in Under 20 Minutes",
+          "unlockedDisplayName": "Gotta Go Fast!",
+          "unlockedIconId": "07_GottaGoFast_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/b21251f32f585739276817f6c3e45bdb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "GRP 100 Enemies into Hazards",
+          "lockedDisplayName": "Get A Grip",
+          "lockedIconId": "28_GetAGrip_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/78c22fbc996916d9ffa629dfa4037fe6",
+          "name": "GRPHazards",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "GRP 100 Enemies into Hazards",
+          "unlockedDisplayName": "Get A Grip",
+          "unlockedIconId": "28_GetAGrip_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/9ae48b6c72e8823fd46ef82ca51a0f7a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "GRP 5 Enemies off Ledge With One Blast",
+          "lockedDisplayName": "Dead Ledger",
+          "lockedIconId": "29_DeadLedger_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/471b369bf97e68720ff9dee69ff0a33e",
+          "name": "GRPOffLedge",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "GRP 5 Enemies off Ledge With One Blast",
+          "unlockedDisplayName": "Dead Ledger",
+          "unlockedIconId": "29_DeadLedger_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/04829ab5d5cc16b5067af847d9cb0daa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat All 3 Rivals in a Run Without Using a Single Remote Attack",
+          "lockedDisplayName": "DIY",
+          "lockedIconId": "16_DIY_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/e690b4ec1e8917032df2a0dcad4b6ea1",
+          "name": "KillAllNoAttacks",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat All 3 Rivals in a Run Without Using a Single Remote Attack",
+          "unlockedDisplayName": "DIY",
+          "unlockedIconId": "16_DIY_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/01c84721354bb669b0592a2f68728721"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill Every Type of Enemy in the Game",
+          "lockedDisplayName": "Zookeeper",
+          "lockedIconId": "13_ZooKeeper_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/79784f3cf24c0089bbf0453285ec272a",
+          "name": "KillAllTypes",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill Every Type of Enemy in the Game",
+          "unlockedDisplayName": "Zookeeper",
+          "unlockedIconId": "13_ZooKeeper_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/4acd1e8b71a1f06517978c2ccbf1213d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Knock Down the Punching Bag",
+          "lockedDisplayName": "Killer Workout Routine",
+          "lockedIconId": "14_KillerWorkoutRoutine_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/0a5587fbb71c154f6bd83078ab205c3c",
+          "name": "KillPunchingBag",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Knock Down the Punching Bag",
+          "unlockedDisplayName": "Killer Workout Routine",
+          "unlockedIconId": "14_KillerWorkoutRoutine_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/6da1e9f0b3a6dcb2ab5a416a0639fb4c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat All 3 Rivals Before Anyone Reaches the Escape Pods",
+          "lockedDisplayName": "Peerless",
+          "lockedIconId": "15_Peerless_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/f24d4ca0cbc905d55f812aee4582bbcf",
+          "name": "KillRivalsPrePodRoom",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat All 3 Rivals Before Anyone Reaches the Escape Pods",
+          "unlockedDisplayName": "Peerless",
+          "unlockedIconId": "15_Peerless_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/2368e7e6c3b486204e4a07f3af53a342"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a Legendary Experiment",
+          "lockedDisplayName": "Scientific Breakthrough",
+          "lockedIconId": "25_ScientificBreakthrough_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/60b7b14fc57face33060d9eaef3c86d3",
+          "name": "LegendaryExperiment",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a Legendary Experiment",
+          "unlockedDisplayName": "Scientific Breakthrough",
+          "unlockedIconId": "25_ScientificBreakthrough_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/3df794583c427af61ba60be4c4f8a583"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat the Mining Robot",
+          "lockedDisplayName": "A Cold Shoulder",
+          "lockedIconId": "02_AColdShoulder_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/8cc52e029370c04fc60e25ea9f73e8be",
+          "name": "MiningRobotDefeated",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Mining Robot",
+          "unlockedDisplayName": "A Cold Shoulder",
+          "unlockedIconId": "02_AColdShoulder_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/fa1e5eb4c79b6e8ec8619bf88b014c6b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Miss the Escape Pod",
+          "lockedDisplayName": "So Close Yet So Far",
+          "lockedIconId": "05_SoCloseYetSoFar_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/5e207176b8b6e148749c964168aa8ca5",
+          "name": "MissedEscapePod",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Miss the Escape Pod",
+          "unlockedDisplayName": "So Close Yet So Far",
+          "unlockedIconId": "05_SoCloseYetSoFar_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/48dc0b6c7305655fc33365eb02138797"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Get Through a Biome Without Taking Any Damage",
+          "lockedDisplayName": "Untouchable",
+          "lockedIconId": "11_Untouchable_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/fe55d4fd63d94d7ee82e258f9fa48861",
+          "name": "NoBiomeDamage",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Get Through a Biome Without Taking Any Damage",
+          "unlockedDisplayName": "Untouchable",
+          "unlockedIconId": "11_Untouchable_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/f00cce19ca3cc172d820376d9e383a8b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat a Boss Without Taking Any Damage",
+          "lockedDisplayName": "Flawless Victory",
+          "lockedIconId": "10_FlawlessVictory_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/b146a7508c30128cbb06b3508baf2221",
+          "name": "NoBossDamage",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat a Boss Without Taking Any Damage",
+          "unlockedDisplayName": "Flawless Victory",
+          "unlockedIconId": "10_FlawlessVictory_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/55e3f3187bd3daafaa2c9dea2b231e89"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Run Without Spending Currency",
+          "lockedDisplayName": "Frugal",
+          "lockedIconId": "09_Frugal_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/936b816bf027373f0f045f745e3073a0",
+          "name": "NoCurrencyUseInRun",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Run Without Spending Currency",
+          "unlockedDisplayName": "Frugal",
+          "unlockedIconId": "09_Frugal_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/80007c8631160b098f31f368a000e37d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 11 Rooms in a Row Without Dashing",
+          "lockedDisplayName": "Not Gonna Let That Slide",
+          "lockedIconId": "08_NotGonnaLetThatSlide_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/81c51cf6f7b9812e3ae47e4a019b63aa",
+          "name": "NoDashing",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 11 Rooms in a Row Without Dashing",
+          "unlockedDisplayName": "Not Gonna Let That Slide",
+          "unlockedIconId": "08_NotGonnaLetThatSlide_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/fe01ec3f3d7e461fa598329431d06adb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat a Run While Always Taking the Right-Most Door",
+          "lockedDisplayName": "Non Ambi Turner",
+          "lockedIconId": "32_NonAmbiTurner_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/cde9672a6d38bfe26fb3a987e2db1b9c",
+          "name": "RightTurner",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat a Run While Always Taking the Right-Most Door",
+          "unlockedDisplayName": "Non Ambi Turner",
+          "unlockedIconId": "32_NonAmbiTurner_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/47c204b8e083512baf9aea077dbd3d0e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat All Three Rivals in Boarding Blitz",
+          "lockedDisplayName": "Cage Match",
+          "lockedIconId": "20_CageMatch_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/c39e4d9f089ee79d9ad9504d80990fef",
+          "name": "RivalsInEscapeRoom",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat All Three Rivals in Boarding Blitz",
+          "unlockedDisplayName": "Cage Match",
+          "unlockedIconId": "20_CageMatch_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/19315635ff35eee6114b7e9b38caaa2e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Sentient",
+          "lockedDisplayName": "Waterworks",
+          "lockedIconId": "01_Waterworks_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/a3843c79081aedfbdf56c1d0673c5de8",
+          "name": "SentientDefeated",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Sentient",
+          "unlockedDisplayName": "Waterworks",
+          "unlockedIconId": "01_Waterworks_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/a21c3c8a370d5e0d1588b092a4ff1f91"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deal 200 Damage in a Single Hit",
+          "lockedDisplayName": "Heavy Hitter",
+          "lockedIconId": "33_HeavyHitter_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/a984d42b1423a9e63568726d3b1c928b",
+          "name": "SingleHitDamage",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deal 200 Damage in a Single Hit",
+          "unlockedDisplayName": "Heavy Hitter",
+          "unlockedIconId": "33_HeavyHitter_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/952a3d66a3571158cb15297e7717bd71"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Track and Defeat a Rival",
+          "lockedDisplayName": "Most Dangerous Game",
+          "lockedIconId": "21_MostDangerousGame_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/102dcdf610f40f3e5987d47b322dd1b4",
+          "name": "TrackAndDefeat",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Track and Defeat a Rival",
+          "unlockedDisplayName": "Most Dangerous Game",
+          "unlockedIconId": "21_MostDangerousGame_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/3f6c1e052f6ec3cbd84525fd09b3a061"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock All Suits",
+          "lockedDisplayName": "Suit Up!",
+          "lockedIconId": "31_SuitUp_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/ea5e551598bdf1a00f454ddff6c81ddf",
+          "name": "UnlockAllSuits",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock All Suits",
+          "unlockedDisplayName": "Suit Up!",
+          "unlockedIconId": "31_SuitUp_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/b5ec34213b061d775ecf0a42c97ec707"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock All Weapons",
+          "lockedDisplayName": "Master At Arms",
+          "lockedIconId": "30_MasterAtArms_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/38a2e7019bf69805d5e565ef88df0a32",
+          "name": "UnlockAllWeapons",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock All Weapons",
+          "unlockedDisplayName": "Master At Arms",
+          "unlockedIconId": "30_MasterAtArms_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/cf0f463de89683ad4c7ef71880515678"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unredact All Dossier",
+          "lockedDisplayName": "Fully Unredacted",
+          "lockedIconId": "27_FullyUnredacted_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/f1d839f37bd9a0fadd5a01b521560dd3",
+          "name": "UnredactAll",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unredact All Dossier",
+          "unlockedDisplayName": "Fully Unredacted",
+          "unlockedIconId": "27_FullyUnredacted_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/648f1f86700833a10aac5d7d8065516a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unredact First Full Dossier",
+          "lockedDisplayName": "Unredacted",
+          "lockedIconId": "26_Unredacted_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/15109a06e7be38b611708c608cf75605",
+          "name": "UnredactOne",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unredact First Full Dossier",
+          "unlockedDisplayName": "Unredacted",
+          "unlockedIconId": "26_Unredacted_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/b846ee9e86313b2bc5d70c745b99fc17"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat the Watcher Run",
+          "lockedDisplayName": "Watch This!",
+          "lockedIconId": "04_WatchThis_Epic_Unachieved.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/151624dc6abd0e4760254f8eb025b0bb",
+          "name": "WatcherRunComplete",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Beat the Watcher Run",
+          "unlockedDisplayName": "Watch This!",
+          "unlockedIconId": "04_WatchThis_Epic_Achieved.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/38d7f3e2a3854e9fa4c31456b87c899f/04e4108a1fec4845bd2744e8d554c9a6/icons/0a95c349664ab7e00cadb4f43fb02e81"
+        }
+      }
+    ],
+    "namespace": "04e4108a1fec4845bd2744e8d554c9a6",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 34,
+    "total_product_xp": 1000
+  },
+  "app_name": "98614687b212444c9ff0d42095f56cb3",
+  "app_title": "[REDACTED]",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "98614687b212444c9ff0d42095f56cb3",
+      "asset_id": "98614687b212444c9ff0d42095f56cb3",
+      "build_version": "1.0.0.7-1.21320.381.787509",
+      "catalog_item_id": "66f8c4bf50d1416c8ddf1d48cc95e4b2",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "1f77b0b21c074264abe189736c2fd494",
+        "update_type": "PATCH"
+      },
+      "namespace": "04e4108a1fec4845bd2744e8d554c9a6",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-06-06T15:57:28.799Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "Redacted"
+      }
+    },
+    "description": "In [REDACTED], a fast-action isometric roguelike, a shadowy agent watches Black Iron Prison spiral into chaos. As one of the last guards, fight through monsters, rivals, and reanimated corpses of your fellow guards to escape the penitentiary alive.",
+    "developer": "KRAFTON, Inc.",
+    "developerId": "o-s7enmfjrkkvdgtuzmbkeb5yq4rpwge",
+    "endOfSupport": false,
+    "entitlementName": "66f8c4bf50d1416c8ddf1d48cc95e4b2",
+    "entitlementType": "EXECUTABLE",
+    "id": "66f8c4bf50d1416c8ddf1d48cc95e4b2",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "REDACTED Offer",
+        "height": 1440,
+        "md5": "87c765fb42c74e5d89f90f9d06d6c858",
+        "size": 987851,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-08-13T19:25:57.967Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/38d7f3e2a3854e9fa4c31456b87c899f/redacted-1ouju.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download REDACTED Offer",
+        "height": 1600,
+        "md5": "7cb9f6609004143f80b9ef2343d9c738",
+        "size": 907153,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-08-13T19:25:58.354Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/38d7f3e2a3854e9fa4c31456b87c899f/redacted-13ajm.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-10-27T07:00:33.333Z",
+    "mainGameItemList": [],
+    "namespace": "04e4108a1fec4845bd2744e8d554c9a6",
+    "releaseInfo": [
+      {
+        "appId": "98614687b212444c9ff0d42095f56cb3",
+        "id": "995be60a3b8a48609b4073abc4e238b0",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "[REDACTED]",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "94f31c3102d745eb9dcbdd0a8e9d9b4a"
+    },
+    "rev": 1
+  }
+}

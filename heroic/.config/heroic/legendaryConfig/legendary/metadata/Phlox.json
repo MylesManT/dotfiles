@@ -1,0 +1,132 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "Phlox",
+  "app_title": "Griftlands",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "Phlox",
+      "asset_id": "Phlox",
+      "build_version": "r-000018-487311-windows-ue",
+      "catalog_item_id": "12160a20dbb645d7a3672959b5d7ed03",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "phlox",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2019-03-04T13:07:11.577Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudExcludeList": {
+        "type": "STRING",
+        "value": "*.dmp,log.txt,cache/,feedback/"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../Roaming/Klei/Griftlands/{EpicID}/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/Klei/Griftlands/{EpicID}/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "Griftlands"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceID": {
+        "type": "STRING",
+        "value": "phlox"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "{}"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Griftlands",
+    "developer": "Klei Entertainment",
+    "developerId": "o-6v5su732w3tnzud9lque2m7s4qzvjx",
+    "endOfSupport": false,
+    "entitlementName": "12160a20dbb645d7a3672959b5d7ed03",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "(egstore && phlox)"
+    ],
+    "id": "12160a20dbb645d7a3672959b5d7ed03",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1148,
+        "md5": "5fc47bd45ab3e9271046563fa33b5081",
+        "size": 896738,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2020-07-17T23:41:24.549Z",
+        "url": "https://cdn1.epicgames.com/phlox/item/EGS_Griftlands_KleiEntertainment_S2-860x1148-5fc47bd45ab3e9271046563fa33b5081.jpg",
+        "width": 860
+      },
+      {
+        "height": 1440,
+        "md5": "2bb40dbfe56f556c9359708f2cf4d4aa",
+        "size": 2887403,
+        "type": "DieselGameBox",
+        "uploadedDate": "2020-07-17T23:41:41.965Z",
+        "url": "https://cdn1.epicgames.com/phlox/item/EGS_Griftlands_KleiEntertainment_S1-2560x1440-2bb40dbfe56f556c9359708f2cf4d4aa.jpg",
+        "width": 2560
+      }
+    ],
+    "lastModifiedDate": "2021-04-15T16:19:25.197Z",
+    "mainGameItemList": [],
+    "namespace": "phlox",
+    "releaseInfo": [
+      {
+        "appId": "Phlox",
+        "compatibleApps": [],
+        "dateAdded": "2019-03-04T00:00:00.000Z",
+        "id": "33e18c32724a4af7bb5b2be3280177bc",
+        "platform": [
+          "Windows",
+          "Mac"
+        ],
+        "releaseNote": "",
+        "versionTitle": ""
+      }
+    ],
+    "selfRefundable": true,
+    "status": "ACTIVE",
+    "title": "Griftlands",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

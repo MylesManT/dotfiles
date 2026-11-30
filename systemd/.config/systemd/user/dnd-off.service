@@ -1,0 +1,6 @@
+[Unit]
+Description=Disable KDE Do Not Disturb
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemctl --user stop dnd-on.service

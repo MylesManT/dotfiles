@@ -1,0 +1,58 @@
+2026-11-18 00:33:48.159 [info] Extension host with pid 342050 started
+2026-11-18 00:33:48.214 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-11-18 00:33:48.267 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-11-18 00:33:48.337 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-11-18 00:33:48.342 [info] ExtensionService#_doActivateExtension jajera.vsx-remote-ssh, startup: true, activationEvent: '*'
+2026-11-18 00:33:48.397 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-11-18 00:33:48.485 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-11-18 00:33:48.594 [info] Eager extensions activated
+2026-11-18 00:33:48.639 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2026-11-18 00:33:49.796 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-11-18 00:33:49.799 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-11-18 00:33:49.821 [info] ExtensionService#_doActivateExtension Gabrielgod1.indent-rainbow-blocks, startup: false, activationEvent: 'onStartupFinished'
+2026-11-18 00:33:50.010 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:33:50.013 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:33:50.013 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:33:50.071 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-11-18 00:33:50.279 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:33:50.313 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:33:50.315 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:33:50.435 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:33:50.782 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-18 00:34:04.690 [info] ExtensionService#_doActivateExtension docker.docker, startup: false, activationEvent: 'onLanguage:dockercompose'
+2026-11-18 00:34:04.771 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-containers, startup: false, activationEvent: 'onLanguage:dockercompose'
+2026-11-18 00:34:05.078 [info] ExtensionService#_doActivateExtension redhat.vscode-yaml, startup: false, activationEvent: 'onLanguage:dockercompose'
+2026-11-18 00:34:06.101 [warning] [redhat.vscode-yaml] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for '[yaml]', provide the URI of a resource or 'null' for any resource.
+2026-11-18 00:34:06.111 [warning] [redhat.vscode-yaml] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for '[yaml]', provide the URI of a resource or 'null' for any resource.
+2026-11-18 00:36:08.303 [info] Extension host terminating: received terminate message from renderer
+2026-11-18 00:36:08.401 [info] Extension host with pid 342050 exiting with code 0
+2026-11-18 00:36:11.489 [info] Extension host with pid 343608 started
+2026-11-18 00:36:11.489 [info] Skipping acquiring lock for /home/myles/.config/Code - OSS/User/workspaceStorage/899f292e9d6c684c4c6f9b1334a150d4.
+2026-11-18 00:36:11.489 [info] $getCanonicalURI invoked for authority (ssh-remote)
+2026-11-18 00:36:11.510 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-11-18 00:36:11.548 [info] [resolveAuthority(ssh-remote,1)][0ms] activating remote resolvers 192.168.2.31 -> ssh-remote+myles
+2026-11-18 00:36:11.548 [info] [resolveAuthority(ssh-remote,1)][0ms] activating resolver for 192.168.2.31...
+2026-11-18 00:36:11.548 [info] [resolveAuthority(ssh-remote,1)][0ms] activating resolver for ssh-remote+myles...
+2026-11-18 00:36:11.549 [warning] [resolveAuthority(ssh-remote,1)][1ms] resolving nested authorities failed: Not an authority that can be resolved!
+2026-11-18 00:36:11.549 [info] [resolveAuthority(ssh-remote,1)][1ms] activating resolver for ssh-remote+myles@192.168.2.31...
+2026-11-18 00:36:11.549 [error] [resolveAuthority(ssh-remote,1)][1ms] no resolver for ssh-remote undefined
+2026-11-18 00:36:11.549 [error] [resolveAuthority(ssh-remote,1)][1ms] no resolver for ssh-remote undefined
+2026-11-18 00:36:11.602 [info] Eager extensions activated
+2026-11-18 00:36:45.095 [info] Extension host terminating: received terminate message from renderer
+2026-11-18 00:36:45.100 [info] Extension host with pid 343608 exiting with code 0

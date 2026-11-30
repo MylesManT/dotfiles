@@ -1,0 +1,2196 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "1jeo1g7",
+        "isBase": true,
+        "totalAchievements": 80,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run at Anomaly Level 3.",
+          "lockedDisplayName": "Anomaly Control",
+          "lockedIconId": "achievement_locked_AnomalyControl.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/82b6f36e7e5c53b8b4d2d004362db0da",
+          "name": "AnomalyControl",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run at Anomaly Level 3.",
+          "unlockedDisplayName": "Anomaly Control",
+          "unlockedIconId": "achievement_unlocked_AnomalyControl.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/7e7cf024a4d2c337d02cc7caef8c039c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Uncaged Anomaly.",
+          "lockedDisplayName": "Anomaly Destroyer",
+          "lockedIconId": "achievement_locked_AnomalyDestroyer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/cb18a92cc5297b53b759d506cf86e1bb",
+          "name": "AnomalyDestroyer",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Uncaged Anomaly.",
+          "unlockedDisplayName": "Anomaly Destroyer",
+          "unlockedIconId": "achievement_unlocked_AnomalyDestroyer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/0cd5d5cf69335609a952f5603d473571"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run at Anomaly Level 8.",
+          "lockedDisplayName": "Anomaly Master",
+          "lockedIconId": "achievement_locked_AnomalyMaster.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/f5eba5b91f33db1fc026d7ca44b63542",
+          "name": "AnomalyMaster",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run at Anomaly Level 8.",
+          "unlockedDisplayName": "Anomaly Master",
+          "unlockedIconId": "achievement_unlocked_AnomalyMaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/e04f06b7510a67a910ae470b83cab6b2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Reach Astrea's Heart with Austra.",
+          "lockedDisplayName": "Apian Champion",
+          "lockedIconId": "achievement_locked_ApianChampion.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/628e8f6ef9adbea94bc1dbeaccf10779",
+          "name": "ApianChampion",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Astrea's Heart with Austra.",
+          "unlockedDisplayName": "Apian Champion",
+          "unlockedIconId": "achievement_unlocked_ApianChampion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/c930561d885e6fe71824d07dc31f2fc3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Astrea with Austra.",
+          "lockedDisplayName": "Apian Hero",
+          "lockedIconId": "achievement_locked_ApianHero.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/fdd11cb1a70b23c2358dec3a9aec1270",
+          "name": "ApianHero",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Astrea with Austra.",
+          "unlockedDisplayName": "Apian Hero",
+          "unlockedIconId": "achievement_unlocked_ApianHero.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/c6a621308cd7282150fcabdd53af95da"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach max level with Austra.",
+          "lockedDisplayName": "Apian Mastery",
+          "lockedIconId": "achievement_locked_ApianMastery.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/089f3cf91626f641c40880e39e05fd99",
+          "name": "ApianMastery",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach max level with Austra.",
+          "unlockedDisplayName": "Apian Mastery",
+          "unlockedIconId": "achievement_unlocked_ApianMastery.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/4169f8bcc19522cb10a6edb44d7dbecc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Reach Astrea's Heart with Orion.",
+          "lockedDisplayName": "Aquarian Champion",
+          "lockedIconId": "achievement_locked_AquarianChampion.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/f81dc435821b8d616967e5fd08c45cc3",
+          "name": "AquarianChampion",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Astrea's Heart with Orion.",
+          "unlockedDisplayName": "Aquarian Champion",
+          "unlockedIconId": "achievement_unlocked_AquarianChampion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/28a483d033abea781277fbda9b2568f6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Astrea with Orion.",
+          "lockedDisplayName": "Aquarian Hero",
+          "lockedIconId": "achievement_locked_AquarianHero.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/30053372e200fc3cd69a7b909aec0001",
+          "name": "AquarianHero",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Astrea with Orion.",
+          "unlockedDisplayName": "Aquarian Hero",
+          "unlockedIconId": "achievement_unlocked_AquarianHero.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/0c5e958ecbbd85dd79a38626ec2af040"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Reach max level with Orion.",
+          "lockedDisplayName": "Aquarian Mastery",
+          "lockedIconId": "achievement_locked_AquarianMastery.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/708dbfbc8d62bf8d46840a2899b07508",
+          "name": "AquarianMastery",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach max level with Orion.",
+          "unlockedDisplayName": "Aquarian Mastery",
+          "unlockedIconId": "achievement_unlocked_AquarianMastery.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/4f7a8ccd0c2f01fb121e346ec90e16b8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Obtain all other achievements.",
+          "lockedDisplayName": "Arch-Oracle",
+          "lockedIconId": "achievement_locked_ArchOracle.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/74bd86757b2733618c5be96e82af70c2",
+          "name": "ArchOracle",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Obtain all other achievements.",
+          "unlockedDisplayName": "Arch-Oracle",
+          "unlockedIconId": "achievement_unlocked_ArchOracle.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/fe97fa858c2dcd84529c96777df97e14"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with two Sentinels on max level.",
+          "lockedDisplayName": "Artificer",
+          "lockedIconId": "achievement_locked_Artificer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/a5093e61c41d646b23f0d5dcf08c3b57",
+          "name": "Artificer",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with two Sentinels on max level.",
+          "unlockedDisplayName": "Artificer",
+          "unlockedIconId": "achievement_unlocked_Artificer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/04000cbf25148d8b39615491d92d5661"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Score at least 2000 points in a run.",
+          "lockedDisplayName": "Astral Adventurer",
+          "lockedIconId": "achievement_locked_AstralAdventurer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/83ce004431d155bae5c5dbb60bdcf35a",
+          "name": "AstralAdventurer",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Score at least 2000 points in a run.",
+          "unlockedDisplayName": "Astral Adventurer",
+          "unlockedIconId": "achievement_unlocked_AstralAdventurer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/dc8145a023f9120383900e4d206618d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Score at least 3500 points in a run.",
+          "lockedDisplayName": "Astral Seeker",
+          "lockedIconId": "achievement_locked_AstralSeeker.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/f27a3f803ba9e66bd10d755bbda64740",
+          "name": "AstralSeeker",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Score at least 3500 points in a run.",
+          "unlockedDisplayName": "Astral Seeker",
+          "unlockedIconId": "achievement_unlocked_AstralSeeker.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/1b4616d9e4eec941d84b419f06785daa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Repair or Reactivate Sentinels at least 20 times in a single battle.",
+          "lockedDisplayName": "Astral Tinkerer",
+          "lockedIconId": "achievement_locked_AstralTinkerer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/28004dfbe3b8e6ef459b6af4e6ea0041",
+          "name": "AstralTinkerer",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Repair or Reactivate Sentinels at least 20 times in a single battle.",
+          "unlockedDisplayName": "Astral Tinkerer",
+          "unlockedIconId": "achievement_unlocked_AstralTinkerer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/d2e609cd669e468dc2df1bddae3f0545"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with at least 50 dice on your dice pool.",
+          "lockedDisplayName": "Astrarium of Holding",
+          "lockedIconId": "achievement_locked_AstrariumofHolding.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/144d9a1a42e8c16da962b57040af4ed4",
+          "name": "AstrariumofHolding",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with at least 50 dice on your dice pool.",
+          "unlockedDisplayName": "Astrarium of Holding",
+          "unlockedIconId": "achievement_unlocked_AstrariumofHolding.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/228fdc0061cc14cee8f045bb1ff5acc1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Astrea with all Oracles.",
+          "lockedDisplayName": "Astrea's Saviors",
+          "lockedIconId": "achievement_locked_AstreasSaviors.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/7ab850da446319f0689d6fc0f455a221",
+          "name": "AstreasSaviors",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Astrea with all Oracles.",
+          "unlockedDisplayName": "Astrea's Saviors",
+          "unlockedIconId": "achievement_unlocked_AstreasSaviors.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/e91f80d3b07d6313fe6d1d29a6676919"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Activate Astrium 4 times in a single turn.",
+          "lockedDisplayName": "Astrium Specialist",
+          "lockedIconId": "achievement_locked_AstriumSpecialist.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/f60763bec51b4cbe441913cb1dbcf26b",
+          "name": "AstriumSpecialist",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activate Astrium 4 times in a single turn.",
+          "unlockedDisplayName": "Astrium Specialist",
+          "unlockedIconId": "achievement_unlocked_AstriumSpecialist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/8f3f4fbc708ddaec44443f6454e9b4b2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Score at least 7000 points in a run.",
+          "lockedDisplayName": "Astromancer",
+          "lockedIconId": "achievement_locked_Astromancer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/eb48e5b339363a0729497cdae0d0f740",
+          "name": "Astromancer",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Score at least 7000 points in a run.",
+          "unlockedDisplayName": "Astromancer",
+          "unlockedIconId": "achievement_unlocked_Astromancer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/be3954bda10bb1d782e4aeeea12fe8b0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach Astrea's Heart with Sothis.",
+          "lockedDisplayName": "Behenian Champion",
+          "lockedIconId": "achievement_locked_BehenianChampion.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/05ce3acb0010483bc4c68630ed1f4949",
+          "name": "BehenianChampion",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Astrea's Heart with Sothis.",
+          "unlockedDisplayName": "Behenian Champion",
+          "unlockedIconId": "achievement_unlocked_BehenianChampion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/c03409d5c03d0ac6f3ff3dd61d79d71f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Astrea with Sothis.",
+          "lockedDisplayName": "Behenian Hero",
+          "lockedIconId": "achievement_locked_BehenianHero.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/d548908a149442cfb7338eca8e428284",
+          "name": "BehenianHero",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Astrea with Sothis.",
+          "unlockedDisplayName": "Behenian Hero",
+          "unlockedIconId": "achievement_unlocked_BehenianHero.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/d0bf7ed65ffec708ed7ab53e27b9f5d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach max level with Sothis.",
+          "lockedDisplayName": "Behenian Mastery",
+          "lockedIconId": "achievement_locked_BehenianMastery.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/e9be2ae36a99cda75102d7ee0b8a5040",
+          "name": "BehenianMastery",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach max level with Sothis.",
+          "unlockedDisplayName": "Behenian Mastery",
+          "unlockedIconId": "achievement_unlocked_BehenianMastery.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/d1f8b9620e28dbd2e8940bc6a2aef810"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play a die with at least 50 Confuse on an Enemy without any Confuse percentage modifier.",
+          "lockedDisplayName": "Betting High",
+          "lockedIconId": "achievement_locked_BettingHigh.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/3aa10a4225f30e9c83aaec84b86f028c",
+          "name": "BettingHigh",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play a die with at least 50 Confuse on an Enemy without any Confuse percentage modifier.",
+          "unlockedDisplayName": "Betting High",
+          "unlockedIconId": "achievement_unlocked_BettingHigh.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/57a9adc93b9e78c669139bfbae705657"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have at least 20 Soul Heat.",
+          "lockedDisplayName": "Blazing Prince",
+          "lockedIconId": "achievement_locked_BlazingPrince.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/a41d013119e473d5fe9fee9cbcfb845e",
+          "name": "BlazingPrince",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have at least 20 Soul Heat.",
+          "unlockedDisplayName": "Blazing Prince",
+          "unlockedIconId": "achievement_unlocked_BlazingPrince.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/12d78e293f8d38af549fa84aee3e1d84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deal infinity Purify.",
+          "lockedDisplayName": "Boundless as Ocean",
+          "lockedIconId": "achievement_locked_BoundlessasOcean.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/cc5e41b374baff3e9e9e8dac52128b54",
+          "name": "BoundlessasOcean",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deal infinity Purify.",
+          "unlockedDisplayName": "Boundless as Ocean",
+          "unlockedIconId": "achievement_unlocked_BoundlessasOcean.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/532269007d688236907d74480b386476"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Dodge 4 Corruption in a row.",
+          "lockedDisplayName": "Can't touch this",
+          "lockedIconId": "achievement_locked_Canttouchthis.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/2fc7ddd7b2eb9c71e314736267675f84",
+          "name": "Canttouchthis",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Dodge 4 Corruption in a row.",
+          "unlockedDisplayName": "Can't touch this",
+          "unlockedIconId": "achievement_unlocked_Canttouchthis.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/1e9680bf39d73873558a5bdb7abeb5a2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deal 50 Purification with a Safe Die.",
+          "lockedDisplayName": "Critical Twist",
+          "lockedIconId": "achievement_locked_CriticalTwist.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/bb2df1409c767f624670210b5e73a242",
+          "name": "CriticalTwist",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deal 50 Purification with a Safe Die.",
+          "unlockedDisplayName": "Critical Twist",
+          "unlockedIconId": "achievement_unlocked_CriticalTwist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/0621117b4b238fd849ef720ffe820b1e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reroll the same die at least 5 times in a single turn.",
+          "lockedDisplayName": "Denying Destiny",
+          "lockedIconId": "achievement_locked_DenyingDestiny.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/3af30a1240c47248dee7ade7f109df5e",
+          "name": "DenyingDestiny",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reroll the same die at least 5 times in a single turn.",
+          "unlockedDisplayName": "Denying Destiny",
+          "unlockedIconId": "achievement_unlocked_DenyingDestiny.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/6494fd0f67cf04e0cd69eda396e2a20d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with only one type of dice other than Starter dice on your dice pool or with only Starter dice in your dice pool.",
+          "lockedDisplayName": "Dice Specialist",
+          "lockedIconId": "achievement_locked_DiceSpecialist.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/829765a6914787b44bda9297d1c6c2ab",
+          "name": "DiceSpecialist",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with only one type of dice other than Starter dice on your dice pool or with only Starter dice in your dice pool.",
+          "unlockedDisplayName": "Dice Specialist",
+          "unlockedIconId": "achievement_unlocked_DiceSpecialist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/0ab11e7a9fd9730dd9f6fe2a9d042aa1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Forge a die.",
+          "lockedDisplayName": "Dicesmithing Time!",
+          "lockedIconId": "achievement_locked_DicesmithingTime.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/119ee19d57053e904bafcdee6588331b",
+          "name": "DicesmithingTime",
+          "rarity": {
+            "percent": 59
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Forge a die.",
+          "unlockedDisplayName": "Dicesmithing Time!",
+          "unlockedIconId": "achievement_unlocked_DicesmithingTime.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/ecc36b80ff85c3011842c227114cc5de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play at least 10 dice in a single turn.",
+          "lockedDisplayName": "Endless Tricks",
+          "lockedIconId": "achievement_locked_EndlessTricks.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/5a5b954b84a047809ce3fa28a43d9561",
+          "name": "EndlessTricks",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play at least 10 dice in a single turn.",
+          "unlockedDisplayName": "Endless Tricks",
+          "unlockedIconId": "achievement_unlocked_EndlessTricks.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/3fee8f20230e0a63d25d129421b65dbf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach Astrea's Heart with Cellarius.",
+          "lockedDisplayName": "Eridanian Champion",
+          "lockedIconId": "achievement_locked_EridanianChampion.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/d8d7d83118c80ef0c67ff2de55829e88",
+          "name": "EridanianChampion",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Astrea's Heart with Cellarius.",
+          "unlockedDisplayName": "Eridanian Champion",
+          "unlockedIconId": "achievement_unlocked_EridanianChampion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/0b4750e296ebcaeea6429c457b5fc58f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Astrea with Cellarius.",
+          "lockedDisplayName": "Eridanian Hero",
+          "lockedIconId": "achievement_locked_EridanianHero.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/859cfe97423089d6d57c552ac4418e65",
+          "name": "EridanianHero",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Astrea with Cellarius.",
+          "unlockedDisplayName": "Eridanian Hero",
+          "unlockedIconId": "achievement_unlocked_EridanianHero.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/dd4dfb891ad3ccdda41b68d3c8b37ac5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach max level with Cellarius.",
+          "lockedDisplayName": "Eridanian Mastery",
+          "lockedIconId": "achievement_locked_EridanianMastery.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/996a4095a4e1b87f084a3a7980f13ca3",
+          "name": "EridanianMastery",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach max level with Cellarius.",
+          "unlockedDisplayName": "Eridanian Mastery",
+          "unlockedIconId": "achievement_unlocked_EridanianMastery.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/a5435d37dc8e8dc03feebf9c04f5eb32"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with at least 15 Blessings.",
+          "lockedDisplayName": "Favored by the Cosmos",
+          "lockedIconId": "achievement_locked_FavoredbytheCosmos.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/85cbf4b35c44af5b06e6fba329dc89fc",
+          "name": "FavoredbytheCosmos",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with at least 15 Blessings.",
+          "unlockedDisplayName": "Favored by the Cosmos",
+          "unlockedIconId": "achievement_unlocked_FavoredbytheCosmos.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/19cc2fbc65d2e403bf2d66db100a3a35"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Acquire 12 different type of Sentinels in a single run.",
+          "lockedDisplayName": "Gotta tinker'em all!",
+          "lockedIconId": "achievement_locked_Gottatinkeremall.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/3af45939ba5bd991cadf8f5242df7c34",
+          "name": "Gottatinkeremall",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Acquire 12 different type of Sentinels in a single run.",
+          "unlockedDisplayName": "Gotta tinker'em all!",
+          "unlockedIconId": "achievement_unlocked_Gottatinkeremall.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/b5e2a6d9780283bd7fe1bd4949c17e92"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Open Astrea's Heart.",
+          "lockedDisplayName": "Heart Gate",
+          "lockedIconId": "achievement_locked_HeartGate.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/f81220181781af4f37fefc460ca73b58",
+          "name": "HeartGate",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Open Astrea's Heart.",
+          "unlockedDisplayName": "Heart Gate",
+          "unlockedIconId": "achievement_unlocked_HeartGate.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/3e79d0c0ba23504a89fd7253644411fd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make a creature receive at least 100 Purify in a single Purify instance.",
+          "lockedDisplayName": "Heavy Purger",
+          "lockedIconId": "achievement_locked_HeavyPurger.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/e752aa32ee44dc8655b15785adb604e1",
+          "name": "HeavyPurger",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make a creature receive at least 100 Purify in a single Purify instance.",
+          "unlockedDisplayName": "Heavy Purger",
+          "unlockedIconId": "achievement_unlocked_HeavyPurger.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/283b490ef209c6a09bada9104f7e365b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Corrupted version of yourself.",
+          "lockedDisplayName": "If I Had Failed...",
+          "lockedIconId": "achievement_locked_IfIHadFailed.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/13b5edde56bed46491d17717da492f25",
+          "name": "IfIHadFailed",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Corrupted version of yourself.",
+          "unlockedDisplayName": "If I Had Failed...",
+          "unlockedIconId": "achievement_unlocked_IfIHadFailed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/4fed2ec9f129a32fe12912f9c1436463"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach Astrea's Heart with Hevelius.",
+          "lockedDisplayName": "Lacertian Champion",
+          "lockedIconId": "achievement_locked_LacertianChampion.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/54773a02b6fe846847190095d563fe93",
+          "name": "LacertianChampion",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Astrea's Heart with Hevelius.",
+          "unlockedDisplayName": "Lacertian Champion",
+          "unlockedIconId": "achievement_unlocked_LacertianChampion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/ca4298ab607fb68dd5da865aec5fceb5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Astrea with Hevelius.",
+          "lockedDisplayName": "Lacertian Hero",
+          "lockedIconId": "achievement_locked_LacertianHero.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/4107ec83790d3f05b68aa72665b1ea6c",
+          "name": "LacertianHero",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Astrea with Hevelius.",
+          "unlockedDisplayName": "Lacertian Hero",
+          "unlockedIconId": "achievement_unlocked_LacertianHero.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/c5c2b179f7d3f26e87870899af92beed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach max level with Hevelius.",
+          "lockedDisplayName": "Lacertian Mastery",
+          "lockedIconId": "achievement_locked_LacertianMastery.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/e71a3f7709b500c2a4f9d90e26418b44",
+          "name": "LacertianMastery",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach max level with Hevelius.",
+          "unlockedDisplayName": "Lacertian Mastery",
+          "unlockedIconId": "achievement_unlocked_LacertianMastery.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/8b7de022cdcee9709e7045704690c600"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Own a Sentinel on max level.",
+          "lockedDisplayName": "Loyal Partner",
+          "lockedIconId": "achievement_locked_LoyalPartner.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/2cbafb604667fef4c9e08e32261c9241",
+          "name": "LoyalPartner",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Own a Sentinel on max level.",
+          "unlockedDisplayName": "Loyal Partner",
+          "unlockedIconId": "achievement_unlocked_LoyalPartner.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/3102af15bb56c3e35c80aed6edfa0145"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have both your Sentinels with 4 types of Link.",
+          "lockedDisplayName": "Mechanic Integration",
+          "lockedIconId": "achievement_locked_MechanicIntegration.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/87cb8dd55d2c7d2e2e237f40d37506a7",
+          "name": "MechanicIntegration",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have both your Sentinels with 4 types of Link.",
+          "unlockedDisplayName": "Mechanic Integration",
+          "unlockedIconId": "achievement_unlocked_MechanicIntegration.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/0f3aef185dd0e41e8a0c8b980f4d197a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Acquire a Sentinel.",
+          "lockedDisplayName": "Mechanical Buddy",
+          "lockedIconId": "achievement_locked_MechanicalBuddy.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/c4fbd23d230df0a9b9aff48b9de6f5c1",
+          "name": "MechanicalBuddy",
+          "rarity": {
+            "percent": 57
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Acquire a Sentinel.",
+          "unlockedDisplayName": "Mechanical Buddy",
+          "unlockedIconId": "achievement_unlocked_MechanicalBuddy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/6bbf77cb1f058f9ffb0b754b55f5250b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Save Meissa, the Antiquarian.",
+          "lockedDisplayName": "Meissa's Savior",
+          "lockedIconId": "achievement_locked_MeissasSavior.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/306894f60b8aad3e8a3ac5ca95e20b17",
+          "name": "MeissasSavior",
+          "rarity": {
+            "percent": 84
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Save Meissa, the Antiquarian.",
+          "unlockedDisplayName": "Meissa's Savior",
+          "unlockedIconId": "achievement_unlocked_MeissasSavior.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/b3f80a2f30a716ab3f90327aaf0723b0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Doomed Astronomer.",
+          "lockedDisplayName": "Mind Illuminator",
+          "lockedIconId": "achievement_locked_MindIlluminator.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/af31fc63405d2a0ba17f716cb5e1c30b",
+          "name": "MindIlluminator",
+          "rarity": {
+            "percent": 34
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Doomed Astronomer.",
+          "unlockedDisplayName": "Mind Illuminator",
+          "unlockedIconId": "achievement_unlocked_MindIlluminator.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/e5b6f5018ad37c8ba06e446033408cae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach Astrea's Heart with Moonie.",
+          "lockedDisplayName": "Noctuan Champion",
+          "lockedIconId": "achievement_locked_NoctuanChampion.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/c139aabd7f841bf59809210886819e38",
+          "name": "NoctuanChampion",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Astrea's Heart with Moonie.",
+          "unlockedDisplayName": "Noctuan Champion",
+          "unlockedIconId": "achievement_unlocked_NoctuanChampion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/5413d062b2bdc6ec6e2fa72eb7bdb316"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeat Astrea with Moonie.",
+          "lockedDisplayName": "Noctuan Hero",
+          "lockedIconId": "achievement_locked_NoctuanHero.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/fa7667eb27f1519fb2f9300da185a5d2",
+          "name": "NoctuanHero",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Astrea with Moonie.",
+          "unlockedDisplayName": "Noctuan Hero",
+          "unlockedIconId": "achievement_unlocked_NoctuanHero.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/8a00e9f8dd7671c0da450aaeeddf5219"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach max level with Moonie.",
+          "lockedDisplayName": "Noctuan Mastery",
+          "lockedIconId": "achievement_locked_NoctuanMastery.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/ddd2404d8acfc414058b6fd63c6407cf",
+          "name": "NoctuanMastery",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach max level with Moonie.",
+          "unlockedDisplayName": "Noctuan Mastery",
+          "unlockedIconId": "achievement_unlocked_NoctuanMastery.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/9d2469c98f35660233dc47043777d5d2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a battle with at least 20 Plague Hex die in your dice pool.",
+          "lockedDisplayName": "Plague Doctor",
+          "lockedIconId": "achievement_locked_PlagueDoctor.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/de0a7c8a46ccbed8499f615fe20ee578",
+          "name": "PlagueDoctor",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a battle with at least 20 Plague Hex die in your dice pool.",
+          "unlockedDisplayName": "Plague Doctor",
+          "unlockedIconId": "achievement_unlocked_PlagueDoctor.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/70dbfab0871c496088fc16a659fbcf71"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run with 10 or fewer dice on your dice pool.",
+          "lockedDisplayName": "Pocket Astrarium",
+          "lockedIconId": "achievement_locked_PocketAstrarium.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/1bc774b8c1d4644daf61572e64618e9f",
+          "name": "PocketAstrarium",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run with 10 or fewer dice on your dice pool.",
+          "unlockedDisplayName": "Pocket Astrarium",
+          "unlockedIconId": "achievement_unlocked_PocketAstrarium.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/73715ee0390d21f77fdfdbfa345f2056"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enhance an enemy die.",
+          "lockedDisplayName": "Prestidigitation",
+          "lockedIconId": "achievement_locked_Prestidigitation.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/283233dee04c54331edc8947c355e68b",
+          "name": "Prestidigitation",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enhance an enemy die.",
+          "unlockedDisplayName": "Prestidigitation",
+          "unlockedIconId": "achievement_unlocked_Prestidigitation.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/fc5965ab501d303bc72a2d0e0338c82c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Astrea at Astrea Level 3.",
+          "lockedDisplayName": "Purification Avatar",
+          "lockedIconId": "achievement_locked_PurificationAvatar.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/b054cea967b9fd3e7e31022fde09abeb",
+          "name": "PurificationAvatar",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Astrea at Astrea Level 3.",
+          "unlockedDisplayName": "Purification Avatar",
+          "unlockedIconId": "achievement_unlocked_PurificationAvatar.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/29163683c4d111eb5618e060b866ec38"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win your first battle.",
+          "lockedDisplayName": "Purification Pioneer",
+          "lockedIconId": "achievement_locked_PurificationPioneer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/84c3a0c414334ec3154ab01fa511dd00",
+          "name": "PurificationPioneer",
+          "rarity": {
+            "percent": 73
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win your first battle.",
+          "unlockedDisplayName": "Purification Pioneer",
+          "unlockedIconId": "achievement_unlocked_PurificationPioneer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/a1fda5184d5fbe7a74af0cdfd280eb55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a Ground Zero battle without moving your Orbs.",
+          "lockedDisplayName": "Reflexive Mind",
+          "lockedIconId": "achievement_locked_ReflexiveMind.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/17147e98887f2071de7aeb9c470767e0",
+          "name": "ReflexiveMind",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a Ground Zero battle without moving your Orbs.",
+          "unlockedDisplayName": "Reflexive Mind",
+          "unlockedIconId": "achievement_unlocked_ReflexiveMind.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/da4ec13d0edd1bab1b934dbfdf9f18bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have at least 30 Chanting.",
+          "lockedDisplayName": "Royal Choir",
+          "lockedIconId": "achievement_locked_RoyalChoir.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/91c1d2f70a816bc74c745719ebf62973",
+          "name": "RoyalChoir",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have at least 30 Chanting.",
+          "unlockedDisplayName": "Royal Choir",
+          "unlockedIconId": "achievement_unlocked_RoyalChoir.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/c4228803d17892ab2880f1c95d6c7637"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make an enemy defeat themselves.",
+          "lockedDisplayName": "Sadistic Plan",
+          "lockedIconId": "achievement_locked_SadisticPlan.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/65c80e9f7013a56d8e0156c97016c300",
+          "name": "SadisticPlan",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make an enemy defeat themselves.",
+          "unlockedDisplayName": "Sadistic Plan",
+          "unlockedIconId": "achievement_unlocked_SadisticPlan.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/fbd7d882bc3495c8cb8f545b9f497d12"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Sanctuary Parasite.",
+          "lockedDisplayName": "Sanctuary Guardian",
+          "lockedIconId": "achievement_locked_SanctuaryGuardian.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/f4acd44840cdd984cee2e5b275d735b4",
+          "name": "SanctuaryGuardian",
+          "rarity": {
+            "percent": 41
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Sanctuary Parasite.",
+          "unlockedDisplayName": "Sanctuary Guardian",
+          "unlockedIconId": "achievement_unlocked_SanctuaryGuardian.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/56185201341ce9a8e22823a247a13c1c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run without owning any Sentinels.",
+          "lockedDisplayName": "Sentinelphobic",
+          "lockedIconId": "achievement_locked_Sentinelphobic.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/804cc2c37a2464cf909e821e9aeafc71",
+          "name": "Sentinelphobic",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run without owning any Sentinels.",
+          "unlockedDisplayName": "Sentinelphobic",
+          "unlockedIconId": "achievement_unlocked_Sentinelphobic.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/f4bbda5c8ef79fbe8d5f5ee0a0f63a30"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend at least 1500 Star Shards in a single run.",
+          "lockedDisplayName": "Shard Spender",
+          "lockedIconId": "achievement_locked_ShardSpender.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/a4ebc00563db82f9267c2f35e4cb5f41",
+          "name": "ShardSpender",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend at least 1500 Star Shards in a single run.",
+          "unlockedDisplayName": "Shard Spender",
+          "unlockedIconId": "achievement_unlocked_ShardSpender.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/4462d02c8c1bad671ee4a7e9b976beb1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach max level with all Oracles.",
+          "lockedDisplayName": "Six-Sided Mastery",
+          "lockedIconId": "achievement_locked_SixSidedMastery.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/37a385913db3da2dead53e79b46dd179",
+          "name": "SixSidedMastery",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach max level with all Oracles.",
+          "unlockedDisplayName": "Six-Sided Mastery",
+          "unlockedIconId": "achievement_unlocked_SixSidedMastery.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/7a04edd3f2476f96311e9981a5e40147"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run without any Blessings.",
+          "lockedDisplayName": "Skeptical",
+          "lockedIconId": "achievement_locked_Skeptical.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/3da69519b7826159471fbcbde6e0db81",
+          "name": "Skeptical",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run without any Blessings.",
+          "unlockedDisplayName": "Skeptical",
+          "unlockedIconId": "achievement_unlocked_Skeptical.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/e50918e106bbc81f71d245c7ca895c20"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Decayed Star.",
+          "lockedDisplayName": "Star Killer",
+          "lockedIconId": "achievement_locked_StarKiller.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/fee946b3a6a562380741d8b17f152be6",
+          "name": "StarKiller",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Decayed Star.",
+          "unlockedDisplayName": "Star Killer",
+          "unlockedIconId": "achievement_unlocked_StarKiller.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/bdcf69fe906b607d91095baec3438749"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Corrupted Assembler.",
+          "lockedDisplayName": "Stellar Dismantler",
+          "lockedIconId": "achievement_locked_StellarDismantler.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/9be15da9ab92d4042ece6bfd0ec5d9cd",
+          "name": "StellarDismantler",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Corrupted Assembler.",
+          "unlockedDisplayName": "Stellar Dismantler",
+          "unlockedIconId": "achievement_unlocked_StellarDismantler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/cd1ae6ddb6601384cab52c0a7fd41bad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat a boss on the first turn.",
+          "lockedDisplayName": "Stellar Haste",
+          "lockedIconId": "achievement_locked_StellarHaste.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/2e083ede308fa9ced49d322e9f5afaef",
+          "name": "StellarHaste",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat a boss on the first turn.",
+          "unlockedDisplayName": "Stellar Haste",
+          "unlockedIconId": "achievement_unlocked_StellarHaste.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/a123ff0760c83eec3181f4846b176a0d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Corrupted Cellarius.",
+          "lockedDisplayName": "The Abyssal Terror",
+          "lockedIconId": "achievement_locked_TheAbyssalTerror.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/ca1503698db534ab46efb2f7d3b7faa9",
+          "name": "TheAbyssalTerror",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Corrupted Cellarius.",
+          "unlockedDisplayName": "The Abyssal Terror",
+          "unlockedIconId": "achievement_unlocked_TheAbyssalTerror.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/e12908547d5e20072ffbc924c3f7c845"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Corrupted Sothis.",
+          "lockedDisplayName": "The Ardent Prince",
+          "lockedIconId": "achievement_locked_TheArdentPrince.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/0e60368d1397199396179a3c6192c3ea",
+          "name": "TheArdentPrince",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Corrupted Sothis.",
+          "unlockedDisplayName": "The Ardent Prince",
+          "unlockedIconId": "achievement_unlocked_TheArdentPrince.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/85b77b3ff4dfb330b9f8ebe659cf910f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Corrupted Hevelius.",
+          "lockedDisplayName": "The Chaos Artisan",
+          "lockedIconId": "achievement_locked_TheChaosArtisan.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/e59e0ab58778089dc7b291e4225418a2",
+          "name": "TheChaosArtisan",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Corrupted Hevelius.",
+          "unlockedDisplayName": "The Chaos Artisan",
+          "unlockedIconId": "achievement_unlocked_TheChaosArtisan.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/d7e954d4870e0b8bfc0e972c4258ebcb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Astrea.",
+          "lockedDisplayName": "The Corruption Goddess",
+          "lockedIconId": "achievement_locked_TheCorruptionGoddess.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/d924eb449b1755d933b2621023f65bb5",
+          "name": "TheCorruptionGoddess",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Astrea.",
+          "unlockedDisplayName": "The Corruption Goddess",
+          "unlockedIconId": "achievement_unlocked_TheCorruptionGoddess.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/cfc80e45f886f2d027f6af6b2ce6dc4f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Corrupted Moonie.",
+          "lockedDisplayName": "The Dark Moon",
+          "lockedIconId": "achievement_locked_TheDarkMoon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/2521d1be6c80871c2e01bca68f3f4787",
+          "name": "TheDarkMoon",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Corrupted Moonie.",
+          "unlockedDisplayName": "The Dark Moon",
+          "unlockedIconId": "achievement_unlocked_TheDarkMoon.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/ca73a99f03124edfb0791cbb76ad4307"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Corrupted Orion.",
+          "lockedDisplayName": "The Distorted Sage",
+          "lockedIconId": "achievement_locked_TheDistortedSage.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/85a0129e897d6a3b37f6016522db5da9",
+          "name": "TheDistortedSage",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Corrupted Orion.",
+          "unlockedDisplayName": "The Distorted Sage",
+          "unlockedIconId": "achievement_unlocked_TheDistortedSage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/74772244e8bcad82c9743ff0da7f3e57"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Astrea Avatar.",
+          "lockedDisplayName": "The Goddes Avatar",
+          "lockedIconId": "achievement_locked_TheGoddesAvatar.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/96ecf37200da012fc72fce686614a2b7",
+          "name": "TheGoddesAvatar",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Astrea Avatar.",
+          "unlockedDisplayName": "The Goddes Avatar",
+          "unlockedIconId": "achievement_unlocked_TheGoddesAvatar.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/c683b0092da39da01b2192f98ef90fa8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Corrupted Austra.",
+          "lockedDisplayName": "The Raging Skies",
+          "lockedIconId": "achievement_locked_TheRagingSkies.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/6262ea7f82cbd79522c85f929dc3fc05",
+          "name": "TheRagingSkies",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Corrupted Austra.",
+          "unlockedDisplayName": "The Raging Skies",
+          "unlockedIconId": "achievement_unlocked_TheRagingSkies.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/9f38e0d9dbe5eb3e75f2a2b10f3acaa4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Move your Orbs 50 times in a single battle.",
+          "lockedDisplayName": "The world goes round...",
+          "lockedIconId": "achievement_locked_Theworldgoesround.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/817fe5528388f157fb2a0e4e46ac4d1c",
+          "name": "Theworldgoesround",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Move your Orbs 50 times in a single battle.",
+          "unlockedDisplayName": "The world goes round...",
+          "unlockedIconId": "achievement_unlocked_Theworldgoesround.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/fa178ea94b32d5e537a4487a042550e7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have at least 4 creatures with at least 15 affliction.",
+          "lockedDisplayName": "This is Fine",
+          "lockedIconId": "achievement_locked_ThisisFine.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/bf70f094ca6a0c1ecb5ad8df9426a4e0",
+          "name": "ThisisFine",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have at least 4 creatures with at least 15 affliction.",
+          "unlockedDisplayName": "This is Fine",
+          "unlockedIconId": "achievement_unlocked_ThisisFine.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/79d1848bd8d91d02978223cc38c6da32"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run without losing Hearts during battles. Sacrificing a Heart at Shrines doesn't count as Heart lost.",
+          "lockedDisplayName": "Unbeatable",
+          "lockedIconId": "achievement_locked_Unbeatable.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/1e7d1367206a9c3bf49fb32e12eb3d4b",
+          "name": "Unbeatable",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run without losing Hearts during battles. Sacrificing a Heart at Shrines doesn't count as Heart lost.",
+          "unlockedDisplayName": "Unbeatable",
+          "unlockedIconId": "achievement_unlocked_Unbeatable.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/de576de52f33869ee77a7fd622ee12c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a run without any Epic die on your dice pool.",
+          "lockedDisplayName": "Unepic Hero",
+          "lockedIconId": "achievement_locked_UnepicHero.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/fa4afba7008bfb6e54d8fb2a27909a5a",
+          "name": "UnepicHero",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a run without any Epic die on your dice pool.",
+          "unlockedDisplayName": "Unepic Hero",
+          "unlockedIconId": "achievement_unlocked_UnepicHero.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/abff26972bbffcf429c5392221036de2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play at least 20 virtues in a single turn.",
+          "lockedDisplayName": "Virtuous Warrior",
+          "lockedIconId": "achievement_locked_VirtuousWarrior.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/3f8768d5b55e3e3cc91a1a5f1f852e49",
+          "name": "VirtuousWarrior",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play at least 20 virtues in a single turn.",
+          "unlockedDisplayName": "Virtuous Warrior",
+          "unlockedIconId": "achievement_unlocked_VirtuousWarrior.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/0a0d642b1af51ab72b698a0490d1ad79"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Prevent a Heart loss using Wave.",
+          "lockedDisplayName": "Wave Bender",
+          "lockedIconId": "achievement_locked_WaveBender.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/fc56e0a27569b2820f936daea89ee08f",
+          "name": "WaveBender",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Prevent a Heart loss using Wave.",
+          "unlockedDisplayName": "Wave Bender",
+          "unlockedIconId": "achievement_unlocked_WaveBender.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/7b4e468d67c8db14a5c0c3f54c2d693b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Smouldering Beast.",
+          "lockedDisplayName": "Wild's Keeper",
+          "lockedIconId": "achievement_locked_WildsKeeper.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/70f64faba9e43257d25b101eccbda4ab",
+          "name": "WildsKeeper",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Smouldering Beast.",
+          "unlockedDisplayName": "Wild's Keeper",
+          "unlockedIconId": "achievement_unlocked_WildsKeeper.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4515173972ae4444a2582bc690c150bd/a940fa38f001486a9884640924119576/icons/a994a7fc9613c7500f2770d9db305760"
+        }
+      }
+    ],
+    "namespace": "a940fa38f001486a9884640924119576",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 80,
+    "total_product_xp": 1000
+  },
+  "app_name": "f9685170f7b142909c661a080bd9e60c",
+  "app_title": "Astrea Six Sided Oracles",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "f9685170f7b142909c661a080bd9e60c",
+      "asset_id": "f9685170f7b142909c661a080bd9e60c",
+      "build_version": "v1.3.236_1",
+      "catalog_item_id": "f3ac42b603f546ccbd0f0240ba120143",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "69950d6ab02340b499ce8d3e114c75a1"
+      },
+      "namespace": "a940fa38f001486a9884640924119576",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567T4UQr9eGZJWOxUsJa18GJyQM",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-03-09T19:23:05.546Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Little Leo Games/Astrea/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "AstreaSixSidedOraclekeGET"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "1000"
+      }
+    },
+    "description": "An all new dice-deck-building roguelike, Astrea, has you chart a path through the ruins of a lost civilization as one of six brave Oracles. Using an ever-changing deck of dice and enchanted Sentinels, Purify waves of Corrupted foes and a decayed goddess to save the Star System.",
+    "developer": "Akupara Games",
+    "developerId": "o-vzv8n7jse99sluj4vaa8522rh45cvg",
+    "endOfSupport": false,
+    "entitlementName": "f3ac42b603f546ccbd0f0240ba120143",
+    "entitlementType": "EXECUTABLE",
+    "id": "f3ac42b603f546ccbd0f0240ba120143",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Astrea Six Sided Oracles Offer",
+        "height": 1440,
+        "md5": "624368c34e4c3b3f0c848e5a551262fb",
+        "size": 3362131,
+        "type": "DieselGameBox",
+        "uploadedDate": "2022-06-29T18:07:19.033Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/4515173972ae4444a2582bc690c150bd/astrea-six-sided-oracles-offer-1l6ev.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Astrea Six Sided Oracles Offer",
+        "height": 1600,
+        "md5": "64810d762a6091ca7b3358cd8f33f792",
+        "size": 1684215,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-06-29T18:07:13.756Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/4515173972ae4444a2582bc690c150bd/download-astrea-six-sided-oracles-offer-skubh.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-09-02T23:40:11.579Z",
+    "mainGameItemList": [],
+    "namespace": "a940fa38f001486a9884640924119576",
+    "releaseInfo": [
+      {
+        "appId": "f9685170f7b142909c661a080bd9e60c",
+        "id": "f33c841c55b940ad94f5831989a16747",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Astrea Six Sided Oracles",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "3a2a9dcdaaba4e9e95524e5fd112e3d9"
+    },
+    "rev": 1
+  }
+}

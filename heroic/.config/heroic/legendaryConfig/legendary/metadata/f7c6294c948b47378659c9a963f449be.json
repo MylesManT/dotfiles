@@ -1,0 +1,848 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8ga3kd9",
+        "isBase": true,
+        "totalAchievements": 28,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill all visitors during the day",
+          "lockedDisplayName": "BUTCHER",
+          "lockedIconId": "GB_achievement_locked_GB_BUTCHER.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/f655db220212fa41a2961521179b9bb5",
+          "name": "GB_BUTCHER",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Kill all visitors during the day",
+          "unlockedDisplayName": "BUTCHER",
+          "unlockedIconId": "GB_achievement_unlocked_GB_BUTCHER.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/95bba577025b68cdf16788ad4e8d92d4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach max Prestige",
+          "lockedDisplayName": "CELEBRITY",
+          "lockedIconId": "GB_achievement_locked_GB_CELEBRITY.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/29e4cacf98a56396eaf30b0d0b5dc360",
+          "name": "GB_CELEBRITY",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reach max Prestige",
+          "unlockedDisplayName": "CELEBRITY",
+          "unlockedIconId": "GB_achievement_unlocked_GB_CELEBRITY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/b5d43a37a76dbc61ddd9eed7c3005830"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend 10,000 credits on bribes",
+          "lockedDisplayName": "CORRUPTIONIST",
+          "lockedIconId": "GB_achievement_locked_GB_CORRUPTIONIST.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/2029bd40fdfaaef964ea571689d682ed",
+          "name": "GB_CORRUPTIONIST",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend 10,000 credits on bribes",
+          "unlockedDisplayName": "CORRUPTIONIST",
+          "unlockedIconId": "GB_achievement_unlocked_GB_CORRUPTIONIST.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/3cedb3c1c364343230195df20bf0aee5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch the eye of the police",
+          "lockedDisplayName": "CRIMINAL",
+          "lockedIconId": "GB_achievement_locked_GB_CRIMINAL.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/e433766781be9bc1ce7688596ced29f9",
+          "name": "GB_CRIMINAL",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch the eye of the police",
+          "unlockedDisplayName": "CRIMINAL",
+          "unlockedIconId": "GB_achievement_unlocked_GB_CRIMINAL.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/e7cb829adcd3cde63767c5ef566f64c8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch the eye of 5 Collectors",
+          "lockedDisplayName": "DEBTOR",
+          "lockedIconId": "GB_achievement_locked_GB_DEBTOR.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/acda770c30596bad3c24a6a0cc573cc6",
+          "name": "GB_DEBTOR",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch the eye of 5 Collectors",
+          "unlockedDisplayName": "DEBTOR",
+          "unlockedIconId": "GB_achievement_unlocked_GB_DEBTOR.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/686aef9bed1fc64bdf6f329d25e2940b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all traps",
+          "lockedDisplayName": "EXPERIMENTALIST",
+          "lockedIconId": "GB_achievement_locked_GB_EXPERIMENTALIST.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/5aead498dbc03d3cb2f46cb009713794",
+          "name": "GB_EXPERIMENTALIST",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Buy all traps",
+          "unlockedDisplayName": "EXPERIMENTALIST",
+          "unlockedIconId": "GB_achievement_unlocked_GB_EXPERIMENTALIST.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/e4b3daa7c87ecc7d4e4bd7b473c16100"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make the first kill",
+          "lockedDisplayName": "FIRST BLOOD",
+          "lockedIconId": "GB_achievement_locked_GB_FIRST_BLOOD.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/685fb8a3bd6ef303e20214a4240505f2",
+          "name": "GB_FIRST_BLOOD",
+          "rarity": {
+            "percent": 41
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make the first kill",
+          "unlockedDisplayName": "FIRST BLOOD",
+          "unlockedIconId": "GB_achievement_unlocked_GB_FIRST_BLOOD.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/3ebb56928193ba4300dc494f6caf1252"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy recipes for all sauces",
+          "lockedDisplayName": "GOURMET",
+          "lockedIconId": "GB_achievement_locked_GB_GOURMET.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/68439486f7b5746e9f963e9104db336a",
+          "name": "GB_GOURMET",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy recipes for all sauces",
+          "unlockedDisplayName": "GOURMET",
+          "unlockedIconId": "GB_achievement_unlocked_GB_GOURMET.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/4e8e750ec409e943cb14049d923c32e9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Prepare 100 perfect burgers",
+          "lockedDisplayName": "GRANDMA WOULD BE PROUD",
+          "lockedIconId": "GB_achievement_locked_GB_GRANDMA_WOULD_BE_PROUD.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/92abc1d3150faf15b7c72bab7baa2dd1",
+          "name": "GB_GRANDMA_WOULD_BE_PROUD",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Prepare 100 perfect burgers",
+          "unlockedDisplayName": "GRANDMA WOULD BE PROUD",
+          "unlockedIconId": "GB_achievement_unlocked_GB_GRANDMA_WOULD_BE_PROUD.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/aec9a51f1044612d6b258e861b56c36b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 10,000 credits from tips alone",
+          "lockedDisplayName": "GRATITUDE",
+          "lockedIconId": "GB_achievement_locked_GB_GRATITUDE.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/193626a5a621e7bf9bf897930a72a70d",
+          "name": "GB_GRATITUDE",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 10,000 credits from tips alone",
+          "unlockedDisplayName": "GRATITUDE",
+          "unlockedIconId": "GB_achievement_unlocked_GB_GRATITUDE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/f743e9473fe00399638603594883d6d3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all kitchen upgrades",
+          "lockedDisplayName": "HELL'S KITCHEN",
+          "lockedIconId": "GB_achievement_locked_GB_HELLS_KITCHEN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/4c75eaa244eb4b1da900aa1fe25fee89",
+          "name": "GB_HELLS_KITCHEN",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy all kitchen upgrades",
+          "unlockedDisplayName": "HELL'S KITCHEN",
+          "unlockedIconId": "GB_achievement_unlocked_GB_HELLS_KITCHEN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/0dfcabaffe1bb651532cb5f3709b2bcc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level all traps up to the maximum",
+          "lockedDisplayName": "HIGH TECHNOLOGIES",
+          "lockedIconId": "GB_achievement_locked_GB_HIGH_TECHNOLOGIES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/3e105addf5cfaa1aa065551f72cc8316",
+          "name": "GB_HIGH_TECHNOLOGIES",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Level all traps up to the maximum",
+          "unlockedDisplayName": "HIGH TECHNOLOGIES",
+          "unlockedIconId": "GB_achievement_unlocked_GB_HIGH_TECHNOLOGIES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/265f82fc7fe0d75b93cc97e1ada9ad17"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish 10 days with the best rating",
+          "lockedDisplayName": "HONORS STUDENT",
+          "lockedIconId": "GB_achievement_locked_GB_HONORS_STUDENT.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/76545a1300f60c43a76ef8ce836e095e",
+          "name": "GB_HONORS_STUDENT",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Finish 10 days with the best rating",
+          "unlockedDisplayName": "HONORS STUDENT",
+          "unlockedIconId": "GB_achievement_unlocked_GB_HONORS_STUDENT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/6080b027ac88aa7af017c89c78bbcdee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Serve all visitors during the day",
+          "lockedDisplayName": "INDIVIDUAL APPROACH",
+          "lockedIconId": "GB_achievement_locked_GB_INDIVIDUAL_APPROACH.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/5129740a985cfefb1f4638848b28c8c2",
+          "name": "GB_INDIVIDUAL_APPROACH",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Serve all visitors during the day",
+          "unlockedDisplayName": "INDIVIDUAL APPROACH",
+          "unlockedIconId": "GB_achievement_unlocked_GB_INDIVIDUAL_APPROACH.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/95936aa74c46f6d09654d2e146435a6c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "See all the races that inhabit the Galaxy",
+          "lockedDisplayName": "I'VE SEEN SOME\u2026",
+          "lockedIconId": "GB_achievement_locked_GB_IVE_SEEN_SOME.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/112158657cbe989f227cd591855c410b",
+          "name": "GB_IVE_SEEN_SOME",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "See all the races that inhabit the Galaxy",
+          "unlockedDisplayName": "I'VE SEEN SOME\u2026",
+          "unlockedIconId": "GB_achievement_unlocked_GB_IVE_SEEN_SOME.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/95b20695dac07aaa223fd7821e974e99"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "End the day with a rating S",
+          "lockedDisplayName": "JACK OF ALL TRADES",
+          "lockedIconId": "GB_achievement_locked_GB_JACK_OF_ALL_TRADES.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/97e48ba96cf7963becb7a24c5a88f8e7",
+          "name": "GB_JACK_OF_ALL_TRADES",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "End the day with a rating S",
+          "unlockedDisplayName": "JACK OF ALL TRADES",
+          "unlockedIconId": "GB_achievement_unlocked_GB_JACK_OF_ALL_TRADES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/db48ad837cac687226db156b50383cbe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Activate a trap for the first time",
+          "lockedDisplayName": "KEVIN!",
+          "lockedIconId": "GB_achievement_locked_GB_KEVIN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/67331ebb941ebb48910bf8ef9f2b9f8d",
+          "name": "GB_KEVIN",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activate a trap for the first time",
+          "unlockedDisplayName": "KEVIN!",
+          "unlockedIconId": "GB_achievement_unlocked_GB_KEVIN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/df7c7a9d964c899c032ee8aba708f83e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pay 10,000 credits' worth of bills",
+          "lockedDisplayName": "LAW-ABIDING CITIZEN",
+          "lockedIconId": "GB_achievement_locked_GB_LAW_ABIDING_CITIZEN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/8816241e8ea1e36400008673da363c80",
+          "name": "GB_LAW_ABIDING_CITIZEN",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pay 10,000 credits' worth of bills",
+          "unlockedDisplayName": "LAW-ABIDING CITIZEN",
+          "unlockedIconId": "GB_achievement_unlocked_GB_LAW_ABIDING_CITIZEN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/07e284bf48ee2d6964b73e328c9c8dc5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish 50 business days",
+          "lockedDisplayName": "MARTYR",
+          "lockedIconId": "GB_achievement_locked_GB_MARTYR.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/c97d79b3e1c1169ab7aa50988cfc78a2",
+          "name": "GB_MARTYR",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Finish 50 business days",
+          "unlockedDisplayName": "MARTYR",
+          "unlockedIconId": "GB_achievement_unlocked_GB_MARTYR.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/1d6ae29c71df0bac7a012f7fedd80fd0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Serve the first burger",
+          "lockedDisplayName": "MASTER CHEF",
+          "lockedIconId": "GB_achievement_locked_GB_MASTER_CHEF.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/9fcd414d43eb8c58b75e72f53b409011",
+          "name": "GB_MASTER_CHEF",
+          "rarity": {
+            "percent": 46
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Serve the first burger",
+          "unlockedDisplayName": "MASTER CHEF",
+          "unlockedIconId": "GB_achievement_unlocked_GB_MASTER_CHEF.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/c4f3aecc6e7cb612c9cab7b36ab13fbe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Burn 500 patties",
+          "lockedDisplayName": "MISTER ALL THUMBS",
+          "lockedIconId": "GB_achievement_locked_GB_MISTER_ALL_THUMBS.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/5eef8560f3329d6b45b5132380423c3d",
+          "name": "GB_MISTER_ALL_THUMBS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Burn 500 patties",
+          "unlockedDisplayName": "MISTER ALL THUMBS",
+          "unlockedIconId": "GB_achievement_unlocked_GB_MISTER_ALL_THUMBS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/0683ed16d85b837ffc2821698de657c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all chef upgrades",
+          "lockedDisplayName": "PATTY-KILLER",
+          "lockedIconId": "GB_achievement_locked_GB_PATTY_KILLER.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/cc7991846f7394189a0f960c006fdc27",
+          "name": "GB_PATTY_KILLER",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Buy all chef upgrades",
+          "unlockedDisplayName": "PATTY-KILLER",
+          "unlockedIconId": "GB_achievement_unlocked_GB_PATTY_KILLER.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/297f732538260a47a6a5652b43f9d316"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Put 10,000 credits in the safe",
+          "lockedDisplayName": "PRUDENT",
+          "lockedIconId": "GB_achievement_locked_GB_PRUDENT.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/ed471a216534907351438d899961ee53",
+          "name": "GB_PRUDENT",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Put 10,000 credits in the safe",
+          "unlockedDisplayName": "PRUDENT",
+          "unlockedIconId": "GB_achievement_unlocked_GB_PRUDENT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/46384eaff288a2a695e06ac24055845a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fight off the police squad",
+          "lockedDisplayName": "RAMBO",
+          "lockedIconId": "GB_achievement_locked_GB_RAMBO.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/10bf171d7bf8e9ab0c9160c05f0b140f",
+          "name": "GB_RAMBO",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Fight off the police squad",
+          "unlockedDisplayName": "RAMBO",
+          "unlockedIconId": "GB_achievement_unlocked_GB_RAMBO.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/741744c8326f4275ddcd6027d0456497"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Let 50 witnesses slip away",
+          "lockedDisplayName": "SCATTERBRAIN",
+          "lockedIconId": "GB_achievement_locked_GB_SCATTERBRAIN.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/c17854f28e1ab94340c659aca14b2a9b",
+          "name": "GB_SCATTERBRAIN",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Let 50 witnesses slip away",
+          "unlockedDisplayName": "SCATTERBRAIN",
+          "unlockedIconId": "GB_achievement_unlocked_GB_SCATTERBRAIN.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/21f92cb7140b18cc132917cf513874e2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cook 100 disgusting burgers",
+          "lockedDisplayName": "TASTE UNTASTY",
+          "lockedIconId": "GB_achievement_locked_GB_TASTE_UNTASTY.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/1371f6b27a2ffa1f71e03278b6a845a2",
+          "name": "GB_TASTE_UNTASTY",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cook 100 disgusting burgers",
+          "unlockedDisplayName": "TASTE UNTASTY",
+          "unlockedIconId": "GB_achievement_unlocked_GB_TASTE_UNTASTY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/2493a0f5e88b182072fddc34b48b535c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit all planets in the Galaxy",
+          "lockedDisplayName": "TRAVELER",
+          "lockedIconId": "GB_achievement_locked_GB_TRAVELER.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/9ecca38b2e91efd73193182ed6075704",
+          "name": "GB_TRAVELER",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Visit all planets in the Galaxy",
+          "unlockedDisplayName": "TRAVELER",
+          "unlockedIconId": "GB_achievement_unlocked_GB_TRAVELER.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/0a99736bf59a2ab2960df284a5c76a65"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 100 visitors",
+          "lockedDisplayName": "WITHOUT BREAKING A SWEAT",
+          "lockedIconId": "GB_achievement_locked_GB_WITHOUT_BREAKING_A_SWEAT.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/c39545ec0cbc7eefd51fb991c68d00b2",
+          "name": "GB_WITHOUT_BREAKING_A_SWEAT",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Kill 100 visitors",
+          "unlockedDisplayName": "WITHOUT BREAKING A SWEAT",
+          "unlockedIconId": "GB_achievement_unlocked_GB_WITHOUT_BREAKING_A_SWEAT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/f42598038b9343e58d27e0a8c0b831b6/beb7e64d3da74ae780405da48cccb581/icons/ad086c8754c3dde80c6d4eea919cd664"
+        }
+      }
+    ],
+    "namespace": "beb7e64d3da74ae780405da48cccb581",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 28,
+    "total_product_xp": 1000
+  },
+  "app_name": "f7c6294c948b47378659c9a963f449be",
+  "app_title": "Godlike Burger",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "f7c6294c948b47378659c9a963f449be",
+      "asset_id": "f7c6294c948b47378659c9a963f449be",
+      "build_version": "1.0.7.0",
+      "catalog_item_id": "9692197a533949a8b4449b48fbe7521c",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "8ea8df6be6e24839b1257bf354183f3a"
+      },
+      "namespace": "beb7e64d3da74ae780405da48cccb581",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567hnBfTjL8YPQ0vC3hxg6nKYba",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2021-09-22T23:58:50.822Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "*.es3"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Liquid Pug LLC/Godlike Burger/EGS/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{AppData}/Liquid Pug LLC/Godlike Burger/EGS/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "GodlikeBurger"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "1000"
+      }
+    },
+    "description": "Godlike Burger",
+    "developer": "Daedalic Entertainment",
+    "developerId": "o-d2ygr9bjcjfebgt8842wvvbmswympz",
+    "endOfSupport": false,
+    "entitlementName": "9692197a533949a8b4449b48fbe7521c",
+    "entitlementType": "EXECUTABLE",
+    "id": "9692197a533949a8b4449b48fbe7521c",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Godlike Burger Offer",
+        "height": 1440,
+        "md5": "098f6bcd4621d373cade4e832627b4f6",
+        "size": 2114893,
+        "type": "DieselGameBox",
+        "uploadedDate": "2022-03-09T13:30:44.226Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/f42598038b9343e58d27e0a8c0b831b6/godlike-burger-offer-106s4.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Godlike Burger Offer",
+        "height": 1600,
+        "md5": "098f6bcd4621d373cade4e832627b4f6",
+        "size": 616613,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-03-09T13:30:40.893Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/f42598038b9343e58d27e0a8c0b831b6/download-godlike-burger-offer-21x69.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2022-06-02T12:25:02.788Z",
+    "mainGameItemList": [],
+    "namespace": "beb7e64d3da74ae780405da48cccb581",
+    "releaseInfo": [
+      {
+        "appId": "f7c6294c948b47378659c9a963f449be",
+        "id": "721ccdd363f34e24bb68ccb9da613532",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Godlike Burger",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

@@ -1,0 +1,1396 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "27hb4pl",
+        "isBase": true,
+        "totalAchievements": 48,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Fool challenge.",
+          "lockedDisplayName": "The Fool",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_01_The_Fool",
+          "rarity": {
+            "percent": 72
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Fool challenge.",
+          "unlockedDisplayName": "The Fool",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete any 2 challenges.",
+          "lockedDisplayName": "Apprentice",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_02_Apprentice",
+          "rarity": {
+            "percent": 59
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 2 challenges.",
+          "unlockedDisplayName": "Apprentice",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete any 5 challenges.",
+          "lockedDisplayName": "Mercenary",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_03_Mercenary",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 5 challenges.",
+          "unlockedDisplayName": "Mercenary",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete any 10 challenges.",
+          "lockedDisplayName": "Adventurer",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_04_Adventurer",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 10 challenges.",
+          "unlockedDisplayName": "Adventurer",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all 22 challenges.",
+          "lockedDisplayName": "Protector of the Realm",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_05_Protector_of_the_Realm",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Completed all 22 challenges.",
+          "unlockedDisplayName": "Protector of the Realm",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 7 Gold challenge tokens.",
+          "lockedDisplayName": "Knight",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_06_Knight",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked 7 Gold challenge tokens.",
+          "unlockedDisplayName": "Knight",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 22 Gold challenge tokens.",
+          "lockedDisplayName": "Dungeon Master",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/3eeddc718b922d0f2f7c79fd5d0b75c5",
+          "name": "Achievement_07_Dungeon_Master",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Unlocked 22 Gold challenge tokens.",
+          "unlockedDisplayName": "Dungeon Master",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/5cab661c0d5f79167fd662a8858ef17a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get Huge Success in 10 Chance Gambits.",
+          "lockedDisplayName": "Card Sharp",
+          "lockedIconId": "HoF2AchMiniGames64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/64aa6d88ead6032cfee7e07c35de2c2b",
+          "name": "Achievement_08_Card_Sharp",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got Huge Success in 10 Chance Gambits.",
+          "unlockedDisplayName": "Card Sharp",
+          "unlockedIconId": "HoF2AchMiniGames64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/193fe0fa2cf284255eaa5486f2223f8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 20 Dice Gambits.",
+          "lockedDisplayName": "Gambler",
+          "lockedIconId": "HoF2AchMiniGames64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/64aa6d88ead6032cfee7e07c35de2c2b",
+          "name": "Achievement_09_Gambler",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won 20 Dice Gambits.",
+          "unlockedDisplayName": "Gambler",
+          "unlockedIconId": "HoF2AchMiniGames64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/193fe0fa2cf284255eaa5486f2223f8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get Huge Success in 10 Pendulum Gambits.",
+          "lockedDisplayName": "Long Shot",
+          "lockedIconId": "HoF2AchMiniGames64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/62339d233e26c7b3bcefd4f3ddc1e922",
+          "name": "Achievement_10_Long_Shot",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got Huge Success in 10 Pendulum Gambits.",
+          "unlockedDisplayName": "Long Shot",
+          "unlockedIconId": "HoF2AchMiniGames64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/776b5198a90959a3ea2ea4e8fd88c5e5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get Huge Success in 10 Wheel Gambits.",
+          "lockedDisplayName": "Grifter",
+          "lockedIconId": "HoF2AchMiniGames64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/64aa6d88ead6032cfee7e07c35de2c2b",
+          "name": "Achievement_11_Grifter",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got Huge Success in 10 Wheel Gambits.",
+          "unlockedDisplayName": "Grifter",
+          "unlockedIconId": "HoF2AchMiniGames64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/193fe0fa2cf284255eaa5486f2223f8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get Success or Huge Success in a Chance, Pendulum and Wheel Gambit in a single challenge attempt.",
+          "lockedDisplayName": "Jack of all Trades",
+          "lockedIconId": "HoF2AchMiniGames64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/64aa6d88ead6032cfee7e07c35de2c2b",
+          "name": "Achievement_12_Jack_of_all_Trades",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got Success or Huge Success in a Chance, Pendulum and Wheel Gambit in a single challenge attempt.",
+          "unlockedDisplayName": "Jack of all Trades",
+          "unlockedIconId": "HoF2AchMiniGames64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/193fe0fa2cf284255eaa5486f2223f8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 5 Dice Gambits in a single challenge attempt.",
+          "lockedDisplayName": "Dice Master",
+          "lockedIconId": "HoF2AchMiniGames64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/64aa6d88ead6032cfee7e07c35de2c2b",
+          "name": "Achievement_13_Dice_Master",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won 5 Dice Gambits in a single challenge attempt.",
+          "unlockedDisplayName": "Dice Master",
+          "unlockedIconId": "HoF2AchMiniGames64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/193fe0fa2cf284255eaa5486f2223f8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock The Magician companion card.",
+          "lockedDisplayName": "Magician",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_14_Magician",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked The Magician companion card.",
+          "unlockedDisplayName": "Magician",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock The Hero companion card.",
+          "lockedDisplayName": "Hero",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_15_Hero",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked The Hero companion card.",
+          "unlockedDisplayName": "Hero",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock The Ally companion card.",
+          "lockedDisplayName": "Ally",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_16_Ally",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked The Ally companion card.",
+          "unlockedDisplayName": "Ally",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock The Rebel companion card.",
+          "lockedDisplayName": "Rebel",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/a043c4a08596b7c7b15ea80b4b5b864a",
+          "name": "Achievement_17_Rebel",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked The Rebel companion card.",
+          "unlockedDisplayName": "Rebel",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/fc835813d5114601c494e3b6f5f594a9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 3 combats while taking no damage, in a single challenge attempt.",
+          "lockedDisplayName": "Ninja",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/772d3199286e38c0e78cffd6ada2cfd5",
+          "name": "Achievement_18_Ninja",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 3 combats while taking no damage, in a single challenge attempt.",
+          "unlockedDisplayName": "Ninja",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/76069a137a12fbcd3dfb021a21a9164c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 50 Thieves in combat.",
+          "lockedDisplayName": "Thief Bane",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_19_Thief_Bane",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated 50 Thieves in combat.",
+          "unlockedDisplayName": "Thief Bane",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 50 Northerners in combat.",
+          "lockedDisplayName": "Northern Scourge",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_20_Northern_Scourge",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated 50 Northerners in combat.",
+          "unlockedDisplayName": "Northern Scourge",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 50 Imperials in combat.",
+          "lockedDisplayName": "Empire's Bane",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_21_Empires_Bane",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated 50 Imperials in combat.",
+          "unlockedDisplayName": "Empire's Bane",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 50 corrupted in combat.",
+          "lockedDisplayName": "Cure for Corruption",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_22_Cure_for_Corruption",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated 50 corrupted in combat.",
+          "unlockedDisplayName": "Cure for Corruption",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock 3 Equipment tokens.",
+          "lockedDisplayName": "Smithy",
+          "lockedIconId": "HoF2AchInventory64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/1da2e9d985a3ef47083d05a94eb9894f",
+          "name": "Achievement_23_Smithy",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked 3 Equipment tokens.",
+          "unlockedDisplayName": "Smithy",
+          "unlockedIconId": "HoF2AchInventory64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/cd2404b4b0e593eb4d6d81f26dfcb78a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Knock 20 enemies off of ledges during combat.",
+          "lockedDisplayName": "Leap of Faith",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_24_Leap_of_Faith",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Knocked 20 enemies off of ledges during combat.",
+          "unlockedDisplayName": "Leap of Faith",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 3 Brimstone tokens.",
+          "lockedDisplayName": "Purgatorium",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_25_Purgatorium",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 3 Brimstone tokens.",
+          "unlockedDisplayName": "Purgatorium",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win all 3 games against Thomas in a single encounter attempt.",
+          "lockedDisplayName": "Gamester",
+          "lockedIconId": "HoF2AchMiniGames64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/64aa6d88ead6032cfee7e07c35de2c2b",
+          "name": "Achievement_26_Gamester",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won all 3 games against Thomas in a single encounter attempt.",
+          "unlockedDisplayName": "Gamester",
+          "unlockedIconId": "HoF2AchMiniGames64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/193fe0fa2cf284255eaa5486f2223f8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have 200 Gold on completing Hierophant.",
+          "lockedDisplayName": "Money Bags",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/3eeddc718b922d0f2f7c79fd5d0b75c5",
+          "name": "Achievement_27_Money_Bags",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Had 200 Gold on completing Hierophant.",
+          "unlockedDisplayName": "Money Bags",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/5cab661c0d5f79167fd662a8858ef17a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Star challenge without any Curses.",
+          "lockedDisplayName": "Unburdened",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_28_Unburdened",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Star challenge without any Curses.",
+          "unlockedDisplayName": "Unburdened",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 5 or more enemies with a single artefact attack.",
+          "lockedDisplayName": "Focused",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_29_Focused",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed 5 or more enemies with a single artefact attack.",
+          "unlockedDisplayName": "Focused",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Roll three 6s during a Dice gambit.",
+          "lockedDisplayName": "Devil Dice",
+          "lockedIconId": "HoF2AchMiniGames64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/64aa6d88ead6032cfee7e07c35de2c2b",
+          "name": "Achievement_30_Devil_Dice",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Rolled three 6s during a Dice gambit.",
+          "unlockedDisplayName": "Devil Dice",
+          "unlockedIconId": "HoF2AchMiniGames64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/193fe0fa2cf284255eaa5486f2223f8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a combat in under 15 seconds.",
+          "lockedDisplayName": "Master of Arms",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_31_Master_of_Arms",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed a combat in under 15 seconds.",
+          "unlockedDisplayName": "Master of Arms",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill an Assassin with the Reaper's Arrow.",
+          "lockedDisplayName": "Karma",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_32_Karma",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed an Assassin with the Reaper's Arrow.",
+          "unlockedDisplayName": "Karma",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a challenge with one of each equipment type that you gained during the challenge.",
+          "lockedDisplayName": "Combat Ready",
+          "lockedIconId": "HoF2AchInventory64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/b95ba1c18fbd7508279254210a717a53",
+          "name": "Achievement_33_Combat_Ready",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed a challenge with one of each equipment type that you gained during the challenge.",
+          "unlockedDisplayName": "Combat Ready",
+          "unlockedIconId": "HoF2AchInventory64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/21d64a71ebdd70ef93417f3bdb96019e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a combat with less than 10 health remaining.",
+          "lockedDisplayName": "Close Shave",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_34_Close_Shave",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won a combat with less than 10 health remaining.",
+          "unlockedDisplayName": "Close Shave",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Possess 7 Curses at once.",
+          "lockedDisplayName": "Cursed Soul",
+          "lockedIconId": "HoF2AchStats64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/2f0227a29a3165539195e4e7846f9dd9",
+          "name": "Achievement_35_Cursed_Soul",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Possessed 7 Curses at once.",
+          "unlockedDisplayName": "Cursed Soul",
+          "unlockedIconId": "HoF2AchStats64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/0903e1562f4a42198477884730ea27ff"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill multiple enemies with a single Weapon Ability from a One-Handed weapon.",
+          "lockedDisplayName": "Swordsman",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_36_Swordsman",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed multiple enemies with a single Weapon Ability from a One-Handed weapon.",
+          "unlockedDisplayName": "Swordsman",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill multiple enemies with a single Weapon Ability from a Heavy weapon.",
+          "lockedDisplayName": "Champion",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_37_Champion",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed multiple enemies with a single Weapon Ability from a Heavy weapon.",
+          "unlockedDisplayName": "Champion",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill multiple enemies with a single Weapon Ability from a pair of Light weapons.",
+          "lockedDisplayName": "Flurry of Fury",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_38_Flurry_of_Fury",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Killed multiple enemies with a single Weapon Ability from a pair of Light weapons.",
+          "unlockedDisplayName": "Flurry of Fury",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Lover's challenge with Oswin fully healed.",
+          "lockedDisplayName": "Stuffed Potato",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/3eeddc718b922d0f2f7c79fd5d0b75c5",
+          "name": "Achievement_39_Stuffed_Potato",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Lover's challenge with Oswin fully healed.",
+          "unlockedDisplayName": "Stuffed Potato",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/5cab661c0d5f79167fd662a8858ef17a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Oswin's Lover.",
+          "lockedDisplayName": "Broken Heart",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_40_Broken_Heart",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated Oswin's Lover.",
+          "unlockedDisplayName": "Broken Heart",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Draknar the Mighty.",
+          "lockedDisplayName": "Draknar's Bane",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_41_Draknars_Bane",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated Draknar the Mighty.",
+          "unlockedDisplayName": "Draknar's Bane",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Thomas in combat.",
+          "lockedDisplayName": "Thomas' Bane",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_42_Thomas_Bane",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated Thomas in combat.",
+          "unlockedDisplayName": "Thomas' Bane",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Theophilus.",
+          "lockedDisplayName": "Final Death",
+          "lockedIconId": "HoF2AchCombat64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4ee2365f3a262f27d9a6d78b0b63984a",
+          "name": "Achievement_43_Final_Death",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated Theophilus.",
+          "unlockedDisplayName": "Final Death",
+          "unlockedIconId": "HoF2AchCombat64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/6ddb678ff08df79416116cb6ecfd437a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get Huge Success during the Dealing with Thieves encounter.",
+          "lockedDisplayName": "Miracle",
+          "lockedIconId": "HoF2AchMiniGames64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/64aa6d88ead6032cfee7e07c35de2c2b",
+          "name": "Achievement_44_Miracle",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got Huge Success during Dealing with Thieves encounter.",
+          "unlockedDisplayName": "Miracle",
+          "unlockedIconId": "HoF2AchMiniGames64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/193fe0fa2cf284255eaa5486f2223f8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The Empress with the Encrusted Mace.",
+          "lockedDisplayName": "Peaceful Coast",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_45_Peaceful_Coast",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed The Empress with the Encrusted Mace.",
+          "unlockedDisplayName": "Peaceful Coast",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The High Priestess with 12 Blessings and the Holy Mace.",
+          "lockedDisplayName": "Pilgrim",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/3eeddc718b922d0f2f7c79fd5d0b75c5",
+          "name": "Achievement_46_Pilgrim",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed The High Priestess with 12 Blessings and the Holy Mace.",
+          "unlockedDisplayName": "Pilgrim",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/5cab661c0d5f79167fd662a8858ef17a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Strength with the Jousting Armour.",
+          "lockedDisplayName": "Smiths Honour",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_47_Smiths_Honour",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed Strength with the Jousting Armour.",
+          "unlockedDisplayName": "Smiths Honour",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Wield the Blood Crescent.",
+          "lockedDisplayName": "Blood Pact",
+          "lockedIconId": "HoF2AchQuest64_grey.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/4cfb3339a36157d10d6932af99e64b8a",
+          "name": "Achievement_48_Blood_Pact",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Wielded the Blood Crescent.",
+          "unlockedDisplayName": "Blood Pact",
+          "unlockedIconId": "HoF2AchQuest64.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/416ca653d5824bb082087230eb01bec2/eb348461cdaf4bec9d69a1c4bb39ecc4/icons/da48508db5c99429d43005d129bcd618"
+        }
+      }
+    ],
+    "namespace": "eb348461cdaf4bec9d69a1c4bb39ecc4",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 48,
+    "total_product_xp": 1000
+  },
+  "app_name": "808f0dfbf3b84c2680793724d7f207bf",
+  "app_title": "Hand of Fate 2",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "808f0dfbf3b84c2680793724d7f207bf",
+      "asset_id": "808f0dfbf3b84c2680793724d7f207bf",
+      "build_version": "1.9.91_54131_Win64_Live",
+      "catalog_item_id": "d0053dc6d39649b1b40a0e1e9f6bde31",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "eb348461cdaf4bec9d69a1c4bb39ecc4",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi45672UyNmhzCugc3hVVohIy3OWqs",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2021-01-14T22:13:52.174Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "player_data.profile"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Defiant Development/Hand of Fate 2/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/Defiant Development/Hand of Fate 2/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "HandOfFate2"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "5000"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "eb348461cdaf4bec9d69a1c4bb39ecc4"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Hand of Fate 2",
+    "developer": "Defiant Development PTY LTD",
+    "developerId": "o-263x4kmewy3sltg46p3ccce2aqmypf",
+    "endOfSupport": false,
+    "entitlementName": "d0053dc6d39649b1b40a0e1e9f6bde31",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "d0053dc6d39649b1b40a0e1e9f6bde31",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "aa240451a12ea5498a054e4eab21eef4",
+        "size": 1004479,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-04-14T20:09:03.231Z",
+        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_HandofFate2_DefiantDevelopment_S1_2560x1440-aa240451a12ea5498a054e4eab21eef4",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "30c02fa77e675a39bbdfa5c0fab19894",
+        "size": 945650,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-04-14T20:09:07.343Z",
+        "url": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_HandofFate2_DefiantDevelopment_S2_1200x1600-30c02fa77e675a39bbdfa5c0fab19894",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2021-05-06T19:31:52.753Z",
+    "mainGameItemList": [],
+    "namespace": "eb348461cdaf4bec9d69a1c4bb39ecc4",
+    "releaseInfo": [
+      {
+        "appId": "808f0dfbf3b84c2680793724d7f207bf",
+        "dateAdded": "2021-01-14T00:00:00.000Z",
+        "id": "79a80f9cf8b94a5597e8c64fc5262652",
+        "platform": [
+          "Windows",
+          "Mac",
+          "Win32"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Hand of Fate 2",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

@@ -1,0 +1,45 @@
+2026/11/23-18:32:06.199 1373d Reusing MANIFEST /home/myles/.config/teams-for-linux/Partitions/teams-profile-6245ea38-681b-41a5-bb90-f5e3c6c49623/WebStorage/2/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/11/23-18:32:06.199 1373d Recovering log #40
+2026/11/23-18:32:06.200 1373d Reusing old log /home/myles/.config/teams-for-linux/Partitions/teams-profile-6245ea38-681b-41a5-bb90-f5e3c6c49623/WebStorage/2/IndexedDB/indexeddb.leveldb/000040.log 
+2026/11/23-18:32:06.626 13769 Compacting 1@1 + 2@2 files
+2026/11/23-18:32:06.703 13769 Generated table #43@1: 5745 keys, 2187732 bytes
+2026/11/23-18:32:06.715 13769 Generated table #44@1: 299 keys, 606856 bytes
+2026/11/23-18:32:06.715 13769 Compacted 1@1 + 2@2 files => 2794588 bytes
+2026/11/23-18:32:06.717 13769 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/11/23-18:32:06.718 13769 Delete type=2 #37
+2026/11/23-18:32:06.718 13769 Delete type=2 #38
+2026/11/23-18:32:06.718 13769 Delete type=2 #41
+2026/11/23-18:32:09.084 13769 Level-0 table #46: started
+2026/11/23-18:32:09.126 13769 Level-0 table #46: 1661864 bytes OK
+2026/11/23-18:32:09.129 13769 Delete type=0 #40
+2026/11/23-18:32:11.453 1376a Compacting 1@1 + 1@2 files
+2026/11/23-18:32:11.460 1376a Level-0 table #49: started
+2026/11/23-18:32:11.499 1376a Level-0 table #49: 1904770 bytes OK
+2026/11/23-18:32:11.503 1376a Delete type=0 #45
+2026/11/23-18:32:11.534 1376a Generated table #47@1: 5445 keys, 2155131 bytes
+2026/11/23-18:32:11.543 1376a Generated table #50@1: 1989 keys, 721697 bytes
+2026/11/23-18:32:11.543 1376a Compacted 1@1 + 1@2 files => 2876828 bytes
+2026/11/23-18:32:11.546 1376a compacted to: files[ 1 0 3 0 0 0 0 ]
+2026/11/23-18:32:11.546 1376a Delete type=2 #43
+2026/11/23-18:32:11.546 1376a Delete type=2 #46
+2026/11/23-18:32:14.851 13769 Moved #49 to level-1 1904770 bytes OK: files[ 0 1 3 0 0 0 0 ]
+2026/11/23-18:32:15.228 1376d Compacting 1@1 + 2@2 files
+2026/11/23-18:32:15.304 1376d Generated table #51@1: 5561 keys, 2158701 bytes
+2026/11/23-18:32:15.309 1376d Generated table #52@1: 376 keys, 409589 bytes
+2026/11/23-18:32:15.309 1376d Compacted 1@1 + 2@2 files => 2568290 bytes
+2026/11/23-18:32:15.311 1376d compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/11/23-18:32:15.311 1376d Delete type=2 #47
+2026/11/23-18:32:15.311 1376d Delete type=2 #49
+2026/11/23-18:32:15.311 1376d Delete type=2 #50
+2026/11/23-18:32:20.131 13769 Level-0 table #54: started
+2026/11/23-18:32:20.172 13769 Level-0 table #54: 2894636 bytes OK
+2026/11/23-18:32:20.175 13769 Delete type=0 #48
+2026/11/23-18:32:20.245 13769 Compacting 1@1 + 3@2 files
+2026/11/23-18:32:20.330 13769 Generated table #55@1: 5136 keys, 2155836 bytes
+2026/11/23-18:32:20.349 13769 Generated table #56@1: 2519 keys, 1968338 bytes
+2026/11/23-18:32:20.349 13769 Compacted 1@1 + 3@2 files => 4124174 bytes
+2026/11/23-18:32:20.351 13769 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/11/23-18:32:20.351 13769 Delete type=2 #44
+2026/11/23-18:32:20.351 13769 Delete type=2 #51
+2026/11/23-18:32:20.351 13769 Delete type=2 #52
+2026/11/23-18:32:20.351 13769 Delete type=2 #54

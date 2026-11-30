@@ -1,0 +1,122 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "8fc5e88249f84e8da2b0f5a11d2db7af",
+  "app_title": "Tails Noir",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "8fc5e88249f84e8da2b0f5a11d2db7af",
+      "asset_id": "8fc5e88249f84e8da2b0f5a11d2db7af",
+      "build_version": "1.0.9.3",
+      "catalog_item_id": "217dc14b5fcf4d4e9e7e046711ab5e44",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "09d8b60b834a47d48fb0aba85a6d6a2e",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567aj3gHYkmAmrSS2i4v7EMfDxe",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2021-04-01T03:43:38.580Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/Detective"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "Backbone"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "09d8b60b834a47d48fb0aba85a6d6a2e"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Tails Noir",
+    "developer": "Raw Fury",
+    "developerId": "o-fay4ghw9hhamujs53rfhy83ffexb7k",
+    "endOfSupport": false,
+    "entitlementName": "217dc14b5fcf4d4e9e7e046711ab5e44",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "217dc14b5fcf4d4e9e7e046711ab5e44",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "32f0c006d96b629ef1373d158baf2d23",
+        "size": 920381,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-08-29T13:18:15.090Z",
+        "url": "https://cdn1.epicgames.com/item/09d8b60b834a47d48fb0aba85a6d6a2e/tailshort_2560x1440-32f0c006d96b629ef1373d158baf2d23",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "453c9e20b1b21b153dcd0d9c53e4c995",
+        "size": 1001357,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-08-29T13:18:20.514Z",
+        "url": "https://cdn1.epicgames.com/item/09d8b60b834a47d48fb0aba85a6d6a2e/tailstall_1200x1600-453c9e20b1b21b153dcd0d9c53e4c995",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2023-08-29T13:18:32.447Z",
+    "mainGameItemList": [],
+    "namespace": "09d8b60b834a47d48fb0aba85a6d6a2e",
+    "releaseInfo": [
+      {
+        "appId": "8fc5e88249f84e8da2b0f5a11d2db7af",
+        "compatibleApps": [],
+        "dateAdded": "2021-08-10T01:14:48.807Z",
+        "id": "492505bd4b7a4005aaa4c70d3f983b22",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Tails Noir",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

@@ -1,0 +1,2626 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "dn1ei80",
+        "isBase": true,
+        "totalAchievements": 97,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Launch an object with Knight's magnetic shield and break it with hammer before the object touches the ground",
+          "lockedDisplayName": "Pontius Baseball",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "air_hammer",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Launch an object with Knight's magnetic shield and break it with hammer before the object touches the ground",
+          "unlockedDisplayName": "Pontius Baseball",
+          "unlockedIconId": "trophy_air_hammer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/7268dc639581028be96490ab0a8381ba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in the game",
+          "lockedDisplayName": "Lost and Found",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "allchest",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in the game",
+          "unlockedDisplayName": "Lost and Found",
+          "unlockedIconId": "trophy_allchest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/385379d88f0c5d897ae50ad2d6d0e6e6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in the Goblin Menace expansion",
+          "lockedDisplayName": "The Treasurer",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "allchest_dlc",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in the Goblin Menace expansion",
+          "unlockedDisplayName": "The Treasurer",
+          "unlockedIconId": "trophy_allchest_dlc.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/8175eee27d559ab8f615279913d0dc51"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in the game",
+          "lockedDisplayName": "Master Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "allexp",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in the game",
+          "unlockedDisplayName": "Master Collector",
+          "unlockedIconId": "trophy_allexp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/8751757e05249bb4e272923a427ef462"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in both the main game and the Goblin Menace expansion",
+          "lockedDisplayName": "Grand Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "allexp_both",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in both the main game and the Goblin Menace expansion",
+          "unlockedDisplayName": "Grand Collector",
+          "unlockedIconId": "trophy_allexp_both.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/a8a577c886f9541bb0ffb1c41f1de8c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all level experience in the Goblin Menace expansion",
+          "lockedDisplayName": "Goblin Menace Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "allexp_dlc",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all level experience in the Goblin Menace expansion",
+          "unlockedDisplayName": "Goblin Menace Collector",
+          "unlockedIconId": "trophy_allexp_dlc.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/97e8eb418bb697c510d1ffb686e291d8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game on hard using hardcore mode",
+          "lockedDisplayName": "Walk in the Park",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "allhc",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game on hard using hardcore mode",
+          "unlockedDisplayName": "Walk in the Park",
+          "unlockedIconId": "trophy_allhc.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/d15c07f7bdb451e618f54a56d4a195f5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Goblin Menace expansion on hard using hardcore mode",
+          "lockedDisplayName": "Easy as Pie",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "allhc_dlc",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Goblin Menace expansion on hard using hardcore mode",
+          "unlockedDisplayName": "Easy as Pie",
+          "unlockedIconId": "trophy_allhc_dlc.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/92205436788b86ef5abddf8ceb248c4a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Shoot 3 arrows in the air and catch them all with the Knight's shield",
+          "lockedDisplayName": "A Hail of Arrows",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "arrow",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Shoot 3 arrows in the air and catch them all with the Knight's shield",
+          "unlockedDisplayName": "A Hail of Arrows",
+          "unlockedIconId": "trophy_arrow.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/899a88011b052dd20c35a2c319785aa6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stand on a conjured box bouncing on any bouncy surface for 10 seconds",
+          "lockedDisplayName": "Bouncy Bouncy",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "bounce",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stand on a conjured box bouncing on any bouncy surface for 10 seconds",
+          "unlockedDisplayName": "Bouncy Bouncy",
+          "unlockedIconId": "trophy_bounce.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/e75dee427ef81240c5bb500da6214f45"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make a bubble sink for three seconds",
+          "lockedDisplayName": "This Wasn't the Plan",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "bubble",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make a bubble sink for three seconds",
+          "unlockedDisplayName": "This Wasn't the Plan",
+          "unlockedIconId": "trophy_bubble.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/5c3b445354564222000abf2eaad33c3f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Feed carnivorous plants with three or more different kinds of treats",
+          "lockedDisplayName": "A Floral Feast",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "carni",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Feed carnivorous plants with three or more different kinds of treats",
+          "unlockedDisplayName": "A Floral Feast",
+          "unlockedIconId": "trophy_carni.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/bcebc4366daf4cc520779bacf7e27745"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Capture a goblin in a Monster Prison and then launch it with a catapult",
+          "lockedDisplayName": "Off You Go",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "catapult",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Capture a goblin in a Monster Prison and then launch it with a catapult",
+          "unlockedDisplayName": "Off You Go",
+          "unlockedIconId": "trophy_catapult.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/73549059c449605de61fbe50429008cf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Throw a box with Pontius' magnetic shield and catch it or have another player catch it",
+          "lockedDisplayName": "Play Catch",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "catch",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Throw a box with Pontius' magnetic shield and catch it or have another player catch it",
+          "unlockedDisplayName": "Play Catch",
+          "unlockedIconId": "trophy_catch.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/8388334c7cfc9e341129828f0dc7c971"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill an enemy with an airborne object tossed with the Knight's charge",
+          "lockedDisplayName": "Catch This!",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "charge",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill an enemy with an airborne object tossed with the Knight's charge",
+          "unlockedDisplayName": "Catch This!",
+          "unlockedIconId": "trophy_charge.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/84f9e9fc9a88dfe3f836f0efa0b2205f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in any level",
+          "lockedDisplayName": "Sharp-Eyed",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "expbottle",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in any level",
+          "unlockedDisplayName": "Sharp-Eyed",
+          "unlockedIconId": "trophy_expbottle.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/63c3eab03805e79f672e75eb9fb2e6c9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all level experience in any level in the expansion",
+          "lockedDisplayName": "Sharpeyed II (Goblin Menace Expansion)",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "expbottle_dlc",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all level experience in any level in the expansion",
+          "unlockedDisplayName": "Sharpeyed II (Goblin Menace Expansion)",
+          "unlockedIconId": "trophy_expbottle_dlc.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/7f520254f441d7533b755e4c1e5d28c4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get at least 10 enemies killed by other enemies' actions in a single level",
+          "lockedDisplayName": "Dirty Tactics",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "friendly_fire",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get at least 10 enemies killed by other enemies' actions in a single level",
+          "unlockedDisplayName": "Dirty Tactics",
+          "unlockedIconId": "trophy_friendly_fire.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/89d63f1ccdc54a88761c9bf9d4552a31"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Freeze two enemies and stack them on top of each other",
+          "lockedDisplayName": "Snowman",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "frozen_tower",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Freeze two enemies and stack them on top of each other",
+          "unlockedDisplayName": "Snowman",
+          "unlockedIconId": "trophy_frozen_tower.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/3296485f995bc2aaa63f3e287a4c7202"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game",
+          "lockedDisplayName": "I want more!",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "game_completed",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game",
+          "unlockedDisplayName": "I want more!",
+          "unlockedIconId": "trophy_game_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/d764ed3211f27fd2c7b37aad96fa4f2d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill a grenadier goblin with its own cannonball",
+          "lockedDisplayName": "Cannonball Rebound",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "grenade",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill a grenadier goblin with its own cannonball",
+          "unlockedDisplayName": "Cannonball Rebound",
+          "unlockedIconId": "trophy_grenade.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/787a29a55f9e96d46dd6a0e8ff2e9925"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill an enemy with a thrown hammer bouncing at least once before kill",
+          "lockedDisplayName": "Hammer Havoc",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "hammer",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill an enemy with a thrown hammer bouncing at least once before kill",
+          "unlockedDisplayName": "Hammer Havoc",
+          "unlockedIconId": "trophy_hammer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/6372f4bb2a46a1f9a95eec4129db94ba"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete any level with hardcore mode on and difficulty set to hard",
+          "lockedDisplayName": "Challenge is My Middle Name",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "hard_hc",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete any level with hardcore mode on and difficulty set to hard",
+          "unlockedDisplayName": "Challenge is My Middle Name",
+          "unlockedIconId": "trophy_hard_hc.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/65a1e5ce142aed232c290918bf4a4a38"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete any level of the Goblin Menace expansion with hardcore mode on and difficulty set to hard",
+          "lockedDisplayName": "Rise to the Challenge",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "hard_hc_dlc",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete any level of the Goblin Menace expansion with hardcore mode on and difficulty set to hard",
+          "unlockedDisplayName": "Rise to the Challenge",
+          "unlockedIconId": "trophy_hard_hc_dlc.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/aadee5b33cdd731f0545c9ebebd64213"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make goblins die of three different environmental hazards in a single level",
+          "lockedDisplayName": "I Didn't Do It",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "hazard",
+          "rarity": {
+            "percent": 37
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make goblins die of three different environmental hazards in a single level",
+          "unlockedDisplayName": "I Didn't Do It",
+          "unlockedIconId": "trophy_hazard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/6c70a7e1eb3c039ebc62f96c06fff4ab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Searock Castle",
+          "lockedDisplayName": "Secrets of Searock Castle",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level10_chest",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Searock Castle",
+          "unlockedDisplayName": "Secrets of Searock Castle",
+          "unlockedIconId": "trophy_level10_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/df7fc560d38480a67e159f822edac3c0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Searock Castle",
+          "lockedDisplayName": "Pearl Diver",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level10_completed",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Searock Castle",
+          "unlockedDisplayName": "Pearl Diver",
+          "unlockedIconId": "trophy_level10_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/ed5ab7bc6ed83e2c47745ca88bbee2f7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Searock Castle",
+          "lockedDisplayName": "Searock Castle Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level10_exp",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Searock Castle",
+          "unlockedDisplayName": "Searock Castle Collector",
+          "unlockedIconId": "trophy_level10_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/5b44805f3714c139e21b89600b3e0081"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Eldritch Passages",
+          "lockedDisplayName": "Secrets of Eldritch Passages",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level11_chest",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Eldritch Passages",
+          "unlockedDisplayName": "Secrets of Eldritch Passages",
+          "unlockedIconId": "trophy_level11_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/662ff7944720954bde3ffaa526b03c88"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Eldritch Passages",
+          "lockedDisplayName": "Sinister Plumbing",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level11_completed",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Eldritch Passages",
+          "unlockedDisplayName": "Sinister Plumbing",
+          "unlockedIconId": "trophy_level11_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/52fef263023ff841a6e3268ec3208e4c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Eldritch Passages",
+          "lockedDisplayName": "Eldritch Passages Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level11_exp",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Eldritch Passages",
+          "unlockedDisplayName": "Eldritch Passages Collector",
+          "unlockedIconId": "trophy_level11_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/a6ff03ea6ffd53dd889f66fd93940015"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Icewarden Keep",
+          "lockedDisplayName": "Secrets of Icewarden Keep",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level12_chest",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Icewarden Keep",
+          "unlockedDisplayName": "Secrets of Icewarden Keep",
+          "unlockedIconId": "trophy_level12_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/72bb4492c446ac187cfff03594cf9db1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Icewarden Keep",
+          "lockedDisplayName": "Hot and Cold",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level12_completed",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Icewarden Keep",
+          "unlockedDisplayName": "Hot and Cold",
+          "unlockedIconId": "trophy_level12_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/40979d940f983ac2d2d0e0f1ef5c979f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Icewarden Keep",
+          "lockedDisplayName": "Icewarden Keep Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level12_exp",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Icewarden Keep",
+          "unlockedDisplayName": "Icewarden Keep Collector",
+          "unlockedIconId": "trophy_level12_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/1f25e72a680d203ef396eeafd44b00be"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in The Final Chapter",
+          "lockedDisplayName": "Rosabel's Secrets",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level13_chest",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in The Final Chapter",
+          "unlockedDisplayName": "Rosabel's Secrets",
+          "unlockedIconId": "trophy_level13_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/3712197bae9ac526a6cafc8c70210c46"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The Final Chapter",
+          "lockedDisplayName": "Through Dangers Untold",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level13_completed",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete The Final Chapter",
+          "unlockedDisplayName": "Through Dangers Untold",
+          "unlockedIconId": "trophy_level13_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/1fd47b273769a60847b5d27cde1856f1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all secret chests in The Heroes Return",
+          "lockedDisplayName": "Secrets of the Heroes Return",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level14_chest",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all secret chests in The Heroes Return",
+          "unlockedDisplayName": "Secrets of the Heroes Return",
+          "unlockedIconId": "trophy_level14_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/561b0d6fe34a6ec2bea5ba37bf7419ca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The Heroes Return",
+          "lockedDisplayName": "No Time to Change Clothes",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level14_completed",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete The Heroes Return",
+          "unlockedDisplayName": "No Time to Change Clothes",
+          "unlockedIconId": "trophy_level14_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/987db0cd87b602a573fd20a95af7b1a1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all level experience in The Heroes Return",
+          "lockedDisplayName": "The Heroes Return Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level14_exp",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all level experience in The Heroes Return",
+          "unlockedDisplayName": "The Heroes Return Collector",
+          "unlockedIconId": "trophy_level14_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/eb2950769f9575d6372eb69b4ba7221b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all secret chests in Deadly Dustland",
+          "lockedDisplayName": "Secrets of Deadly Dustland",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level15_chest",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all secret chests in Deadly Dustland",
+          "unlockedDisplayName": "Secrets of Deadly Dustland",
+          "unlockedIconId": "trophy_level15_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f450031f52b665bb136483a1817a8eb0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Deadly Dustland",
+          "lockedDisplayName": "Sunstroke",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level15_completed",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Deadly Dustland",
+          "unlockedDisplayName": "Sunstroke",
+          "unlockedIconId": "trophy_level15_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/9daed0dca55ec0d0f227f99030321245"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all level experience in Deadly Dustland",
+          "lockedDisplayName": "Deadly Dustland Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level15_exp",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all level experience in Deadly Dustland",
+          "unlockedDisplayName": "Deadly Dustland Collector",
+          "unlockedIconId": "trophy_level15_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/ee525e469cf6805d9d0197f81ac9ef84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all secret chests in Belly of the Beast",
+          "lockedDisplayName": "Secrets of Belly of the Beast",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level16_chest",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all secret chests in Belly of the Beast",
+          "unlockedDisplayName": "Secrets of Belly of the Beast",
+          "unlockedIconId": "trophy_level16_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/c7bf0f66343f1a1addef76c436f11da7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Belly of the Beast",
+          "lockedDisplayName": "Indigestion",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level16_completed",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Belly of the Beast",
+          "unlockedDisplayName": "Indigestion",
+          "unlockedIconId": "trophy_level16_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/01f1b96234727789ec525db4befe2127"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all level experience in Belly of the Beast",
+          "lockedDisplayName": "Belly of the Beast Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level16_exp",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all level experience in Belly of the Beast",
+          "unlockedDisplayName": "Belly of the Beast Collector",
+          "unlockedIconId": "trophy_level16_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f2f0f9abbeb3b2cb684a9ee46858cac6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all secret chests in Brackenridge Rise",
+          "lockedDisplayName": "Secrets of Brackenridge Rise",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level17_chest",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all secret chests in Brackenridge Rise",
+          "unlockedDisplayName": "Secrets of Brackenridge Rise",
+          "unlockedIconId": "trophy_level17_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/349f4e2218708b0735e4e8539a7eddc0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Brackenridge Rise",
+          "lockedDisplayName": "Grand Theft Aviation",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level17_completed",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Brackenridge Rise",
+          "unlockedDisplayName": "Grand Theft Aviation",
+          "unlockedIconId": "trophy_level17_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/c300f0679ed935705cdd8e8912873e8a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all level experience in Brackenridge Rise",
+          "lockedDisplayName": "Brackenridge Rise Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level17_exp",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all level experience in Brackenridge Rise",
+          "unlockedDisplayName": "Brackenridge Rise Collector",
+          "unlockedIconId": "trophy_level17_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/a94c7cf9412fb072029488ef2cfd76cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all secret chests in Cloudy Isles",
+          "lockedDisplayName": "Secrets of Cloudy Isles",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level18_chest",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all secret chests in Cloudy Isles",
+          "unlockedDisplayName": "Secrets of Cloudy Isles",
+          "unlockedIconId": "trophy_level18_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/3bf1c70acf58ed28a0f85c1df4685cae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Cloudy Isles",
+          "lockedDisplayName": "I'm Walking in the Air",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level18_completed",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Cloudy Isles",
+          "unlockedDisplayName": "I'm Walking in the Air",
+          "unlockedIconId": "trophy_level18_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/a60ae13893352a1e0256634ae370832c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all level experience in Cloudy Isles",
+          "lockedDisplayName": "Cloudy Isles Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level18_exp",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all level experience in Cloudy Isles",
+          "unlockedDisplayName": "Cloudy Isles Collector",
+          "unlockedIconId": "trophy_level18_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/ef54d2fc446ee1225e925a398fdeed09"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Goblin Machinations",
+          "lockedDisplayName": "Happy Reunion",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level19_completed",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Goblin Machinations",
+          "unlockedDisplayName": "Happy Reunion",
+          "unlockedIconId": "trophy_level19_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/1e762723d5aa51c77881eb6e66aa4bae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The Story Begins",
+          "lockedDisplayName": "Into the Story",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level1_completed",
+          "rarity": {
+            "percent": 87
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete The Story Begins",
+          "unlockedDisplayName": "Into the Story",
+          "unlockedIconId": "trophy_level1_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/3712b28704cb1b1aba9862d214614d1e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in The Story Begins",
+          "lockedDisplayName": "The Story Begins Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level1_exp",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in The Story Begins",
+          "unlockedDisplayName": "The Story Begins Collector",
+          "unlockedIconId": "trophy_level1_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/10df76cb07ef2983114291f0fa341ce0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Forlorn Wilderness",
+          "lockedDisplayName": "Secrets of Forlorn Wilderness",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level2_chest",
+          "rarity": {
+            "percent": 39
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Forlorn Wilderness",
+          "unlockedDisplayName": "Secrets of Forlorn Wilderness",
+          "unlockedIconId": "trophy_level2_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/8cad677b63756732e20e14e912590846"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Forlorn Wilderness",
+          "lockedDisplayName": "Wild in Wilderness",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level2_completed",
+          "rarity": {
+            "percent": 56
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Forlorn Wilderness",
+          "unlockedDisplayName": "Wild in Wilderness",
+          "unlockedIconId": "trophy_level2_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/16b5b2442a4da2c90ed451962b27b1db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Forlorn Wilderness",
+          "lockedDisplayName": "Forlorn Wilderness Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level2_exp",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Forlorn Wilderness",
+          "unlockedDisplayName": "Forlorn Wilderness Collector",
+          "unlockedIconId": "trophy_level2_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/7c5a3f7a49a5702e043fe9ac5d5656bb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Mudwater Dale",
+          "lockedDisplayName": "Secrets of Mudwater Dale",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level3_chest",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Mudwater Dale",
+          "unlockedDisplayName": "Secrets of Mudwater Dale",
+          "unlockedIconId": "trophy_level3_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/b0b60351281cdc379fcbe81553f7dbfa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Mudwater Dale",
+          "lockedDisplayName": "Mudproof Hero",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level3_completed",
+          "rarity": {
+            "percent": 45
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Mudwater Dale",
+          "unlockedDisplayName": "Mudproof Hero",
+          "unlockedIconId": "trophy_level3_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/88c6428d9afb4c5811ab1633ef483b77"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Mudwater Dale",
+          "lockedDisplayName": "Mudwater Dale Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level3_exp",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Mudwater Dale",
+          "unlockedDisplayName": "Mudwater Dale Collector",
+          "unlockedIconId": "trophy_level3_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/9da83ffda0ad508836d2f1413f2f15e3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Mosslight Marsh",
+          "lockedDisplayName": "Secrets of Mosslight Marsh",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level4_chest",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Mosslight Marsh",
+          "unlockedDisplayName": "Secrets of Mosslight Marsh",
+          "unlockedIconId": "trophy_level4_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/ce8571f7fc9355cde5c57964c27d0483"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Mosslight Marsh",
+          "lockedDisplayName": "March Through the Marsh",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level4_completed",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Mosslight Marsh",
+          "unlockedDisplayName": "March Through the Marsh",
+          "unlockedIconId": "trophy_level4_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/20203b820ae1bd97699f4f4ed9e5323e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Mosslight Marsh",
+          "lockedDisplayName": "Mosslight Marsh Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level4_exp",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Mosslight Marsh",
+          "unlockedDisplayName": "Mosslight Marsh Collector",
+          "unlockedIconId": "trophy_level4_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/2ce357723fe589b1cbc74e3871e6557d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Petrified Tree",
+          "lockedDisplayName": "Secrets of Petrified Tree",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level5_chest",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Petrified Tree",
+          "unlockedDisplayName": "Secrets of Petrified Tree",
+          "unlockedIconId": "trophy_level5_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/935995b58639052b03bbfc9da59dc2c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Petrified Tree",
+          "lockedDisplayName": "Treehouse Adventure",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level5_completed",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Petrified Tree",
+          "unlockedDisplayName": "Treehouse Adventure",
+          "unlockedIconId": "trophy_level5_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/abc8d1eb57b8e81156ee8b0f41667a72"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Petrified Tree",
+          "lockedDisplayName": "Petrified Tree Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level5_exp",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Petrified Tree",
+          "unlockedDisplayName": "Petrified Tree Collector",
+          "unlockedIconId": "trophy_level5_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/edecd784cb1cda309e44e5fd84d74736"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Shadowed Halls",
+          "lockedDisplayName": "Secrets of Shadowed Halls",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level6_chest",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Shadowed Halls",
+          "unlockedDisplayName": "Secrets of Shadowed Halls",
+          "unlockedIconId": "trophy_level6_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/64a2ab224ae8ebbb9bbb202adbeddff4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Shadowed Halls",
+          "lockedDisplayName": "No More Lizard Soup",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level6_completed",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Shadowed Halls",
+          "unlockedDisplayName": "No More Lizard Soup",
+          "unlockedIconId": "trophy_level6_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f93a8cf0a9af12e0811edef41d662fa4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Shadowed Halls",
+          "lockedDisplayName": "Shadowed Halls Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level6_exp",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Shadowed Halls",
+          "unlockedDisplayName": "Shadowed Halls Collector",
+          "unlockedIconId": "trophy_level6_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/63c4273339c71709f412679f72cb5bdf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Hushing Grove",
+          "lockedDisplayName": "Secrets of Hushing Grove",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level7_chest",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Hushing Grove",
+          "unlockedDisplayName": "Secrets of Hushing Grove",
+          "unlockedIconId": "trophy_level7_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/d0abbe31227eeaab615659416f18ed17"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Hushing Grove",
+          "lockedDisplayName": "Hostile Gardening",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level7_completed",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Hushing Grove",
+          "unlockedDisplayName": "Hostile Gardening",
+          "unlockedIconId": "trophy_level7_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/ea9a28d82be158b8ee1a87d42e14155a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Hushing Grove",
+          "lockedDisplayName": "Hushing Grove Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level7_exp",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Hushing Grove",
+          "unlockedDisplayName": "Hushing Grove Collector",
+          "unlockedIconId": "trophy_level7_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/3beff10dc1a96eb29ee55fae78048657"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Mushroom Caves",
+          "lockedDisplayName": "Secrets of Mushroom Caves",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level8_chest",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Mushroom Caves",
+          "unlockedDisplayName": "Secrets of Mushroom Caves",
+          "unlockedIconId": "trophy_level8_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/7205e94646a899daa27a969fbdd2d4e4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Mushroom Caves",
+          "lockedDisplayName": "Funs with Fungi",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level8_completed",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Mushroom Caves",
+          "unlockedDisplayName": "Funs with Fungi",
+          "unlockedIconId": "trophy_level8_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/bec57558e4ca4fc02596d2b5707a22b3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Mushroom Caves",
+          "lockedDisplayName": "Mushroom Caves Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level8_exp",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Mushroom Caves",
+          "unlockedDisplayName": "Mushroom Caves Collector",
+          "unlockedIconId": "trophy_level8_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/2cb9ac2aaff27c19cf440bb398cf5fb1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all chests in Mushroom Murk",
+          "lockedDisplayName": "Secrets of Mushroom Murk",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level9_chest",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find all chests in Mushroom Murk",
+          "unlockedDisplayName": "Secrets of Mushroom Murk",
+          "unlockedIconId": "trophy_level9_chest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/4024947f72ed70c667302633318ed6d0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Mushroom Murk",
+          "lockedDisplayName": "Shrooms and Glooms",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level9_completed",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Mushroom Murk",
+          "unlockedDisplayName": "Shrooms and Glooms",
+          "unlockedIconId": "trophy_level9_completed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/a27ab1ea520f3651bde5580c7af7c80e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience pickups in Mushroom Murk",
+          "lockedDisplayName": "Mushroom Murk Collector",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "level9_exp",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience pickups in Mushroom Murk",
+          "unlockedDisplayName": "Mushroom Murk Collector",
+          "unlockedIconId": "trophy_level9_exp.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/4fe9ebdc120d8a69ebc674b272ea8cd2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a level without taking any damage (Not the Tutorial)",
+          "lockedDisplayName": "All Too Easy!",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "no_damage",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a level without taking any damage (Not the Tutorial)",
+          "unlockedDisplayName": "All Too Easy!",
+          "unlockedIconId": "trophy_no_damage.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/fa13a9cb8c635b5c9f26572a135e1102"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kick five enemies of the same kind into a bottomless pit with the Thief's grappling hook kick or the Knight's Kitesail Shield glide kick",
+          "lockedDisplayName": "This is Trine!",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "pit",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kick five enemies of the same kind into a bottomless pit with the Thief's grappling hook kick or the Knight's Kitesail Shield glide kick",
+          "unlockedDisplayName": "This is Trine!",
+          "unlockedIconId": "trophy_pit.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/365525c2fdebf70e4deb4f28e7e0b00b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn all (original) Achievements in Trine 2",
+          "lockedDisplayName": "Trine 2 hard",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "platinum",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn all (original) Achievements in Trine 2",
+          "unlockedDisplayName": "Trine 2 hard",
+          "unlockedIconId": "trophy_platinum.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/028ffc345170d670aae6efe0c79f4c58"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn all Achievements in Trine 2: The Goblin Menace",
+          "lockedDisplayName": "Trine 2 Hard II (Goblin Menace Expansion)",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "platinum_dlc",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn all Achievements in Trine 2: The Goblin Menace",
+          "unlockedDisplayName": "Trine 2 Hard II (Goblin Menace Expansion)",
+          "unlockedIconId": "trophy_platinum_dlc.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/a40bb5ead6ccca4543e5055c660c30e2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Glide for five seconds with Kitesail Shield while having an object or character on top of the shield",
+          "lockedDisplayName": "Pontius Transportation Company",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "pontiusglide",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Glide for five seconds with Kitesail Shield while having an object or character on top of the shield",
+          "unlockedDisplayName": "Pontius Transportation Company",
+          "unlockedIconId": "trophy_pontiusglide.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/a289d97358cb72d943a5f554c30eb90b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Build a three-piece or three-character tower where lowest part is Pontius and his shield, tower must stand at least five seconds",
+          "lockedDisplayName": "The Leaning Tower of Pontius",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "pontiustower",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Build a three-piece or three-character tower where lowest part is Pontius and his shield, tower must stand at least five seconds",
+          "unlockedDisplayName": "The Leaning Tower of Pontius",
+          "unlockedIconId": "trophy_pontiustower.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/67dd55c481172bd82844fc646dbee1e0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create a makeshift raft of three separate parts and have a goblin sail it for five seconds",
+          "lockedDisplayName": "Rafting",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "raft",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Create a makeshift raft of three separate parts and have a goblin sail it for five seconds",
+          "unlockedDisplayName": "Rafting",
+          "unlockedIconId": "trophy_raft.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/ff2f84924338a165b891ce4078d398d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Using grapple, swing around an object and reattach grapple again without touching any surface",
+          "lockedDisplayName": "Cirque de Zoya",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "rope",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Using grapple, swing around an object and reattach grapple again without touching any surface",
+          "unlockedDisplayName": "Cirque de Zoya",
+          "unlockedIconId": "trophy_rope.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/a7b081aa46795afc41b21852a158f3aa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make a sandworm kill another sandworm",
+          "lockedDisplayName": "Mutually Assured Destruction",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "sandworm",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make a sandworm kill another sandworm",
+          "unlockedDisplayName": "Mutually Assured Destruction",
+          "unlockedIconId": "trophy_sandworm.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/9294047bed35a51f6c85d80a2f6159b7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Shatter three frozen enemies within one second",
+          "lockedDisplayName": "Icebreaker",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "shatter",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Shatter three frozen enemies within one second",
+          "unlockedDisplayName": "Icebreaker",
+          "unlockedIconId": "trophy_shatter.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/617e36096a4cde117b4fee72793e8457"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a whole level playing one character only",
+          "lockedDisplayName": "Flying Solo",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "solo",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a whole level playing one character only",
+          "unlockedDisplayName": "Flying Solo",
+          "unlockedIconId": "trophy_solo.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/eae4e46622f4de1b474697693625e528"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a level with only Amadeus, a level with only Zoya and a level with only Pontius",
+          "lockedDisplayName": "Trine Kaput?",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "solo_all",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a level with only Amadeus, a level with only Zoya and a level with only Pontius",
+          "unlockedDisplayName": "Trine Kaput?",
+          "unlockedIconId": "trophy_solo_all.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/d05eeefb31d8d7590dc3def8aa2109d0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a level with only Amadeus",
+          "lockedDisplayName": "O Solo Mio",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "solo_amadeus",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a level with only Amadeus",
+          "unlockedDisplayName": "O Solo Mio",
+          "unlockedIconId": "trophy_solo_amadeus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f4725667f77307380f25650d287f5373"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete each expansion level using only one character",
+          "lockedDisplayName": "Trine Kaput For Good?",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "solo_dlc_levels",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete each expansion level using only one character",
+          "unlockedDisplayName": "Trine Kaput For Good?",
+          "unlockedIconId": "trophy_solo_dlc_levels.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/b0c4171a77637d6069cd63426b9518fb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a level with only Pontius",
+          "lockedDisplayName": "Alone and Mighty",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "solo_pontius",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a level with only Pontius",
+          "unlockedDisplayName": "Alone and Mighty",
+          "unlockedIconId": "trophy_solo_pontius.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/5a26276a4db37527665bc8445945367f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a level with only Zoya",
+          "lockedDisplayName": "Like a Shadow",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "solo_zoya",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a level with only Zoya",
+          "unlockedDisplayName": "Like a Shadow",
+          "unlockedIconId": "trophy_solo_zoya.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/e19f15392879d5b7aa72e37df1162912"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stand on a plank floating on a single airflow for four seconds",
+          "lockedDisplayName": "Surfboard Master",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "surf",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stand on a plank floating on a single airflow for four seconds",
+          "unlockedDisplayName": "Surfboard Master",
+          "unlockedIconId": "trophy_surf.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/a946f8ea946d07957243745662c43661"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Construct a tower made of eight objects and stand on top of it",
+          "lockedDisplayName": "High Rise",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "tower",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Construct a tower made of eight objects and stand on top of it",
+          "unlockedDisplayName": "High Rise",
+          "unlockedIconId": "trophy_tower.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/99c51534c2a15cac63298a90cfd4c4b7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Capture three different types of enemies inside boxes and stack them on top of another",
+          "lockedDisplayName": "Wicked Collection",
+          "lockedIconId": "lukko.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/f09116eeaa9ee57f510d73d39dabf433",
+          "name": "trapstack",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Capture three different types of enemies inside boxes and stack them on top of another",
+          "unlockedDisplayName": "Wicked Collection",
+          "unlockedIconId": "trophy_trapstack.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/50b4d2b4f87d440997ebfbb3a1005dca/8041f9a6e26348efaca2f7d28bb811ab/icons/44635170080dc2a2f2265da772d8438a"
+        }
+      }
+    ],
+    "namespace": "8041f9a6e26348efaca2f7d28bb811ab",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 97,
+    "total_product_xp": 1000
+  },
+  "app_name": "bb9fca58dae446b8af86c668dd7a7234",
+  "app_title": "Trine 2: Complete Story",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "bb9fca58dae446b8af86c668dd7a7234",
+      "asset_id": "bb9fca58dae446b8af86c668dd7a7234",
+      "build_version": "2.02b453",
+      "catalog_item_id": "a3a2dcc16c2f4d928c2bd1e412e198da",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "48b103a4b68341e3bf4dedc5e35fd44b",
+        "update_type": "PATCH"
+      },
+      "namespace": "8041f9a6e26348efaca2f7d28bb811ab",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567nLec7k4QFTHOAapzwGTmojyB",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-09-23T22:51:22.544Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "Trine2CompleteStoryBjYxJ"
+      }
+    },
+    "description": "Three Heroes make their way through dangers untold in a fairytale world, featuring physics-based puzzles, beautiful sights and online co-op.",
+    "developer": "Frozenbyte",
+    "developerId": "o-seftpupacer2lj7wwra7k36hx9pxqz",
+    "endOfSupport": false,
+    "entitlementName": "a3a2dcc16c2f4d928c2bd1e412e198da",
+    "entitlementType": "EXECUTABLE",
+    "id": "a3a2dcc16c2f4d928c2bd1e412e198da",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Trine 2: Complete Story Offer",
+        "height": 1440,
+        "md5": "5988fcc94777e918e09927084fab30da",
+        "size": 3414927,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-11-12T11:15:14.226Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/50b4d2b4f87d440997ebfbb3a1005dca/trine-2-complete-story-ikzws.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Trine 2: Complete Story Offer",
+        "height": 1600,
+        "md5": "28b5d830ea8f0ef50e18854c439d65f9",
+        "size": 2913783,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-11-12T11:15:18.428Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/50b4d2b4f87d440997ebfbb3a1005dca/trine-2-complete-story-191ra.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-12-19T18:01:30.064Z",
+    "mainGameItemList": [],
+    "namespace": "8041f9a6e26348efaca2f7d28bb811ab",
+    "releaseInfo": [
+      {
+        "appId": "bb9fca58dae446b8af86c668dd7a7234",
+        "id": "148ffdfd3b8b429992fc65a3b86dcf91",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Trine 2: Complete Story",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

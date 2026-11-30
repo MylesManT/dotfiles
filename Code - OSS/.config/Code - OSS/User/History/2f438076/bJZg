@@ -1,0 +1,26 @@
+# Ubuntu mount point (e.g., /mnt/storage)
+ROOT_DATA=/mnt/data
+
+# Config folder (app settings)
+CONFIG_DIR=/home/myles/Apps/ARR-Stack
+
+# Emby & QBittorrent  login information for onepacerr
+EMBY_USERNAME=myles
+EMBY_PASSWORD=0440cxz
+QBIT_USER=admin
+QBIT_PASSWORD=0440cxz
+
+
+# backup DIR
+#BACKUP_DIR=N:
+
+
+# User IDs (run 'id' in terminal)
+PUID=1000
+PGID=1000
+TZ=America/Winnipeg
+MAXLOGSIZE=10m
+MAXLOGCOUNT=3
+#PLEX_CLAIM=claim-WwuM6M_yi-wUgEfM9n9B
+
+#https://youtu.be/-PQtE6Nb0Cw?t=1493

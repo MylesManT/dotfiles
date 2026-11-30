@@ -1,0 +1,962 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8aip462",
+        "isBase": true,
+        "totalAchievements": 33,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn all Achievements in Trine",
+          "lockedDisplayName": "Way Out of the Trine",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "all_complete",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn all Achievements in Trine",
+          "unlockedDisplayName": "Way Out of the Trine",
+          "unlockedIconId": "all_complete.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/b2798a463c7d41c1a037e956303689ed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Build a tower with at least 12 Wizard-created objects and stand on top of the tower without collapsing it",
+          "lockedDisplayName": "What a View!",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "build_tower",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Build a tower with at least 12 Wizard-created objects and stand on top of the tower without collapsing it",
+          "unlockedDisplayName": "What a View!",
+          "unlockedIconId": "build_tower.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/7a779be6381d5363f4025851f0d5356c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in the game",
+          "lockedDisplayName": "Master Collector",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_all",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Collect all experience in the game",
+          "unlockedDisplayName": "Master Collector",
+          "unlockedIconId": "collect_shards_all.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/39a1d021590e3b9aa5c96fa51f23d2f4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Tower of Sarek",
+          "lockedDisplayName": "Tower Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_bossarea",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Tower of Sarek",
+          "unlockedDisplayName": "Tower Master",
+          "unlockedIconId": "collect_shards_bossarea.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/c72dae1a1328e78cb06e0b6bf241b701"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Academy Hallways",
+          "lockedDisplayName": "Hallways Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_castle1",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Academy Hallways",
+          "unlockedDisplayName": "Hallways Master",
+          "unlockedIconId": "collect_shards_castle1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/bec8eadd31c6e36b1c0df54fb6e9e50f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Forsaken Dungeons",
+          "lockedDisplayName": "Dungeon Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/a8a582cba9bc90abfced1cef41b76d9d",
+          "name": "collect_shards_castle2",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Forsaken Dungeons",
+          "unlockedDisplayName": "Dungeon Master",
+          "unlockedIconId": "collect_shards_castle2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/8cb9e850a52a4f6180ad0ae88c9a1cf1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Throne of the Lost",
+          "lockedDisplayName": "Castle Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_castle3",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Throne of the Lost",
+          "unlockedDisplayName": "Castle Master",
+          "unlockedIconId": "collect_shards_castle3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/0a81e3a0851e20012eaf303c826d357a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Iron Forge",
+          "lockedDisplayName": "Forge Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_castle5",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Iron Forge",
+          "unlockedDisplayName": "Forge Master",
+          "unlockedIconId": "collect_shards_castle5.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/9f201c52f57c0a01db8472deb38c5a01"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Dragon Graveyard",
+          "lockedDisplayName": "Graveyard Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_cemetery1",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Dragon Graveyard",
+          "unlockedDisplayName": "Graveyard Master",
+          "unlockedIconId": "collect_shards_cemetery1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/2928e1314f35bda777add81f057b016d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Wolvercote Catacombs",
+          "lockedDisplayName": "Wolvercote Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_courtyard1",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Wolvercote Catacombs",
+          "unlockedDisplayName": "Wolvercote Master",
+          "unlockedIconId": "collect_shards_courtyard1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/084c66a1415cd31aabfa2c2c0c48e673"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Crystal Caverns",
+          "lockedDisplayName": "Caverns Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_crypt1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Crystal Caverns",
+          "unlockedDisplayName": "Caverns Master",
+          "unlockedIconId": "collect_shards_crypt1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/147755b84a9632488b46c80aa5f194db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Crypt of the Damned",
+          "lockedDisplayName": "Crypt Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_darkcrypt1",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Crypt of the Damned",
+          "unlockedDisplayName": "Crypt Master",
+          "unlockedIconId": "collect_shards_darkcrypt1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/47839e1568e868cf5cb57c4f36ce651f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Shadowthorn Thicket",
+          "lockedDisplayName": "Thicket Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_darkforest1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Shadowthorn Thicket",
+          "unlockedDisplayName": "Thicket Master",
+          "unlockedIconId": "collect_shards_darkforest1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/6d2732c9a05400747d8065066c1e416f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Fangle Forest",
+          "lockedDisplayName": "Forest Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_forest1",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Fangle Forest",
+          "unlockedDisplayName": "Forest Master",
+          "unlockedIconId": "collect_shards_forest1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/c136058c2947802987787a6260a7a560"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Ruins of the Perished",
+          "lockedDisplayName": "Ruins Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_forest2",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Ruins of the Perished",
+          "unlockedDisplayName": "Ruins Master",
+          "unlockedIconId": "collect_shards_forest2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/76739df3c1e4d69b6919d0c2f97d2021"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Heartland Mines",
+          "lockedDisplayName": "Mines Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_mines1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Heartland Mines",
+          "unlockedDisplayName": "Mines Master",
+          "unlockedIconId": "collect_shards_mines1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/e5459c75d98076d7764c1ba99b28f5e2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Astral Academy",
+          "lockedDisplayName": "Academy Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_tutorial1",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Astral Academy",
+          "unlockedDisplayName": "Academy Master",
+          "unlockedIconId": "collect_shards_tutorial1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/c91c4a1ede538d2cd76bf3eb4a24ccc6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all experience in Bramblestoke Village",
+          "lockedDisplayName": "Village Master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "collect_shards_village1",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all experience in Bramblestoke Village",
+          "unlockedDisplayName": "Village Master",
+          "unlockedIconId": "collect_shards_village1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/5175fef9c1611345221c1885fbc34598"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the entire game",
+          "lockedDisplayName": "Completed!",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "complete_boss_level",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the entire game",
+          "unlockedDisplayName": "Completed!",
+          "unlockedIconId": "complete_boss_level.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ea052925e54ceaef85ca86037cc3aa23"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Tower of Sarek without any deaths on hardest difficulty (Hardcore mode not required)",
+          "lockedDisplayName": "Better Than Developers!",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "complete_boss_level_without_deaths_in_very_hard",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Tower of Sarek without any deaths on hardest difficulty (Hardcore mode not required)",
+          "unlockedDisplayName": "Better Than Developers!",
+          "unlockedIconId": "complete_boss_level_without_deaths_in_very_hard.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/d22ba9f34085c86e163f5e271b9ec537"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the entire game on hardest difficulty (Hardcore mode not required)",
+          "lockedDisplayName": "What's next?",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "complete_game_in_very_hard",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete the entire game on hardest difficulty (Hardcore mode not required)",
+          "unlockedDisplayName": "What's next?",
+          "unlockedIconId": "complete_game_in_very_hard.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/5409abeb9061647e00e01c656e927d5e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a level with 25 or more character deaths",
+          "lockedDisplayName": "Dead on arrival",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "complete_level_many_deaths",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a level with 25 or more character deaths",
+          "unlockedDisplayName": "Dead on arrival",
+          "unlockedIconId": "complete_level_many_deaths.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/9247fc921e840eaa2442d4b7485ba5c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive a level other than Astral Academy without any damage",
+          "lockedDisplayName": "Survivalist",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "complete_level_no_damage",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Survive a level other than Astral Academy without any damage",
+          "unlockedDisplayName": "Survivalist",
+          "unlockedIconId": "complete_level_no_damage.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/7d304065bb4592b49bf79fccbd07f3ae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a level other than Astral Academy without directly killing any enemies",
+          "lockedDisplayName": "Undead have rights, too!",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "complete_level_no_kills",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a level other than Astral Academy without directly killing any enemies",
+          "unlockedDisplayName": "Undead have rights, too!",
+          "unlockedIconId": "complete_level_no_kills.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/671959cb1e1734f00712c4d469c19bdd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Astral Academy",
+          "lockedDisplayName": "Astral Introduction",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "complete_tutorial_level",
+          "rarity": {
+            "percent": 61
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Astral Academy",
+          "unlockedDisplayName": "Astral Introduction",
+          "unlockedIconId": "complete_tutorial_level.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/c5c0bece31637964e38d4f582296b0e4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Conjure 200 objects in a single level",
+          "lockedDisplayName": "Still no fireball",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "create_many_objects",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Conjure 200 objects in a single level",
+          "unlockedDisplayName": "Still no fireball",
+          "unlockedIconId": "create_many_objects.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/fa78c060419f1bed4ad9b20c53d09148"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Launch the Enchanted Edition of the game",
+          "lockedDisplayName": "Enchanted",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "enchanted",
+          "rarity": {
+            "percent": 97
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Launch the Enchanted Edition of the game",
+          "unlockedDisplayName": "Enchanted",
+          "unlockedIconId": "enchanted.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/71b61657d11b6cd699a66f2fd643183c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find all secret items in every level",
+          "lockedDisplayName": "Treasure Hunter",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "find_all_secrets",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find all secret items in every level",
+          "unlockedDisplayName": "Treasure Hunter",
+          "unlockedIconId": "find_all_secrets.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/8e96e93f7e45f85d22f1660e0740430d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "In a single level, kill one monster by jumping on it with the Knight, one with the Wizard's abilities and one with the Thief's grappling hook kick",
+          "lockedDisplayName": "The Cool Way",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "kill_with_many_styles",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "In a single level, kill one monster by jumping on it with the Knight, one with the Wizard's abilities and one with the Thief's grappling hook kick",
+          "unlockedDisplayName": "The Cool Way",
+          "unlockedIconId": "kill_with_many_styles.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/52d27884bffcf204368f1d9e4e9c38f6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find the Academic, Bony and Crystalline holiday secret gifts.",
+          "lockedDisplayName": "Winter Secrets",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "present",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find the Academic, Bony and Crystalline holiday secret gifts.",
+          "unlockedDisplayName": "Winter Secrets",
+          "unlockedIconId": "present.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/b1f3e7d04d59686acd643bfff2b767e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Stay underwater for more than 20 seconds without taking damage",
+          "lockedDisplayName": "Summer Dip",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "pro_diving",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Stay underwater for more than 20 seconds without taking damage",
+          "unlockedDisplayName": "Summer Dip",
+          "unlockedIconId": "pro_diving.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/315cfdd6830c9b354300dc69d5b5423c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete at least 5 jumps (or 3 in Enchanted Edition) in a row on different skeletons without touching the ground",
+          "lockedDisplayName": "Spring master",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "skeleton_jumping",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete at least 5 jumps (or 3 in Enchanted Edition) in a row on different skeletons without touching the ground",
+          "unlockedDisplayName": "Spring master",
+          "unlockedIconId": "skeleton_jumping.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/dda0aad3a45f691d2f92b584cf332a2f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 5 monsters (or 3 in Enchanted Edition) with a single physical object drop or throw",
+          "lockedDisplayName": "Whoops!",
+          "lockedIconId": "locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/ef1c4a3e3331aac8adf5c4d30640d769",
+          "name": "throw_kill_combo",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 5 monsters (or 3 in Enchanted Edition) with a single physical object drop or throw",
+          "unlockedDisplayName": "Whoops!",
+          "unlockedIconId": "throw_kill_combo.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ca4cbfe5a72249b48656cdde1804f434/955298a66e774a858d59e4fb83562c1b/icons/6483d7dbd0c02f836e9a78a4db38de1f"
+        }
+      }
+    ],
+    "namespace": "955298a66e774a858d59e4fb83562c1b",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 33,
+    "total_product_xp": 1000
+  },
+  "app_name": "91eac4ac00304bcc9d7d4a55a95894b3",
+  "app_title": "Trine Enchanted Edition",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "91eac4ac00304bcc9d7d4a55a95894b3",
+      "asset_id": "91eac4ac00304bcc9d7d4a55a95894b3",
+      "build_version": "2.13b514",
+      "catalog_item_id": "9dc0fe43863a419dbb2fa4e1563a70a7",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "cbc4d416d1664b37b06e5ba4b2ea8044",
+        "update_type": "PATCH"
+      },
+      "namespace": "955298a66e774a858d59e4fb83562c1b",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567UH8Fh5Q9r5EJNSRIEPz0gtPN",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-09-23T19:59:26.260Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "TrineEnchantedEditioATzBs"
+      }
+    },
+    "description": "Spellbound by the magical object Trine, three heroes must join forces to overcome obstacles and puzzles in a fully interactive physics-based world, battle the undead and their minions, and restore balance to the kingdom!",
+    "developer": "Frozenbyte",
+    "developerId": "o-seftpupacer2lj7wwra7k36hx9pxqz",
+    "endOfSupport": false,
+    "entitlementName": "9dc0fe43863a419dbb2fa4e1563a70a7",
+    "entitlementType": "EXECUTABLE",
+    "id": "9dc0fe43863a419dbb2fa4e1563a70a7",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Trine Enchanted Edition Offer",
+        "height": 1440,
+        "md5": "73e4ccc52380b5fb3372cfdb30742edf",
+        "size": 934869,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-11-12T10:23:39.994Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/ca4cbfe5a72249b48656cdde1804f434/trine-enchanted-edition-tsp1m.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Trine Enchanted Edition Offer",
+        "height": 1600,
+        "md5": "aa2320c5399ca1b4a208ea7309f70a02",
+        "size": 2763795,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-11-12T10:23:37.457Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/ca4cbfe5a72249b48656cdde1804f434/trine-enchanted-edition-1lszt.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-12-19T18:01:26.518Z",
+    "mainGameItemList": [],
+    "namespace": "955298a66e774a858d59e4fb83562c1b",
+    "releaseInfo": [
+      {
+        "appId": "91eac4ac00304bcc9d7d4a55a95894b3",
+        "id": "d49473e0881f4cc0add183cd86e69504",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Trine Enchanted Edition",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

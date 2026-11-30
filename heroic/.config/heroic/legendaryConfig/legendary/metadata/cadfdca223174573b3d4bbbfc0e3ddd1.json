@@ -1,0 +1,644 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "21g5kc1",
+        "isBase": true,
+        "totalAchievements": 18,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Build 500 structures on decks",
+          "lockedDisplayName": "Town",
+          "lockedIconId": "achievement_locked_ACH_0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/7a1a1a0a53231484b0fd186920f923be",
+          "name": "ACH_0",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Build 500 structures on decks",
+          "unlockedDisplayName": "Town",
+          "unlockedIconId": "achievement_unlocked_ACH_0.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/e5f24358bf5b262875675b559c01f47d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have 50 settlers",
+          "lockedDisplayName": "Overcrowding",
+          "lockedIconId": "achievement_locked_ACH_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/8599d746d8c58eeed84d42a623aba786",
+          "name": "ACH_1",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Have 50 settlers",
+          "unlockedDisplayName": "Overcrowding",
+          "unlockedIconId": "achievement_unlocked_ACH_1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/1c8ada42fc2d30ceca5f69547147c1d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Ride the mother kewi",
+          "lockedDisplayName": "I believe I can fly",
+          "lockedIconId": "achievement_locked_ACH_10.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/8abf1dc0d15cc2784ff6f55ac7cd4c80",
+          "name": "ACH_10",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Ride the mother kewi",
+          "unlockedDisplayName": "I believe I can fly",
+          "unlockedIconId": "achievement_unlocked_ACH_10.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/3f8a5018cd210412d8482d6bc7136f3d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Steal and sell Cattleman Josh\u2019s shirt back to him",
+          "lockedDisplayName": "That's my shirt!",
+          "lockedIconId": "achievement_locked_ACH_11.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/051bf49ae4942e4cc25ab06b7cc9fc6d",
+          "name": "ACH_11",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Steal and sell Cattleman Josh\u2019s shirt back to him",
+          "unlockedDisplayName": "That's my shirt!",
+          "unlockedIconId": "achievement_unlocked_ACH_11.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/680cb34b0625b22dfc1ce32905363284"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Equip a settler with a Moon Bunny Costume",
+          "lockedDisplayName": "Moon Bunny",
+          "lockedIconId": "achievement_locked_ACH_12.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/148973bd4b7f668ee22aaf7166e1b6bb",
+          "name": "ACH_12",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Equip a settler with a Moon Bunny Costume",
+          "unlockedDisplayName": "Moon Bunny",
+          "unlockedIconId": "achievement_unlocked_ACH_12.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/f140adabfe384cdb0db454841b1d1eb9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a golden retriever",
+          "lockedDisplayName": "Havendog",
+          "lockedIconId": "achievement_locked_ACH_13.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/d20a1930c96ffb2c2b09ffaeada0ff53",
+          "name": "ACH_13",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a golden retriever",
+          "unlockedDisplayName": "Havendog",
+          "unlockedIconId": "achievement_unlocked_ACH_13.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/6ba5e677ef8b9509d3d018e69b867f56"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Upgrade a settler\u2019s trait to level 5",
+          "lockedDisplayName": "Maxed out",
+          "lockedIconId": "achievement_locked_ACH_14.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/d52025ec85445743d000063d9491cc6f",
+          "name": "ACH_14",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Upgrade a settler\u2019s trait to level 5",
+          "unlockedDisplayName": "Maxed out",
+          "unlockedIconId": "achievement_unlocked_ACH_14.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/cd1a2fec666b112ef714e7536271ed6f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have a settler with a Level 15 trait",
+          "lockedDisplayName": "Super Settler",
+          "lockedIconId": "achievement_locked_ACH_15.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/5cd5200537dff819d103438c9c5827e5",
+          "name": "ACH_15",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have a settler with a Level 15 trait",
+          "unlockedDisplayName": "Super Settler",
+          "unlockedIconId": "achievement_unlocked_ACH_15.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/6e76a9e15fee13e1df231299880f4460"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch a salmon with a Fishing Rod",
+          "lockedDisplayName": "Sushi",
+          "lockedIconId": "achievement_locked_ACH_16.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/fb2be63ec3b5f3bb969602c6cfbe7fa4",
+          "name": "ACH_16",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch a salmon with a Fishing Rod",
+          "unlockedDisplayName": "Sushi",
+          "unlockedIconId": "achievement_unlocked_ACH_16.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/ea2a5b9ef9229fcc6acd2bb3e7b91455"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Own a talking penguin",
+          "lockedDisplayName": "Talking Penguin",
+          "lockedIconId": "achievement_locked_ACH_17.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/03cf84e1c22b0bdad3a3d76b14ba8064",
+          "name": "ACH_17",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Own a talking penguin",
+          "unlockedDisplayName": "Talking Penguin",
+          "unlockedIconId": "achievement_unlocked_ACH_17.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/f189f5875d78697a4cfdf354cc80e495"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have 50 bots",
+          "lockedDisplayName": "Robot Overlords",
+          "lockedIconId": "achievement_locked_ACH_2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/9d1e9947247437fbae8ca9c5d9e8513a",
+          "name": "ACH_2",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Have 50 bots",
+          "unlockedDisplayName": "Robot Overlords",
+          "unlockedIconId": "achievement_unlocked_ACH_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/cae88da94f7d3bbcd04fdfd03ea36934"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed 80 researches",
+          "lockedDisplayName": "Researched",
+          "lockedIconId": "achievement_locked_ACH_3.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/88fe0d26fea6a21dfb783b2616865126",
+          "name": "ACH_3",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed 80 researches",
+          "unlockedDisplayName": "Researched",
+          "unlockedIconId": "achievement_unlocked_ACH_3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/7ba26d4509f69909da7d2f0080715578"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make the final construction and finish the game.",
+          "lockedDisplayName": "Beyond the sea",
+          "lockedIconId": "achievement_locked_ACH_4.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/4a6f8dbf7ac069daf6c2a0a53a586f94",
+          "name": "ACH_4",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Make the final construction and finish the game.",
+          "unlockedDisplayName": "Beyond the sea",
+          "unlockedIconId": "achievement_unlocked_ACH_4.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/cd8cdd1cbb43d78531d18a6d0ee567e5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 100% friendship on 6 traders",
+          "lockedDisplayName": "Trade Master",
+          "lockedIconId": "achievement_locked_ACH_5.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/db88d999a028904ca718a295479cba85",
+          "name": "ACH_5",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reach 100% friendship on 6 traders",
+          "unlockedDisplayName": "Trade Master",
+          "unlockedIconId": "achievement_unlocked_ACH_5.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/089cbc767cd2971729709676a7798257"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a Clone Potion Lv3",
+          "lockedDisplayName": "Clones",
+          "lockedIconId": "achievement_locked_ACH_6.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/13ff1b22de03c24f9c93fca3a5146be1",
+          "name": "ACH_6",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Use a Clone Potion Lv3",
+          "unlockedDisplayName": "Clones",
+          "unlockedIconId": "achievement_unlocked_ACH_6.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/6477e47b2dc97e578e3e76858503d6f5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a Dynamite",
+          "lockedDisplayName": "Kaboom",
+          "lockedIconId": "achievement_locked_ACH_7.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/305967d67ef5736281f0359c6f788742",
+          "name": "ACH_7",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Use a Dynamite",
+          "unlockedDisplayName": "Kaboom",
+          "unlockedIconId": "achievement_unlocked_ACH_7.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/79626d0c4dfc63afdba355c57cfd592e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Turn into a Chick",
+          "lockedDisplayName": "Chicken",
+          "lockedIconId": "achievement_locked_ACH_8.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/7c41ea6c2a2622dc629e5566ef34f849",
+          "name": "ACH_8",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Turn into a Chick",
+          "unlockedDisplayName": "Chicken",
+          "unlockedIconId": "achievement_unlocked_ACH_8.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/923bac26851636c7396acc8b1b436c65"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visit Bird Island",
+          "lockedDisplayName": "Across the sea",
+          "lockedIconId": "achievement_locked_ACH_9.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/719567b846d795af0ca60dd8a453e3c5",
+          "name": "ACH_9",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visit Bird Island",
+          "unlockedDisplayName": "Across the sea",
+          "unlockedIconId": "achievement_unlocked_ACH_9.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/180018125def4cbabef241f199a79f35/dc6b31eb3a7540f28ccff83204aa1c3d/icons/d41bd2ee56b917a36d0629e9c0f7778d"
+        }
+      }
+    ],
+    "namespace": "dc6b31eb3a7540f28ccff83204aa1c3d",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 18,
+    "total_product_xp": 1000
+  },
+  "app_name": "cadfdca223174573b3d4bbbfc0e3ddd1",
+  "app_title": "Havendock",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "cadfdca223174573b3d4bbbfc0e3ddd1",
+      "asset_id": "cadfdca223174573b3d4bbbfc0e3ddd1",
+      "build_version": "v1.4.19_Win",
+      "catalog_item_id": "cec846cc92b143aaaa87b3b084579fe3",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "2f617a3d3c174222aca029a9fc5160ad"
+      },
+      "namespace": "dc6b31eb3a7540f28ccff83204aa1c3d",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567HL328bYo5bt7ng0Xu5DSSDCL",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-03-19T11:56:21.748Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/YYZProductions/Havendock/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{AppData}/com.YYZProductions.Havendock/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "HavendockDadFH"
+      }
+    },
+    "description": "Breathe easy and thrive in this cozy colony sim. Build a haven for castaways, manage resources, live your best life on the ocean. Lead your humble settlement into a high-tech society.",
+    "developer": "Pretty Soon S.A.",
+    "developerId": "o-j8dsgh9bnmwgkjuyts7cyffpkfc3yk",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2026-03-19T11:56:21.743Z",
+        "description": "Sail beyond the edge of the map and discover Asteria, a mysterious isle where wizards tinker with Mana and everyday chores become enchanted.",
+        "developer": "Pretty Soon S.A.",
+        "developerId": "o-j8dsgh9bnmwgkjuyts7cyffpkfc3yk",
+        "endOfSupport": false,
+        "entitlementName": "1048e7b036354138ba7bd61d58c0567b",
+        "entitlementType": "EXECUTABLE",
+        "id": "1048e7b036354138ba7bd61d58c0567b",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Havendock Wizard Island Offer",
+            "height": 1440,
+            "md5": "1434e723272eb150fe2d68a6c702833b",
+            "size": 4101269,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-02-19T11:26:00.435Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/180018125def4cbabef241f199a79f35/havendock-1vfxx.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download Havendock Wizard Island Offer",
+            "height": 1600,
+            "md5": "ae2a835ed6194b5ecc059954b23b55d1",
+            "size": 2330094,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-02-19T11:25:59.427Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/180018125def4cbabef241f199a79f35/havendock-f40yo.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-03-19T11:56:21.743Z",
+        "mainGameItem": {
+          "id": "cec846cc92b143aaaa87b3b084579fe3",
+          "namespace": "dc6b31eb3a7540f28ccff83204aa1c3d",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "cec846cc92b143aaaa87b3b084579fe3",
+            "namespace": "dc6b31eb3a7540f28ccff83204aa1c3d",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "dc6b31eb3a7540f28ccff83204aa1c3d",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Wizard Island",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "cec846cc92b143aaaa87b3b084579fe3",
+    "entitlementType": "EXECUTABLE",
+    "id": "cec846cc92b143aaaa87b3b084579fe3",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Havendock Offer",
+        "height": 1440,
+        "md5": "1203996ddadf8b9f5f064ed23fb9769b",
+        "size": 4129075,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-02-16T09:55:55.726Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/180018125def4cbabef241f199a79f35/havendock-1pm8d.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Havendock Offer",
+        "height": 1600,
+        "md5": "7085aa4cb330b447d14fcef53a3cd835",
+        "size": 2249462,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-02-16T09:55:56.102Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/180018125def4cbabef241f199a79f35/havendock-1fye8.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-03-19T11:56:22.076Z",
+    "mainGameItemList": [],
+    "namespace": "dc6b31eb3a7540f28ccff83204aa1c3d",
+    "releaseInfo": [
+      {
+        "appId": "cadfdca223174573b3d4bbbfc0e3ddd1",
+        "id": "3b07b4a2d3de4a728c61d406438e8e4d",
+        "platform": [
+          "Mac",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Havendock",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "768859b5d1f545bab05a07723b9f1224"
+    },
+    "rev": 1
+  }
+}

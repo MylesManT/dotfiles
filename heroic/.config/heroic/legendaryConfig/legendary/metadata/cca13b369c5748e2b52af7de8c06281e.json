@@ -1,0 +1,898 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "c67i4mf",
+        "isBase": true,
+        "totalAchievements": 30,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Secrets Await",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Access the hidden pool door",
+          "lockedDisplayName": "Secrets Await",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "AccessHiddenPoolDoor",
+          "rarity": {
+            "percent": 52
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Access the hidden pool door",
+          "unlockedDisplayName": "Secrets Await",
+          "unlockedIconId": "secrets_await.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62ff2881f7dc2d123f5414041f0194cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 105,
+          "flavorText": "Radar Rebel",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Broadcast warning message to Agent B",
+          "lockedDisplayName": "Radar Rebel",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "BroadcastWarningToAgentB",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Broadcast warning message to Agent B",
+          "unlockedDisplayName": "Radar Rebel",
+          "unlockedIconId": "radar_rebel.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/210b2a55e3c2f9a15096da1b8f3e209f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "A Parting Gift",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Give your new ally their favourite delicacy, prepared to perfection",
+          "lockedDisplayName": "A Parting Gift",
+          "lockedIconId": "parting_gift_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/b22fdd0da99d5e1565a4002b18823898",
+          "name": "ChallengeAPartingGift",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Give your new ally their favourite delicacy, prepared to perfection",
+          "unlockedDisplayName": "A Parting Gift",
+          "unlockedIconId": "parting_gift.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/a69476ef28d0c0cd672ff47612d30dc3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "STAR 69",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Investigate Ruby's phone call records",
+          "lockedDisplayName": "STAR 69",
+          "lockedIconId": "star_69_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/8853ec51501783fa05b11729711c643d",
+          "name": "ChallengeAchievement69",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Investigate Ruby's phone call records",
+          "unlockedDisplayName": "STAR 69",
+          "unlockedIconId": "star_69.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/4429a19514a4e8e6fd4f794c7f47b6b6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Bad Hair Day",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Give Agent A an 'electrifying' hairdo",
+          "lockedDisplayName": "Bad Hair Day",
+          "lockedIconId": "bad_hair_day_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/9569d9ee366a4772f228135915b8753c",
+          "name": "ChallengeBadHairDay",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Give Agent A an 'electrifying' hairdo",
+          "unlockedDisplayName": "Bad Hair Day",
+          "unlockedIconId": "bad_hair_day.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/023833a798371d22318b5e2072c79be6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Cat Door Courier",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deliver a surprise to Onyx and you'll have an ally for life",
+          "lockedDisplayName": "Cat Door Courier",
+          "lockedIconId": "cat_door_courier_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/02a1e9e8385d212235c9661e9fd37d73",
+          "name": "ChallengeBefriendOnyx",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deliver a surprise to Onyx and you'll have an ally for life",
+          "unlockedDisplayName": "Cat Door Courier",
+          "unlockedIconId": "cat_door_courier.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/0a1ab88b7240e6c2c4ef5612dbb0e504"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Bird Buffet",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Give G\u00fcnther (the crazy Norwegian bird) hiccups",
+          "lockedDisplayName": "Bird Buffet",
+          "lockedIconId": "bird_buffet_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/f4e63a8d1bb77dacf3f1880b8d46ceb8",
+          "name": "ChallengeBirdBuffet",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Give G\u00fcnther (the crazy Norwegian bird) hiccups",
+          "unlockedDisplayName": "Bird Buffet",
+          "unlockedIconId": "bird_buffet.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/e641375c0d2565f0b70fe2dde967e4e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Boing, Boing, Boing",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make a 'Boing' sound 10 times quickly",
+          "lockedDisplayName": "Boing, Boing, Boing",
+          "lockedIconId": "boing_boing_boing_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/474af0790be0f7dc6d263582aff2c49e",
+          "name": "ChallengeBoingBoing",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make a 'Boing' sound 10 times quickly",
+          "unlockedDisplayName": "Boing, Boing, Boing",
+          "unlockedIconId": "boing_boing_boing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/15e581e5d3ebb485b963aa6b8dafb320"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Catch and Release",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Release your latest catch... HINT: not Ruby though",
+          "lockedDisplayName": "Catch and Release",
+          "lockedIconId": "catch_and_release_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/61db3df47ef884e2ccad6b2ec4df331b",
+          "name": "ChallengeCatchAndRelease",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Release your latest catch... HINT: not Ruby though",
+          "unlockedDisplayName": "Catch and Release",
+          "unlockedIconId": "catch_and_release.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/c0c368d560111358bf8e28d61844ab60"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Finger Plunge",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Overflow the sink a second time",
+          "lockedDisplayName": "Finger Plunge",
+          "lockedIconId": "finger_plunge_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/64c906007e8b9ca7591ea6f9447fc490",
+          "name": "ChallengeFingerPlunge",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Overflow the sink a second time",
+          "unlockedDisplayName": "Finger Plunge",
+          "unlockedIconId": "finger_plunge.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/e74b55767eb85b71a382d300535646a9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Glissando Glide",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Look up glissando in a dictionary, you'll know what to do Agent... HINT: start from the marked key",
+          "lockedDisplayName": "Glissando Glide",
+          "lockedIconId": "glissando_glide_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/b1dc10c1fd60c4877020cbb50d9d1621",
+          "name": "ChallengeGlissandroGlide",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Look up glissando in a dictionary, you'll know what to do Agent... HINT: start from the marked key",
+          "unlockedDisplayName": "Glissando Glide",
+          "unlockedIconId": "glissando_glide.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/ac8758f2bcde38ee53e28ca65630f536"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Gasbag with G\u00fcnther",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all conversations with G\u00fcnther",
+          "lockedDisplayName": "Gasbag with G\u00fcnther",
+          "lockedIconId": "gasbag_gunter_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/41f8bc1ff524f533e8c811d374794ca2",
+          "name": "ChallengeGuntherConversations",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all conversations with G\u00fcnther",
+          "unlockedDisplayName": "Gasbag with G\u00fcnther",
+          "unlockedIconId": "gasbag_gunter.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/45a8228f97dff0988fc0fee98f8f0e54"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Sashimi Buzz-Cut",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect the fish bones a second time",
+          "lockedDisplayName": "Sashimi Buzz-Cut",
+          "lockedIconId": "sashimi_buzz-cut_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/af6b4146a1fc6053e0faaa70029f95b8",
+          "name": "ChallengeSashimiBuzzCut",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect the fish bones a second time",
+          "unlockedDisplayName": "Sashimi Buzz-Cut",
+          "unlockedIconId": "sashimi_buzz-cut.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/a7e117a874e23e312516d98580847c9e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Glorious Shoe Phone",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The old phone in the shoe trick eh!? Find a shoe phone",
+          "lockedDisplayName": "Glorious Shoe Phone",
+          "lockedIconId": "glorious_shoe_phone_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/bf4bebb58928268e6731de9ecc8e80ae",
+          "name": "ChallengeShoePhone",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The old phone in the shoe trick eh!? Find a shoe phone",
+          "unlockedDisplayName": "Glorious Shoe Phone",
+          "unlockedIconId": "glorious_shoe_phone.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/b6dcd6639da80353423b9d67ce8075d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 105,
+          "flavorText": "Speedy Spy",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Agent A in less than 120 minutes",
+          "lockedDisplayName": "Speedy Spy",
+          "lockedIconId": "speedy_spy_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/1769685613fd698e69d16d4b69bf1857",
+          "name": "ChallengeSpeedRun",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete Agent A in less than 120 minutes",
+          "unlockedDisplayName": "Speedy Spy",
+          "unlockedIconId": "speedy_spy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/55e0264fecbdb622f696bb22ddbbd9ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Spy-der Web",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find every spider web in Agent A",
+          "lockedDisplayName": "Spy-der Web",
+          "lockedIconId": "spy-der_web_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/5f34bf819cc8b3fd8bdb700555b646d7",
+          "name": "ChallengeSpyderWeb",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find every spider web in Agent A",
+          "unlockedDisplayName": "Spy-der Web",
+          "unlockedIconId": "spy-der_web.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/3c788ba121900f57510bee16099e6397"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Target Practice",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Shoot the gun range target 100 times",
+          "lockedDisplayName": "Target Practice",
+          "lockedIconId": "target_practise_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/d008699cd91756391daffc862ae5988b",
+          "name": "ChallengeTargetPractise",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Shoot the gun range target 100 times",
+          "unlockedDisplayName": "Target Practice",
+          "unlockedIconId": "target_practise.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/9709ad64d44c61411269d20b0acb0bb9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Talk time with Trevor",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all conversations with Trevor",
+          "lockedDisplayName": "Talk time with Trevor",
+          "lockedIconId": "talk_time_with_trevor_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/0125f45afbf1b15137808460e885577a",
+          "name": "ChallengeTrevorConversations",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all conversations with Trevor",
+          "unlockedDisplayName": "Talk time with Trevor",
+          "unlockedIconId": "talk_time_with_trevor.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/28ae1a6f6045571a5d7bda927bdbbdc2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Wuka Wuka",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Show us your DJ skills, scratch a record for 10 seconds",
+          "lockedDisplayName": "Wuka Wuka",
+          "lockedIconId": "wuka_wuka_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/7878623db155390e1437dd68a541a5b9",
+          "name": "ChallengeWukaWuka",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Show us your DJ skills, scratch a record for 10 seconds",
+          "unlockedDisplayName": "Wuka Wuka",
+          "unlockedIconId": "wuka_wuka.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/a3a753919c304f9ffdc551a56116f7d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Cat Burglar",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Disable the house alarm system",
+          "lockedDisplayName": "Cat Burglar",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "DisableAlarmSystem",
+          "rarity": {
+            "percent": 78
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Disable the house alarm system",
+          "unlockedDisplayName": "Cat Burglar",
+          "unlockedIconId": "cat_burglar.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/e2ba05c35a796263b66dc4074c7f3dc1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "The Electrician",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Disarm the electric pool",
+          "lockedDisplayName": "The Electrician",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "DisarmElectricPool",
+          "rarity": {
+            "percent": 54
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Disarm the electric pool",
+          "unlockedDisplayName": "The Electrician",
+          "unlockedIconId": "the_electrician.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/925690a6912d676eeb9380675473f920"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "The Extraction",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Download Ruby's mission",
+          "lockedDisplayName": "The Extraction",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "DownloadRubysMission",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Download Ruby's mission",
+          "unlockedDisplayName": "The Extraction",
+          "unlockedIconId": "the_extraction.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/23f1016605b1e80d1969ee079219b57d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Super Sleuth",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Find Ruby's submarine",
+          "lockedDisplayName": "Super Sleuth",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "FindRubysSubmarine",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Find Ruby's submarine",
+          "unlockedDisplayName": "Super Sleuth",
+          "unlockedIconId": "super_sleuth.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/3a1975f22ec190b0f8f95b694af0d3f9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 105,
+          "flavorText": "Save the day...!?",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Hit the briefcase kill switch",
+          "lockedDisplayName": "Save the day...!?",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "HitKillSwitch",
+          "rarity": {
+            "percent": 38
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Hit the briefcase kill switch",
+          "unlockedDisplayName": "Save the day...!?",
+          "unlockedIconId": "save_the_day.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/141c3350730f712eca07a337717452c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Infiltrator",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Infiltrate Ruby's secret lair",
+          "lockedDisplayName": "Infiltrator",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "InfiltrateSecretLair",
+          "rarity": {
+            "percent": 96
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Infiltrate Ruby's secret lair",
+          "unlockedDisplayName": "Infiltrator",
+          "unlockedIconId": "infiltrator.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/e05551ea19377a166af1d195abb35040"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Target Acquired",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Locate Ruby La Rouge",
+          "lockedDisplayName": "Target Acquired",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "LocateRubyLaRouge",
+          "rarity": {
+            "percent": 92
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Locate Ruby La Rouge",
+          "unlockedDisplayName": "Target Acquired",
+          "unlockedIconId": "target_acquired.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/22b332071a63f551f503f0678d488ace"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "Open Sesame",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Open a stone doorway",
+          "lockedDisplayName": "Open Sesame",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "OpenStoneDoorway",
+          "rarity": {
+            "percent": 68
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Open a stone doorway",
+          "unlockedDisplayName": "Open Sesame",
+          "unlockedIconId": "open_sesame.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/dd3e9a33a9c4ad5ca1ec481575835615"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 105,
+          "flavorText": "The Final Blow",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Sabotage Ruby's submarine",
+          "lockedDisplayName": "The Final Blow",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "SabotageSubmarine",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Sabotage Ruby's submarine",
+          "unlockedDisplayName": "The Final Blow",
+          "unlockedIconId": "the_final_blow.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/83f6f53ecdcefe92e5ef6b3d78cead8c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Very Very Shh-neaky",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Sneak into Ruby's hideout",
+          "lockedDisplayName": "Very Very Shh-neaky",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "SneakIntoRubysHideout",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Sneak into Ruby's hideout",
+          "unlockedDisplayName": "Very Very Shh-neaky",
+          "unlockedIconId": "very_very_shhneaky.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/341de4eaea90c4d22e4ef86b4c3ba2d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "Recon Expert",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Uncover Ruby's mission",
+          "lockedDisplayName": "Recon Expert",
+          "lockedIconId": "achievement_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/62897921b5a1a4ecba31737746db4538",
+          "name": "UncoverRubysMission",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Uncover Ruby's mission",
+          "unlockedDisplayName": "Recon Expert",
+          "unlockedIconId": "recon_expert.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/45db4fbe68fe43f4b025dec2014d42e7/45f125178d8c4bc18e1827a307bcc5c0/icons/823b7720ceb8f7fd71dad9c116bdc7e8"
+        }
+      }
+    ],
+    "namespace": "45f125178d8c4bc18e1827a307bcc5c0",
+    "platinum_rarity": {
+      "percent": 0.4
+    },
+    "total_achievements": 30,
+    "total_product_xp": 1000
+  },
+  "app_name": "cca13b369c5748e2b52af7de8c06281e",
+  "app_title": "Agent A: A puzzle in disguise",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "cca13b369c5748e2b52af7de8c06281e",
+      "asset_id": "cca13b369c5748e2b52af7de8c06281e",
+      "build_version": "5.6.6.1441.win64",
+      "catalog_item_id": "8d217c6b1d7b44f293e65b784b74ea61",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "12ba67bf9d1248929cffef501e624d96",
+        "update_type": "PATCH"
+      },
+      "namespace": "45f125178d8c4bc18e1827a307bcc5c0",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-04-21T21:48:03.545Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Yak and Co/Agent A/epic/cloud/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/co.yakand.epic.agentaapuzzleindisguise/cloud/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "AgentA"
+      }
+    },
+    "description": "A suave secret agent adventure game. Your mission (should you choose to accept) is to infiltrate enemy spy Ruby La Rouge\u2019s secret hideaway and put a stop to her evil plans!",
+    "developer": "Yak & Co",
+    "developerId": "o-pc4ubv4cz3zqmbu63wfgl4akadwkde",
+    "endOfSupport": false,
+    "entitlementName": "8d217c6b1d7b44f293e65b784b74ea61",
+    "entitlementType": "EXECUTABLE",
+    "id": "8d217c6b1d7b44f293e65b784b74ea61",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Agent A: A puzzle in disguise Offer",
+        "height": 1440,
+        "md5": "e7578fb928ab265c7506f7d330cc780d",
+        "size": 1891878,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-03-16T01:59:34.951Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/45db4fbe68fe43f4b025dec2014d42e7/agent-a-a-puzzle-in-disguise-19p1b.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Agent A: A puzzle in disguise Offer",
+        "height": 1600,
+        "md5": "e3d8ecce586f303226f675940711dd98",
+        "size": 1039813,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-03-16T01:59:34.297Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/45db4fbe68fe43f4b025dec2014d42e7/agent-a-a-puzzle-in-disguise-r001k.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-04-21T21:48:03.545Z",
+    "mainGameItemList": [],
+    "namespace": "45f125178d8c4bc18e1827a307bcc5c0",
+    "releaseInfo": [
+      {
+        "appId": "cca13b369c5748e2b52af7de8c06281e",
+        "id": "eb3ae376-244c-4c67-84de-dc5ca489b3df",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Agent A: A puzzle in disguise",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "dd1f746d7a5340ffae695de5401c8c4d"
+    },
+    "rev": 1
+  }
+}

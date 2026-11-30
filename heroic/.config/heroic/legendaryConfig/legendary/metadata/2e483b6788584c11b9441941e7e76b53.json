@@ -1,0 +1,1413 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "dbel0m3",
+        "isBase": true,
+        "totalAchievements": 50,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all Bubble Tea flavors",
+          "lockedDisplayName": "Boba Bombastic",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_31.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/322c8909b9c61dbe235697c5271f66f1",
+          "name": "ACH_Collect_All_BubbleTeaFlavors",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all Bubble Tea flavors",
+          "unlockedDisplayName": "Boba Bombastic",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_31.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/bc97d9a19751d9d60561a91f769bfbac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Cassette tapes",
+          "lockedDisplayName": "Mixtape",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_18.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/c60d0c058c73f93b06e4f25ab2cad781",
+          "name": "ACH_Collect_All_Cassette",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Cassette tapes",
+          "unlockedDisplayName": "Mixtape",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_18.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/ce0d7022ae04d75999a0d274f157ff58"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Axe",
+          "lockedDisplayName": "Wacky Woodchopper",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_20.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/54a44e6c5247c2fe95672694b941aa67",
+          "name": "ACH_Collect_All_ComicBook_Axe",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Axe",
+          "unlockedDisplayName": "Wacky Woodchopper",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_20.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/40a24ef49a25b81c8ebdf2fe181b0503"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Blade",
+          "lockedDisplayName": "Fatal Edge",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_23.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/c0e1bd687e95fc262bbf782092920d25",
+          "name": "ACH_Collect_All_ComicBook_Blade",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Blade",
+          "unlockedDisplayName": "Fatal Edge",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_23.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/981ccff6b82f111649928ba6f9510728"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Blaster",
+          "lockedDisplayName": "Blastomaniac",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_21.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/cf986ed64907a6fd4c6ddb6283d5632d",
+          "name": "ACH_Collect_All_ComicBook_Blaster",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Blaster",
+          "unlockedDisplayName": "Blastomaniac",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_21.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/b8d3b24e2caa92faa7a5ad452f65aaab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Boxing Gloves",
+          "lockedDisplayName": "She-Volt",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_22.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/5b9ae47024522c300a774c8e134a203d",
+          "name": "ACH_Collect_All_ComicBook_BoxingGloves",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Boxing Gloves",
+          "unlockedDisplayName": "She-Volt",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_22.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/001845e2a963ca00f6ec5b01fe0f8836"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Cat",
+          "lockedDisplayName": "PURRFECT",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_25.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/af3ff4b13b17aeaad22d2c7b16796a79",
+          "name": "ACH_Collect_All_ComicBook_Cat",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Cat",
+          "unlockedDisplayName": "PURRFECT",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_25.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/d91c7aac71c3f9b532cc7ed920b0c9c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Dog",
+          "lockedDisplayName": "Doghouse & Dragons",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_26.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/c8a329a2475656edfbaa06741297193e",
+          "name": "ACH_Collect_All_ComicBook_Dog",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Dog",
+          "unlockedDisplayName": "Doghouse & Dragons",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_26.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/a2a53cb647c2b8ae4aeebabd1a6d8ae5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Hockey Stick",
+          "lockedDisplayName": "Hockey Heroes",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_19.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/f86eb9811d95bcf96be595265313e97e",
+          "name": "ACH_Collect_All_ComicBook_HockeyStick",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Hockey Stick",
+          "unlockedDisplayName": "Hockey Heroes",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_19.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/8f4f147018a28973ca7f3eb3040cc28a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Ninja Star",
+          "lockedDisplayName": "Shadow-Star",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_24.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/4969520ec85d25c23b74d01b03501f65",
+          "name": "ACH_Collect_All_ComicBook_NinjaStar",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Ninja Star",
+          "unlockedDisplayName": "Shadow-Star",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_24.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/0b8c582542c6d7fcc7751a837672fd68"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Jackalope",
+          "lockedDisplayName": "Astralope",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_29.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/81c6c2c5c4b46c1b4321e9c01df56ba3",
+          "name": "ACH_Collect_All_ComicBook_Pony",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Jackalope",
+          "unlockedDisplayName": "Astralope",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_29.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/446d82a0db468032d8da0de62793b66a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Raccoon",
+          "lockedDisplayName": "Trash Panda",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_28.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/5cf192f5a47b79a81efd03e9084841ed",
+          "name": "ACH_Collect_All_ComicBook_Raccoon",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Raccoon",
+          "unlockedDisplayName": "Trash Panda",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_28.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/76893ff14350cf81d8422852d45ac70e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all the Comic Books for the Robot",
+          "lockedDisplayName": "BLOPO-11",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_27.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/43b87b103f40120160c9aafcb903bf44",
+          "name": "ACH_Collect_All_ComicBook_Robot",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all the Comic Books for the Robot",
+          "unlockedDisplayName": "BLOPO-11",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_27.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/36869c19ac5c3b9c6fcc8b555f2a8f25"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Give the puppet 3 dolls",
+          "lockedDisplayName": "Toy Master",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_33.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/cc9fedcf1f6d5379e375af55330b65dc",
+          "name": "ACH_Collect_All_Dolls",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Give the puppet 3 dolls",
+          "unlockedDisplayName": "Toy Master",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_33.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/2769c6635b265a0789c838d138b72445"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Decorate the Treehouse with 3 items",
+          "lockedDisplayName": "Master Decorator",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_32.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/71f9941bcd722aea2dbd0daa011fefd5",
+          "name": "ACH_Collect_All_TreehouseItems",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Decorate the Treehouse with 3 items",
+          "unlockedDisplayName": "Master Decorator",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_32.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/14102f594c91d2ab614b192c73a3f38f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all Unique Flowers",
+          "lockedDisplayName": "Floral Fantasy",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_30.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/0a6a9976720b5561aaf885be1a5ece78",
+          "name": "ACH_Collect_All_UniqueFlowers",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all Unique Flowers",
+          "unlockedDisplayName": "Floral Fantasy",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_30.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/6bff97fcf3e61581c5158dac9335125a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat The Abomination",
+          "lockedDisplayName": "Ultimate Defeat",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_17.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/9fae3403f7fd94822909426562cd99c1",
+          "name": "ACH_Defeat_Abomination",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat The Abomination",
+          "unlockedDisplayName": "Ultimate Defeat",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_17.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/05a8c9ee85bbc1a334228ef0d95a822e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the FST Mech",
+          "lockedDisplayName": "Security Breach",
+          "lockedIconId": "EchoGenMidnightEd_Ach_15.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/a87b363d542145b3088cbd033bd70f3d",
+          "name": "ACH_Defeat_FST_Mech",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the FST Mech",
+          "unlockedDisplayName": "Security Breach",
+          "unlockedIconId": "EchoGenMidnightEd_Ach-BnW_15.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/0488d7d0fb885150204af9d907fdeec9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Cobra Tank",
+          "lockedDisplayName": "Ka-boom!",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_14.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/8fa772b38a60b5dee41fc3506c30906f",
+          "name": "ACH_Defeat_FST_Tank",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Cobra Tank",
+          "unlockedDisplayName": "Ka-boom!",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_14.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/794cb542fd186c31e3864a921947228b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the IFB",
+          "lockedDisplayName": "Here They Come",
+          "lockedIconId": "EchoGenMidnightEd_Ach_16.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/4c963482bac064a4fcdd114bba315baf",
+          "name": "ACH_Defeat_IFB",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the IFB",
+          "unlockedDisplayName": "Here They Come",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_16.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/4c963482bac064a4fcdd114bba315baf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Junkdecimator",
+          "lockedDisplayName": "Heavy Metal",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_09.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/81ce5424b5de0d3fb67b91a147a55cff",
+          "name": "ACH_Defeat_JunkyardBoss",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Junkdecimator",
+          "unlockedDisplayName": "Heavy Metal",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_09.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/00d8e5a34acc6f18ab0a5ba13f7583a7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Prom Ghost",
+          "lockedDisplayName": "Prom Queen",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_10.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/541f19d2e6013451cac2e58f1bf5e088",
+          "name": "ACH_Defeat_PromGhost",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Prom Ghost",
+          "unlockedDisplayName": "Prom Queen",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_10.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/4d0980d6a97eb3fa769e0d262f8c0323"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the School Principal",
+          "lockedDisplayName": "Get Educated",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_11.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/edabdcd004f268e6450738779f06d510",
+          "name": "ACH_Defeat_SchoolPrincipal",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the School Principal",
+          "unlockedDisplayName": "Get Educated",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_11.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/990d091e094568eb9384a37ba3b2d84c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Animatronic",
+          "lockedDisplayName": "Android Clown",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_08.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/98c6f65cf207568a6efe148d87479bf8",
+          "name": "ACH_Defeat_TheAnimatronic",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Animatronic",
+          "unlockedDisplayName": "Android Clown",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_08.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/37ba32649e18d1480a3e2c4793d2be01"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the gang of Raccoons",
+          "lockedDisplayName": "Triple Trouble",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_07.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/e0b1daa04a4d02ad1972a558b54cea38",
+          "name": "ACH_Defeat_TheRaccoonGang",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the gang of Raccoons",
+          "unlockedDisplayName": "Triple Trouble",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_07.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/f4334dc06b583f71c925f0cb98d9f587"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the Wendageddon",
+          "lockedDisplayName": "All Bones",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_12.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/8778625fc6b102dc31250e5f34077c3b",
+          "name": "ACH_Defeat_Weremoose",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the Wendageddon",
+          "unlockedDisplayName": "All Bones",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_12.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/436135e815585ee7de51969212316a54"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat The Worm",
+          "lockedDisplayName": "Tremors in the Ground",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_13.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/114066336f46e2ed25cfa4af0c109a28",
+          "name": "ACH_Defeat_WormBoss",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat The Worm",
+          "unlockedDisplayName": "Tremors in the Ground",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_13.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/f5a27abfbdde16824ba5c79d21f03feb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Activate the Alarm in the FST",
+          "lockedDisplayName": "Intruder Alert!",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_47.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/e1b063ba809d6114a69a327447f4f818",
+          "name": "ACH_GameMoment_ActivateTheAlarmInFST",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activate the Alarm in the FST",
+          "unlockedDisplayName": "Intruder Alert!",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_47.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/0d068b06ef5be52a8c9a1bce4ff55f87"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Activate the Portal in the Inventor's Garage",
+          "lockedDisplayName": "Into Another Dimension",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_48.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/2d33057abc6703ee34ed914d2fb1a0c6",
+          "name": "ACH_GameMoment_ActivateThePortalInTheInventorGarage",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activate the Portal in the Inventor's Garage",
+          "unlockedDisplayName": "Into Another Dimension",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_48.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/2ef78018b80cd3be1a8e9c897c4dc70e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Attend the Alien Lounge Party",
+          "lockedDisplayName": "Intergalactic",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_45.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/a2e9ada5380bbe7a251a5de656c363be",
+          "name": "ACH_GameMoment_AttendTheAlienLoungeParty",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Attend the Alien Lounge Party",
+          "unlockedDisplayName": "Intergalactic",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_45.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/ba55194874c6ffa6de8d112821664fd4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Break into the School Principal's office",
+          "lockedDisplayName": "School's Out",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_41.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/7a0290a3a46b3d0586bbc64af96193bf",
+          "name": "ACH_GameMoment_BreakIntoTheSchoolPrincipaloffice",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Break into the School Principal's office",
+          "unlockedDisplayName": "School's Out",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_41.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/e745bc2ec71964390527f90e903b79d8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy an Ice Cream",
+          "lockedDisplayName": "Ice Cream Forever",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_40.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/dfb23de7b6dd87750dccd21d74d2b122",
+          "name": "ACH_GameMoment_BuyAnIceCream",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy an Ice Cream",
+          "unlockedDisplayName": "Ice Cream Forever",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_40.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/bff7736d129872290bfcf0dc9da2c1cf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create your Character",
+          "lockedDisplayName": "It's Me!",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_34.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/5fd4b0112b592b8efeb5e7542ed5bfa0",
+          "name": "ACH_GameMoment_CreateYourCharacter",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Create your Character",
+          "unlockedDisplayName": "It's Me!",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_34.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/e7f162cc8181ee871939225fd5431f7f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Explode the Eggs in the Train Tracks",
+          "lockedDisplayName": "Sunny Side Up",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_46.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/93aad354562c6a6f04bbade843a4f506",
+          "name": "ACH_GameMoment_ExplodeTheEggsInTheTrainTracks",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Explode the Eggs in the Train Tracks",
+          "unlockedDisplayName": "Sunny Side Up",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_46.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/21e33b1a8e6f11295b15a8500e49a7bb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the game",
+          "lockedDisplayName": "Road Trip",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_50.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/08f364c0b5abdaabd7759cf2bdb35f3d",
+          "name": "ACH_GameMoment_FinishTheGame",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Finish the game",
+          "unlockedDisplayName": "Road Trip",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_50.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/38b41c61878aeb2cff0a867e12adce50"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Gain access to the Bubble Tea store",
+          "lockedDisplayName": "Bubble Tea VIP",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_42.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/933db8d1ba2a49170782f001a2129eb8",
+          "name": "ACH_GameMoment_GainAccessToTheBubbleTeaStore",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Gain access to the Bubble Tea store",
+          "unlockedDisplayName": "Bubble Tea VIP",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_42.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/cfe1f4db6bc148850fa388d86d264bd9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Gain access to the Treehouse",
+          "lockedDisplayName": "Treehouse VIP",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_37.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/f3ea7d0fb4324ce36633509a99a0a6fb",
+          "name": "ACH_GameMoment_GainAccessToTreehouse",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Gain access to the Treehouse",
+          "unlockedDisplayName": "Treehouse VIP",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_37.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/fa9f4cfb3d01ade67b9ebd6e5f6e0557"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Help Grandma across the street twice",
+          "lockedDisplayName": "Good Karma",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_39.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/2edb98783826a0bdc2a9df50affb9571",
+          "name": "ACH_GameMoment_HelpGrandmaAcrossTheStreetTwice",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Help Grandma across the street twice",
+          "unlockedDisplayName": "Good Karma",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_39.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/0dd0ed05fe9dd1df1ae6ae572d65246b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Meet the Alien Squid",
+          "lockedDisplayName": "Bliiirrr!",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_36.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/b2dc04644a594728c3664d2af824ebb6",
+          "name": "ACH_GameMoment_MeetAlienSquid",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet the Alien Squid",
+          "unlockedDisplayName": "Bliiirrr!",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_36.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/95819314e98a4d827be0cbcec0bc9c92"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Meet the corpse in the Spaceship",
+          "lockedDisplayName": "Creepy Stuff",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_35.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/345764569341b82e9f753113017add8e",
+          "name": "ACH_GameMoment_MeetCorpseInSpaceship",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Meet the corpse in the Spaceship",
+          "unlockedDisplayName": "Creepy Stuff",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_35.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/4f3a96846935bf48ac388b4b782f935c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Meet your Father",
+          "lockedDisplayName": "Echo Generation",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_49.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/fd2c4bec79301d3c302805da31999715",
+          "name": "ACH_GameMoment_MeetYourFather",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Meet your Father",
+          "unlockedDisplayName": "Echo Generation",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_49.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/79d4d4874fc41f48adeabacf158e3966"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Prank call the Bookstore",
+          "lockedDisplayName": "Prank Call",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_43.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/afaf1b2eb3853cff25df32d8b77cec82",
+          "name": "ACH_GameMoment_PrankCallTheBookstore",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Prank call the Bookstore",
+          "unlockedDisplayName": "Prank Call",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_43.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/c93c478660957c8061aa0c338ced0fa0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Wake up on Sunday",
+          "lockedDisplayName": "Sunday Funday",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_38.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/0abdcebe38b60d0d8995fe74b54c6bac",
+          "name": "ACH_GameMoment_WakeUpOnSunday",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Wake up on Sunday",
+          "unlockedDisplayName": "Sunday Funday",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_38.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/af3ef64658d74cf99a7a8c7862988dae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Watch the UFO Landing",
+          "lockedDisplayName": "I Believe",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_44.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/0d0890bc7e6337c98ba56e54c8a3a92d",
+          "name": "ACH_GameMoment_WatchTheAlienLanding",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Watch the UFO Landing",
+          "unlockedDisplayName": "I Believe",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_44.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/3dff28bdfe87d3dbbd177d45a8e49bb2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recruit Cat companion",
+          "lockedDisplayName": "Feline Fabulous",
+          "lockedIconId": "d0750b22225658b4e297c197355d3e9f3abf2dfd.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/916a413556944e9f0186ef0c7093d849",
+          "name": "ACH_Recruit_CatCompanion",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit Cat companion",
+          "unlockedDisplayName": "Feline Fabulous",
+          "unlockedIconId": "84d7d4397cecff0cdda53c06d13248b1115c815d.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/c16f3f9b9489fd6e9af22a885fd370ec"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recruit Dog companion",
+          "lockedDisplayName": "Woof!",
+          "lockedIconId": "d9a67d587d9f4f07d6ac8bbbfa79b307da1ff4e2.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/a207190c5d868aa1e5f4b873ce3bd2d8",
+          "name": "ACH_Recruit_DogCompanion",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit Dog companion",
+          "unlockedDisplayName": "Woof!",
+          "unlockedIconId": "ec5669b292874e48244f59cefcb83e6156a91aef.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/96d4669901f03c3ccb4d7c88a3ad5250"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recruit Jackalope companion",
+          "lockedDisplayName": "Magical Myth",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_06.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/2ab63cb8ee2c5862e3bbcc56e3900be3",
+          "name": "ACH_Recruit_JackalopeCompanion",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit Jackalope companion",
+          "unlockedDisplayName": "Magical Myth",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_06.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/00137313241e14277021c2354aa40c22"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recruit Little Sister",
+          "lockedDisplayName": "Siblings Unite!",
+          "lockedIconId": "3ea28dd96c7d99334d2a89d956de6e78f3b5c7ba.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/bc5512d984c221eb48e86b30a683cfe8",
+          "name": "ACH_Recruit_LittleSister",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit Little Sister",
+          "unlockedDisplayName": "Siblings Unite!",
+          "unlockedIconId": "f395cc5ed51dc0c69085dfcb44ff137d8682f465.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/8ba2a23d45a9ff8ea44d2cc1fd3ffc77"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recruit Raccoon companion",
+          "lockedDisplayName": "Don't Judge",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_05.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/181ce7efe0cdbfc33b287f984a5cc808",
+          "name": "ACH_Recruit_RaccoonCompanion",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit Raccoon companion",
+          "unlockedDisplayName": "Don't Judge",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_05.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/c4d6896b4476f960edbf616c2032072b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Recruit Robot companion",
+          "lockedDisplayName": "Beep-Boop Blop!",
+          "lockedIconId": "EchoGenMidnightEd_Ach-BnW_04.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/c32deb3172a4ebd85b186838c915720a",
+          "name": "ACH_Recruit_RobotCompanion",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit Robot companion",
+          "unlockedDisplayName": "Beep-Boop Blop!",
+          "unlockedIconId": "EchoGenMidnightEd_Ach_04.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/d85d8cbcd8bd43308d262ba62af5b5ce/2c198b4055e64df698944727dbb561ea/icons/fcc256541d573241761be73164c386cd"
+        }
+      }
+    ],
+    "namespace": "2c198b4055e64df698944727dbb561ea",
+    "platinum_rarity": {
+      "percent": 1
+    },
+    "total_achievements": 50,
+    "total_product_xp": 1000
+  },
+  "app_name": "2e483b6788584c11b9441941e7e76b53",
+  "app_title": "Echo Generation: Midnight Edition",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "2e483b6788584c11b9441941e7e76b53",
+      "asset_id": "2e483b6788584c11b9441941e7e76b53",
+      "build_version": "1.19.0",
+      "catalog_item_id": "33deb5f312a94a7aa85942786a89b9f3",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "995f6dd6eb974fda87632583c15a9652",
+        "update_type": "PATCH"
+      },
+      "namespace": "2c198b4055e64df698944727dbb561ea",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567VyNdGjAYux0mn2MtBI0UBGcP",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-07-07T01:55:57.851Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Cococucumber/EchoGeneration/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "EchoGeneration"
+      }
+    },
+    "description": "Echo Generation: Midnight Edition",
+    "developer": "Cococucumber Inc",
+    "developerId": "o-angtq474rblj3nwc3a4pqajntqync2",
+    "endOfSupport": false,
+    "entitlementName": "33deb5f312a94a7aa85942786a89b9f3",
+    "entitlementType": "EXECUTABLE",
+    "id": "33deb5f312a94a7aa85942786a89b9f3",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Echo Generation: Midnight Edition Offer",
+        "height": 1440,
+        "md5": "59824546bac9ae2f3033c7e41661bdea",
+        "size": 1460167,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-06-19T19:39:59.316Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/d85d8cbcd8bd43308d262ba62af5b5ce/echo-generation-midnight-edition-797xv.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Echo Generation: Midnight Edition Offer",
+        "height": 1600,
+        "md5": "8d4282ab809aafcbe42fda0993e23988",
+        "size": 1176156,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-06-19T19:40:03.406Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/d85d8cbcd8bd43308d262ba62af5b5ce/echo-generation-midnight-edition-ddk67.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-07-07T01:55:57.851Z",
+    "mainGameItemList": [],
+    "namespace": "2c198b4055e64df698944727dbb561ea",
+    "releaseInfo": [
+      {
+        "appId": "2e483b6788584c11b9441941e7e76b53",
+        "id": "fdcd8cae10764bc6b2c0f1d5d8689cc2",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Echo Generation: Midnight Edition",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "f7fac153821c4638ac04ddccae52e84d"
+    },
+    "rev": 1
+  }
+}

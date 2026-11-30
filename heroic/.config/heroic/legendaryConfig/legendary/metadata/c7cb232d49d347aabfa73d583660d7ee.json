@@ -1,0 +1,1339 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "8g3jjh5",
+        "isBase": true,
+        "totalAchievements": 47,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all Layers on Regret Difficulty",
+          "lockedDisplayName": "Do you regret it?",
+          "lockedIconId": "KK_AchievementACH_AllLayersComplete_Easy_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/3c2e3cbe8aa9913477f12febe80e81bc",
+          "name": "ACH_AllLayersComplete_Easy",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all Layers on Regret Difficulty",
+          "unlockedDisplayName": "Do you regret it?",
+          "unlockedIconId": "KK_AchievementACH_AllLayersComplete_Easy_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/a07a13310b12060e498c197378147f21"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all Layers on Knight Difficulty",
+          "lockedDisplayName": "Knighthood",
+          "lockedIconId": "KK_AchievementACH_AllLayersComplete_Hard_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/bab6a951711a6321fb88060e5cce253e",
+          "name": "ACH_AllLayersComplete_Hard",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all Layers on Knight Difficulty",
+          "unlockedDisplayName": "Knighthood",
+          "unlockedIconId": "KK_AchievementACH_AllLayersComplete_Hard_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/61febcacdf2ace936db8075e5a9ad392"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all Layers on Sufferance Difficulty",
+          "lockedDisplayName": "You've Suffered Enough",
+          "lockedIconId": "KK_AchievementACH_AllLayersComplete_Hardest_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/bcb5997d305254e401b7cbbf5d04f687",
+          "name": "ACH_AllLayersComplete_Hardest",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all Layers on Sufferance Difficulty",
+          "unlockedDisplayName": "You've Suffered Enough",
+          "unlockedIconId": "KK_AchievementACH_AllLayersComplete_Hardest_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/f4d5675defb18383585491325574d35d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all Layers on Acolyte Difficulty",
+          "lockedDisplayName": "Followed the path",
+          "lockedIconId": "KK_AchievementACH_AllLayersComplete_Medium_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/665e2aa16c15b5e4eec903b4c0bd6b2f",
+          "name": "ACH_AllLayersComplete_Medium",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all Layers on Acolyte Difficulty",
+          "unlockedDisplayName": "Followed the path",
+          "unlockedIconId": "KK_AchievementACH_AllLayersComplete_Medium_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/94c586523bbb8b882a8998fa4d47ecdd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn all Challenge Badges on all Layers",
+          "lockedDisplayName": "Challenge Master",
+          "lockedIconId": "KK_AchievementACH_Badges_AllLayers_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/eeda426c93731eb7afcda2ff3077fc63",
+          "name": "ACH_Badges_AllLayers",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn all Challenge Badges on all Layers",
+          "unlockedDisplayName": "Challenge Master",
+          "unlockedIconId": "KK_AchievementACH_Badges_AllLayers_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/2edb89f7498bec38ac9d6c09ed18b404"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn all Challenge Badges on any Layer",
+          "lockedDisplayName": "A New Challenger",
+          "lockedIconId": "KK_AchievementACH_Badges_AnyLayer_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/4d2ede500954c47a44d3f96f4aed6ef2",
+          "name": "ACH_Badges_AnyLayer",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn all Challenge Badges on any Layer",
+          "unlockedDisplayName": "A New Challenger",
+          "unlockedIconId": "KK_AchievementACH_Badges_AnyLayer_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/a29e89896865f1bb1911060f0c61fedd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "KK_AchievementACH_EnemyKill_TheLastAngel_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/76f7550aed140860acd24d4102519ed1",
+          "name": "ACH_EnemyKill_TheLastAngel",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Kill The Last Angel",
+          "unlockedDisplayName": "Condemned",
+          "unlockedIconId": "KK_AchievementACH_EnemyKill_TheLastAngel_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/3aa293eee9cb1d45d3ba8fa8bb8a3b31"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 1,111 Demons",
+          "lockedDisplayName": "Killer",
+          "lockedIconId": "KK_AchievementACH_EnemyKills_1111_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/12c07aee22a3c9bb975b54a028cd994a",
+          "name": "ACH_EnemyKills_1111",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 1,111 Demons",
+          "unlockedDisplayName": "Killer",
+          "unlockedIconId": "KK_AchievementACH_EnemyKills_1111_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/051da3cb07e46b87c10c2b4728e70b7a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 11,111 Demons",
+          "lockedDisplayName": "Krazed",
+          "lockedIconId": "KK_AchievementACH_EnemyKills_11111_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/d0ce6fe9eb6af60b128120c06dc97ff9",
+          "name": "ACH_EnemyKills_11111",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 11,111 Demons",
+          "unlockedDisplayName": "Krazed",
+          "unlockedIconId": "KK_AchievementACH_EnemyKills_11111_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/e031b640e1e9acbb6d927ef3d4fa9cd1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 111,111 Demons",
+          "lockedDisplayName": "Kracked",
+          "lockedIconId": "KK_AchievementACH_EnemyKills_111111_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/6b61755023e22647f72811643a46d39e",
+          "name": "ACH_EnemyKills_111111",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 111,111 Demons",
+          "unlockedDisplayName": "Kracked",
+          "unlockedIconId": "KK_AchievementACH_EnemyKills_111111_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/e76fd24e0b84fbb60de2a3832cfb6b72"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock every piece of Equipment",
+          "lockedDisplayName": "Knight's Arsenal",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_All_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/bef5ff569df4156ee4bda779f3e40bbb",
+          "name": "ACH_EquipmentUnlock_All",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlock every piece of Equipment",
+          "unlockedDisplayName": "Knight's Arsenal",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_All_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/ac6b61d4723821fd13c2c25302b822c8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all Armors",
+          "lockedDisplayName": "Armor Array",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_AllArmors_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/c5ff1b8fec01c30db090a58061306705",
+          "name": "ACH_EquipmentUnlock_AllArmors",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all Armors",
+          "unlockedDisplayName": "Armor Array",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_AllArmors_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/3f3f98c6557b4f89f555e7e450b66517"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all Heavies",
+          "lockedDisplayName": "Heavy Lifter",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_AllHeavies_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/0a195f4dc131b965afeab96771686354",
+          "name": "ACH_EquipmentUnlock_AllHeavies",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all Heavies",
+          "unlockedDisplayName": "Heavy Lifter",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_AllHeavies_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/78dad418e7708dacf2bed55fe6767ab6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all Pistols",
+          "lockedDisplayName": "Akimbo Killer",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_AllPistols_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/2bfbc38beb83fe24ea7c9dc6b20b094b",
+          "name": "ACH_EquipmentUnlock_AllPistols",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all Pistols",
+          "unlockedDisplayName": "Akimbo Killer",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_AllPistols_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/1e5d316367c07b1f32aab700e2843c13"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all Augments",
+          "lockedDisplayName": "SSStyle",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_AllStyles_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/5bf5c378a15259a9ce31e7f04afe7066",
+          "name": "ACH_EquipmentUnlock_AllStyles",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all Augments",
+          "unlockedDisplayName": "SSStyle",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_AllStyles_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/73f54e75350b753fcd64b42bfcfd8926"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock all Swords",
+          "lockedDisplayName": "Studied the Blade",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_AllSwords_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/045eda4a1cf49894f9d10cb3623a9ff7",
+          "name": "ACH_EquipmentUnlock_AllSwords",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock all Swords",
+          "unlockedDisplayName": "Studied the Blade",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_AllSwords_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/0826a2addfce283f51a64acdd7cfc943"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the fifth Heavy Weapon",
+          "lockedDisplayName": "Archblight",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Archblight_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/d3d5aa6134713eaaf7e673e769071674",
+          "name": "ACH_EquipmentUnlock_Archblight",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the fifth Heavy Weapon",
+          "unlockedDisplayName": "Archblight",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Archblight_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/ac6f7c6badc7fcc522d410923d645602"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the fifth Pistol",
+          "lockedDisplayName": "Conflictors",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Conflictors_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/4795ba2d0d60b55e0f2741d4f86a7f25",
+          "name": "ACH_EquipmentUnlock_Conflictors",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the fifth Pistol",
+          "unlockedDisplayName": "Conflictors",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Conflictors_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/5e827859c48c50a6a746ebfd6df86789"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the fifth Armor",
+          "lockedDisplayName": "Demiguard",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Demiguard_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/fdf610156df64b01df343f72cf5157b5",
+          "name": "ACH_EquipmentUnlock_Demiguard",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the fifth Armor",
+          "unlockedDisplayName": "Demiguard",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Demiguard_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/30ca0c2018a5d60e52928b6d02fa8a70"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the second Armor",
+          "lockedDisplayName": "Direthorn",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Direthorn_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/c0bb89094f182274139cc72c320a6d8c",
+          "name": "ACH_EquipmentUnlock_Direthorn",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the second Armor",
+          "unlockedDisplayName": "Direthorn",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Direthorn_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/745d81e385652bbbe23300f4b0f4374b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the third Sword",
+          "lockedDisplayName": "Divination",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Divination_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/18166a5eea506e3b4d4d3a054afb31e3",
+          "name": "ACH_EquipmentUnlock_Divination",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the third Sword",
+          "unlockedDisplayName": "Divination",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Divination_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/bde4525582730e973972d86af8ec24c9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the fourth Pistol",
+          "lockedDisplayName": "Exhausters",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Exhausters_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/e02709f97a90a807dc93290330c38ff8",
+          "name": "ACH_EquipmentUnlock_Exhausters",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the fourth Pistol",
+          "unlockedDisplayName": "Exhausters",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Exhausters_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/e96f5977b4f9d9e99eb22e359686f23c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the fourth Armor",
+          "lockedDisplayName": "Hadesurge",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Hadesurge_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/b5652890db587d94d0cb992ca111f6b3",
+          "name": "ACH_EquipmentUnlock_Hadesurge",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the fourth Armor",
+          "unlockedDisplayName": "Hadesurge",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Hadesurge_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/cd822b0970dbb5dd353fee8a7feb0c66"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the fourth Sword",
+          "lockedDisplayName": "Heavensworn",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Heavensworn_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/0cc69168600942ef5c63975ef92c2c40",
+          "name": "ACH_EquipmentUnlock_Heavensworn",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the fourth Sword",
+          "unlockedDisplayName": "Heavensworn",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Heavensworn_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/5064815e59dc7dfe0f9654492952d92e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the fourth Heavy Weapon",
+          "lockedDisplayName": "Holybane",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Holybane_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/675ed9612e1714c61506dc4f7e091df8",
+          "name": "ACH_EquipmentUnlock_Holybane",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the fourth Heavy Weapon",
+          "unlockedDisplayName": "Holybane",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Holybane_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/6245e1b89bf7fb1db3b9ffbaa49e65fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the third Heavy Weapon",
+          "lockedDisplayName": "Judgecannon",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Judgecannon_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/6f263e677fee9a4d9eada3a1b0413a57",
+          "name": "ACH_EquipmentUnlock_Judgecannon",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the third Heavy Weapon",
+          "unlockedDisplayName": "Judgecannon",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Judgecannon_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/e5193baa42cbb7388c6c7d2b57871d4d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the fifth Sword",
+          "lockedDisplayName": "Killblade",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Killblade_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/2cbfa12ffa29737f6c24ed169ade0457",
+          "name": "ACH_EquipmentUnlock_Killblade",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the fifth Sword",
+          "unlockedDisplayName": "Killblade",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Killblade_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/6c1a465175bcc265381e3409fe25d920"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the second Heavy Weapon",
+          "lockedDisplayName": "Rectifire",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Rectifire_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/a45b9767c54c81fc338a07a36428ef69",
+          "name": "ACH_EquipmentUnlock_Rectifire",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the second Heavy Weapon",
+          "unlockedDisplayName": "Rectifire",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Rectifire_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/1eb029855f1da2728f5835a1a473cab6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the second Pistol",
+          "lockedDisplayName": "Revolters",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Revolters_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/9077f68fc84cbb8917852f178527fa07",
+          "name": "ACH_EquipmentUnlock_Revolters",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the second Pistol",
+          "unlockedDisplayName": "Revolters",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Revolters_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/77df2c8c445153780fa0e6ad3c853ab1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the third Pistol",
+          "lockedDisplayName": "Soulrenders",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Soulrenders_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/7c5e61c997f9a9e0985b82228f53d0b0",
+          "name": "ACH_EquipmentUnlock_Soulrenders",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the third Pistol",
+          "unlockedDisplayName": "Soulrenders",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Soulrenders_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/2d923bcf1da780cb0663ed268bb90867"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the second Sword",
+          "lockedDisplayName": "Swiftshade",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Swiftshade_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/a259055ef4523a80200aead1faca969d",
+          "name": "ACH_EquipmentUnlock_Swiftshade",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the second Sword",
+          "unlockedDisplayName": "Swiftshade",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Swiftshade_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/3e27a19625ca3b7a91a9ab39c466033e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the third Armor",
+          "lockedDisplayName": "Voidfract",
+          "lockedIconId": "KK_AchievementACH_EquipmentUnlock_Voidfract_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/10d060b4bf60482581429d8f84644e3b",
+          "name": "ACH_EquipmentUnlock_Voidfract",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the third Armor",
+          "unlockedDisplayName": "Voidfract",
+          "unlockedIconId": "KK_AchievementACH_EquipmentUnlock_Voidfract_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/3007e0e307128e1717cf6058dd659929"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "KK_AchievementACH_Gameplay_DriveCounter_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/58a32c8776fa4f9779138a535e4777fe",
+          "name": "ACH_Gameplay_DriveCounter",
+          "rarity": {
+            "percent": 61
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pulse Counter an incoming Demon Pulse Attack",
+          "unlockedDisplayName": "Counternance",
+          "unlockedIconId": "KK_AchievementACH_Gameplay_DriveCounter_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/690ea60980f7654a545b526c04181f1d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "KK_AchievementACH_Gameplay_KillMultiplier777_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/08644787c2102cc601d44ebcdbb52e82",
+          "name": "ACH_Gameplay_KillMultiplier777",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach a Kill Stream of 777",
+          "unlockedDisplayName": "Angelic",
+          "unlockedIconId": "KK_AchievementACH_Gameplay_KillMultiplier777_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/afeed97e234fb7f2124e143272d026c5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "KK_AchievementACH_Gameplay_KillMultiplierMaxAngel_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/a57a7aa32e26361745c47bf51aabd941",
+          "name": "ACH_Gameplay_KillMultiplierMaxAngel",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat The Last Angel with the highest possible Score Multiplier",
+          "unlockedDisplayName": "Abyssal Speed",
+          "unlockedIconId": "KK_AchievementACH_Gameplay_KillMultiplierMaxAngel_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/264631f23b9480f59069bfe74145b3f9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "KK_AchievementACH_Gameplay_KillPower5_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/237db0e64ceb42d0647a36b57d82241a",
+          "name": "ACH_Gameplay_KillPower5",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Kill Power Level 5",
+          "unlockedDisplayName": "Maximum Kill Engaged",
+          "unlockedIconId": "KK_AchievementACH_Gameplay_KillPower5_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/1bd20431ba80d8d618289578b284d8d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "KK_AchievementACH_Gameplay_WrathBlast_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/4f082e5eec6894250e8ddde416ae6d64",
+          "name": "ACH_Gameplay_WrathBlast",
+          "rarity": {
+            "percent": 67
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Detonate a Demonic Carapace with a Wrath Burst",
+          "unlockedDisplayName": "Demolition Expert",
+          "unlockedIconId": "KK_AchievementACH_Gameplay_WrathBlast_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/866824c61f939b94118972185e6b2b46"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "KK_AchievementACH_Gameplay_WrathBlastAngel_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/a45f8fc5f655fa748658385234c2847d",
+          "name": "ACH_Gameplay_WrathBlastAngel",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Detonate The Last Angel's Demonic Carapace",
+          "unlockedDisplayName": "Abyssal Detonation",
+          "unlockedIconId": "KK_AchievementACH_Gameplay_WrathBlastAngel_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/d9ce73e4aaaee4aad2defc55599ac269"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn a K-Rank on all Layers",
+          "lockedDisplayName": "The Kingdom Is Yours",
+          "lockedIconId": "KK_AchievementACH_KRank_AllLayers_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/09451bdff6072ba584b0444afaac5393",
+          "name": "ACH_KRank_AllLayers",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Earn a K-Rank on all Layers",
+          "unlockedDisplayName": "The Kingdom Is Yours",
+          "unlockedIconId": "KK_AchievementACH_KRank_AllLayers_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/a4d988cfc4fab91d67ae50cd3a9c1fa2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn a K-Rank on any Layer",
+          "lockedDisplayName": "Rank and File",
+          "lockedIconId": "KK_AchievementACH_KRank_AnyLayer_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/eca921e98bc1cd2425b746c6214d8ec5",
+          "name": "ACH_KRank_AnyLayer",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn a K-Rank on any Layer",
+          "unlockedDisplayName": "Rank and File",
+          "unlockedIconId": "KK_AchievementACH_KRank_AnyLayer_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/ad9f011acaf667e22b218442aef175ce"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Layer 1 on Acolyte or above",
+          "lockedDisplayName": "Solitude Complete",
+          "lockedIconId": "KK_AchievementACH_LevelComplete_Layer1Acolyte_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/96a013262233c3a1b61f2e240df494e0",
+          "name": "ACH_LevelComplete_Layer1Acolyte",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Layer 1 on Acolyte or above",
+          "unlockedDisplayName": "Solitude Complete",
+          "unlockedIconId": "KK_AchievementACH_LevelComplete_Layer1Acolyte_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/8eebee42c010649616926e113f0339bf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Layer 2 on Acolyte or above",
+          "lockedDisplayName": "Entanglement Complete",
+          "lockedIconId": "KK_AchievementACH_LevelComplete_Layer2Acolyte_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/c9c04723ecb7b45f82bfc8f0ebf20255",
+          "name": "ACH_LevelComplete_Layer2Acolyte",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Layer 2 on Acolyte or above",
+          "unlockedDisplayName": "Entanglement Complete",
+          "unlockedIconId": "KK_AchievementACH_LevelComplete_Layer2Acolyte_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/c6dfad1d0e15f411433a322005f99abb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Layer 3 on Acolyte or above",
+          "lockedDisplayName": "Viscera Complete",
+          "lockedIconId": "KK_AchievementACH_LevelComplete_Layer3Acolyte_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/a845c6be95d8053f398d6e1af087e15c",
+          "name": "ACH_LevelComplete_Layer3Acolyte",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Layer 3 on Acolyte or above",
+          "unlockedDisplayName": "Viscera Complete",
+          "unlockedIconId": "KK_AchievementACH_LevelComplete_Layer3Acolyte_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/28ccf80b35d541235c54a7df1f4dd9ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Layer 4 on Acolyte or above",
+          "lockedDisplayName": "Echelon Complete",
+          "lockedIconId": "KK_AchievementACH_LevelComplete_Layer4Acolyte_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/252fcf7e5391f3ced940a5a650d928dc",
+          "name": "ACH_LevelComplete_Layer4Acolyte",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Layer 4 on Acolyte or above",
+          "unlockedDisplayName": "Echelon Complete",
+          "unlockedIconId": "KK_AchievementACH_LevelComplete_Layer4Acolyte_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/2e3062712a0326b40f8a75ffac9e3fc2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Layer 5 on Acolyte or above",
+          "lockedDisplayName": "Reflection Complete",
+          "lockedIconId": "KK_AchievementACH_LevelComplete_Layer5Acolyte_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/81ae905ffc4901295bfe8993c89fb40a",
+          "name": "ACH_LevelComplete_Layer5Acolyte",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Layer 5 on Acolyte or above",
+          "unlockedDisplayName": "Reflection Complete",
+          "unlockedIconId": "KK_AchievementACH_LevelComplete_Layer5Acolyte_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/9690e48db0d4e4de826a1c1430d493a8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete SEVER Mode",
+          "lockedDisplayName": "Master Mode",
+          "lockedIconId": "KK_AchievementACH_LevelComplete_SEVER_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/6165469d05dcfb29517c533f1bcf684f",
+          "name": "ACH_LevelComplete_SEVER",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete SEVER Mode",
+          "unlockedDisplayName": "Master Mode",
+          "unlockedIconId": "KK_AchievementACH_LevelComplete_SEVER_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/946e4a89fdeca87edbfcb45a148577fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all of the Tutorials",
+          "lockedDisplayName": "I Know Kill Fu",
+          "lockedIconId": "KK_AchievementACH_LevelComplete_Tutorial_256_Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/0a65842d1bfa04894fc99ef52f82ffb3",
+          "name": "ACH_LevelComplete_Tutorial",
+          "rarity": {
+            "percent": 50
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete all of the Tutorials",
+          "unlockedDisplayName": "I Know Kill Fu",
+          "unlockedIconId": "KK_AchievementACH_LevelComplete_Tutorial_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/7ec1d897ec2c4228b5b2bb63cc447456/db6d869788bd4aa59f9ccb26c91a0153/icons/668f257a4378bb07c4b2e41275a9652f"
+        }
+      }
+    ],
+    "namespace": "db6d869788bd4aa59f9ccb26c91a0153",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 47,
+    "total_product_xp": 1000
+  },
+  "app_name": "c7cb232d49d347aabfa73d583660d7ee",
+  "app_title": "KILL KNIGHT",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "c7cb232d49d347aabfa73d583660d7ee",
+      "asset_id": "c7cb232d49d347aabfa73d583660d7ee",
+      "build_version": "v1.2.1-FINAL",
+      "catalog_item_id": "7ae00498170d40a18952e3542b7cdd08",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "d5eda67166cb4e53a4da59939d9374f5",
+        "update_type": "MINOR"
+      },
+      "namespace": "db6d869788bd4aa59f9ccb26c91a0153",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567pChK5gxct3B85e5CUs1M99qq",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-10-15T06:44:17.187Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "Campaign0.save,Campaign0.backupsave"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Playside Studios/KILL KNIGHT/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "KILLKNIGHT"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "2"
+      }
+    },
+    "description": "KILL KNIGHT is an ultra-responsive arcade-inspired isometric action shooter. Condemned to eternal sufferance, deep within the voids of an eldritch arena, you must wield an arsenal of devastating weaponry to obliterate swarms of otherworldly horrors - and MASTER THE DEMON WITHIN.",
+    "developer": "PlaySide Studios LTD",
+    "developerId": "o-dhnxbfhqukwnj6x7db4g94s764peag",
+    "endOfSupport": false,
+    "entitlementName": "7ae00498170d40a18952e3542b7cdd08",
+    "entitlementType": "EXECUTABLE",
+    "id": "7ae00498170d40a18952e3542b7cdd08",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "KILL KNIGHT Offer",
+        "height": 1440,
+        "md5": "ab10c4387d8da162730fefc8a3eb9c22",
+        "size": 531463,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-11-13T04:50:58.312Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/7ec1d897ec2c4228b5b2bb63cc447456/kill-knight-365qs.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download KILL KNIGHT Offer",
+        "height": 1600,
+        "md5": "52e24762dffce980f3d24b0b4ea417c4",
+        "size": 708724,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-11-13T04:51:04.705Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/7ec1d897ec2c4228b5b2bb63cc447456/kill-knight-6pm7c.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-05-18T23:22:46.032Z",
+    "mainGameItemList": [],
+    "namespace": "db6d869788bd4aa59f9ccb26c91a0153",
+    "releaseInfo": [
+      {
+        "appId": "c7cb232d49d347aabfa73d583660d7ee",
+        "id": "630762a31e424061bbddeeb21af7faa9",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "KILL KNIGHT",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

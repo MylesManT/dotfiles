@@ -1,0 +1,841 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "5l2mm42",
+        "isBase": true,
+        "totalAchievements": 28,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve 100% bioscore in a wetland biome.",
+          "lockedDisplayName": "Biodiversity champion",
+          "lockedIconId": "biodiversity_champ_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/45f0bcf8f580e2f482d260b38c74079d",
+          "name": "biodiversity_champ",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Achieve 100% bioscore in a wetland biome.",
+          "unlockedDisplayName": "Biodiversity champion",
+          "unlockedIconId": "biodiversity_champ.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/aab1403d91c15f10336e6c9cac51a8dd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch 500 bugs in the wetlands.",
+          "lockedDisplayName": "Collector of bugs",
+          "lockedIconId": "bug_collector_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/8b15aebebc58985e4143a214ce5a5067",
+          "name": "bug_collector",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch 500 bugs in the wetlands.",
+          "unlockedDisplayName": "Collector of bugs",
+          "unlockedIconId": "bug_collector.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/648aea37ef003b63812d05b27b100e81"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get half of all Doblex frogs in your Frogedex.",
+          "lockedDisplayName": "Doblex 50%",
+          "lockedIconId": "doblex_50todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/952ffe0cf6d24ba61bc4dd8d3652ef98",
+          "name": "doblex_50",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get half of all Doblex frogs in your Frogedex.",
+          "unlockedDisplayName": "Doblex 50%",
+          "unlockedIconId": "doblex_50.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/5af3ac42606ea0249c206cc42f45a528"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Pet the dog",
+          "lockedDisplayName": "Friend of dogs",
+          "lockedIconId": "doggie_friend_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/d6bdd34bddd92076e0f01dbe8240f2bf",
+          "name": "doggie_friend",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Pet the dog",
+          "unlockedDisplayName": "Friend of dogs",
+          "unlockedIconId": "doggie_friend_done.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/39f52d580e3fb8cf64828b0f7118ce96"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Catch 50 fireflies.",
+          "lockedDisplayName": "Shine bright",
+          "lockedIconId": "fireflies_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/038d37c040f5273ec24c195110fc2bb3",
+          "name": "fireflies",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch 50 fireflies.",
+          "unlockedDisplayName": "Shine bright",
+          "unlockedIconId": "fireflies.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/ac629a8a2b8300b2f4c041c63fe6ab79"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Produce 20 flower baskets.",
+          "lockedDisplayName": "Flower Power",
+          "lockedIconId": "flower_power_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/17e018e98a3f17cf11c2cdc8160d93f9",
+          "name": "flower_power",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Produce 20 flower baskets.",
+          "unlockedDisplayName": "Flower Power",
+          "unlockedIconId": "flower_power.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/469a60816494b2b8fe5aa108bde8d10f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get all available frogs.",
+          "lockedDisplayName": "Imperator Ranarum",
+          "lockedIconId": "frog_imperator_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/ead9ce62e6a669f40f0d792dcfac01d9",
+          "name": "frog_imperator",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Get all available frogs.",
+          "unlockedDisplayName": "Imperator Ranarum",
+          "unlockedIconId": "frog_imperator.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/acec957c10466b8633bb8f85b4866473"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get at least 20 frogs of each species.",
+          "lockedDisplayName": "The frog lover",
+          "lockedIconId": "frog_lover_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/fc64638855391f45c03bf308891a397c",
+          "name": "frog_lover",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get at least 20 frogs of each species.",
+          "unlockedDisplayName": "The frog lover",
+          "unlockedIconId": "frog_lover.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/9b85f99ba707a0b0e8d0a07691a221cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take 20 top rated frog pictures.",
+          "lockedDisplayName": "Frog star",
+          "lockedIconId": "frog_star_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/1206c32613aa4ef6290fcf23159f77d1",
+          "name": "frog_star",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Take 20 top rated frog pictures.",
+          "unlockedDisplayName": "Frog star",
+          "unlockedIconId": "frog_star.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/cd95df00bf6e6e22debaecd57f866fe8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all furniture blueprints from Djena.",
+          "lockedDisplayName": "Furniture mania",
+          "lockedIconId": "furnituremania_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/c3be7b3c41b4fbaf8eb3204c712b5963",
+          "name": "furnituremania",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy all furniture blueprints from Djena.",
+          "unlockedDisplayName": "Furniture mania",
+          "unlockedIconId": "furnituremania.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/d019eded24750b5013dc54e5805aac76"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Plant at least 60 crops.",
+          "lockedDisplayName": "Green thumb",
+          "lockedIconId": "green_thumb_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/ecf88b4d8cca833f026f5ed629d74c4b",
+          "name": "green_thumb",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Plant at least 60 crops.",
+          "unlockedDisplayName": "Green thumb",
+          "unlockedIconId": "green_thumb.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/db6889120531f34290e63feb64d23291"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 500 bugs using a helper.",
+          "lockedDisplayName": "Helping hand",
+          "lockedIconId": "helping_hand_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/864d5d8a421e93ecb90a4c4437a9f7d1",
+          "name": "helping_hand",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Collect 500 bugs using a helper.",
+          "unlockedDisplayName": "Helping hand",
+          "unlockedIconId": "helping_hand.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/8feacd6d6a47e350b961dea85b71d51c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Buy all available space in the refuge.",
+          "lockedDisplayName": "Cult of the land",
+          "lockedIconId": "land_cult_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/8f7e7426e6bf6c8e67791d3769a1f10c",
+          "name": "land_cult",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy all available space in the refuge.",
+          "unlockedDisplayName": "Cult of the land",
+          "unlockedIconId": "land_cult.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/2c2d330247f8983cd87dde641d801718"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get half of all Leopard frogs in your Frogedex.",
+          "lockedDisplayName": "Leopard 50%",
+          "lockedIconId": "leopard_50todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/375f19d0fcd7f8eed83505abf0b6cbde",
+          "name": "leopard_50",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get half of all Leopard frogs in your Frogedex.",
+          "unlockedDisplayName": "Leopard 50%",
+          "unlockedIconId": "leopard_50.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/252bdd55f8140ce47167393418387e81"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get half of all Linea frogs in your Frogedex.",
+          "lockedDisplayName": "Linea 50%",
+          "lockedIconId": "linea_50todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/f411e4e289206da1af85da29699743e4",
+          "name": "linea_50",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Get half of all Linea frogs in your Frogedex.",
+          "unlockedDisplayName": "Linea 50%",
+          "unlockedIconId": "linea_50.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/9719bd281b0bb14cb0a69e8d918defd0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover the mangrove biome",
+          "lockedDisplayName": "Mangrove magic",
+          "lockedIconId": "mangrove_magic_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/647e81059e27c64abb99bf524e417c43",
+          "name": "mangrove_magic",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover the mangrove biome",
+          "unlockedDisplayName": "Mangrove magic",
+          "unlockedIconId": "mangrove_magic.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/3b0b61a8fb4c9f77d39ffed411af6def"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cook 100 wetland jam jars.",
+          "lockedDisplayName": "The marmelade addict",
+          "lockedIconId": "marmelade_addict_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/bc36920afee5cc6f40011cbd950fbb20",
+          "name": "marmelade_addict",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cook 100 wetland jam jars.",
+          "unlockedDisplayName": "The marmelade addict",
+          "unlockedIconId": "marmelade_addict.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/3778958c41707f5f99c8411acbaa3448"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover the Billabong",
+          "lockedDisplayName": "New horizons",
+          "lockedIconId": "new_horizons_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/52d63a2922debfabea7082829a237fbd",
+          "name": "new_horizons",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover the Billabong",
+          "unlockedDisplayName": "New horizons",
+          "unlockedIconId": "new_horizons.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/e55fcd9774a70ab3b14c16425c299756"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fill your album.",
+          "lockedDisplayName": "Picture frenzy",
+          "lockedIconId": "picture_frenzy_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/3b6eb8bdc78835156bd08de1a571c4ff",
+          "name": "picture_frenzy",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fill your album.",
+          "unlockedDisplayName": "Picture frenzy",
+          "unlockedIconId": "picture_frenzy_done.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/f3e004e04eb0eb82715e989759db7b30"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Dig your first 20 ponds.",
+          "lockedDisplayName": "The pond manager",
+          "lockedIconId": "pond_manager_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/5447871039ccdb8e9a5f61cb743d195d",
+          "name": "pond_manager",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Dig your first 20 ponds.",
+          "unlockedDisplayName": "The pond manager",
+          "unlockedIconId": "pond_manager.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/08a4bbbb5f423138d8c3700f7942e033"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sleep 20 times.",
+          "lockedDisplayName": "Sleepy frog",
+          "lockedIconId": "sleepy_frog_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/c72c3e158c83a73d591c0cc69d91e641",
+          "name": "sleepy_frog",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Sleep 20 times.",
+          "unlockedDisplayName": "Sleepy frog",
+          "unlockedIconId": "sleepy_frog_done.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/6680c387596494470d16de900a8c7204"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get half of all Smoky frogs in your Frogedex.",
+          "lockedDisplayName": "Smoky 50%",
+          "lockedIconId": "smoky_50todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/8332b598aa37c61e48d2c4997e5a1b15",
+          "name": "smoky_50",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get half of all Smoky frogs in your Frogedex.",
+          "unlockedDisplayName": "Smoky 50%",
+          "unlockedIconId": "smoky_50.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/a95f94d3d94deaf9b351e3c7850bb3a1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get half of all Sparkly frogs in your Frogedex.",
+          "lockedDisplayName": "Sparkly 50%",
+          "lockedIconId": "sparkly_50todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/424f3b6e731c1b4fc7e2a11f55d435c0",
+          "name": "sparkly_50",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get half of all Sparkly frogs in your Frogedex.",
+          "unlockedDisplayName": "Sparkly 50%",
+          "unlockedIconId": "sparkly_50.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/9c82ac594a3323d5a884ae489b3c04f2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Produce 50 honey jars.",
+          "lockedDisplayName": "Sticky business",
+          "lockedIconId": "sticky_business_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/b4cdb0878d18bb3f203c1c8375442784",
+          "name": "sticky_business",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Produce 50 honey jars.",
+          "unlockedDisplayName": "Sticky business",
+          "unlockedIconId": "sticky_business.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/a77cfef5706372c5cec42aac8b5f40b2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make 100 shirts.",
+          "lockedDisplayName": "The shirt contest",
+          "lockedIconId": "tshirt_contest_todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/ffe39ba218345513eb0e7e16b8ecdac2",
+          "name": "tshirt_contest",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make 100 shirts.",
+          "unlockedDisplayName": "The shirt contest",
+          "unlockedIconId": "tshirt_contest.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/c31813cca67b27d3bcfb81683fe5fcc2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get half of all Victulus frogs in your Frogedex.",
+          "lockedDisplayName": "Victulus 50%",
+          "lockedIconId": "victulus_50todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/0e6ccc299f61a68d788e7179222ee71e",
+          "name": "victulus_50",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get half of all Victulus frogs in your Frogedex.",
+          "unlockedDisplayName": "Victulus 50%",
+          "unlockedIconId": "victulus_50.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/b4698899d601a7eed6d21d2e12ca92a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get half of all Zarafa frogs in your Frogedex.",
+          "lockedDisplayName": "Zarafa 50%",
+          "lockedIconId": "zarafa_50todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/eb41010d8db4a18d74a197b17254be50",
+          "name": "zarafa_50",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Get half of all Zarafa frogs in your Frogedex.",
+          "unlockedDisplayName": "Zarafa 50%",
+          "unlockedIconId": "zarafa_50.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/243146a4cbd8458993e4fb1c48eb62c3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get half of all Zebra frogs in your Frogedex.",
+          "lockedDisplayName": "Zebra 50%",
+          "lockedIconId": "zebra_50todo.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/9f497aab05e3a4c17e99b7303692884f",
+          "name": "zebra_50",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get half of all Zebra frogs in your Frogedex.",
+          "unlockedDisplayName": "Zebra 50%",
+          "unlockedIconId": "zebra_50.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/44313cfbb62b4df5801d0c8d541c2624/a1fb482c4c6c4dcd855a1cbef1ad79d1/icons/e66a67eec63d86fe82a2794db2692b12"
+        }
+      }
+    ],
+    "namespace": "a1fb482c4c6c4dcd855a1cbef1ad79d1",
+    "platinum_rarity": {
+      "percent": 0.6
+    },
+    "total_achievements": 28,
+    "total_product_xp": 1000
+  },
+  "app_name": "73c3ffec37e3451a811d9cbad460e106",
+  "app_title": "Kamaeru",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "73c3ffec37e3451a811d9cbad460e106",
+      "asset_id": "73c3ffec37e3451a811d9cbad460e106",
+      "build_version": "2.6",
+      "catalog_item_id": "dbcdb14475534f8bbe1cf14cb6a66ee4",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "c34cf5d3612143759a96557a183e8baa",
+        "update_type": "MINOR"
+      },
+      "namespace": "a1fb482c4c6c4dcd855a1cbef1ad79d1",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-10-23T12:40:50.811Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../Roaming/Kamaeru/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/Kamaeru/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "KamaeruRznbw"
+      }
+    },
+    "description": "Kamaeru",
+    "developer": "Armor Games Studios",
+    "developerId": "o-ttudgfyffrswppq6pflnkwfzdm6qc3",
+    "endOfSupport": false,
+    "entitlementName": "dbcdb14475534f8bbe1cf14cb6a66ee4",
+    "entitlementType": "EXECUTABLE",
+    "id": "dbcdb14475534f8bbe1cf14cb6a66ee4",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Kamaeru Offer",
+        "height": 1440,
+        "md5": "288ba830ff7718b8487d0405e07c394d",
+        "size": 3709518,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-10-23T15:57:34.375Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/44313cfbb62b4df5801d0c8d541c2624/kamaeru-1yhz3.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Kamaeru Offer",
+        "height": 1600,
+        "md5": "c7ef7a589570b5d37559ec794a035264",
+        "size": 1884321,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-10-23T15:43:38.863Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/44313cfbb62b4df5801d0c8d541c2624/kamaeru-1v77g.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2024-12-04T16:36:40.875Z",
+    "mainGameItemList": [],
+    "namespace": "a1fb482c4c6c4dcd855a1cbef1ad79d1",
+    "releaseInfo": [
+      {
+        "appId": "73c3ffec37e3451a811d9cbad460e106",
+        "id": "b561da252c674e71b433a53591029320",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Kamaeru",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

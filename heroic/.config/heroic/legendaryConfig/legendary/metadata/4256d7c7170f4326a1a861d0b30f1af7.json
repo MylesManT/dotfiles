@@ -1,0 +1,1170 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "5bkacmp",
+        "isBase": true,
+        "totalAchievements": 41,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Dispatch 6 infested without killing them in a single fight",
+          "lockedDisplayName": "Be kind to monsters",
+          "lockedIconId": "BeKindToMonsters-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/c416b635916370fd6f2a409b87f85ba1",
+          "name": "beKindToMonsters",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Dispatch 6 infested without killing them in a single fight",
+          "unlockedDisplayName": "Be kind to monsters",
+          "unlockedIconId": "BeKindToMonsters.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/6eda26398f89942286a2f70bdc6cfe40"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Dupe Lady Katell",
+          "lockedDisplayName": "Blind as a bat",
+          "lockedIconId": "BlindAsABat-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/de700f4ef728fa55293358f5639f9c37",
+          "name": "blindAsABat",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Dupe Lady Katell",
+          "unlockedDisplayName": "Blind as a bat",
+          "unlockedIconId": "BlindAsABat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/2f7d7101edef766f12f1b25d2a197268"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Prevent Isabeau's assassination",
+          "lockedDisplayName": "Squid Game",
+          "lockedIconId": "Bodyguard-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/0d969082c3a6309774446fa1192b4751",
+          "name": "bodyguard",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Prevent Isabeau's assassination",
+          "unlockedDisplayName": "Squid Game",
+          "unlockedIconId": "Bodyguard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/bbe14280426a0d4ccb64cc4b6c7b552c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the first chapter",
+          "lockedDisplayName": "Isenburg's fall",
+          "lockedIconId": "Chapter1-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/3323853bd88d7618b17f8fb1e4ba3852",
+          "name": "chapter1",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish the first chapter",
+          "unlockedDisplayName": "Isenburg's fall",
+          "unlockedIconId": "Chapter1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/6b61cc88b0875432be8d7438cafebdb9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the second chapter",
+          "lockedDisplayName": "Aboard the Sea Bird",
+          "lockedIconId": "Chapter2-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/b1a97f8fcbb59b80493056fcd33e3d9b",
+          "name": "chapter2",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish the second chapter",
+          "unlockedDisplayName": "Aboard the Sea Bird",
+          "unlockedIconId": "Chapter2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/802cfd9ace6bbbf4460f62536bb228f9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the third chapter",
+          "lockedDisplayName": "Is this the end?",
+          "lockedIconId": "Chapter3-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/a3521fb5ef4f21d4f44c9d67efd75e1b",
+          "name": "chapter3",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Finish the third chapter",
+          "unlockedDisplayName": "Is this the end?",
+          "unlockedIconId": "Chapter3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/60f23b28f7e1f83ed8e9416b7a757216"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cook the best turtle meal",
+          "lockedDisplayName": "Dark and stinky",
+          "lockedIconId": "DarkAndStinky-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/91b5687fbc9ec97d49d9fa4adf77a5f5",
+          "name": "darkAndStinky",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cook the best turtle meal",
+          "unlockedDisplayName": "Dark and stinky",
+          "unlockedIconId": "DarkAndStinky.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/790634a57c736721ec6d127681b9153b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spare the end of the world to one of your friends",
+          "lockedDisplayName": "D4RK V0L3P41N",
+          "lockedIconId": "DarkVolepain-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/a641ed46ed711d096e464d280a8b8047",
+          "name": "darkVolepain",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spare the end of the world to one of your friends",
+          "unlockedDisplayName": "D4RK V0L3P41N",
+          "unlockedIconId": "DarkVolepain.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/bd3e2f8cc3e768708b4feb7f8642b41b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deal at least 4 damage with Deal Breaker",
+          "lockedDisplayName": "Done negotiating",
+          "lockedIconId": "DoneNegotiating-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/0f79619f78d2ef39a018e6680367c195",
+          "name": "doneNegotiating",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deal at least 4 damage with Deal Breaker",
+          "unlockedDisplayName": "Done negotiating",
+          "unlockedIconId": "DoneNegotiating.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/e5845a2d7d0d564cf28d9071e1bfc08b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get the two rapiers without killing their owners",
+          "lockedDisplayName": "Double trouble",
+          "lockedIconId": "DoubleTrouble-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/2a6e210e9b744434e36de1a1e849dd4f",
+          "name": "doubleTrouble",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get the two rapiers without killing their owners",
+          "unlockedDisplayName": "Double trouble",
+          "unlockedIconId": "DoubleTrouble.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/85172c39b75a9ebd548fe3c93d1e5399"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reunite a brother and a sister who have not seen each other for a looooong time...",
+          "lockedDisplayName": "Family reunion",
+          "lockedIconId": "FamilyReunion-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/404267de129a98378ac67279fbefd1de",
+          "name": "familyReunion",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reunite a brother and a sister who have not seen each other for a looooong time...",
+          "unlockedDisplayName": "Family reunion",
+          "unlockedIconId": "FamilyReunion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/df4164ce385c027a38565c4cf6aebe70"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get one of your character's attack score to 6 or above",
+          "lockedDisplayName": "Force of nature",
+          "lockedIconId": "ForceOfNature-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/923b21e35606d37813497176d60ac810",
+          "name": "forceOfNature",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get one of your character's attack score to 6 or above",
+          "unlockedDisplayName": "Force of nature",
+          "unlockedIconId": "ForceOfNature.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/1de12e7d1c7fa4461753656c9cb17ea3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Capture Hector alive",
+          "lockedDisplayName": "Gotcha",
+          "lockedIconId": "Gotcha-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/c79a6c25187674782a02439d551b9fc5",
+          "name": "gotcha",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Capture Hector alive",
+          "unlockedDisplayName": "Gotcha",
+          "unlockedIconId": "Gotcha.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/dbbcfc3b7afc8fbc26edf648ee7bd37d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make Rainier abandon just using your Fame",
+          "lockedDisplayName": "Save it for a Rainier day",
+          "lockedIconId": "IDareYou-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/fc2f9daef8bed4df801564e6d4390e4f",
+          "name": "iDareYou",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make Rainier abandon just using your Fame",
+          "unlockedDisplayName": "Save it for a Rainier day",
+          "unlockedIconId": "IDareYou.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/2a48d37ffde6b8cab37ebf895bae805d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get one of your character's health points to 18 or above",
+          "lockedDisplayName": "Invulnerable",
+          "lockedIconId": "Invulnerable-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/5391736aeedf4b09617e2e747a72f5fe",
+          "name": "invulnerable",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get one of your character's health points to 18 or above",
+          "unlockedDisplayName": "Invulnerable",
+          "unlockedIconId": "Invulnerable.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/55dc35705650aadacf7a2d7782b4da75"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Show someone their own grave",
+          "lockedDisplayName": "A grave matter",
+          "lockedIconId": "ItsEmpty-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/23a3ba7d69ce0c03bb3527aca55c3a31",
+          "name": "itsEmpty",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Show someone their own grave",
+          "unlockedDisplayName": "A grave matter",
+          "unlockedIconId": "ItsEmpty.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/8e68b43481877d3e2869d6a2ebfa00de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat the trial of the chain without using a blade",
+          "lockedDisplayName": "It's not cheating",
+          "lockedIconId": "ItsNotCheating-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/5b9bfba67c592b7d25cdb61b76fc91c6",
+          "name": "itsNotCheating",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat the trial of the chain without using a blade",
+          "unlockedDisplayName": "It's not cheating",
+          "unlockedIconId": "ItsNotCheating.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/3f0911e5946562a45a4387dee0fa7a84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "She came back from the void",
+          "lockedDisplayName": "Meet your maker",
+          "lockedIconId": "MeetYourMaker-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/14e018d49c9ff51229a2574a5f8550d5",
+          "name": "meetYourMaker",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "She came back from the void",
+          "unlockedDisplayName": "Meet your maker",
+          "unlockedIconId": "MeetYourMaker.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/f73779e457b971dd5d379464900e2668"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Make the bard sing his dirtiest song ever",
+          "lockedDisplayName": "A bard day's night",
+          "lockedIconId": "Mesmerecital-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/eba4341405bd56f536b06ff6d1be4cbc",
+          "name": "mesmerecital",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Make the bard sing his dirtiest song ever",
+          "unlockedDisplayName": "A bard day's night",
+          "unlockedIconId": "Mesmerecital.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/8c4dd20aeeede2d66ac9a768855e2daf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend at least 10 gold in a single confrontation",
+          "lockedDisplayName": "Money talks",
+          "lockedIconId": "MoneyTalks-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/72cc8062a446aefc29af2c55d7fac919",
+          "name": "moneyTalks",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend at least 10 gold in a single confrontation",
+          "unlockedDisplayName": "Money talks",
+          "unlockedIconId": "MoneyTalks.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/a981d572e7333a1e3085a9a3329f00b9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defend Pattenbois in a perfect trial",
+          "lockedDisplayName": "The pelican brief",
+          "lockedIconId": "Objection-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/886a5a6503155249d584d81fe89b11f2",
+          "name": "objection",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defend Pattenbois in a perfect trial",
+          "unlockedDisplayName": "The pelican brief",
+          "unlockedIconId": "Objection.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/369516f4907c659f8328737125654ef7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get your hands on the ultimate weapon",
+          "lockedDisplayName": "One shot blade",
+          "lockedIconId": "OneShotBlade-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/6d67fb33c7df7bd393a220f74941754e",
+          "name": "oneShotBlade",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get your hands on the ultimate weapon",
+          "unlockedDisplayName": "One shot blade",
+          "unlockedIconId": "OneShotBlade.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/53064b6c0230b6441e7d5c4c1fabeada"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Lead The Rebellion without anyone in the graveyard",
+          "lockedDisplayName": "Peaceful protest",
+          "lockedIconId": "PacificProtest-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/e659eb4c7281438c4ce8412ce9142bae",
+          "name": "pacificProtest",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Lead The Rebellion without anyone in the graveyard",
+          "unlockedDisplayName": "Peaceful protest",
+          "unlockedIconId": "PacificProtest.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/7a57b72592e5e1ce884ab7c02c169929"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get sent to high security prison without blood on your hands",
+          "lockedDisplayName": "Pacifist fanatic",
+          "lockedIconId": "PacifistFanatic-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/400907b0ef1d156bd4310dbf7a5fa47c",
+          "name": "pacifistFanatic",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get sent to high security prison without blood on your hands",
+          "unlockedDisplayName": "Pacifist fanatic",
+          "unlockedIconId": "PacifistFanatic.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/03f689fd2671f8ab991f850f76438140"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have 6 creatures on your side in a single confrontation",
+          "lockedDisplayName": "Say hello to my little friends",
+          "lockedIconId": "SayHelloToMyLittleFriends-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/cefe226603faa24e1f87ce9c146f1f01",
+          "name": "sayHelloToMyLittleFriends",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Have 6 creatures on your side in a single confrontation",
+          "unlockedDisplayName": "Say hello to my little friends",
+          "unlockedIconId": "SayHelloToMyLittleFriends.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/9539c364d4c222d9a44237550fc71b07"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Free L\u00e9o from prison without triggering the alarm",
+          "lockedDisplayName": "Sneak in, sneak out",
+          "lockedIconId": "SneakInSneakOut-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/88a2840f0e725dd34cdfae937a6f2714",
+          "name": "sneakInSneakOut",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Free L\u00e9o from prison without triggering the alarm",
+          "unlockedDisplayName": "Sneak in, sneak out",
+          "unlockedIconId": "SneakInSneakOut.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/67e8fee9c9155a4a33ba58d23d7372f9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a much stronger envoy of the Council",
+          "lockedDisplayName": "Stronk",
+          "lockedIconId": "Stronk-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/3cee33522b02769203bdf71393a9e982",
+          "name": "stronk",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a much stronger envoy of the Council",
+          "unlockedDisplayName": "Stronk",
+          "unlockedIconId": "Stronk.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/3ba6b9881b4d8d7fa0b201efd9c87fb2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "He was there all along!",
+          "lockedDisplayName": "Super Moth Boy",
+          "lockedIconId": "SuperMothBoy-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/23eaf14d83272868b33bebc9120b946c",
+          "name": "superMothBoy",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "He was there all along!",
+          "unlockedDisplayName": "Super Moth Boy",
+          "unlockedIconId": "SuperMothBoy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/8396af0483ddee86f99c6918aa9f7f17"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Partake in the destruction of the world",
+          "lockedDisplayName": "The Bad Place",
+          "lockedIconId": "TheBadPlace-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/a83a1db3bd5cf622c09da87294c9ce5a",
+          "name": "theBadPlace",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Partake in the destruction of the world",
+          "unlockedDisplayName": "The Bad Place",
+          "unlockedIconId": "TheBadPlace.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/bfee00b65603c55c85406d746217a902"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "And all was well",
+          "lockedDisplayName": "The Good Place",
+          "lockedIconId": "TheGoodPlace-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/aae28c7d9d92563e752f6c7384b1418a",
+          "name": "theGoodPlace",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "And all was well",
+          "unlockedDisplayName": "The Good Place",
+          "unlockedIconId": "TheGoodPlace.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/5ac687a2bad0ec31c4ebe1d7dbc0dd7e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Find a way to mess with the ritual",
+          "lockedDisplayName": "Lyre lyre pants on fyre",
+          "lockedIconId": "TheGreatScam-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/050c954a4ed8434c90551371d6a09b4b",
+          "name": "theGreatScam",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Find a way to mess with the ritual",
+          "unlockedDisplayName": "Lyre lyre pants on fyre",
+          "unlockedIconId": "TheGreatScam.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/2ea6482e5dad0874244226d1f8140811"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Don't become a murderer",
+          "lockedDisplayName": "Heal thyself",
+          "lockedIconId": "TheHealer-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/8868e2604dc5423ca65ca8502dc8b51a",
+          "name": "theHealer",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Don't become a murderer",
+          "unlockedDisplayName": "Heal thyself",
+          "unlockedIconId": "TheHealer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/32c7e0f581ffe439878d83134e1bb509"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Live a long life of regrets",
+          "lockedDisplayName": "The Medium Place",
+          "lockedIconId": "TheMediumPlace-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/a725c01e36f65669e7b6b7236b223c4c",
+          "name": "theMediumPlace",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Live a long life of regrets",
+          "unlockedDisplayName": "The Medium Place",
+          "unlockedIconId": "TheMediumPlace.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/ac4b4db48ac617f3bb9d3438d1bf2410"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Explore the sacred temple",
+          "lockedDisplayName": "A gift horse",
+          "lockedIconId": "TheNovice-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/cd0e5d899e53a5ec609021074d9d06fa",
+          "name": "theNovice",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Explore the sacred temple",
+          "unlockedDisplayName": "A gift horse",
+          "unlockedIconId": "TheNovice.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/ac4af6a1a274da5a1fa737013fca4818"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Sail the seas",
+          "lockedDisplayName": "Pieces of eight!",
+          "lockedIconId": "ThePirate-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/995db42de8fc8e0bd936b7fc66b261be",
+          "name": "thePirate",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sail the seas",
+          "unlockedDisplayName": "Pieces of eight!",
+          "unlockedIconId": "ThePirate.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/f81f9867e1f1ab8cbb6aa53414dbe044"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Work with the Council of Mothers",
+          "lockedDisplayName": "Elephant in the room",
+          "lockedIconId": "ThePolitician-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/02c5b57ba9ade04f75a886478c0ec54d",
+          "name": "thePolitician",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Work with the Council of Mothers",
+          "unlockedDisplayName": "Elephant in the room",
+          "unlockedIconId": "ThePolitician.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/48e8e88754c47a045f04ed6d23ae5a1c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Save your best friend",
+          "lockedDisplayName": "Caged tiger",
+          "lockedIconId": "TheRanger-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/58f4ac3ee099709238ded253942b3458",
+          "name": "theRanger",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Save your best friend",
+          "unlockedDisplayName": "Caged tiger",
+          "unlockedIconId": "TheRanger.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/f81a441937802a7cdb053fc1c60c8f61"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fight for the miners",
+          "lockedDisplayName": "Gorilla warfare",
+          "lockedIconId": "TheUnionLeader-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/9ab806f2f35e6b564f01016b50f7f800",
+          "name": "theUnionLeader",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fight for the miners",
+          "unlockedDisplayName": "Gorilla warfare",
+          "unlockedIconId": "TheUnionLeader.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/14c4ea5b879b8ae19fd3ee0dbc9bfc36"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Let the gods decide if Pattenbois is guilty",
+          "lockedDisplayName": "Trial by combat",
+          "lockedIconId": "TrialByCombat-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/d4634d055b5c1e94cf104b361a44afe1",
+          "name": "trialByCombat",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Let the gods decide if Pattenbois is guilty",
+          "unlockedDisplayName": "Trial by combat",
+          "unlockedIconId": "TrialByCombat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/a55867d8b2ad9f11bd3cd99319a17307"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Volepainses everywhere",
+          "lockedDisplayName": "Welcome to Forte Ailes",
+          "lockedIconId": "WelcomeToForteAiles-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/6fa321c694ead0a51990f97cd56d2fba",
+          "name": "welcomeToForteAiles",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Volepainses everywhere",
+          "unlockedDisplayName": "Welcome to Forte Ailes",
+          "unlockedIconId": "WelcomeToForteAiles.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/54de2837cf91218f3a6dcfa6df321afe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Save the snake thief 3 times",
+          "lockedDisplayName": "You sssaved me",
+          "lockedIconId": "YouSssavedMe-OFF.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/5f9beb9649aa32676bda0a312e23d5ee",
+          "name": "youSssavedMe",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Save the snake thief 3 times",
+          "unlockedDisplayName": "You sssaved me",
+          "unlockedIconId": "YouSssavedMe.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/2b593b82aea84695b1608d74d3850ceb/c5730ad3d7004a65a472a7699b88008a/icons/9372ce3bde8897147b4fc087bce98b0d"
+        }
+      }
+    ],
+    "namespace": "c5730ad3d7004a65a472a7699b88008a",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 41,
+    "total_product_xp": 1000
+  },
+  "app_name": "4256d7c7170f4326a1a861d0b30f1af7",
+  "app_title": "Foretales",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "4256d7c7170f4326a1a861d0b30f1af7",
+      "asset_id": "4256d7c7170f4326a1a861d0b30f1af7",
+      "build_version": "1.2.4232_UnityPatch",
+      "catalog_item_id": "543284ed36b746099afd292d55a0cc63",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "8b1a7b6ef78e4fbaa006836535082467",
+        "update_type": "MINOR"
+      },
+      "namespace": "c5730ad3d7004a65a472a7699b88008a",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567MToP2Ix0xlyGmrgjynx1zV0h",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2021-11-17T13:07:35.902Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "Foretales"
+      }
+    },
+    "description": "Decide the fate of the world in this ingenious story-driven card game.\n\nForetales offers a unique take on the adventure genre, with a multitude of playstyles and story paths through which you can save the world\u2026 or bring about its end.",
+    "developer": "Plug In Digital SAS",
+    "developerId": "o-yw5ga5z854qs64ld82qey3dz2d7z32",
+    "endOfSupport": false,
+    "entitlementName": "543284ed36b746099afd292d55a0cc63",
+    "entitlementType": "EXECUTABLE",
+    "id": "543284ed36b746099afd292d55a0cc63",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Foretales Offer",
+        "height": 1440,
+        "md5": "256fb19d09d5ddd521cef1076dc85be2",
+        "size": 875648,
+        "type": "DieselGameBox",
+        "uploadedDate": "2022-06-28T08:32:10.118Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/2b593b82aea84695b1608d74d3850ceb/foretales-offer-12phj.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Foretales Offer",
+        "height": 1600,
+        "md5": "2d797cc95d8c301992e93752f2cfe055",
+        "size": 471755,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-06-28T08:32:07.337Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/2b593b82aea84695b1608d74d3850ceb/download-foretales-offer-176hs.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-07-06T09:17:22.088Z",
+    "mainGameItemList": [],
+    "namespace": "c5730ad3d7004a65a472a7699b88008a",
+    "releaseInfo": [
+      {
+        "appId": "4256d7c7170f4326a1a861d0b30f1af7",
+        "id": "986a10178ad845328faee4fb64ecf48f",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Foretales",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

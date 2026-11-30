@@ -1,0 +1,702 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "9b9n573",
+        "isBase": true,
+        "totalAchievements": 23,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 250 Lizardmen.",
+          "lockedDisplayName": "Cold-Blooded Critters",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_ColdBloodedCritters",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat 250 Lizardmen.",
+          "unlockedDisplayName": "Cold-Blooded Critters",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Deadalus on Mythic III.",
+          "lockedDisplayName": "Deadalus and Loving It",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/38dc846742b51b9c67d66652e2a32d39",
+          "name": "MF_Ach_DeadalusAndLovingIt",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Defeat Deadalus on Mythic III.",
+          "unlockedDisplayName": "Deadalus and Loving It",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/9a4fc6a43090669d77831f73440505ee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 250 Acolytes.",
+          "lockedDisplayName": "Deadication",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_Deadication",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat 250 Acolytes.",
+          "unlockedDisplayName": "Deadication",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be defeated 25 times.",
+          "lockedDisplayName": "Death Becomes You",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_DeathBecomesYou",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Be defeated 25 times.",
+          "unlockedDisplayName": "Death Becomes You",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have 4 debuffs active on an enemy at once.",
+          "lockedDisplayName": "Debuff Dogpile",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_DebuffDogpile",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Have 4 debuffs active on an enemy at once.",
+          "unlockedDisplayName": "Debuff Dogpile",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Empty the shelves of the Merchant's table.",
+          "lockedDisplayName": "Everything Must Go!",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_EverythingMustGo",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Empty the shelves of the Merchant's table.",
+          "unlockedDisplayName": "Everything Must Go!",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 250 Skeletons.",
+          "lockedDisplayName": "Faceroll the Bones",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_FacerollTheBones",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat 250 Skeletons.",
+          "unlockedDisplayName": "Faceroll the Bones",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Thicket of Bones, the first episode of Bastion of the Beast Lord.",
+          "lockedDisplayName": "First Strike",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/7b29ae8a95b0107646f7865c4c223a23",
+          "name": "MF_Ach_FirstStrike",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete Thicket of Bones, the first episode of Bastion of the Beast Lord.",
+          "unlockedDisplayName": "First Strike",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/496f7e69342d457eb276084c07c21188"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete any episode without taking damage.",
+          "lockedDisplayName": "Flawless Victory",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_FlawlessVictory",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete any episode without taking damage.",
+          "unlockedDisplayName": "Flawless Victory",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Gain a Mythic Tier Perk in an adventure.",
+          "lockedDisplayName": "The Fourth Gate",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_FourthGate",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Gain a Mythic Tier Perk in an adventure.",
+          "unlockedDisplayName": "The Fourth Gate",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 10 Goliaths.",
+          "lockedDisplayName": "The Harder They Fall",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_HarderTheyFall",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Defeat 10 Goliaths.",
+          "unlockedDisplayName": "The Harder They Fall",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deal 10,000 Critical damage.",
+          "lockedDisplayName": "Hit 'Em Where It Hurts",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_HitEmWhereItHurts",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Deal 10,000 Critical damage.",
+          "unlockedDisplayName": "Hit 'Em Where It Hurts",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 2,000 enemies.",
+          "lockedDisplayName": "Horder Better Faster Stronger",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_HorderBetterFasterStronger",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat 2,000 enemies.",
+          "unlockedDisplayName": "Horder Better Faster Stronger",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Beastor on Mythic I.",
+          "lockedDisplayName": "We've Got a Kaiju on the Field",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_KaijuOnTheField",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Defeat Beastor on Mythic I.",
+          "unlockedDisplayName": "We've Got a Kaiju on the Field",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 250 Sporefolk.",
+          "lockedDisplayName": "Mushroom Madness!",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_MushroomMadness",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat 250 Sporefolk.",
+          "unlockedDisplayName": "Mushroom Madness!",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Bastion of the Beast Lord.",
+          "lockedDisplayName": "Next Time on MythForce...",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/47c29f466bfa0f9e0bd6206b5c5a8eb3",
+          "name": "MF_Ach_NextTimeOnMythForce",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Bastion of the Beast Lord.",
+          "unlockedDisplayName": "Next Time on MythForce...",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/08e8355b75e8c32e15d683d9d65e8a37"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The Crypt of the Necromancer.",
+          "lockedDisplayName": "On this Episode!",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_OnThisEpisode",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete The Crypt of the Necromancer.",
+          "unlockedDisplayName": "On this Episode!",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Purchase 5 Perk Shards.",
+          "lockedDisplayName": "Perk Shard Punch Card",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_PerkShardPunchCard",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Purchase 5 Perk Shards.",
+          "unlockedDisplayName": "Perk Shard Punch Card",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Cauldron of Bats.",
+          "lockedDisplayName": "Season Finale",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_SeasonFinale",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Cauldron of Bats.",
+          "unlockedDisplayName": "Season Finale",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend 100,000 gold at the Merchant's table.",
+          "lockedDisplayName": "Spending Spree",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_SpendingSpree",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Spend 100,000 gold at the Merchant's table.",
+          "unlockedDisplayName": "Spending Spree",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be defeated 10 times.",
+          "lockedDisplayName": "Ten Steps from the Grave",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_TenStepsFromTheGrave",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Be defeated 10 times.",
+          "unlockedDisplayName": "Ten Steps from the Grave",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Deal over 500 damage in a single attack.",
+          "lockedDisplayName": "That'll Leave a Mark",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/afcc20eba3e7761f232e988b66690e69",
+          "name": "MF_Ach_ThatllLeaveAMark",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Deal over 500 damage in a single attack.",
+          "unlockedDisplayName": "That'll Leave a Mark",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/6b39d1246bfe097111f60fea7fe31338"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat Hexstar on Mythic II.",
+          "lockedDisplayName": "Vexed Her",
+          "lockedIconId": "Achievement_EGS_LockedIcon_1024x1024.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/49b7a18292a77b34d0250e394e8eaf84",
+          "name": "MF_Ach_VexedHer",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Defeat Hexstar on Mythic II.",
+          "unlockedDisplayName": "Vexed Her",
+          "unlockedIconId": "Achievement_EGS_UnlockedIcon_1024x1024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c4099459877a4e47a6b927032f32ed41/720cc28ab09b455f8388decfa0ba4796/icons/83c42d5467f9b56e37f9b97afb7c97d2"
+        }
+      }
+    ],
+    "namespace": "720cc28ab09b455f8388decfa0ba4796",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 23,
+    "total_product_xp": 1000
+  },
+  "app_name": "78d04224756245b284d467c6b337ba7d",
+  "app_title": "MythForce PTR",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "78d04224756245b284d467c6b337ba7d",
+      "asset_id": "78d04224756245b284d467c6b337ba7d",
+      "build_version": "0.10.0.0-237-ga4d10a0",
+      "catalog_item_id": "ffd840eeaadd47afaeb4573885d24ecf",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "4ff129eb26ed4db2a797a83691003b38"
+      },
+      "namespace": "720cc28ab09b455f8388decfa0ba4796",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-10-20T17:47:22.090Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "MythForcePTR"
+      }
+    },
+    "description": "MythForce PTR",
+    "developer": "Beamdog",
+    "developerId": "o-wc3gy6s683brl6424p7kqlrldhy7vd",
+    "endOfSupport": false,
+    "entitlementName": "ffd840eeaadd47afaeb4573885d24ecf",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [],
+    "id": "ffd840eeaadd47afaeb4573885d24ecf",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "MythForce MythForce PTR Offer",
+        "height": 1440,
+        "md5": "16959547e034fbc2708670491a0f58f0",
+        "size": 3850516,
+        "type": "DieselGameBox",
+        "uploadedDate": "2022-11-08T22:43:20.365Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/c4099459877a4e47a6b927032f32ed41/mythforce-phvo2.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download MythForce MythForce PTR Offer",
+        "height": 1600,
+        "md5": "da9aa17de1c9ce5930d196de5c7c0561",
+        "size": 2624700,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-11-08T22:43:23.221Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/c4099459877a4e47a6b927032f32ed41/mythforce-1nhjd.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-06-26T17:00:10.984Z",
+    "mainGameItemList": [],
+    "namespace": "720cc28ab09b455f8388decfa0ba4796",
+    "releaseInfo": [
+      {
+        "appId": "78d04224756245b284d467c6b337ba7d",
+        "id": "6e2c7237c9cd4ec294e3fcd3381523d4",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "MythForce PTR",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

@@ -1,0 +1,130 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "Puffin",
+  "app_title": "Axiom Verge",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "Puffin",
+      "asset_id": "Puffin",
+      "build_version": "1.53",
+      "catalog_item_id": "07d9787aea6149fc9768119468a7e087",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "puffin",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2019-01-24T12:45:00.208Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "AxiomVerge"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceID": {
+        "type": "STRING",
+        "value": "puffin"
+      },
+      "SupportedPlatforms": {
+        "type": "STRING",
+        "value": "Windows,Win32"
+      },
+      "com.epicgames.app.developerName": {
+        "type": "STRING",
+        "value": "Thomas Happ Games LLC"
+      }
+    },
+    "description": "Axiom Verge",
+    "developer": "Thomas Happ Games LLC",
+    "developerId": "o-4c6aeklnh4xk4m9h9gmr52tk5v2l8r",
+    "endOfSupport": false,
+    "entitlementName": "07d9787aea6149fc9768119468a7e087",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "07d9787aea6149fc9768119468a7e087",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1450,
+        "md5": "a565e7abcb9010daea6d0bbf2d030046",
+        "size": 331726,
+        "type": "DieselGameBox",
+        "uploadedDate": "2019-01-24T13:03:38.010Z",
+        "url": "https://cdn1.epicgames.com/puffin/item/PrimaryPromo-2580x1450-a565e7abcb9010daea6d0bbf2d030046.jpg",
+        "width": 2580
+      },
+      {
+        "height": 1600,
+        "md5": "60e6a4f0f80b45d73ba76dd1cee5490d",
+        "size": 444360,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-05-30T22:40:44.705Z",
+        "url": "https://cdn1.epicgames.com/item/puffin/UxLw05tAMAwDdPxHUp1KcNbunLUy1rnXru-xqzsEfek_350x200_3x-0_1200x1600-60e6a4f0f80b45d73ba76dd1cee5490d",
+        "width": 1200
+      },
+      {
+        "height": 400,
+        "md5": "f8988a9efb3ecb9b399c5b0fce2a4e1e",
+        "size": 132277,
+        "type": "Thumbnail",
+        "uploadedDate": "2019-01-24T13:03:46.541Z",
+        "url": "https://cdn1.epicgames.com/puffin/item/Icon-400x400-f8988a9efb3ecb9b399c5b0fce2a4e1e.png",
+        "width": 400
+      }
+    ],
+    "lastModifiedDate": "2025-11-05T23:27:22.183Z",
+    "mainGameItemList": [],
+    "namespace": "puffin",
+    "releaseInfo": [
+      {
+        "appId": "Puffin",
+        "compatibleApps": [],
+        "dateAdded": "2019-01-24T00:00:00.000Z",
+        "id": "ba0592cbc4d74926b48fb4cfc7825907",
+        "platform": [
+          "Windows",
+          "Win32"
+        ],
+        "releaseNote": "",
+        "versionTitle": ""
+      }
+    ],
+    "selfRefundable": true,
+    "status": "ACTIVE",
+    "title": "Axiom Verge",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

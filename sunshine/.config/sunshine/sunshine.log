@@ -1,0 +1,274 @@
+[2026-11-29 23:56:03.995]: Info: Sunshine version: 2026.1127.15710 commit: 019b1ba661d829e334706557a3e2bdc3d2374591
+[2026-11-29 23:56:03.995]: Info: Package Publisher: LizardByte
+[2026-11-29 23:56:03.995]: Info: Publisher Website: https://app.lizardbyte.dev
+[2026-11-29 23:56:03.995]: Info: Get support: https://app.lizardbyte.dev/support
+[2026-11-29 23:56:03.995]: Info: config: 'sunshine_name' = sunshine-MT
+[2026-11-29 23:56:03.995]: Info: config: 'upnp' = enabled
+[2026-11-29 23:56:04.008]: Error: Failed to create session: 
+[2026-11-29 23:56:04.008]: Info: [wayland] Found display [wayland-0]
+[2026-11-29 23:56:04.008]: Info: [wayland] Found interface: wl_shm(3) version 2
+[2026-11-29 23:56:04.008]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(5) version 4
+[2026-11-29 23:56:04.008]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(9) version 3
+[2026-11-29 23:56:04.008]: Info: [wayland] Found interface: zxdg_output_manager_v1(29) version 3
+[2026-11-29 23:56:04.008]: Info: [wayland] Found interface: wl_output(57) version 4
+[2026-11-29 23:56:04.009]: Info: [wayland] Resolution: 1920x1080
+[2026-11-29 23:56:04.009]: Info: [wayland] Name: HDMI-A-1
+[2026-11-29 23:56:04.009]: Info: [wayland] Found monitor: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:04.009]: Info: [wayland] Offset: 0x0
+[2026-11-29 23:56:04.009]: Info: [wayland] Logical size: 1920x1080
+[2026-11-29 23:56:04.009]: Info: [wlgrab] -------- Start of Wayland monitor list --------
+[2026-11-29 23:56:04.009]: Info: [wlgrab] Monitor 0 is HDMI-A-1: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:04.009]: Info: [wlgrab] --------- End of Wayland monitor list ---------
+[2026-11-29 23:56:04.059]: Info: [libvirtualhid] initialized linux-uhid-uinput backend
+[2026-11-29 23:56:04.060]: Info: [libvirtualhid] created mouse 2
+[2026-11-29 23:56:04.060]: Info: // Testing for available encoders, this may generate errors. You can safely ignore those errors. //
+[2026-11-29 23:56:04.060]: Info: Trying encoder [nvenc]
+[2026-11-29 23:56:04.060]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-11-29 23:56:04.060]: Info: Screencasting with Wayland's protocol
+[2026-11-29 23:56:04.060]: Info: [wlgrab] CUDA capture path: zero-copy VRAM (capture node is the CUDA device)
+[2026-11-29 23:56:04.060]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-11-29 23:56:04.061]: Info: [wayland] Found display [wayland-0]
+[2026-11-29 23:56:04.061]: Info: [wayland] Found interface: wl_shm(3) version 2
+[2026-11-29 23:56:04.061]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(5) version 4
+[2026-11-29 23:56:04.061]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(9) version 3
+[2026-11-29 23:56:04.061]: Info: [wayland] Found interface: zxdg_output_manager_v1(29) version 3
+[2026-11-29 23:56:04.061]: Info: [wayland] Found interface: wl_output(57) version 4
+[2026-11-29 23:56:04.061]: Info: [wayland] Resolution: 1920x1080
+[2026-11-29 23:56:04.061]: Info: [wayland] Name: HDMI-A-1
+[2026-11-29 23:56:04.061]: Info: [wayland] Found monitor: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:04.061]: Info: [wayland] Offset: 0x0
+[2026-11-29 23:56:04.061]: Info: [wayland] Logical size: 1920x1080
+[2026-11-29 23:56:04.061]: Info: [wlgrab] Frame capture: paced (output 59.939 Hz, stream 60 fps)
+[2026-11-29 23:56:04.061]: Info: [wlgrab] Selected monitor [Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)] for streaming
+[2026-11-29 23:56:04.061]: Info: Creating encoder [h264_nvenc]
+[2026-11-29 23:56:04.061]: Info: Color coding: SDR (Rec. 601)
+[2026-11-29 23:56:04.061]: Info: Color depth: 8-bit
+[2026-11-29 23:56:04.061]: Info: Color range: JPEG
+[2026-11-29 23:56:04.083]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:04.160]: Info: Streaming bitrate is 1000000
+[2026-11-29 23:56:04.163]: Warning: [h264_nvenc @ 0x55d78c100b40] Multiple reference frames are not supported by the device
+[2026-11-29 23:56:04.163]: Error: [h264_nvenc @ 0x55d78c100b40] Provided device doesn't support required NVENC features
+[2026-11-29 23:56:04.432]: Error: Could not open codec [h264_nvenc]: Function not implemented
+[2026-11-29 23:56:04.433]: Info: Creating encoder [h264_nvenc]
+[2026-11-29 23:56:04.433]: Info: Color coding: SDR (Rec. 601)
+[2026-11-29 23:56:04.433]: Info: Color depth: 8-bit
+[2026-11-29 23:56:04.433]: Info: Color range: JPEG
+[2026-11-29 23:56:04.434]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:04.497]: Info: Streaming bitrate is 1000000
+[2026-11-29 23:56:04.584]: Info: Sharing GL->CUDA planes through external memory
+[2026-11-29 23:56:04.763]: Info: Creating encoder [hevc_nvenc]
+[2026-11-29 23:56:04.763]: Info: Color coding: SDR (Rec. 601)
+[2026-11-29 23:56:04.763]: Info: Color depth: 8-bit
+[2026-11-29 23:56:04.763]: Info: Color range: JPEG
+[2026-11-29 23:56:04.764]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:04.768]: Info: Streaming bitrate is 1000000
+[2026-11-29 23:56:04.771]: Warning: [hevc_nvenc @ 0x55d78c100b40] Multiple reference frames are not supported by the device
+[2026-11-29 23:56:04.771]: Error: [hevc_nvenc @ 0x55d78c100b40] Provided device doesn't support required NVENC features
+[2026-11-29 23:56:05.022]: Error: Could not open codec [hevc_nvenc]: Function not implemented
+[2026-11-29 23:56:05.022]: Info: Creating encoder [hevc_nvenc]
+[2026-11-29 23:56:05.022]: Info: Color coding: SDR (Rec. 601)
+[2026-11-29 23:56:05.022]: Info: Color depth: 8-bit
+[2026-11-29 23:56:05.022]: Info: Color range: JPEG
+[2026-11-29 23:56:05.023]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:05.027]: Info: Streaming bitrate is 1000000
+[2026-11-29 23:56:05.106]: Info: Sharing GL->CUDA planes through external memory
+[2026-11-29 23:56:05.291]: Info: Creating encoder [av1_nvenc]
+[2026-11-29 23:56:05.291]: Info: Color coding: SDR (Rec. 601)
+[2026-11-29 23:56:05.291]: Info: Color depth: 8-bit
+[2026-11-29 23:56:05.291]: Info: Color range: JPEG
+[2026-11-29 23:56:05.292]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:05.295]: Info: Streaming bitrate is 1000000
+[2026-11-29 23:56:05.297]: Warning: [av1_nvenc @ 0x55d78c100b40] Codec not supported
+[2026-11-29 23:56:05.297]: Error: [av1_nvenc @ 0x55d78c100b40] Provided device doesn't support required NVENC features
+[2026-11-29 23:56:05.548]: Error: Could not open codec [av1_nvenc]: Function not implemented
+[2026-11-29 23:56:05.549]: Info: Creating encoder [av1_nvenc]
+[2026-11-29 23:56:05.549]: Info: Color coding: SDR (Rec. 601)
+[2026-11-29 23:56:05.549]: Info: Color depth: 8-bit
+[2026-11-29 23:56:05.549]: Info: Color range: JPEG
+[2026-11-29 23:56:05.550]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:05.557]: Info: Streaming bitrate is 1000000
+[2026-11-29 23:56:05.561]: Warning: [av1_nvenc @ 0x55d78c100b40] Codec not supported
+[2026-11-29 23:56:05.561]: Error: [av1_nvenc @ 0x55d78c100b40] Provided device doesn't support required NVENC features
+[2026-11-29 23:56:05.812]: Error: Could not open codec [av1_nvenc]: Function not implemented
+[2026-11-29 23:56:05.812]: Info: Screencasting with Wayland's protocol
+[2026-11-29 23:56:05.813]: Info: [wlgrab] CUDA capture path: zero-copy VRAM (capture node is the CUDA device)
+[2026-11-29 23:56:05.813]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-11-29 23:56:05.813]: Info: [wayland] Found display [wayland-0]
+[2026-11-29 23:56:05.813]: Info: [wayland] Found interface: wl_shm(3) version 2
+[2026-11-29 23:56:05.813]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(5) version 4
+[2026-11-29 23:56:05.813]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(9) version 3
+[2026-11-29 23:56:05.814]: Info: [wayland] Found interface: zxdg_output_manager_v1(29) version 3
+[2026-11-29 23:56:05.814]: Info: [wayland] Found interface: wl_output(57) version 4
+[2026-11-29 23:56:05.814]: Info: [wayland] Resolution: 1920x1080
+[2026-11-29 23:56:05.814]: Info: [wayland] Name: HDMI-A-1
+[2026-11-29 23:56:05.814]: Info: [wayland] Found monitor: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:05.814]: Info: [wayland] Offset: 0x0
+[2026-11-29 23:56:05.814]: Info: [wayland] Logical size: 1920x1080
+[2026-11-29 23:56:05.814]: Info: [wlgrab] Frame capture: paced (output 59.939 Hz, stream 60 fps)
+[2026-11-29 23:56:05.814]: Info: [wlgrab] Selected monitor [Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)] for streaming
+[2026-11-29 23:56:05.814]: Info: Creating encoder [h264_nvenc]
+[2026-11-29 23:56:05.814]: Info: Color coding: SDR (Rec. 601)
+[2026-11-29 23:56:05.814]: Info: Color depth: 8-bit
+[2026-11-29 23:56:05.814]: Info: Color range: JPEG
+[2026-11-29 23:56:05.815]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:05.820]: Info: Streaming bitrate is 1000000
+[2026-11-29 23:56:05.905]: Info: Sharing GL->CUDA planes through external memory
+[2026-11-29 23:56:06.107]: Info: Screencasting with Wayland's protocol
+[2026-11-29 23:56:06.107]: Info: [wlgrab] CUDA capture path: zero-copy VRAM (capture node is the CUDA device)
+[2026-11-29 23:56:06.107]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-11-29 23:56:06.108]: Info: [wayland] Found display [wayland-0]
+[2026-11-29 23:56:06.108]: Info: [wayland] Found interface: wl_shm(3) version 2
+[2026-11-29 23:56:06.108]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(5) version 4
+[2026-11-29 23:56:06.108]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(9) version 3
+[2026-11-29 23:56:06.108]: Info: [wayland] Found interface: zxdg_output_manager_v1(29) version 3
+[2026-11-29 23:56:06.108]: Info: [wayland] Found interface: wl_output(57) version 4
+[2026-11-29 23:56:06.109]: Info: [wayland] Resolution: 1920x1080
+[2026-11-29 23:56:06.109]: Info: [wayland] Name: HDMI-A-1
+[2026-11-29 23:56:06.109]: Info: [wayland] Found monitor: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:06.109]: Info: [wayland] Offset: 0x0
+[2026-11-29 23:56:06.109]: Info: [wayland] Logical size: 1920x1080
+[2026-11-29 23:56:06.109]: Info: [wlgrab] Frame capture: paced (output 59.939 Hz, stream 60 fps)
+[2026-11-29 23:56:06.109]: Info: [wlgrab] Selected monitor [Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)] for streaming
+[2026-11-29 23:56:06.109]: Info: Creating encoder [hevc_nvenc]
+[2026-11-29 23:56:06.109]: Info: Color coding: SDR (Rec. 601)
+[2026-11-29 23:56:06.109]: Info: Color depth: 8-bit
+[2026-11-29 23:56:06.109]: Info: Color range: JPEG
+[2026-11-29 23:56:06.110]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:06.114]: Info: Streaming bitrate is 1000000
+[2026-11-29 23:56:06.118]: Warning: [hevc_nvenc @ 0x55d78c100b40] YUV444P not supported
+[2026-11-29 23:56:06.118]: Error: [hevc_nvenc @ 0x55d78c100b40] Provided device doesn't support required NVENC features
+[2026-11-29 23:56:06.369]: Error: Could not open codec [hevc_nvenc]: Function not implemented
+[2026-11-29 23:56:06.370]: Info: Screencasting with Wayland's protocol
+[2026-11-29 23:56:06.370]: Info: [wlgrab] CUDA capture path: zero-copy VRAM (capture node is the CUDA device)
+[2026-11-29 23:56:06.370]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-11-29 23:56:06.371]: Info: [wayland] Found display [wayland-0]
+[2026-11-29 23:56:06.371]: Info: [wayland] Found interface: wl_shm(3) version 2
+[2026-11-29 23:56:06.371]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(5) version 4
+[2026-11-29 23:56:06.371]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(9) version 3
+[2026-11-29 23:56:06.371]: Info: [wayland] Found interface: zxdg_output_manager_v1(29) version 3
+[2026-11-29 23:56:06.371]: Info: [wayland] Found interface: wl_output(57) version 4
+[2026-11-29 23:56:06.372]: Info: [wayland] Resolution: 1920x1080
+[2026-11-29 23:56:06.372]: Info: [wayland] Name: HDMI-A-1
+[2026-11-29 23:56:06.372]: Info: [wayland] Found monitor: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:06.372]: Info: [wayland] Offset: 0x0
+[2026-11-29 23:56:06.372]: Info: [wayland] Logical size: 1920x1080
+[2026-11-29 23:56:06.372]: Info: [wlgrab] Frame capture: paced (output 59.939 Hz, stream 60 fps)
+[2026-11-29 23:56:06.372]: Info: [wlgrab] Selected monitor [Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)] for streaming
+[2026-11-29 23:56:06.372]: Info: Creating encoder [hevc_nvenc]
+[2026-11-29 23:56:06.372]: Info: Color coding: SDR (Rec. 709)
+[2026-11-29 23:56:06.372]: Info: Color depth: 10-bit
+[2026-11-29 23:56:06.372]: Info: Color range: JPEG
+[2026-11-29 23:56:06.373]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:06.380]: Info: Streaming bitrate is 1000000
+[2026-11-29 23:56:06.384]: Warning: [hevc_nvenc @ 0x55d78c100b40] 10 bit encode not supported
+[2026-11-29 23:56:06.385]: Error: [hevc_nvenc @ 0x55d78c100b40] Provided device doesn't support required NVENC features
+[2026-11-29 23:56:06.635]: Error: Could not open codec [hevc_nvenc]: Function not implemented
+[2026-11-29 23:56:06.635]: Info: Screencasting with Wayland's protocol
+[2026-11-29 23:56:06.636]: Info: [wlgrab] CUDA capture path: zero-copy VRAM (capture node is the CUDA device)
+[2026-11-29 23:56:06.636]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-11-29 23:56:06.636]: Info: [wayland] Found display [wayland-0]
+[2026-11-29 23:56:06.636]: Info: [wayland] Found interface: wl_shm(3) version 2
+[2026-11-29 23:56:06.636]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(5) version 4
+[2026-11-29 23:56:06.636]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(9) version 3
+[2026-11-29 23:56:06.636]: Info: [wayland] Found interface: zxdg_output_manager_v1(29) version 3
+[2026-11-29 23:56:06.636]: Info: [wayland] Found interface: wl_output(57) version 4
+[2026-11-29 23:56:06.637]: Info: [wayland] Resolution: 1920x1080
+[2026-11-29 23:56:06.637]: Info: [wayland] Name: HDMI-A-1
+[2026-11-29 23:56:06.637]: Info: [wayland] Found monitor: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:06.637]: Info: [wayland] Offset: 0x0
+[2026-11-29 23:56:06.637]: Info: [wayland] Logical size: 1920x1080
+[2026-11-29 23:56:06.637]: Info: [wlgrab] Frame capture: paced (output 59.939 Hz, stream 60 fps)
+[2026-11-29 23:56:06.637]: Info: [wlgrab] Selected monitor [Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)] for streaming
+[2026-11-29 23:56:06.637]: Info: Creating encoder [hevc_nvenc]
+[2026-11-29 23:56:06.637]: Info: Color coding: SDR (Rec. 709)
+[2026-11-29 23:56:06.637]: Info: Color depth: 10-bit
+[2026-11-29 23:56:06.637]: Info: Color range: JPEG
+[2026-11-29 23:56:06.638]: Info: EGL: context priority set to HIGH
+[2026-11-29 23:56:06.641]: Error: hevc_nvenc: YUV 4:4:4 not supported
+[2026-11-29 23:56:06.642]: Info: Screencasting with Wayland's protocol
+[2026-11-29 23:56:06.643]: Info: [wlgrab] CUDA capture path: zero-copy VRAM (capture node is the CUDA device)
+[2026-11-29 23:56:06.643]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-11-29 23:56:06.643]: Info: [wayland] Found display [wayland-0]
+[2026-11-29 23:56:06.643]: Info: [wayland] Found interface: wl_shm(3) version 2
+[2026-11-29 23:56:06.643]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(5) version 4
+[2026-11-29 23:56:06.643]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(9) version 3
+[2026-11-29 23:56:06.643]: Info: [wayland] Found interface: zxdg_output_manager_v1(29) version 3
+[2026-11-29 23:56:06.643]: Info: [wayland] Found interface: wl_output(57) version 4
+[2026-11-29 23:56:06.644]: Info: [wayland] Resolution: 1920x1080
+[2026-11-29 23:56:06.644]: Info: [wayland] Name: HDMI-A-1
+[2026-11-29 23:56:06.644]: Info: [wayland] Found monitor: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:06.644]: Info: [wayland] Offset: 0x0
+[2026-11-29 23:56:06.644]: Info: [wayland] Logical size: 1920x1080
+[2026-11-29 23:56:06.644]: Info: [wlgrab] Frame capture: paced (output 59.939 Hz, stream 60 fps)
+[2026-11-29 23:56:06.644]: Info: [wlgrab] Selected monitor [Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)] for streaming
+[2026-11-29 23:56:06.644]: Info: Screencasting with Wayland's protocol
+[2026-11-29 23:56:06.644]: Info: [wlgrab] CUDA capture path: zero-copy VRAM (capture node is the CUDA device)
+[2026-11-29 23:56:06.644]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-11-29 23:56:06.645]: Info: [wayland] Found display [wayland-0]
+[2026-11-29 23:56:06.645]: Info: [wayland] Found interface: wl_shm(3) version 2
+[2026-11-29 23:56:06.645]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(5) version 4
+[2026-11-29 23:56:06.645]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(9) version 3
+[2026-11-29 23:56:06.645]: Info: [wayland] Found interface: zxdg_output_manager_v1(29) version 3
+[2026-11-29 23:56:06.645]: Info: [wayland] Found interface: wl_output(57) version 4
+[2026-11-29 23:56:06.645]: Info: [wayland] Resolution: 1920x1080
+[2026-11-29 23:56:06.645]: Info: [wayland] Name: HDMI-A-1
+[2026-11-29 23:56:06.645]: Info: [wayland] Found monitor: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:06.645]: Info: [wayland] Offset: 0x0
+[2026-11-29 23:56:06.645]: Info: [wayland] Logical size: 1920x1080
+[2026-11-29 23:56:06.645]: Info: [wlgrab] Frame capture: paced (output 59.939 Hz, stream 60 fps)
+[2026-11-29 23:56:06.645]: Info: [wlgrab] Selected monitor [Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)] for streaming
+[2026-11-29 23:56:06.645]: Info: Screencasting with Wayland's protocol
+[2026-11-29 23:56:06.646]: Info: [wlgrab] CUDA capture path: zero-copy VRAM (capture node is the CUDA device)
+[2026-11-29 23:56:06.646]: Info: [wlgrab] Requested frame rate [60fps]
+[2026-11-29 23:56:06.646]: Info: [wayland] Found display [wayland-0]
+[2026-11-29 23:56:06.646]: Info: [wayland] Found interface: wl_shm(3) version 2
+[2026-11-29 23:56:06.646]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(5) version 4
+[2026-11-29 23:56:06.646]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(9) version 3
+[2026-11-29 23:56:06.646]: Info: [wayland] Found interface: zxdg_output_manager_v1(29) version 3
+[2026-11-29 23:56:06.646]: Info: [wayland] Found interface: wl_output(57) version 4
+[2026-11-29 23:56:06.647]: Info: [wayland] Resolution: 1920x1080
+[2026-11-29 23:56:06.647]: Info: [wayland] Name: HDMI-A-1
+[2026-11-29 23:56:06.647]: Info: [wayland] Found monitor: Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)
+[2026-11-29 23:56:06.647]: Info: [wayland] Offset: 0x0
+[2026-11-29 23:56:06.647]: Info: [wayland] Logical size: 1920x1080
+[2026-11-29 23:56:06.647]: Info: [wlgrab] Frame capture: paced (output 59.939 Hz, stream 60 fps)
+[2026-11-29 23:56:06.647]: Info: [wlgrab] Selected monitor [Mars-Tech Corporation MTC26T42 0x000003E9 (HDMI-A-1)] for streaming
+[2026-11-29 23:56:06.647]: Info: 
+[2026-11-29 23:56:06.647]: Info: // Ignore any errors mentioned above, they are not relevant. //
+[2026-11-29 23:56:06.647]: Info: 
+[2026-11-29 23:56:06.647]: Info: Found H.264 encoder: h264_nvenc [nvenc]
+[2026-11-29 23:56:06.647]: Info: Found HEVC encoder: hevc_nvenc [nvenc]
+[2026-11-29 23:56:06.649]: Info: Starting system tray
+[2026-11-29 23:56:06.649]: Info: Adding avahi service Desktop-MT
+[2026-11-29 23:56:06.650]: Info: Configuration UI available at [https://localhost:47990]
+[2026-11-29 23:56:06.671]: Info: System tray created
+[2026-11-29 23:56:06.671]: Info: Starting main loop
+[2026-11-29 23:56:07.153]: Info: Local interface addresses changed, republishing Avahi service.
+[2026-11-29 23:56:07.154]: Info: Adding avahi service Desktop-MT
+[2026-11-29 23:56:07.155]: Info: Avahi service Desktop-MT successfully established.
+[2026-11-29 23:56:07.174]: Info: Local interface addresses changed, republishing Avahi service.
+[2026-11-29 23:56:07.174]: Info: Adding avahi service Desktop-MT
+[2026-11-29 23:56:07.175]: Info: Avahi service Desktop-MT successfully established.
+[2026-11-29 23:56:11.545]: Info: Avahi service Desktop-MT successfully established.
+[2026-11-29 23:56:14.655]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-29 23:58:34.560]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:00:42.567]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:02:50.572]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:04:58.580]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:07:06.589]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:09:14.595]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:11:22.602]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:13:30.610]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:15:38.617]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:17:46.626]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:19:54.633]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:22:02.641]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:24:10.650]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:26:18.659]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:28:26.665]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:30:34.683]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:32:42.691]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:34:50.714]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:36:58.722]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:39:06.729]: Warning: Couldn't discover any IPv4 UPNP devices
+[2026-11-30 00:41:14.737]: Warning: Couldn't discover any IPv4 UPNP devices

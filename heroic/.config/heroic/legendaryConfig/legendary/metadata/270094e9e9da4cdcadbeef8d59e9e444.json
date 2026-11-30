@@ -1,0 +1,1909 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "6bl6dpp",
+        "isBase": false,
+        "totalAchievements": 0,
+        "totalXP": 0
+      },
+      {
+        "achievementSetId": "9l0j285",
+        "isBase": true,
+        "totalAchievements": 69,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/48c7d96e29f86f19d41bc454d45714be",
+          "name": "ACH_ABA",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Eternal Engine",
+          "unlockedDisplayName": "Abomination Undone",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/de7c5e79d5d8ee23539ac87cfb373ee7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/91e262ca082e7d64a3204a69457c1c89",
+          "name": "ACH_ABAREGION",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Entered the Abandoned Expedition",
+          "unlockedDisplayName": "Entombed in Ice",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/8e7d78ba83a8ce0af4af5c4dfa007f7c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/cfe0ae124ca6758ebd99f3132fd56305",
+          "name": "ACH_ALCHEMIST",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Alchemist",
+          "unlockedDisplayName": "Another for the Vats",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/e9613e370af8ad14698a9eaa6d14edf8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/7eea785f84a22fae0d146fa8aacaca8c",
+          "name": "ACH_ASTRONOMER",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Astronomer",
+          "unlockedDisplayName": "Stargazer",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/becbdfc71abd6bccd3d7dd8990b7f2ae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "All Vaults unsealed",
+          "lockedDisplayName": "Blessed by Rahtek",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/b357fae3ed814bf713ccab48d543cc60",
+          "name": "ACH_ATTACKALL",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "All Vaults unsealed",
+          "unlockedDisplayName": "Blessed by Rahtek",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/8db1f69455580f9ec5a47ef856470bb9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finished Voidwrought",
+          "lockedDisplayName": "The Final Emergence",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/9c571fbc4d055ba4ceb11317cd58d35f",
+          "name": "ACH_BEATTHEGAME",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Finished Voidwrought",
+          "unlockedDisplayName": "The Final Emergence",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/e32495acb20bb7d56c3c140f465428ea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Awakened Arm Simulacrum",
+          "lockedDisplayName": "Awakened Arm",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/9f9b6275c052c9de929678beddf933bc",
+          "name": "ACH_CHARGE",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Awakened Arm Simulacrum",
+          "unlockedDisplayName": "Awakened Arm",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/b9b96da51eeac0e5245b349ada22a224"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Activated all Void Charges",
+          "lockedDisplayName": "Blessed by So-Venat",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/56739285c362d07e95b1e523370107f4",
+          "name": "ACH_CHARGEALL",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Activated all Void Charges",
+          "unlockedDisplayName": "Blessed by So-Venat",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/28faf78119913336bba90a9ea21fb877"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/14b135fc8d28942315e5aa271d1547ec",
+          "name": "ACH_COUNCILBOSS",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Council",
+          "unlockedDisplayName": "The First to Fall",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/af62301bb4fc99107485e8f74746c405"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "All Devotees summoned to the Shrine",
+          "lockedDisplayName": "The Gray Pyramid",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/2d7561e3d504444da1f022b8801f85b5",
+          "name": "ACH_CREWALL",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "All Devotees summoned to the Shrine",
+          "unlockedDisplayName": "The Gray Pyramid",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/fa975a64daf6084479f210bed9a5c40b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Twitch Fibers Simulacrum",
+          "lockedDisplayName": "Twitch Fibers",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/19ce7a84e13bdfb782c56a2b46ed91e8",
+          "name": "ACH_DASH",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Twitch Fibers Simulacrum",
+          "unlockedDisplayName": "Twitch Fibers",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/976aa5e3bff9847787aabd8e94412a3d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Hollow Cartilage Simulacrum",
+          "lockedDisplayName": "Hollow Cartilage",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/8cb6e8734b21a96b542e11a3e33d1245",
+          "name": "ACH_DJUMP",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Hollow Cartilage Simulacrum",
+          "unlockedDisplayName": "Hollow Cartilage",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/951e3e0e5cb4b77aaa37b9cbd5fb587f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/32a9897aafb309a1f825e2995abbb595",
+          "name": "ACH_ENDING1",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Absorbed the First",
+          "unlockedDisplayName": "Endless",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/ac762c88508f688a555b7841dfd17287"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Excavated all rooms",
+          "lockedDisplayName": "Shrine Restored",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/f4f8338f6432217e4b320fc1ac333f67",
+          "name": "ACH_EXCAALL",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Excavated all rooms",
+          "unlockedDisplayName": "Shrine Restored",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/e3c362e1bed194d78090c44e1225ad5c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Excavated the first room",
+          "lockedDisplayName": "Unearthing Faith",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/c029485b21c2c0a27be8dedb95676910",
+          "name": "ACH_EXCAFIRST",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Excavated the first room",
+          "unlockedDisplayName": "Unearthing Faith",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/27326f8ba8f4859512ba8f860d792412"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/c9b5d2f899ba6454648b5d79fdb0df18",
+          "name": "ACH_EXCAFORGE",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Excavated the Forge",
+          "unlockedDisplayName": "Unearthing Creation",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/c5adfbf862c93b2bac60bed60ac9ab93"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/c8be2c1be4183a1e111d0dba6d44904b",
+          "name": "ACH_EXCALIBRARY",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Excavated the Library",
+          "unlockedDisplayName": "Unearthing Knowledge",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/9520ab9b462b1087e0cdb73143793ae0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/b1bb75c378b106534eccc128f367be38",
+          "name": "ACH_EXCAMAUSOLEUM",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Excavated the Inner Sanctum",
+          "unlockedDisplayName": "Unearthing Veneration",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/45d8fc1ae959052960c53e0b8ed37fd6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/d268f3f55dfe27f6f411dc103c6bdb38",
+          "name": "ACH_FERMENTED",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Fermented",
+          "unlockedDisplayName": "Flesh Remade",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/741fa0ed30b81723eeeffa5fa73a2ebc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hushed all Envoys",
+          "lockedDisplayName": "Hush now...",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/6dcecac99915a45d6a737f3a40bbe01f",
+          "name": "ACH_FIDDLERS",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hushed all Envoys",
+          "unlockedDisplayName": "Hush now...",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/2c8ac580b0af042d6b97eb52335c9f52"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/3b1c424725dc6ef93c1a02397fdac3a8",
+          "name": "ACH_FIRST",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeated the First",
+          "unlockedDisplayName": "Renunciation",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/58e7914669ce069b8a211599fc8ec045"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/227b2a4be884da1166649d3ce013896a",
+          "name": "ACH_FONT",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Font",
+          "unlockedDisplayName": "Bloodlet",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/bc6058023518787db6aa85c7bac1179c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/e6169c3ce3639a0272188871c6db4e35",
+          "name": "ACH_FORGE",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fully repaired the Grand Artificer",
+          "unlockedDisplayName": "Whole Again",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/3bd8da5f9ba97c69e477f440cf9e09dc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Improved Ligaments Simulacrum",
+          "lockedDisplayName": "Improved Ligaments",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/b73702ea755ff1bf65d5cd256e84ea4f",
+          "name": "ACH_GRAB",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Improved Ligaments Simulacrum",
+          "unlockedDisplayName": "Improved Ligaments",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/02bf4651ca9ce5b3d235d7e2f91af1e4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Health fully upgraded",
+          "lockedDisplayName": "Vessel Refined",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/8b20d9bd8371b294faaae92baf50f1a7",
+          "name": "ACH_HPALL",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Health fully upgraded",
+          "unlockedDisplayName": "Vessel Refined",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/4fe26df7858354009cf74e0a11a7e31c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/01029a7d92b56afc70e17def2e84922d",
+          "name": "ACH_INDEXER",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Aboslute Indexer",
+          "unlockedDisplayName": "Knowledge Denied",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/08d49d4c3b85ad5f147ff212946fea9c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Found all Journals",
+          "lockedDisplayName": "Avid Reader",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/68f80e405cc969c16e89324023f82cfd",
+          "name": "ACH_JOURNALS",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Found all Journals",
+          "unlockedDisplayName": "Avid Reader",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/a1e21a99a0462fed67eb5e519f66b007"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/851cef224b730cfda197f1afda47f910",
+          "name": "ACH_LEARNED",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sealed Orb handed to the Cerebrum",
+          "unlockedDisplayName": "To Be Studied",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/32a46e301db1c4bde47f43227d385e1e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Listened to all Whispering Stones",
+          "lockedDisplayName": "Loremaster",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/a1d8dad51a394732e206e2c1cb16b9fc",
+          "name": "ACH_LORESTONES",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Listened to all Whispering Stones",
+          "unlockedDisplayName": "Loremaster",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/e6593886a21158784d1ef410b7082c64"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Explored the whole Map",
+          "lockedDisplayName": "Every Path Trodden",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/75e69b6a73a628ac455094e9e5c7d387",
+          "name": "ACH_MAP",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Explored the whole Map",
+          "unlockedDisplayName": "Every Path Trodden",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/e42c1566141b240c3b01524cc11314f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/308f2e1adafd8c2f3a00291f468f0ecb",
+          "name": "ACH_MIRROR",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Found the Mirrorways",
+          "unlockedDisplayName": "Nothing but a Memory",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/8c43072c27813a9397e81a175f2079d0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeated all types of Enemies",
+          "lockedDisplayName": "Indiscriminate Slayer",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/20624671dd69732f5485fa624afa5e49",
+          "name": "ACH_MONSTERS",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated all types of Enemies",
+          "unlockedDisplayName": "Indiscriminate Slayer",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/9840c99ff7d80078d54286ddd77fe147"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Found The Lost Soul",
+          "lockedDisplayName": "The Lost",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/2e9310683865c876ce68c45b90c97ef5",
+          "name": "ACH_MYSTERIOUSEGG",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Found The Lost Soul",
+          "unlockedDisplayName": "The Lost",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/3bad1b7b13570c62bbad79261ddd3bd8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Met everyone",
+          "lockedDisplayName": "Socialite",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/3ca4cfafff013871e82399a980f780ff",
+          "name": "ACH_NPCSTALKED",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Met everyone",
+          "unlockedDisplayName": "Socialite",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/0945b7371ced530c9c6268cea6e730d1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/b63d6c3749c1f5349805d6026f6e6365",
+          "name": "ACH_ORCUS",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Skychild",
+          "unlockedDisplayName": "Rest Now, Dear Child",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/19ded65d9929390b25d19c66dce89143"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Augmented Cortex Simulacrum",
+          "lockedDisplayName": "Augmented Cortex",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/7a5b92ebaec8beaef49e3e9166ad58a4",
+          "name": "ACH_POSS",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Augmented Cortex Simulacrum",
+          "unlockedDisplayName": "Augmented Cortex",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/788be8bf0b1e044444fa29c02e4632fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/5985ca33c4de3a490d91aaed28bcb386",
+          "name": "ACH_PRINCE",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Pustulant Prince",
+          "unlockedDisplayName": "An End to the Feast",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/51353b08d660522221fbf3f0cef87d8d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collected all Upgrades",
+          "lockedDisplayName": "Existence Perfected",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/d653a537ad09aaa7965de717c0e74ba9",
+          "name": "ACH_PUPGRADESALL",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all Upgrades",
+          "unlockedDisplayName": "Existence Perfected",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/c6e5326bac76d841679c89d30668d6d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/d1253331b1604e23edfbb8670d4611ac",
+          "name": "ACH_QACHRETIS",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed Achretis' Questline",
+          "unlockedDisplayName": "Offal Offerings",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/bceaf5a968803e2499caebe970a051ee"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/7714ff8e35648af37849f3503d1fe9f4",
+          "name": "ACH_QACHRETIS2",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Refused to help Achretis",
+          "unlockedDisplayName": "Stranger in a Strange Land",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/ad421c61f7a412dd958d85db6abf85c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/47d1e6eea4434957d6d42463cc472d38",
+          "name": "ACH_QCREW",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Lost Crewman's Questline",
+          "unlockedDisplayName": "Metal Tomb",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/8fa3335b20cf5dca8b5a8a0d4839e086"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/c7cef23f23019330f2d712b0ac537130",
+          "name": "ACH_QGOURMET",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Gilded Emporium's Questline",
+          "unlockedDisplayName": "Exponential Growth",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/8f5f8e6c2b39e0ac477ff625eea2bf84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/18149682e85c97568ca35671a4e836d0",
+          "name": "ACH_QOSE",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed Ose's Questline",
+          "unlockedDisplayName": "The Explorer",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/5ea1f1007cdf88f4f0a33048cf16eaaa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/905a3a0044beeb7e75bc45d076faf2e2",
+          "name": "ACH_QOSE2",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated Ose",
+          "unlockedDisplayName": "Dangerous Knowledge",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/a58076cef571df21c3368b02cc80da71"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/df986ddfef0e26cd1dbb89356e17155c",
+          "name": "ACH_QSTALK",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fed the Strange Stalks",
+          "unlockedDisplayName": "Lifegiver",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/5589da2d89d864b7bdcb9c64488db3d0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/6619b362137c19897cb55bc7aacb75f1",
+          "name": "ACH_QSTALK2",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroyed the Strange Stalks",
+          "unlockedDisplayName": "Lifetaker",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/6962dc189c9e1b85c67e22d0c88bf9f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/162b58c6082e58764e3682c1a9f69460",
+          "name": "ACH_QVIZIER",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Vizier's Questline",
+          "unlockedDisplayName": "Reflections of the Past",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/36ca8ac2e24be4525a38aef2d3d77471"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/0d2efa49d28a9133f41bba6b9a50d0b2",
+          "name": "ACH_QVIZIER2",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Brought the Astronomer's Helmet to the Vizier",
+          "unlockedDisplayName": "Oh, Sister",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/366e77a1a81b16b558325433f64c36ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/b3e7c5e3078843e8b103c9388f64adca",
+          "name": "ACH_QVIZIER3",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Retrieved the Endless Kaleidoscope for the Vizier",
+          "unlockedDisplayName": "Infinite Detail",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/009642c3354d7dbd9415a8af35b68e6f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/003314c8450f4bcce9392d6f09e2648b",
+          "name": "ACH_QVIZIER4",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Gave the Manipulated Orb to the Cerebrum",
+          "unlockedDisplayName": "Tricked",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/fa1c85fd1c9d6452a5cefd27783e212c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Visited all Regions",
+          "lockedDisplayName": "Transient",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/6bad049016af8cef03634c4a622708c6",
+          "name": "ACH_REGIONS",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visited all Regions",
+          "unlockedDisplayName": "Transient",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/9624a8c5f654032de61fb793f36dd15e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collected all Relics",
+          "lockedDisplayName": "Power Unleashed",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/7eef88d7133a1e213d22ce527b10c5cb",
+          "name": "ACH_RELICSACTIVE",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all Relics",
+          "unlockedDisplayName": "Power Unleashed",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/6950bc4646540bf33500ff6c1213239e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collected all Souls and Relics",
+          "lockedDisplayName": "Collector",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/f3d95374064bb7bc8c7a4558e043d06b",
+          "name": "ACH_RELICSALL",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all Souls and Relics",
+          "unlockedDisplayName": "Collector",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/73afee13d98f4b5c5cc8b10cf32c5d9e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collected all Souls",
+          "lockedDisplayName": "Wayward Souls",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/8520ad993d8ed94421c5f04d752c4f92",
+          "name": "ACH_RELICSPASSIVE",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all Souls",
+          "unlockedDisplayName": "Wayward Souls",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/08461326f3658c768c1cbd954dcea6db"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/dac84098881528db03631b56c551c694",
+          "name": "ACH_REP",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Found the Repository of the Unknown",
+          "unlockedDisplayName": "The Network of Worlds",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/2db73d1091467104434f657d3f9b89f2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Awakened all Healing Salt",
+          "lockedDisplayName": "Blessed by Namun",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/1a7c75617e406fdfc113d492c367eec6",
+          "name": "ACH_SALT",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Awakened all Healing Salt",
+          "unlockedDisplayName": "Blessed by Namun",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/25c0e8f60bc67be8ed50fbd652d92fe3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/7e1fa5b31677925790ddcadb457c4cf4",
+          "name": "ACH_SAVETELE",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Excavated the Voidal Energies",
+          "unlockedDisplayName": "Unearthing Reflections",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/cab1cbc6e449b8d1bc81a2fa360c7816"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Found all Secrets",
+          "lockedDisplayName": "Voidsight",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/19664f91233291eb1a4dcf7a6fc56a09",
+          "name": "ACH_SECRETS",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Found all Secrets",
+          "unlockedDisplayName": "Voidsight",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/0fbc974867944d3f23165313fad497a7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collected all Simulacra",
+          "lockedDisplayName": "Avatar",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/d77a9a16fa29c0350e6bcefe13361b8f",
+          "name": "ACH_SIMULACRUMALL",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all Simulacra",
+          "unlockedDisplayName": "Avatar",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/3f00c16ac0f3512d1be796186eaf273d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Adaptation Simulacrum",
+          "lockedDisplayName": "Adaptation",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/c9d529449ea70e7e54a3e64e1bd6c3b7",
+          "name": "ACH_SLIDE",
+          "rarity": {
+            "percent": 75
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Adaptation Simulacrum",
+          "unlockedDisplayName": "Adaptation",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/372c39c12baf6f965d04d08320e12bd4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Unstable Nuclei Simulacrum",
+          "lockedDisplayName": "Unstable Nuclei",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/523b2643216a64beb5f426aed748d289",
+          "name": "ACH_SLITHER",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Unstable Nuclei Simulacrum",
+          "unlockedDisplayName": "Unstable Nuclei",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/ef2329f55424ba9d2a189c02bbaaee2e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Found all Void Gates",
+          "lockedDisplayName": "The Gates",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/45dba66d4f209b5a4ae5cc249ba89bb1",
+          "name": "ACH_TELEPORTERS",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Found all Void Gates",
+          "unlockedDisplayName": "The Gates",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/b8c1e4f38b8109b173df8f01bb1b5386"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Entozoon Sac Simulacrum",
+          "lockedDisplayName": "Entozoon Sac",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/5643b08805dd3287ff02450f17ea8fb5",
+          "name": "ACH_TENDRIL",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Entozoon Sac Simulacrum",
+          "unlockedDisplayName": "Entozoon Sac",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/fe6812e72f66e70b8bfad1e6fd324de3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/be35a4d99cf6645fc12b4549db117b87",
+          "name": "ACH_UUT",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Uut the Screamer",
+          "unlockedDisplayName": "Sermon Interrupted",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/fc5fe49c7d256cffda4606810e39aa48"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/6d0de650494f39e9ed8f19e1a9d8754b",
+          "name": "ACH_VOI",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visited the Void",
+          "unlockedDisplayName": "The Void",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/6ae2f864cc3107e26bf9ba5944b5608c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlocked the Void Gates",
+          "lockedDisplayName": "The Key",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/f62fe2d0dea38e055defc4195a4d2ec4",
+          "name": "ACH_VOIDANCHOR",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked the Void Gates",
+          "unlockedDisplayName": "The Key",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/28221703c0f82b80bab4e54b488965f0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Phased Flesh Simulacrum",
+          "lockedDisplayName": "Phased Flesh",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/dc0a1aaafae12710884519b3cf41ea72",
+          "name": "ACH_VOIDSTEP",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Phased Flesh Simulacrum",
+          "unlockedDisplayName": "Phased Flesh",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/0bbfc5011d7cbd00b798130c1cef019d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/623abb5205cbeeb1e5e000b5d08033c6",
+          "name": "ACH_WEEPER",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated the Weeper",
+          "unlockedDisplayName": "The Last Vigil",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/3658ac7a11d865c447bb9c14eb8d706f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed the Spurs Simulacrum",
+          "lockedDisplayName": "Spurs",
+          "lockedIconId": "ACH_TEMPLATE_192x192_LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/edfb7978708e83dc0c374929c88b6098",
+          "name": "ACH_WJUMP",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed the Spurs Simulacrum",
+          "unlockedDisplayName": "Spurs",
+          "unlockedIconId": "ACH_TEMPLATE_192x192_UNLOCKED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/ae3f962fab4d42eba2dbefa4a1e76ff6/1c6e13038e00432ba0a3c11bb85d1d5f/icons/cd2d1c93abbdc235303bb17e2a292d68"
+        }
+      }
+    ],
+    "namespace": "1c6e13038e00432ba0a3c11bb85d1d5f",
+    "platinum_rarity": {
+      "percent": 0.5
+    },
+    "total_achievements": 69,
+    "total_product_xp": 1000
+  },
+  "app_name": "270094e9e9da4cdcadbeef8d59e9e444",
+  "app_title": "Voidwrought",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "270094e9e9da4cdcadbeef8d59e9e444",
+      "asset_id": "270094e9e9da4cdcadbeef8d59e9e444",
+      "build_version": "Win.1.1.33",
+      "catalog_item_id": "62db4b4dc8024f109a3719061bc5f43d",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "f6798a2329b743f9ac7b53bd649791d3",
+        "update_type": "PATCH"
+      },
+      "namespace": "1c6e13038e00432ba0a3c11bb85d1d5f",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567VU6woMMyXlTItvZ0BPguMTn1",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-12-19T13:09:08.583Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "VoidwroughtFq9Qv"
+      }
+    },
+    "description": "Voidwrought is a 2D action-platformer set in a hand-drawn world of cosmic horrors. Explore the thawing ruins of the First Civilisation and strike down the gods that dwell there. Grow your powers, uncover ancient Artifacts, and expand your shrine amid the wreckage.",
+    "developer": "Kwalee",
+    "developerId": "o-suxccu7jpseb6b4tfez6bmh3w3fv43",
+    "endOfSupport": false,
+    "entitlementName": "62db4b4dc8024f109a3719061bc5f43d",
+    "entitlementType": "EXECUTABLE",
+    "id": "62db4b4dc8024f109a3719061bc5f43d",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Voidwrought Offer",
+        "height": 1440,
+        "md5": "b3a7a9d642b6d175591b58387edf8dc5",
+        "size": 555509,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-06-05T12:52:21.469Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/ae3f962fab4d42eba2dbefa4a1e76ff6/voidwrought-1ab92.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Voidwrought Offer",
+        "height": 1600,
+        "md5": "81bc8bd8393a9e0a95ab9222310f1989",
+        "size": 2358043,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-06-05T12:52:22.414Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/ae3f962fab4d42eba2dbefa4a1e76ff6/voidwrought-4391z.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-07-06T10:18:58.421Z",
+    "mainGameItemList": [],
+    "namespace": "1c6e13038e00432ba0a3c11bb85d1d5f",
+    "releaseInfo": [
+      {
+        "appId": "270094e9e9da4cdcadbeef8d59e9e444",
+        "id": "ac64d1d4cbbd4722837a2fa3f967bde4",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Voidwrought",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "d79e21ae11b84224ac4fd4ad4b5f1690"
+    },
+    "rev": 1
+  }
+}

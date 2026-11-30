@@ -1,0 +1,1378 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "33n147j",
+        "isBase": true,
+        "totalAchievements": 49,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Got All Achievements",
+          "lockedDisplayName": "Diamond Record",
+          "lockedIconId": "512_49g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/30c3513d681592402af1f59e8002c431",
+          "name": "ACH_ALL_ACHIEVEMENTS",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Got All Achievements",
+          "unlockedDisplayName": "Diamond Record",
+          "unlockedIconId": "512_49.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/a009c167fc0c05e17299c8b13716d23c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Read all entries in the Appendix Museum",
+          "lockedDisplayName": "Historian",
+          "lockedIconId": "512_30g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/4c405093a7b9317e62ebf671b02b6e33",
+          "name": "ACH_APPENDIX",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Read all entries in the Appendix Museum",
+          "unlockedDisplayName": "Historian",
+          "unlockedIconId": "512_30.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/ca7828d3169fdeb87ab5b06a8e2e6276"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Met Laplace in the Forgotten Technology Graveyard",
+          "lockedDisplayName": "Become Very Large",
+          "lockedIconId": "512_24g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/6482f0d51040c2cf8c25d4a8e1fa998d",
+          "name": "ACH_BECOME_LARGE",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Met Laplace in the Forgotten Technology Graveyard",
+          "unlockedDisplayName": "Become Very Large",
+          "unlockedIconId": "512_24.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/fb6a39b5c1cf9c26aa31aaa3b57a071c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Drank the Smallening Juice",
+          "lockedDisplayName": "Become Very Small",
+          "lockedIconId": "512_23g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/6e8f691f6f05996e4c4c68b526b84272",
+          "name": "ACH_BECOME_SMALL",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drank the Smallening Juice",
+          "unlockedDisplayName": "Become Very Small",
+          "unlockedIconId": "512_23.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/e23c80ce29ad7c1705a446ce609e8924"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Bought a Carpet",
+          "lockedDisplayName": "Carpet",
+          "lockedIconId": "512_6g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/376db014fe4f7d58e90d886f699c0bd3",
+          "name": "ACH_CARPET",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Bought a Carpet",
+          "unlockedDisplayName": "Carpet",
+          "unlockedIconId": "512_6.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/5b3fb093419df14ea03f081b1cb3e290"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Followed the path of the Hacker",
+          "lockedDisplayName": "Hacker",
+          "lockedIconId": "512_3g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/9f947a8a4e3cb5c5852266e92e355475",
+          "name": "ACH_CHOSE_HACKER",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Followed the path of the Hacker",
+          "unlockedDisplayName": "Hacker",
+          "unlockedIconId": "512_3.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/7fe11f8b23362fc34b423d14c63b332d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Followed the path of the Juggernaut",
+          "lockedDisplayName": "Juggernaut",
+          "lockedIconId": "512_1g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/8f478326782814a4c116fda6eacd897c",
+          "name": "ACH_CHOSE_JUGGERNAUT",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Followed the path of the Juggernaut",
+          "unlockedDisplayName": "Juggernaut",
+          "unlockedIconId": "512_1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/06ea22cba610d3a9c5acc249f7a81ee3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Followed the path of the Samurai",
+          "lockedDisplayName": "Samurai",
+          "lockedIconId": "512_2g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/bec95241b65c093102d8f437b6465907",
+          "name": "ACH_CHOSE_SAMURAI",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Followed the path of the Samurai",
+          "unlockedDisplayName": "Samurai",
+          "unlockedIconId": "512_2.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/ac7a2ea4648407097e143b646e6a44c3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Followed the path of the Sequencer",
+          "lockedDisplayName": "Sequencer",
+          "lockedIconId": "512_4g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/a8a02f970700c53a3f6266793078e576",
+          "name": "ACH_CHOSE_SEQUENCER",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Followed the path of the Sequencer",
+          "unlockedDisplayName": "Sequencer",
+          "unlockedIconId": "512_4.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/4ab7a020bc128a973ae0950ca83bfd3a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Successfully performed for the Clericopters at the Basilica Main Hall",
+          "lockedDisplayName": "Dissolution",
+          "lockedIconId": "512_27g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/f61bd1d221c36577c3ec76688074f3f8",
+          "name": "ACH_CONCERT_BASILICA",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Successfully performed for the Clericopters at the Basilica Main Hall",
+          "unlockedDisplayName": "Dissolution",
+          "unlockedIconId": "512_27.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/2dac48a98af5f6c16abf46f8933d8d61"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play the Final Concert at the Dome Avenue",
+          "lockedDisplayName": "Hollow Eden",
+          "lockedIconId": "512_31g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/8d92a5393b336f910bd7806fe7dbf708",
+          "name": "ACH_CONCERT_DOME",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play the Final Concert at the Dome Avenue",
+          "unlockedDisplayName": "Hollow Eden",
+          "unlockedIconId": "512_31.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/6a9a623bd3cf42274be69edd6b781763"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed the Concert at the Scrapyard",
+          "lockedDisplayName": "O Mei Seiren",
+          "lockedIconId": "512_10g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/013ff88b243b8a4c36606696b35845b2",
+          "name": "ACH_CONCERT_SCRAPYARD",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the Concert at the Scrapyard",
+          "unlockedDisplayName": "O Mei Seiren",
+          "unlockedIconId": "512_10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/69c00ab8d8a0786e1fa9fe88c81b1701"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Successfully powered the Train with the power of music",
+          "lockedDisplayName": "Neural Divergence",
+          "lockedIconId": "512_13g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/0326e6fd6812860780feb0947fcbf2ce",
+          "name": "ACH_CONCERT_SUBWAY",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Successfully powered the Train with the power of music",
+          "unlockedDisplayName": "Neural Divergence",
+          "unlockedIconId": "512_13.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/134064165200b44275f42601fd219c5a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Performed a Concert in Soundwave City",
+          "lockedDisplayName": "Desert of the Abyss",
+          "lockedIconId": "512_20g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/9bbb539ef455dfca6b43f9238aed8355",
+          "name": "ACH_CONCERT_SWC",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Performed a Concert in Soundwave City",
+          "unlockedDisplayName": "Desert of the Abyss",
+          "unlockedIconId": "512_20.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/cba9b492c063165c781cec475bc49df2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeated The Satellite Epimetheus",
+          "lockedDisplayName": "Epimetheus",
+          "lockedIconId": "512_21g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/297ff7d1ad1bd752f27d7d103097caba",
+          "name": "ACH_DEFEAT_EPIMETHEUS",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated The Satellite Epimetheus",
+          "unlockedDisplayName": "Epimetheus",
+          "unlockedIconId": "512_21.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/320e67bb76e069e2c9a389d7c6bb3d9f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Broke Lilibug's heart",
+          "lockedDisplayName": "One Last Kiss",
+          "lockedIconId": "512_22g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/3b3bb4ec443766765048b849c659b1e6",
+          "name": "ACH_DEFEAT_FENRIR",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Broke Lilibug's heart",
+          "unlockedDisplayName": "One Last Kiss",
+          "unlockedIconId": "512_22.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/ce78aad8a1c21249a11c69293cba1da8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeated Pan & Daphnis in Doppelganger Breeding Grounds",
+          "lockedDisplayName": "Pan & Daphnis",
+          "lockedIconId": "512_28g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/95ed56d0483303540335036da1ab353f",
+          "name": "ACH_DEFEAT_PANDAPHNIS",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated Pan & Daphnis in Doppelganger Breeding Grounds",
+          "unlockedDisplayName": "Pan & Daphnis",
+          "unlockedIconId": "512_28.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/aa0bd16eb2440bbbba6f43c1be9336ad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Defeated The Pope of the Basilica of the Hymn",
+          "lockedDisplayName": "Polydeuces",
+          "lockedIconId": "512_26g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/6010e64be291ce5271f1a08fc2abec7c",
+          "name": "ACH_DEFEAT_POLYDEUCES",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated The Pope of the Basilica of the Hymn",
+          "unlockedDisplayName": "Polydeuces",
+          "unlockedIconId": "512_26.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/5f76bad74b076df3c69d968f572e1b3a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeated Sargon and Shedu",
+          "lockedDisplayName": "Shargon and Shedu",
+          "lockedIconId": "512_25g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/a18b3914e8ab713d8b0b91903c31f74b",
+          "name": "ACH_DEFEAT_SHEDU",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated Sargon and Shedu",
+          "unlockedDisplayName": "Shargon and Shedu",
+          "unlockedIconId": "512_25.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/07c4890547acd63785c2123e9d33321a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeated The Satellite Telesto",
+          "lockedDisplayName": "Telesto",
+          "lockedIconId": "512_9g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/7bd4e55a30cf23a223eea698901eafe0",
+          "name": "ACH_DEFEAT_TELESTO",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated The Satellite Telesto",
+          "unlockedDisplayName": "Telesto",
+          "unlockedIconId": "512_9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/2eaa761a93a8af108782b16c922cc5fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeated The Satellite Tethys in the Sewers Zone",
+          "lockedDisplayName": "Tethys The Sunken Siren",
+          "lockedIconId": "512_11g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/919cf4cfd12d2e509c6e99825789ce65",
+          "name": "ACH_DEFEAT_TETHYS",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated The Satellite Tethys in the Sewers Zone",
+          "unlockedDisplayName": "Tethys The Sunken Siren",
+          "unlockedIconId": "512_11.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/28f00d88fe8468d608a01c664ec54513"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Got the Dissonance Ending",
+          "lockedDisplayName": "Dissonance Ending",
+          "lockedIconId": "512_47g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/85298e2c85b5ca207af9ad957b2c4466",
+          "name": "ACH_DISSONANCE",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got the Dissonance Ending",
+          "unlockedDisplayName": "Dissonance Ending",
+          "unlockedIconId": "512_47.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/00d006dfe3655273f3dab718b67f03ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Got the second Dissonance Ending",
+          "lockedDisplayName": "Dissonance Ending D-2",
+          "lockedIconId": "512_48g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/7a90b481f5536e719b70a97a3ad24885",
+          "name": "ACH_DISSONANCE_D_2",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got the second Dissonance Ending",
+          "unlockedDisplayName": "Dissonance Ending D-2",
+          "unlockedIconId": "512_48.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/c3ba16f47ae86f715a9b04a82a829502"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Got your own 'Dog'",
+          "lockedDisplayName": "Dog",
+          "lockedIconId": "512_7g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/e104da2c21355cbcb574481749f2d1c8",
+          "name": "ACH_DOG",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got your own 'Dog'",
+          "unlockedDisplayName": "Dog",
+          "unlockedIconId": "512_7.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/fb1545facec92c7e2ed47be37dc5244f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escaped Prison",
+          "lockedDisplayName": "The Chain",
+          "lockedIconId": "512_5g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/59f72c05fdb05c9f4a7901134ee7d2d1",
+          "name": "ACH_ESCAPED_PRISON",
+          "rarity": {
+            "percent": 36
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escaped Prison",
+          "unlockedDisplayName": "The Chain",
+          "unlockedIconId": "512_5.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/6b040c1398245ebb8b9a88098ff25a23"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Romanced Felix",
+          "lockedDisplayName": "Felix Ending",
+          "lockedIconId": "512_40g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/45938c91ce824d065a9f51e84a2f9be3",
+          "name": "ACH_FELIX",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Romanced Felix",
+          "unlockedDisplayName": "Felix Ending",
+          "unlockedIconId": "512_40.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/79bcf4309a6918620f3941551b52dfcc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Solve the Riddle at Hanged Gardens",
+          "lockedDisplayName": "Free the Alpaca",
+          "lockedIconId": "512_29g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/bcce986a9311b5c66f79e0e075ea82a4",
+          "name": "ACH_FREE_ALPACA",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Solve the Riddle at Hanged Gardens",
+          "unlockedDisplayName": "Free the Alpaca",
+          "unlockedIconId": "512_29.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/30dceac78ea4fb5567a2ef1e03ba06b6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend more than 2000 Macross during a single playthrough",
+          "lockedDisplayName": "Jetsetter",
+          "lockedIconId": "512_41g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/ceca3f30ca0073315a99d7e2ecc63d85",
+          "name": "ACH_ICBOT",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend more than 2000 Macross during a single playthrough",
+          "unlockedDisplayName": "Jetsetter",
+          "unlockedIconId": "512_41.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/0334b2cee09261900f6c29e5385d9b24"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "512_44g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/526d8cd7e42e96b4cf637dda90a29b20",
+          "name": "ACH_JESTERGIRL",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Learned about the Church of the Hum's divisions",
+          "unlockedDisplayName": "Lorekeeper",
+          "unlockedIconId": "512_44.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/0da48bc6fd8806a435c2514ae223b8e4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Jump 1000 Times",
+          "lockedDisplayName": "High High High",
+          "lockedIconId": "512_35g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/f471d8123c7687f25ef26cd8de567654",
+          "name": "ACH_JUMP",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Jump 1000 Times",
+          "unlockedDisplayName": "High High High",
+          "unlockedIconId": "512_35.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/2863eccec9bf3c83b58dd9b3074b059b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Unlocked the voices of the citizens of Soundwave City",
+          "lockedDisplayName": "Breaking the Silence",
+          "lockedIconId": "512_14g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/e39c0c4c666db7fd07afe3a150d265e8",
+          "name": "ACH_KEYLOCKER_1",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlocked the voices of the citizens of Soundwave City",
+          "unlockedDisplayName": "Breaking the Silence",
+          "unlockedIconId": "512_14.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/d54db350457d63be70190feaa519997d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Kidnapped by a mysterious man on a flying Shedu",
+          "lockedDisplayName": "The Flying Shedu",
+          "lockedIconId": "512_8g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/98eaaf4e7795074b391621956b06091e",
+          "name": "ACH_KIDNAPPED",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kidnapped by a mysterious man on a flying Shedu",
+          "unlockedDisplayName": "The Flying Shedu",
+          "unlockedIconId": "512_8.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/a43e12fcd684365388c89da7f37b1a91"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach Character Level 100",
+          "lockedDisplayName": "Class Mobility",
+          "lockedIconId": "512_34g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/c25443e57180320e76cc9a5dc38a9678",
+          "name": "ACH_MAX_LVL",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Character Level 100",
+          "unlockedDisplayName": "Class Mobility",
+          "unlockedIconId": "512_34.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/78c0b1bd82f2740663ec5f28b9d5735d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "512_38g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/aeae1e74b1965b8ae8d4dec7f7a87be2",
+          "name": "ACH_NAHILLYS",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Sided with Nahillys in the Cyberwalker Hideout",
+          "unlockedDisplayName": "Choices",
+          "unlockedIconId": "512_38.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/01ac93571248df8ca1619bec243a5b7e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "512_37g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/99355877a01884d2ff5e9f04ca645922",
+          "name": "ACH_PATRICIA",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfilled your bargain with Mimas",
+          "unlockedDisplayName": "Bargain",
+          "unlockedIconId": "512_37.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/89ad379bf98bc453d45812cfc17bd7ed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 350 Total Perfect Blocks",
+          "lockedDisplayName": "Parry God",
+          "lockedIconId": "512_33g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/213dba85fc6c769352fd3441a8397c04",
+          "name": "ACH_PERFECT_BLOCKS",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get 350 Total Perfect Blocks",
+          "unlockedDisplayName": "Parry God",
+          "unlockedIconId": "512_33.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/40872fc19b90f43bef5f4b8469906bed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get 500 Perfect Hits",
+          "lockedDisplayName": "Perfectionist",
+          "lockedIconId": "512_32g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/889de24357a393174898a291c6b9f5d2",
+          "name": "ACH_PERFECT_HITS",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get 500 Perfect Hits",
+          "unlockedDisplayName": "Perfectionist",
+          "unlockedIconId": "512_32.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/4ec7f600697afed82bb573ddae9ebe46"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Romanced The Prince",
+          "lockedDisplayName": "Prince Ending",
+          "lockedIconId": "512_43g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/28264e5aa13b54e4ffe81c3af49d240f",
+          "name": "ACH_PRINCE",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Romanced The Prince",
+          "unlockedDisplayName": "Prince Ending",
+          "unlockedIconId": "512_43.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/2b0382945301d692f6e1041ec3359586"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Got the Resonance Ending",
+          "lockedDisplayName": "Resonance Ending",
+          "lockedIconId": "512_45g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/a78be315c74067c566739cfdaa153264",
+          "name": "ACH_RESONANCE",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got the Resonance Ending",
+          "unlockedDisplayName": "Resonance Ending",
+          "unlockedIconId": "512_45.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/0861cbd416b73703f6e3698c1d4308b6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Got the second Resonance Ending",
+          "lockedDisplayName": "Resonance Ending R-2",
+          "lockedIconId": "512_46g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/0440ec78fc4de0a4292ccb672f0c1383",
+          "name": "ACH_RESONANCE_R_2",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Got the second Resonance Ending",
+          "unlockedDisplayName": "Resonance Ending R-2",
+          "unlockedIconId": "512_46.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/8b5a7fc55fc9f9767828fdf2274c6744"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "512_511.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/01eaf3cd9880486fae3b648acf2b9dac",
+          "name": "ACH_SARGON",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Uncovered the secrets of the Terminators",
+          "unlockedDisplayName": "Time Leap",
+          "unlockedIconId": "512_51.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/b3abe05525a9ce91c48206821575ac5d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Romanced Senpai",
+          "lockedDisplayName": "Senpai Ending",
+          "lockedIconId": "512_36g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/957cca52620e2e5470623a0bf6ead8b6",
+          "name": "ACH_SENPAI",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Romanced Senpai",
+          "unlockedDisplayName": "Senpai Ending",
+          "unlockedIconId": "512_36.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/a552e899af76ebb079944c4c1b9697f8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Romanced Simon",
+          "lockedDisplayName": "Simon Ending",
+          "lockedIconId": "512_39g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/9548066f713aee809d160539daf04a86",
+          "name": "ACH_SIMON",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Romanced Simon",
+          "unlockedDisplayName": "Simon Ending",
+          "unlockedIconId": "512_39.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/2b7ac9a68229991c91aa90c581d278a1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Spared Mimas The Third Eye",
+          "lockedDisplayName": "Mimas The Third Eye",
+          "lockedIconId": "512_12g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/27212778b562dfc3d9dd2c938f769c52",
+          "name": "ACH_SPARE_MIMAS",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spared Mimas The Third Eye",
+          "unlockedDisplayName": "Mimas The Third Eye",
+          "unlockedIconId": "512_12.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/1b1005b8a7d01d9555231d5e5d3b9c07"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Fought the new Shogun atop The Apartments",
+          "lockedDisplayName": "Throne of Blood",
+          "lockedIconId": "512_19g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/300346c8498b885bce916392f2884601",
+          "name": "ACH_SWC_APARTMENTS",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fought the new Shogun atop The Apartments",
+          "unlockedDisplayName": "Throne of Blood",
+          "unlockedIconId": "512_19.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/a73c9094271b2bcaf76ea69f2fef550a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Hijacked the Chapel Broadcast",
+          "lockedDisplayName": "Mass Broadcast",
+          "lockedIconId": "512_16g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/c787ca803ddd703a3ac3e16d0f70a0bd",
+          "name": "ACH_SWC_CHAPEL",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hijacked the Chapel Broadcast",
+          "unlockedDisplayName": "Mass Broadcast",
+          "unlockedIconId": "512_16.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/dc344fcefb1fa8644a8c49b206758acc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Completed Piranha's exercise program in the Gym",
+          "lockedDisplayName": "Pumping Iron",
+          "lockedIconId": "512_18g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/e37709fa614c5259bb3938e5165b0eb5",
+          "name": "ACH_SWC_GYM",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed Piranha's exercise program in the Gym",
+          "unlockedDisplayName": "Pumping Iron",
+          "unlockedIconId": "512_18.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/3fe7d1eb208243f37c13db53d6c2c1c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Discovered Simon's secret in The Network Hideout",
+          "lockedDisplayName": "The Administrator",
+          "lockedIconId": "512_17g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/f7e131aa792220e9cd2a0c6be65a82d9",
+          "name": "ACH_SWC_HIDEOUT",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discovered Simon's secret in The Network Hideout",
+          "unlockedDisplayName": "The Administrator",
+          "unlockedIconId": "512_17.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/c37b6b99c7695dd4e62552871c6e66c7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Saved Rocket from the Robot Fight Club",
+          "lockedDisplayName": "Battle Bots",
+          "lockedIconId": "512_15g.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/637a82c64083a55fe7970c8eb42c9ab0",
+          "name": "ACH_SWC_WORKSHOP",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Saved Rocket from the Robot Fight Club",
+          "unlockedDisplayName": "Battle Bots",
+          "unlockedIconId": "512_15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/186103570e674b0f9b60a1003ec09d07/1c0e80ffead94d1f911254d457ebb48b/icons/593f34a9b243aa9c42ac25b7385c98aa"
+        }
+      }
+    ],
+    "namespace": "1c0e80ffead94d1f911254d457ebb48b",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 49,
+    "total_product_xp": 1000
+  },
+  "app_name": "f976812fbda048fab62b072c44ff2521",
+  "app_title": "Keylocker | Turn Based Cyberpunk Action",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "f976812fbda048fab62b072c44ff2521",
+      "asset_id": "f976812fbda048fab62b072c44ff2521",
+      "build_version": "v1.2.2_eos",
+      "catalog_item_id": "0b484ff8e0864b7d89f7ad7c370baab0",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "f3600ee4abb54e928290cea179ba39a9",
+        "update_type": "PATCH"
+      },
+      "namespace": "1c0e80ffead94d1f911254d457ebb48b",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-08-18T20:35:13.376Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "Keylocker7nbW2"
+      }
+    },
+    "description": "Keylocker | Turn Based Cyberpunk Action",
+    "developer": "Serenity Forge",
+    "developerId": "o-256f2bc2a35049a39ceae0f57d01bb",
+    "endOfSupport": false,
+    "entitlementName": "0b484ff8e0864b7d89f7ad7c370baab0",
+    "entitlementType": "EXECUTABLE",
+    "id": "0b484ff8e0864b7d89f7ad7c370baab0",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Keylocker Offer",
+        "height": 1440,
+        "md5": "ebdcc3367c267fa2a03d537d512b2dfb",
+        "size": 1908261,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-08-19T21:16:33.553Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/186103570e674b0f9b60a1003ec09d07/keylocker-x74v0.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Keylocker Offer",
+        "height": 1600,
+        "md5": "8d8916dbd3f17b14332411c0cd88594f",
+        "size": 3182358,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-08-19T20:34:14.818Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/186103570e674b0f9b60a1003ec09d07/keylocker-18imd.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-07-31T15:00:08.885Z",
+    "mainGameItemList": [],
+    "namespace": "1c0e80ffead94d1f911254d457ebb48b",
+    "releaseInfo": [
+      {
+        "appId": "f976812fbda048fab62b072c44ff2521",
+        "id": "0e3357302fa2424481ff1ad66ff94138",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Keylocker | Turn Based Cyberpunk Action",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

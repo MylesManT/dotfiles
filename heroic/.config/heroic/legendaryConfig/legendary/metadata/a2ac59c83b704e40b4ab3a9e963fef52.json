@@ -1,0 +1,1947 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "2dd9i1b",
+        "isBase": true,
+        "totalAchievements": 45,
+        "totalXP": 1000
+      },
+      {
+        "achievementSetId": "coi78n0",
+        "isBase": false,
+        "totalAchievements": 12,
+        "totalXP": 500
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Unlock every other achievement.",
+          "lockedDisplayName": "Overlord",
+          "lockedIconId": "Overlord.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/bd82a39ba175a74a2b98f3061cb52bcd",
+          "name": "ACHIEVE_01",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every other achievement.",
+          "unlockedDisplayName": "Overlord",
+          "unlockedIconId": "Overlord.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/bd82a39ba175a74a2b98f3061cb52bcd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the map.",
+          "lockedDisplayName": "Cartographer",
+          "lockedIconId": "CartographerLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/b2016662e2f486716113a4226482b784",
+          "name": "ACHIEVE_02",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the map.",
+          "unlockedDisplayName": "Cartographer",
+          "unlockedIconId": "Cartographer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/ef16cfbb3d50ed7ca8184ea1add3d462"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the item list.",
+          "lockedDisplayName": "Item Collector",
+          "lockedIconId": "ItemCollectorLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/f42d8f1685ca53d85870dd5e25d9a4bd",
+          "name": "ACHIEVE_03",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the item list.",
+          "unlockedDisplayName": "Item Collector",
+          "unlockedIconId": "ItemCollector.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/361f39427ad00748958ff1433e798a9f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorbed every single shard.",
+          "lockedDisplayName": "Shardmaster",
+          "lockedIconId": "ShardmasterLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/56f8ffcb0a271b30294f08847043257b",
+          "name": "ACHIEVE_04",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorbed every single shard.",
+          "unlockedDisplayName": "Shardmaster",
+          "unlockedIconId": "Shardmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/2f3c16d0ff8273a3266f9963f1c86358"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the demon list.",
+          "lockedDisplayName": "Demonologist",
+          "lockedIconId": "DemonologistLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/aca14ee85ec64295530ef080e94539c2",
+          "name": "ACHIEVE_05",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the demon list.",
+          "unlockedDisplayName": "Demonologist",
+          "unlockedIconId": "Demonologist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/3f62fe91822cda022076b0d3d8e550f7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Jump kick 10 times without touching the ground.",
+          "lockedDisplayName": "Kickstopper",
+          "lockedIconId": "KickstopperLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/c596fcdc5f73708aa8bb32beeb65b83b",
+          "name": "ACHIEVE_06",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Jump kick 10 times without touching the ground.",
+          "unlockedDisplayName": "Kickstopper",
+          "unlockedIconId": "Kickstopper.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/3ea410971528e6e027d871357921c178"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Bounce a certain chair repeatedly.",
+          "lockedDisplayName": "D\u00e9j\u00e0 vu",
+          "lockedIconId": "DejaVu.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/2091a4b87c956d7b06663c60706f0cdd",
+          "name": "ACHIEVE_07",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Bounce a certain chair repeatedly.",
+          "unlockedDisplayName": "D\u00e9j\u00e0 vu",
+          "unlockedIconId": "DejaVu.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/2091a4b87c956d7b06663c60706f0cdd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Travel 42.195 kilometers.",
+          "lockedDisplayName": "Marathon",
+          "lockedIconId": "MarathonLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/38c0a12305efc47edec3da30bb020df7",
+          "name": "ACHIEVE_08",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Travel 42.195 kilometers.",
+          "unlockedDisplayName": "Marathon",
+          "unlockedIconId": "Marathon.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/0931a826b015e12c1922602fb8d75355"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Backstep, backstep, backstep. A lot.",
+          "lockedDisplayName": "Moonwalker",
+          "lockedIconId": "MoonwalkerLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/d67e69b1dbd93b16be679fdb75273abc",
+          "name": "ACHIEVE_09",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Backstep, backstep, backstep. A lot.",
+          "unlockedDisplayName": "Moonwalker",
+          "unlockedIconId": "Moonwalker.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/80ad0738aef40210abaf1864b7e390f5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Amass a fortune of at least 500,000 G.",
+          "lockedDisplayName": "Gilded Youth",
+          "lockedIconId": "GildedYouthLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/77a27ded1759b5077fc89bf6edc34cb4",
+          "name": "ACHIEVE_10",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Amass a fortune of at least 500,000 G.",
+          "unlockedDisplayName": "Gilded Youth",
+          "unlockedIconId": "GildedYouth.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/97fee6e43707c5dd359d69de45476c9a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn at least  100,000G in total item sales.",
+          "lockedDisplayName": "True Haggler",
+          "lockedIconId": "TrueHagglerLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/1c6f4746fca4b162a729a264b4029c6a",
+          "name": "ACHIEVE_11",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn at least  100,000G in total item sales.",
+          "unlockedDisplayName": "True Haggler",
+          "unlockedIconId": "TrueHaggler.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/2bda5332501c608b466d729517eb7394"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Consume 20 different recipes.",
+          "lockedDisplayName": "Dare to Devour",
+          "lockedIconId": "DareDevourLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/fff042f963008830f7cd716efbc5f376",
+          "name": "ACHIEVE_13",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Consume 20 different recipes.",
+          "unlockedDisplayName": "Dare to Devour",
+          "unlockedIconId": "DareDevour.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/607d304ca9fc7ffba6a6d161ef791bdf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Transmute items 10 times.",
+          "lockedDisplayName": "Able Alchemist",
+          "lockedIconId": "AbleAlchemistLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/2a84fb70ed479099a21b5efa50055162",
+          "name": "ACHIEVE_14",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Transmute items 10 times.",
+          "unlockedDisplayName": "Able Alchemist",
+          "unlockedIconId": "AbleAlchemist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/01b449880ffb643cae6918d8673de2c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take in a large quantity of blood.",
+          "lockedDisplayName": "Bloodstained",
+          "lockedIconId": "BloodstainedLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/4346929c762abe072c16d53886c14940",
+          "name": "ACHIEVE_15",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take in a large quantity of blood.",
+          "unlockedDisplayName": "Bloodstained",
+          "unlockedIconId": "Bloodstained.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/6e8692088d7dd9caa59e4b97570e0ba1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach level 50.",
+          "lockedDisplayName": "Growing Pains",
+          "lockedIconId": "GrowingPainsLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/0c7c05148dde77df1acae30fec04cb98",
+          "name": "ACHIEVE_16",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach level 50.",
+          "unlockedDisplayName": "Growing Pains",
+          "unlockedIconId": "GrowingPains.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/7ba6d1a0124a5aac546d169d55e35872"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Listen to the faerie's song.",
+          "lockedDisplayName": "Recital",
+          "lockedIconId": "Recital.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/7e929f89e5c33ce3d497ba786c5e7c05",
+          "name": "ACHIEVE_17",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Listen to the faerie's song.",
+          "unlockedDisplayName": "Recital",
+          "unlockedIconId": "Recital.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/7e929f89e5c33ce3d497ba786c5e7c05"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Thank you, everyone, for your endless kindness and support.",
+          "lockedDisplayName": "Army of the Night",
+          "lockedIconId": "ArmyOfTheNight.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/f0d2e2944a8bddc71f6d6249dbf0ff15",
+          "name": "ACHIEVE_18",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Thank you, everyone, for your endless kindness and support.",
+          "unlockedDisplayName": "Army of the Night",
+          "unlockedIconId": "ArmyOfTheNight.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/f0d2e2944a8bddc71f6d6249dbf0ff15"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 30 quests.",
+          "lockedDisplayName": "Arvantville's Angel",
+          "lockedIconId": "ArvantvilleAngelLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/0d224d1aa8ec7e962d85d3447f6082e1",
+          "name": "ACHIEVE_19",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 30 quests.",
+          "unlockedDisplayName": "Arvantville's Angel",
+          "unlockedIconId": "ArvantvilleAngel.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/9e40eada0a6620496c00cb062ff18bab"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Observe the rise of the castle's new master.",
+          "lockedDisplayName": "Usurper",
+          "lockedIconId": "Usurper.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/de5098ccc5d088bd1d8ebb87f5676036",
+          "name": "ACHIEVE_20",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Observe the rise of the castle's new master.",
+          "unlockedDisplayName": "Usurper",
+          "unlockedIconId": "Usurper.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/de5098ccc5d088bd1d8ebb87f5676036"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the king of demons.",
+          "lockedDisplayName": "Dethroned",
+          "lockedIconId": "Dethroned.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/3748d682f3057efb3c900c9ba1101515",
+          "name": "ACHIEVE_21",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the king of demons.",
+          "unlockedDisplayName": "Dethroned",
+          "unlockedIconId": "Dethroned.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/3748d682f3057efb3c900c9ba1101515"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Absorb your first shard.",
+          "lockedDisplayName": "Shardbinder",
+          "lockedIconId": "ShardbinderLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/73d40c87b3e504dbc081e994bbc104ef",
+          "name": "ACHIEVE_22",
+          "rarity": {
+            "percent": 86
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Absorb your first shard.",
+          "unlockedDisplayName": "Shardbinder",
+          "unlockedIconId": "Shardbinder.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/bf2cbf9d6c0497d303ee45716eeef60b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Open 100 chests.",
+          "lockedDisplayName": "Treasure Hunter",
+          "lockedIconId": "TreasureHunterLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/a824199d3df46eab9ca36055f8c0741d",
+          "name": "ACHIEVE_23",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Open 100 chests.",
+          "unlockedDisplayName": "Treasure Hunter",
+          "unlockedIconId": "TreasureHunter.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/3a9e63360cb2d24640c30f799077d91a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Slay 1,000 demons.",
+          "lockedDisplayName": "Demon Hunter",
+          "lockedIconId": "DemonHunterLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/b282e16784dc17fde316063d56948588",
+          "name": "ACHIEVE_24",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Slay 1,000 demons.",
+          "unlockedDisplayName": "Demon Hunter",
+          "unlockedIconId": "DemonHunter.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/7a82c7def285f23c207077bb932e7104"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Break 1,000 candleholders.",
+          "lockedDisplayName": "Make a Wish",
+          "lockedIconId": "MakeWishLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/7bcc876b020c82f3c8d6b2e7c0638f15",
+          "name": "ACHIEVE_25",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Break 1,000 candleholders.",
+          "unlockedDisplayName": "Make a Wish",
+          "unlockedIconId": "MakeWish.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/f090d605e1ef5139ac833a3edc2689d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Master a weapon technique.",
+          "lockedDisplayName": "Down Pat",
+          "lockedIconId": "DownPatLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/b45645524676e89468ec1d49330165d2",
+          "name": "ACHIEVE_27",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Master a weapon technique.",
+          "unlockedDisplayName": "Down Pat",
+          "unlockedIconId": "DownPat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/49c8cd16222009e7f9a90a8b628c04e6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Borrow 10 books.",
+          "lockedDisplayName": "Bookworm",
+          "lockedIconId": "BookwormLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/d06fc6db968033febd95b0563b2fe01d",
+          "name": "ACHIEVE_28",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Borrow 10 books.",
+          "unlockedDisplayName": "Bookworm",
+          "unlockedIconId": "Bookworm.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/d26ffa48b2aca1b18b635c0b044cbffe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Break down items into materials 10 times.",
+          "lockedDisplayName": "Scrap Heaper",
+          "lockedIconId": "ScrapHeaperLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/5553a296e97691bc0f9fdf950db672c9",
+          "name": "ACHIEVE_29",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Break down items into materials 10 times.",
+          "unlockedDisplayName": "Scrap Heaper",
+          "unlockedIconId": "ScrapHeaper.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/72c4bcaa8d7dcbe9e5884d5899e3b05d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discovered a hidden breakable wall.",
+          "lockedDisplayName": "Might've Known",
+          "lockedIconId": "MightveKnownLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/9d262aa33bb66ccbbbfa379a8e3dfbd5",
+          "name": "ACHIEVE_30",
+          "rarity": {
+            "percent": 40
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discovered a hidden breakable wall.",
+          "unlockedDisplayName": "Might've Known",
+          "unlockedIconId": "MightveKnown.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/585dc74d79b180ab9d818c955c28ddc9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Change your hairstyle.",
+          "lockedDisplayName": "A New You",
+          "lockedIconId": "ANewYouLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/069014271093e50c2725c61679701028",
+          "name": "ACHIEVE_31",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Change your hairstyle.",
+          "unlockedDisplayName": "A New You",
+          "unlockedIconId": "ANewYou.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/cd1ff1549e2fa39a307ec80e5d4b90ef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the cause of the maelstrom.",
+          "lockedDisplayName": "Storm Abolisher",
+          "lockedIconId": "StormAbolisher.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/a904cd815041c84c4ebc0cc62ac5c55b",
+          "name": "ACHIEVE_34",
+          "rarity": {
+            "percent": 49
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the cause of the maelstrom.",
+          "unlockedDisplayName": "Storm Abolisher",
+          "unlockedIconId": "StormAbolisher.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/a904cd815041c84c4ebc0cc62ac5c55b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Drive back the samurai.",
+          "lockedDisplayName": "Samurai Showdown",
+          "lockedIconId": "SamuraiShowdown.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/0428ee38410282787975d570aed2243a",
+          "name": "ACHIEVE_36",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive back the samurai.",
+          "unlockedDisplayName": "Samurai Showdown",
+          "unlockedIconId": "SamuraiShowdown.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/0428ee38410282787975d570aed2243a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the wrathful work of art.",
+          "lockedDisplayName": "Show of Hands",
+          "lockedIconId": "ShowOfHands.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/fe155defb77292a6ab34e7b84c20ddb6",
+          "name": "ACHIEVE_37",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the wrathful work of art.",
+          "unlockedDisplayName": "Show of Hands",
+          "unlockedIconId": "ShowOfHands.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/fe155defb77292a6ab34e7b84c20ddb6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the iron marquess.",
+          "lockedDisplayName": "Wing Clipper",
+          "lockedIconId": "WingClipper.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/abde08604435b196ead70f8e2a5089d2",
+          "name": "ACHIEVE_38",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the iron marquess.",
+          "unlockedDisplayName": "Wing Clipper",
+          "unlockedIconId": "WingClipper.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/abde08604435b196ead70f8e2a5089d2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the twin-headed dragon.",
+          "lockedDisplayName": "Snake Charmer",
+          "lockedIconId": "SnakeCharmer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/a9eecc850c0239c85e873e5d0c70a03e",
+          "name": "ACHIEVE_39",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the twin-headed dragon.",
+          "unlockedDisplayName": "Snake Charmer",
+          "unlockedIconId": "SnakeCharmer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/a9eecc850c0239c85e873e5d0c70a03e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the runaway train.",
+          "lockedDisplayName": "Loco Motive",
+          "lockedIconId": "LocoMotive.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/cd9bd5cf5a2b9b27986e834ef9905dfc",
+          "name": "ACHIEVE_40",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the runaway train.",
+          "unlockedDisplayName": "Loco Motive",
+          "unlockedIconId": "LocoMotive.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/cd9bd5cf5a2b9b27986e834ef9905dfc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the hypersonic hellraiser.",
+          "lockedDisplayName": "Speed Demon",
+          "lockedIconId": "SpeedDemon.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/8cd40daf2acbf108951e9a41d7c50d80",
+          "name": "ACHIEVE_41",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the hypersonic hellraiser.",
+          "unlockedDisplayName": "Speed Demon",
+          "unlockedIconId": "SpeedDemon.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/8cd40daf2acbf108951e9a41d7c50d80"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the netherdrake.",
+          "lockedDisplayName": "Dragonslayer",
+          "lockedIconId": "Dragonslayer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/f8d6d076877df20966b56a6551147469",
+          "name": "ACHIEVE_42",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the netherdrake.",
+          "unlockedDisplayName": "Dragonslayer",
+          "unlockedIconId": "Dragonslayer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/f8d6d076877df20966b56a6551147469"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Fulfill your promise to a friend.",
+          "lockedDisplayName": "Just a Flicker",
+          "lockedIconId": "JustAFlicker.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/fe3ccb94f830d19c89bfb23a9ba3b4f4",
+          "name": "ACHIEVE_43",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfill your promise to a friend.",
+          "unlockedDisplayName": "Just a Flicker",
+          "unlockedIconId": "JustAFlicker.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/fe3ccb94f830d19c89bfb23a9ba3b4f4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the bloodthirsty maiden.",
+          "lockedDisplayName": "Tourniquet",
+          "lockedIconId": "Tourniquet.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/227f2e510013cca1ee2279c0feeffd8a",
+          "name": "ACHIEVE_44",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the bloodthirsty maiden.",
+          "unlockedDisplayName": "Tourniquet",
+          "unlockedIconId": "Tourniquet.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/227f2e510013cca1ee2279c0feeffd8a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Subdue the alchemist.",
+          "lockedDisplayName": "Hermetically Sealed",
+          "lockedIconId": "HermeticallySealed.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/0c939b378220e0d7b6471b2222dbac4f",
+          "name": "ACHIEVE_45",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Subdue the alchemist.",
+          "unlockedDisplayName": "Hermetically Sealed",
+          "unlockedIconId": "HermeticallySealed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/0c939b378220e0d7b6471b2222dbac4f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Triumph over yourself.",
+          "lockedDisplayName": "Transcendence",
+          "lockedIconId": "Transcendence.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/bde4345fb50731c3df8bb8098bf5cbc6",
+          "name": "ACHIEVE_46",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Triumph over yourself.",
+          "unlockedDisplayName": "Transcendence",
+          "unlockedIconId": "Transcendence.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/bde4345fb50731c3df8bb8098bf5cbc6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the skeletal demihorse.",
+          "lockedDisplayName": "Rodeo Star",
+          "lockedIconId": "RodeoStar.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/d8eb405bae65d39c5aa0d8b8702c5470",
+          "name": "ACHIEVE_47",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the skeletal demihorse.",
+          "unlockedDisplayName": "Rodeo Star",
+          "unlockedIconId": "RodeoStar.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/d8eb405bae65d39c5aa0d8b8702c5470"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Inherit the blade that demons fear.",
+          "lockedDisplayName": "His Blade",
+          "lockedIconId": "HisBlade.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/49f4e0935b940a62e3d067261a410b1e",
+          "name": "ACHIEVE_48",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Inherit the blade that demons fear.",
+          "unlockedDisplayName": "His Blade",
+          "unlockedIconId": "HisBlade.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/49f4e0935b940a62e3d067261a410b1e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the duke of high rollers.",
+          "lockedDisplayName": "All Bets Are Off",
+          "lockedIconId": "AllBetsOff.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/1ca8ba54c5d946a52c7b7ae4c8be07d3",
+          "name": "ACHIEVE_49",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the duke of high rollers.",
+          "unlockedDisplayName": "All Bets Are Off",
+          "unlockedIconId": "AllBetsOff.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/1ca8ba54c5d946a52c7b7ae4c8be07d3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Eradicate the mistress of the deathly moon.",
+          "lockedDisplayName": "Moonscraper",
+          "lockedIconId": "Moonscraper.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/2cef7e521437eb5dd4427c5fbae92067",
+          "name": "ACHIEVE_50",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eradicate the mistress of the deathly moon.",
+          "unlockedDisplayName": "Moonscraper",
+          "unlockedIconId": "Moonscraper.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/2cef7e521437eb5dd4427c5fbae92067"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Overcome the Infernal Fortress.",
+          "lockedDisplayName": "Manic Mansion",
+          "lockedIconId": "ManicMansion.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/fbc89a6d2d60085fc1c6e5fd6cada83c",
+          "name": "ACHIEVE_51",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Overcome the Infernal Fortress.",
+          "unlockedDisplayName": "Manic Mansion",
+          "unlockedIconId": "ManicMansion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/fbc89a6d2d60085fc1c6e5fd6cada83c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Wake from a Clockwork Nightmare.",
+          "lockedDisplayName": "Like Clockwork",
+          "lockedIconId": "LikeClockwork.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/16871bfafd9c29948a4a9b2934b74c75",
+          "name": "ACHIEVE_52",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Wake from a Clockwork Nightmare.",
+          "unlockedDisplayName": "Like Clockwork",
+          "unlockedIconId": "LikeClockwork.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/16871bfafd9c29948a4a9b2934b74c75"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Escape the Fallen City.",
+          "lockedDisplayName": "Fortress of Water Demons",
+          "lockedIconId": "FortressWaterDemons.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/ec7942283cb0bc4114b39c2b55414d64",
+          "name": "ACHIEVE_53",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape the Fallen City.",
+          "unlockedDisplayName": "Fortress of Water Demons",
+          "unlockedIconId": "FortressWaterDemons.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/ec7942283cb0bc4114b39c2b55414d64"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Show Gremory who's boss.",
+          "lockedDisplayName": "Gateway to Abyss",
+          "lockedIconId": "GatewayAbyss.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/3afce1517d23c552d119a18903795d2d",
+          "name": "ACHIEVE_54",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Show Gremory who's boss.",
+          "unlockedDisplayName": "Gateway to Abyss",
+          "unlockedIconId": "GatewayAbyss.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/3afce1517d23c552d119a18903795d2d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Conquer the King of Demons.",
+          "lockedDisplayName": "Believe in the Dawn",
+          "lockedIconId": "BelieveDawn.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/d2d4b7e3293cf3619d80e02a8bdb8e12",
+          "name": "ACHIEVE_55",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Conquer the King of Demons.",
+          "unlockedDisplayName": "Believe in the Dawn",
+          "unlockedIconId": "BelieveDawn.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/d2d4b7e3293cf3619d80e02a8bdb8e12"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Catch a demon in a lie.",
+          "lockedDisplayName": "A Discerning Eye",
+          "lockedIconId": "DiscerningEyeLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/294e0c60b19f4e620ba35642d2113250",
+          "name": "ACHIEVE_56",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Catch a demon in a lie.",
+          "unlockedDisplayName": "A Discerning Eye",
+          "unlockedIconId": "DiscerningEye.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/da8d3982ee6b08678e0211530ba436a9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Earn 1000 Coins via Remains Exchange.",
+          "lockedDisplayName": "Organ Trade",
+          "lockedIconId": "OrganTradeLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/0304fee62a68ebf5848b688a51a6e3e8",
+          "name": "ACHIEVE_57",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 1000 Coins via Remains Exchange.",
+          "unlockedDisplayName": "Organ Trade",
+          "unlockedIconId": "OrganTrade.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/ff88e942499fa8d9ab6b8f3e01f7fc5f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Buy every available Shard and Upgrade.",
+          "lockedDisplayName": "Perfect Selection",
+          "lockedIconId": "PerfectSelectionLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/af4b252f68971d92c58fcd58e2204606",
+          "name": "ACHIEVE_58",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Buy every available Shard and Upgrade.",
+          "unlockedDisplayName": "Perfect Selection",
+          "unlockedIconId": "PerfectSelection.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/eebf199cc33648aa0c3625773c62d885"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Strike a foe immediately after a dash attack 25 times.",
+          "lockedDisplayName": "Nailed It",
+          "lockedIconId": "NailedItLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/c3216f5b2ed4cdeaf48702b1b687e0eb",
+          "name": "ACHIEVE_59",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Strike a foe immediately after a dash attack 25 times.",
+          "unlockedDisplayName": "Nailed It",
+          "unlockedIconId": "NailedIt.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/483fc75860b985c12ddd29bed834b73d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Defeat any Duke of Hell without taking damage.",
+          "lockedDisplayName": "Limbo Coin",
+          "lockedIconId": "LimboCoinLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/39c51f9af8b18df6f10faba232b8ab22",
+          "name": "ACHIEVE_60",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat any Duke of Hell without taking damage.",
+          "unlockedDisplayName": "Limbo Coin",
+          "unlockedIconId": "LimboCoin.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/aa157d695ee271c86eef77ca6c011a72"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": false,
+          "lockedDescription": "Defeat any Hunter without taking damage.",
+          "lockedDisplayName": "Hunter Coin",
+          "lockedIconId": "HunterCoinLocked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/92b638454f1f5aa0677e7214220c9908",
+          "name": "ACHIEVE_61",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat any Hunter without taking damage.",
+          "unlockedDisplayName": "Hunter Coin",
+          "unlockedIconId": "HunterCoin.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/efc0de651e3ccefcb3bd3ce619b4d727"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": false,
+          "lockedDescription": "Experience every twist of fate.",
+          "lockedDisplayName": "In The End",
+          "lockedIconId": "InTheEnd.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/a3a9ab65fa5dae60313e9e18adbd1625",
+          "name": "ACHIEVE_62",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Experience every twist of fate.",
+          "unlockedDisplayName": "In The End",
+          "unlockedIconId": "InTheEnd.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/c360060cd82d447da81e349386153809/57da9a65dbf54e5c97a60f224393ab2f/icons/a3a9ab65fa5dae60313e9e18adbd1625"
+        }
+      }
+    ],
+    "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 57,
+    "total_product_xp": 1500
+  },
+  "app_name": "a2ac59c83b704e40b4ab3a9e963fef52",
+  "app_title": "Bloodstained: Ritual of the Night",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "a2ac59c83b704e40b4ab3a9e963fef52",
+      "asset_id": "a2ac59c83b704e40b4ab3a9e963fef52",
+      "build_version": "r1595_67193",
+      "catalog_item_id": "fa97857cf98a4d5281f1698640f74628",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "255e985b840b46f88f4dc0ba47dc7ac7"
+      },
+      "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567Y7cBAoCowzTUSmuIXGkBJYtU",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-12-23T15:00:24.391Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "BloodstainedftBhx"
+      }
+    },
+    "description": "Igavania Returns!\n\nPlay as Miriam, an orphan scarred by an alchemist's curse which slowly crystallizes her body. To save humanity, and herself in the process, she must fight through the castle and defeat the summoner, Gebel.",
+    "developer": "505 Games",
+    "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-12-23T15:00:24.386Z",
+        "customAttributes": {},
+        "description": "The Magical Girl cosmetic pack changes Miriam\u2019s appearance so she can fight demons in style! \n\nThis cosmetic contains six upgradeable items. When all are equipped, a special HUD will appear.",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "ca2ca17a9e29401bb6d9a310c3c05936",
+        "entitlementType": "EXECUTABLE",
+        "id": "ca2ca17a9e29401bb6d9a310c3c05936",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Magical Girl Cosmetic Pack Offer",
+            "height": 1440,
+            "md5": "30502a9f620875c2a65e6be018902d21",
+            "size": 1009008,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-03-21T19:02:19.986Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-1rz0h.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Magical Girl Cosmetic Pack Offer",
+            "height": 1600,
+            "md5": "13cf09c50987e0f5a9229bea0b4ea224",
+            "size": 976167,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-03-21T19:05:38.739Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-p32fx.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-12-23T15:00:24.386Z",
+        "mainGameItem": {
+          "id": "fa97857cf98a4d5281f1698640f74628",
+          "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fa97857cf98a4d5281f1698640f74628",
+            "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Magical Girl Cosmetic Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-12-23T15:00:24.388Z",
+        "customAttributes": {},
+        "description": "The Succubus cosmetic pack changes Miriam\u2019s appearance so she can fight demons in style! \n\nThis cosmetic bundle contains six upgradeable items. When all are equipped, a special HUD will appear.",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "f8054767df9e4637999ac3887e256b94",
+        "entitlementType": "EXECUTABLE",
+        "id": "f8054767df9e4637999ac3887e256b94",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Succubus Cosmetic Pack Offer",
+            "height": 1440,
+            "md5": "fb51fe74920ba76a8e4d4c25a067db7d",
+            "size": 983800,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-03-21T18:52:02.707Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-a3h8r.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Succubus Cosmetic Pack Offer",
+            "height": 1600,
+            "md5": "666d6cad4c02afb5962e244c38b054f8",
+            "size": 1003012,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-03-21T18:52:03.173Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-zakus.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-12-23T15:00:24.388Z",
+        "mainGameItem": {
+          "id": "fa97857cf98a4d5281f1698640f74628",
+          "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fa97857cf98a4d5281f1698640f74628",
+            "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Succubus Cosmetic Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-12-23T15:00:24.375Z",
+        "customAttributes": {},
+        "description": "The Japanesque cosmetic pack changes Miriam\u2019s appearance so she can fight demons in style!\n\nThis cosmetic contains six upgradeable items. When all are equipped, a special HUD will appear.",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "538b4b6e870e4e2c81292eab60f699ca",
+        "entitlementType": "EXECUTABLE",
+        "id": "538b4b6e870e4e2c81292eab60f699ca",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Japanesque Cosmetic Pack Offer",
+            "height": 1440,
+            "md5": "b6812bc4d8bed7f68168a89443f0e6a6",
+            "size": 953158,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-03-21T19:24:48.797Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-1r7yt.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Japanesque Cosmetic Pack Offer",
+            "height": 1600,
+            "md5": "0d6e3d9609facd18da3604c639dcab33",
+            "size": 999519,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-03-21T19:24:48.583Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-134n6.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-12-23T15:00:24.375Z",
+        "mainGameItem": {
+          "id": "fa97857cf98a4d5281f1698640f74628",
+          "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fa97857cf98a4d5281f1698640f74628",
+            "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Japanesque Cosmetic Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-12-23T15:00:24.370Z",
+        "customAttributes": {},
+        "description": "Did you miss out on the original Kickstarter campaign that made Bloodstained possible? Fear not, with \u201cIga\u2019s Back Pack\u201d you will receive access to the powerful and fan favorite Swordwhip weapon, as well as an epic encounter against a super powerful boss; Koji Igarashi himself!",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "3fbfc2f2d58e447cb7302661ce41286d",
+        "entitlementType": "EXECUTABLE",
+        "id": "3fbfc2f2d58e447cb7302661ce41286d",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Iga's Back Pack Offer",
+            "height": 1440,
+            "md5": "34b0bcafd5fd61df26dbb6a7b18cd519",
+            "size": 986761,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-03-21T17:08:59.337Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-15248.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Iga's Back Pack Offer",
+            "height": 1600,
+            "md5": "a3c214e41c38e351d733f74fb4442dbc",
+            "size": 998784,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-03-21T17:08:59.842Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-1q8dr.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-12-23T15:00:24.370Z",
+        "mainGameItem": {
+          "id": "fa97857cf98a4d5281f1698640f74628",
+          "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fa97857cf98a4d5281f1698640f74628",
+            "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+        "releaseInfo": [
+          {
+            "appId": "97448524ef1d435abb973fade6970da9",
+            "id": "63f9716dd6b245d89b824205a136d6d6",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Iga's Back Pack",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-12-23T15:00:24.368Z",
+        "customAttributes": {},
+        "description": "Classic II: Dominique's Curse brings retro-gameplay action to Bloodstained: Ritual of the Night! \nFeaturing a larger map, canon Bloodstained storyline and brand-new gameplay, it's a brand new, old-school adventure. Which ending will you get?",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "2ff8a9a8c76a4ca2bdff7790c5d77109",
+        "entitlementType": "EXECUTABLE",
+        "id": "2ff8a9a8c76a4ca2bdff7790c5d77109",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Classic II: Dominiques Curse Offer",
+            "height": 1440,
+            "md5": "51ca54b2a91e7571c0bb3a0c8028b099",
+            "size": 989917,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-03-21T17:23:11.650Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-13pr4.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Bloodstained: Ritual of the Night Bloodstained: Ritual of the Night - Classic II: Dominiques Curse Offer",
+            "height": 1600,
+            "md5": "f0c670a911f5f79cc4325fb7e387cb62",
+            "size": 700043,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-03-21T17:23:11.189Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-1nsmu.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-12-23T15:00:24.368Z",
+        "mainGameItem": {
+          "id": "fa97857cf98a4d5281f1698640f74628",
+          "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fa97857cf98a4d5281f1698640f74628",
+            "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+        "releaseInfo": [
+          {
+            "appId": "8caf361588bd45b4afb378549c75e50d",
+            "id": "54ffba408e6b4c0db3ad42c0848954db",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Classic II: Dominique's Curse",
+        "unsearchable": false
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-12-23T15:00:24.362Z",
+        "description": "Bloodstained: Ritual of the Night - Miriam\u2019s Complete Bundle_SeasonPassAudience",
+        "developer": "505 Games",
+        "developerId": "o-cul2z53mrw3bxltv63v68rgd4b3w52",
+        "endOfSupport": false,
+        "entitlementName": "1ad99915092d47e5b0128eed03f5ec73",
+        "entitlementType": "AUDIENCE",
+        "id": "1ad99915092d47e5b0128eed03f5ec73",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2025-12-23T15:00:25.411Z",
+        "mainGameItem": {
+          "id": "fa97857cf98a4d5281f1698640f74628",
+          "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fa97857cf98a4d5281f1698640f74628",
+            "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Bloodstained: Ritual of the Night - Miriam\u2019s Complete Bundle_SeasonPassAudience",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "fa97857cf98a4d5281f1698640f74628",
+    "entitlementType": "EXECUTABLE",
+    "id": "fa97857cf98a4d5281f1698640f74628",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Bloodstained: Ritual of the Night Offer",
+        "height": 1440,
+        "md5": "44270e1f6f06350383d17b684bd267f0",
+        "size": 999446,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-03-20T23:42:28.771Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-rx3os.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Bloodstained: Ritual of the Night Offer",
+        "height": 1600,
+        "md5": "1983f6d43555adda816c81cb5e443056",
+        "size": 1003078,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-03-20T23:42:38.924Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/c360060cd82d447da81e349386153809/bloodstained-ritual-of-the-night-pcan0.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-12-23T15:00:25.411Z",
+    "mainGameItemList": [],
+    "namespace": "57da9a65dbf54e5c97a60f224393ab2f",
+    "releaseInfo": [
+      {
+        "appId": "a2ac59c83b704e40b4ab3a9e963fef52",
+        "id": "5e575645491a4b96b513466190426f20",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Bloodstained: Ritual of the Night",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

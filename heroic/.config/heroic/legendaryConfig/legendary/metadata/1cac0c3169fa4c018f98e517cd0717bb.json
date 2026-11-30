@@ -1,0 +1,572 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "1n1kai6",
+        "isBase": true,
+        "totalAchievements": 15,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You\u2019ve finished the game!",
+          "lockedDisplayName": "All is Darkness",
+          "lockedIconId": "ACH_AllIsDarkness_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/4dbeffe8d618d7c74b80c0389181dcfc",
+          "name": "ACH_AllIsDarkness",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "You\u2019ve finished the game!",
+          "unlockedDisplayName": "All is Darkness",
+          "unlockedIconId": "ACH_AllIsDarkness_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/982a8061152d74db09632de03015a334"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You\u2019ve completed the lighthouse-keeper\u2019s quest.",
+          "lockedDisplayName": "A Deeper Dark",
+          "lockedIconId": "ACH_DeeperDark_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/a3249b94416075a42c2a8927d29f890a",
+          "name": "ACH_DeeperDark",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You\u2019ve completed the lighthouse-keeper\u2019s quest.",
+          "unlockedDisplayName": "A Deeper Dark",
+          "unlockedIconId": "ACH_DeeperDark_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/daa6c47ae9d0256d8c2566c1bd9f8442"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You\u2019ve liberated the beleaguered town of Horryn.",
+          "lockedDisplayName": "The Liberator of Horryn",
+          "lockedIconId": "ACH_HorrynLiberated_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/a40b58aa5f7f5585c1478387381b68c9",
+          "name": "ACH_HorrynLiberated",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You\u2019ve liberated the beleaguered town of Horryn.",
+          "unlockedDisplayName": "The Liberator of Horryn",
+          "unlockedIconId": "ACH_HorrynLiberated_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/d7e92ee1bea0ffc93598b244db358165"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You\u2019ve slain the foul leader of the Reavers on Idra.",
+          "lockedDisplayName": "Patricide",
+          "lockedIconId": "ACH_KilledFather_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/8200fe92a3f0f1d42b4b481f325742a4",
+          "name": "ACH_KilledFather",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You\u2019ve slain the foul leader of the Reavers on Idra.",
+          "unlockedDisplayName": "Patricide",
+          "unlockedIconId": "ACH_KilledFather_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/29684607351f92e36cc239c4d72abdc5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You\u2019ve completed the pilgrimage to the five shrines in the Outer Isles.",
+          "lockedDisplayName": "Pilgrimage",
+          "lockedIconId": "ACH_Pilgrimage_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/4f8c4a1723773fa31059f0fbc5d916c9",
+          "name": "ACH_Pilgrimage",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You\u2019ve completed the pilgrimage to the five shrines in the Outer Isles.",
+          "unlockedDisplayName": "Pilgrimage",
+          "unlockedIconId": "ACH_Pilgrimage_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/3439f0be114d895bbe079e3eb8dd8660"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You managed to defeat the Reaver chieftains using wits rather than brawn.",
+          "lockedDisplayName": "Puppeteer",
+          "lockedIconId": "ACH_ReaverChieftainsNoCombat_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/4d4d960e5bd6aa91193c5f811e7da904",
+          "name": "ACH_ReaverChieftainsNoCombat",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You managed to defeat the Reaver chieftains using wits rather than brawn.",
+          "unlockedDisplayName": "Puppeteer",
+          "unlockedIconId": "ACH_ReaverChieftainsNoCombat_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/17e1c6c5c89c942dde6404da59fcf3c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You managed to help the wretched refugees of Horryn.",
+          "lockedDisplayName": "A Light in the Darkness",
+          "lockedIconId": "ACH_SavedRefugees_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/5b4c479668c32b7f2c386219f5cf6154",
+          "name": "ACH_SavedRefugees",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You managed to help the wretched refugees of Horryn.",
+          "unlockedDisplayName": "A Light in the Darkness",
+          "unlockedIconId": "ACH_SavedRefugees_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/df687f5b17618919d52cdbebdd319b1d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You\u2019ve sailed north to Gradla to uncover the secrets that may be found on the island's plateau.",
+          "lockedDisplayName": "Gradla",
+          "lockedIconId": "ACH_ShoresOfGradla_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/74bc3e84a4fcb481617f91364e8b01e6",
+          "name": "ACH_ShoresOfGradla",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You\u2019ve sailed north to Gradla to uncover the secrets that may be found on the island's plateau.",
+          "unlockedDisplayName": "Gradla",
+          "unlockedIconId": "ACH_ShoresOfGradla_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/77b416d474b6251347f481364aabe2a2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You've made it to the bleak shores of the Isle of Idra.",
+          "lockedDisplayName": "Shores of Idra",
+          "lockedIconId": "ACH_ShoresOfIdra_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/38c0cf79ededcd2a1687ddc982b564a7",
+          "name": "ACH_ShoresOfIdra",
+          "rarity": {
+            "percent": 50
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You've made it to the bleak shores of the Isle of Idra.",
+          "unlockedDisplayName": "Shores of Idra",
+          "unlockedIconId": "ACH_ShoresOfIdra_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/c27f8762589743325e353809a2e00b9a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You\u2019ve celebrated the Carnivale in Firgol.",
+          "lockedDisplayName": "Such Wonders",
+          "lockedIconId": "ACH_SuchWonders_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/b6f80664bae1f4b3cea66ad7147db9b5",
+          "name": "ACH_SuchWonders",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "You\u2019ve celebrated the Carnivale in Firgol.",
+          "unlockedDisplayName": "Such Wonders",
+          "unlockedIconId": "ACH_SuchWonders_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/8d4a1935a2f17bd9f2285284b3a48a82"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 140,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The Black Priory reveals its secrets to you.",
+          "lockedDisplayName": "The Eternity Gate",
+          "lockedIconId": "ACH_TheEternityGate_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/faa6b458cdcfaf4fcac66c25e4a72ac9",
+          "name": "ACH_TheEternityGate",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "The Black Priory reveals its secrets to you.",
+          "unlockedDisplayName": "The Eternity Gate",
+          "unlockedIconId": "ACH_TheEternityGate_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/d604d6071391f3b88e9ce39a6c870449"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You stand at the threshold of the Black Priory.",
+          "lockedDisplayName": "The Priory Opens",
+          "lockedIconId": "ACH_ThePrioryOpens_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/977e5c7c592697c4738f2dbfc9a8f15c",
+          "name": "ACH_ThePrioryOpens",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You stand at the threshold of the Black Priory.",
+          "unlockedDisplayName": "The Priory Opens",
+          "unlockedIconId": "ACH_ThePrioryOpens_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/5b018cc80328cb6ddc817026809ea953"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The Queen lies dead by your hand.",
+          "lockedDisplayName": "The Queen is Dead",
+          "lockedIconId": "ACH_TheQueenIsDead_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/74fa7049d45956132301efff627452e9",
+          "name": "ACH_TheQueenIsDead",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The Queen lies dead by your hand.",
+          "unlockedDisplayName": "The Queen is Dead",
+          "unlockedIconId": "ACH_TheQueenIsDead_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/4ce07e1c7856cbd90968ecc6c56e4c8b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You\u2019ve learned the mysteries of the Tower of Ash.",
+          "lockedDisplayName": "Tower of Ash",
+          "lockedIconId": "ACH_TowerOfAsh_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/f1c3dae8ee6a78e975b425a8d01c0b53",
+          "name": "ACH_TowerOfAsh",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You\u2019ve learned the mysteries of the Tower of Ash.",
+          "unlockedDisplayName": "Tower of Ash",
+          "unlockedIconId": "ACH_TowerOfAsh_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/2377f7cab3190686d3f3c7aa41cee5dd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You\u2019ve explored the wreck of the Zephyr on Idra.",
+          "lockedDisplayName": "Chitters-In-Darkness",
+          "lockedIconId": "ACH_ZephyrWreck_1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/b7414872790a132c149b639fb7742e0c",
+          "name": "ACH_ZephyrWreck",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You\u2019ve explored the wreck of the Zephyr on Idra.",
+          "unlockedDisplayName": "Chitters-In-Darkness",
+          "unlockedIconId": "ACH_ZephyrWreck_2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/b96afc9b56fd444384f48bac79bb2bf6/18cec32f6f994aad963423441a42a931/icons/0a3dab6d7e91eb33525c51695093da56"
+        }
+      }
+    ],
+    "namespace": "18cec32f6f994aad963423441a42a931",
+    "platinum_rarity": {
+      "percent": 0.7
+    },
+    "total_achievements": 15,
+    "total_product_xp": 1000
+  },
+  "app_name": "1cac0c3169fa4c018f98e517cd0717bb",
+  "app_title": "SKALD Against the Black Priory",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "1cac0c3169fa4c018f98e517cd0717bb",
+      "asset_id": "1cac0c3169fa4c018f98e517cd0717bb",
+      "build_version": "1.0.30",
+      "catalog_item_id": "399115c1a9c84a38b4dfdfa93f231ed0",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "ecc490303c3d497eb6d35bf9a7d829bb",
+        "update_type": "MINOR"
+      },
+      "namespace": "18cec32f6f994aad963423441a42a931",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2025-11-04T13:02:14.118Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "SKALD"
+      }
+    },
+    "description": "SKALD Against the Black Priory",
+    "developer": "Raw Fury",
+    "developerId": "o-fay4ghw9hhamujs53rfhy83ffexb7k",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-11-04T13:02:14.127Z",
+        "customAttributes": {},
+        "description": "SKALD: Against the Black Priory - Reinforcement Pack",
+        "developer": "Raw Fury",
+        "developerId": "o-fay4ghw9hhamujs53rfhy83ffexb7k",
+        "endOfSupport": false,
+        "entitlementName": "f2c923b415514fb6aefc3adf653feef9",
+        "entitlementType": "EXECUTABLE",
+        "id": "f2c923b415514fb6aefc3adf653feef9",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "SKALD Against the Black Priory SKALD: Against the Black Priory - Reinforcement Pack Offer",
+            "height": 1440,
+            "md5": "774012a659d6fb8bf91d413018290c34",
+            "size": 344147,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-10-13T14:51:29.977Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b96afc9b56fd444384f48bac79bb2bf6/skald-against-the-black-priory-1l0yu.png",
+            "width": 2560
+          },
+          {
+            "alt": "Download SKALD Against the Black Priory SKALD: Against the Black Priory - Reinforcement Pack Offer",
+            "height": 1600,
+            "md5": "6c13fbe73b900d3db643074980379b4c",
+            "size": 246466,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-10-13T14:51:28.391Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/b96afc9b56fd444384f48bac79bb2bf6/skald-against-the-black-priory-siku7.png",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2025-11-04T13:02:14.127Z",
+        "mainGameItem": {
+          "id": "399115c1a9c84a38b4dfdfa93f231ed0",
+          "namespace": "18cec32f6f994aad963423441a42a931",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "399115c1a9c84a38b4dfdfa93f231ed0",
+            "namespace": "18cec32f6f994aad963423441a42a931",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "18cec32f6f994aad963423441a42a931",
+        "releaseInfo": [
+          {
+            "appId": "93b90dd8828a429cac838b75f9f85229",
+            "id": "97c9ae712c0d40b3bcf928dab46d1bd8",
+            "platform": [
+              "Win32",
+              "Windows",
+              "Mac"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "SKALD: Against the Black Priory - Reinforcement Pack",
+        "unsearchable": false
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "399115c1a9c84a38b4dfdfa93f231ed0",
+    "entitlementType": "EXECUTABLE",
+    "id": "399115c1a9c84a38b4dfdfa93f231ed0",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "SKALD Against the Black Priory Offer",
+        "height": 1440,
+        "md5": "5eb5879dd12688877fffedb4d0f64cef",
+        "size": 320635,
+        "type": "DieselGameBox",
+        "uploadedDate": "2025-10-13T14:48:22.238Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b96afc9b56fd444384f48bac79bb2bf6/skald-against-the-black-priory-22ved.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download SKALD Against the Black Priory Offer",
+        "height": 1600,
+        "md5": "1ae1eea7dd9983734f96222fa119c161",
+        "size": 363732,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2025-10-13T14:48:29.606Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/b96afc9b56fd444384f48bac79bb2bf6/skald-against-the-black-priory-eszo3.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-11-04T13:02:14.682Z",
+    "mainGameItemList": [],
+    "namespace": "18cec32f6f994aad963423441a42a931",
+    "releaseInfo": [
+      {
+        "appId": "1cac0c3169fa4c018f98e517cd0717bb",
+        "id": "5ea274f988824a6ab73f874f6a87ba7a",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "SKALD Against the Black Priory",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "a7186f44a87a4b2b879b06bda277daf8"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,359 @@
+2026-11-11 20:49:56.912 Debug Application: Initialize: start
+2026-11-11 20:49:56.913 Debug Application: Initialize: InitServices
+2026-11-11 20:49:56.914 Debug Application: InitServices: start
+2026-11-11 20:49:56.921 Debug Application: InitServices: InitServicesCore
+2026-11-11 20:49:56.921 Debug Application: InitServices: CreateServiceFactory
+2026-11-11 20:49:56.921 Debug Application: InitServices: CreateServices
+2026-11-11 20:49:56.925 Debug ServiceFactory: CreateServices: start
+2026-11-11 20:49:56.925 Debug ServiceFactory: CreateServices: JsonSerializer
+2026-11-11 20:49:57.008 Debug ServiceFactory: CreateServices: FileSystem
+2026-11-11 20:49:57.008 Debug ServiceFactory: CreateServices: EnvironmentInfo
+2026-11-11 20:49:57.010 Debug ServiceFactory: CreateServices: PlatformCode
+2026-11-11 20:49:57.010 Debug ServiceFactory: CreateServices: ApplicationSettings
+2026-11-11 20:49:57.013 Debug ServiceFactory: CreateServices: CryptoProvider
+2026-11-11 20:49:57.013 Debug ServiceFactory: CreateServices: LocalizationManager
+2026-11-11 20:49:57.013 Debug ServiceFactory: CreateServices: ResourceProvider
+2026-11-11 20:49:57.014 Debug ServiceFactory: CreateServices: HttpClient
+2026-11-11 20:49:57.014 Debug ServiceFactory: CreateServices: ApplicationStateMonitor
+2026-11-11 20:49:57.034 Debug ServiceFactory: CreateServices: ConnectionManager
+2026-11-11 20:49:57.079 Debug ServiceFactory: CreateServices: PushReceiver
+2026-11-11 20:49:57.079 Debug ServiceFactory: CreateServices: ErrorReporter
+2026-11-11 20:49:57.150 Debug ServiceFactory: CreateServices: complete
+2026-11-11 20:49:57.156 Debug Application: InitServices: RegisterServices
+2026-11-11 20:49:57.229 Debug Application: InitServices: complete
+2026-11-11 20:49:57.229 Debug Application: Initialize: SetDebugLoggingDefault
+2026-11-11 20:49:57.229 Debug Application: Initialize: LogAppInfo
+2026-11-11 20:49:57.256 Info Application: App details
+	Name:         Emby Client Beta
+	Version:      2.325.0
+	Device Name:  Desktop-MT CachyOS
+	Device Id:    0bd7d174692f4c2788587386747bd019
+	Package:      Emby Client, X64, CachyOS
+	Data Path:    /home/myles/.config/Emby Client Beta/data
+	Log Path:     /home/myles/.config/Emby Client Beta/cache/logs
+	Webroot:      /opt/Emby-Beta/resources/bin/web
+	OS Info::     Unix .NET 8.0.33
+	OS/App::      x64/x64
+	DesktopEnvironment::KDE - Version 6.8.2
+	Sesstion::    KDE - Version wayland
+	IsWSL::       False
+	
+2026-11-11 20:49:57.257 Debug Application: Initialize: InitBackgroundComponents
+2026-11-11 20:49:57.257 Debug Application: Initialize: complete
+2026-11-11 20:49:57.257 Debug Application: EmbyClientApp.Initialize: start
+2026-11-11 20:49:57.257 Debug Application: EmbyClientApp.Initialize: CreateHostObjectCollection
+2026-11-11 20:49:57.257 Debug Application: EmbyClientApp.Initialize: InitFeatures
+2026-11-11 20:49:57.265 Debug Application: EmbyClientApp.Initialize: InitPlugins
+2026-11-11 20:49:57.295 Debug Application: EmbyClientApp.Initialize: complete
+2026-11-11 20:49:57.295 Info MainViewLinux: MainViewLinux - Run
+2026-11-11 20:49:57.295 Info MainViewLinux: MainViewLinux - CommandLine: /opt/Emby-Beta/resources/bin/Emby.Client.Electron.dll --no-sandbox
+2026-11-11 20:49:57.332 Info PlatformCodeService: System Spec: OS: Linux
+Distro: Unknown (raw: cachyos)
+DE: KDE (raw: KDE)
+DisplayServer: Wayland
+CPU: Intel (raw: Intel(R) Core(TM) i7-5820K CPU @ 3.30GHz)
+IntelGen: Unknown
+GPU: Nvidia (raw: 01:00.0 VGA compatible controller [0300]: NVIDIA Corporation GM204 [GeForce GTX 970] [10de:13c2] (rev a1))
+NvidiaGen: Unknown
+RAM: Gb16 (bytes: 16664244224)
+Display1: FHD (raw: 1920x1080) [Primary] (HDMI-A-1)
+Display2: NoDisplay (raw: )
+Display3: NoDisplay (raw: )
+Display4: NoDisplay (raw: )
+Notes:
+- de version=6.8.2
+
+2026-11-11 20:49:57.335 Info PlatformCodeService: System ^Code: 4WMQNKHZVSCFF9U44WQH
+2026-11-11 20:49:57.702 Warn ApplicationStateMonitor: App_BrowserWindowFocus
+2026-11-11 20:49:59.078 Debug Application: ConnectWebView: start
+2026-11-11 20:49:59.094 Debug Application: ConnectWebView 1
+2026-11-11 20:49:59.472 Debug InhibitionHost: Try PortalInhibitProvider
+2026-11-11 20:49:59.497 Debug InhibitionHost: Adding candidate 'PortalInhibitProvider'
+2026-11-11 20:49:59.497 Debug InhibitionHost: Try GnomeSessionManager
+2026-11-11 20:49:59.498 Debug InhibitionHost: Dropping candidate 'GnomeSessionManager'
+2026-11-11 20:49:59.498 Debug InhibitionHost: Try ScreenSaverProvider
+2026-11-11 20:49:59.503 Debug InhibitionHost: Adding candidate 'ScreenSaverProvider'
+2026-11-11 20:49:59.503 Debug InhibitionHost: Try FreedesktopPowerManagementProvider
+2026-11-11 20:49:59.505 Debug InhibitionHost: Adding candidate 'FreedesktopPowerManagementProvider'
+2026-11-11 20:49:59.614 Debug CoreMpvPlayer: .ctor [1 - 0 12]: ctor2
+2026-11-11 20:49:59.681 Debug CoreMpvPlayer: .ctor [1 - 7F306C0563A0 12]: ctor2-exit
+2026-11-11 20:49:59.684 Debug CoreMpvPlayer: CommandNoThrow [1 - 7F306C0563A0 12]: CommandNoThrow: set d3d11-adapter help
+2026-11-11 20:49:59.695 Debug CoreMpvPlayer: CommandNoThrow [1 - 7F306C0563A0 12]: CommandNoThrow: set gpu-context help
+2026-11-11 20:49:59.752 Debug CoreMpvPlayer: DisposeAsync [1 - 7F306C0563A0 12]: DisposeAsync
+2026-11-11 20:49:59.753 Debug CoreMpvPlayer: EventLoop [1 - 7F306C0563A0 19]: EventLoop: isDisposing detected, exiting loop
+2026-11-11 20:49:59.753 Debug CoreMpvPlayer: OnShutdown [1 - 7F306C0563A0 19]: OnShutdown
+2026-11-11 20:49:59.768 Debug Application: ConnectWebView 2
+2026-11-11 20:49:59.770 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.770 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.771 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.773 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsAppHost.Resume
+2026-11-11 20:49:59.773 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.779 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.780 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.780 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.780 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.780 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.781 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.788 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.788 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.788 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.788 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.788 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.788 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.792 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.792 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.792 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.792 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.792 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.793 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.798 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.798 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.798 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.799 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.799 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.799 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.805 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.805 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.805 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.805 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.805 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.806 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for AppAboutHostObject.ContentUpdate
+2026-11-11 20:49:59.806 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.811 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.811 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.811 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.811 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.811 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.811 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for LogFileInfoHostObject.ContentUpdate
+2026-11-11 20:49:59.811 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.816 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.816 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.816 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.816 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.816 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.817 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for BetaExperimentsHostObject.ContentUpdate
+2026-11-11 20:49:59.817 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.824 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.824 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.824 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.824 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.824 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.824 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.828 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.828 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.828 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.828 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.828 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.829 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.Pause
+2026-11-11 20:49:59.829 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.Stopped
+2026-11-11 20:49:59.829 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.Started
+2026-11-11 20:49:59.833 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.TimeUpdate
+2026-11-11 20:49:59.833 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.Unpause
+2026-11-11 20:49:59.833 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for JsMediaSession.StateChanged
+2026-11-11 20:49:59.833 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.840 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.840 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.840 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.840 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.840 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.843 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for IVolumeController.VolumeChange
+2026-11-11 20:49:59.843 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.TimeUpdate
+2026-11-11 20:49:59.843 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.Pause
+2026-11-11 20:49:59.844 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.Unpause
+2026-11-11 20:49:59.844 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.Stopped
+2026-11-11 20:49:59.844 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for ITransportController.Started
+2026-11-11 20:49:59.844 Debug JsHostObjectProxy: RegisterInteropEvent: Registered event handler for IPlaybackRateController.PlaybackRateChange
+2026-11-11 20:49:59.845 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.859 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.859 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.859 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 1
+2026-11-11 20:49:59.859 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 2
+2026-11-11 20:49:59.860 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 1
+2026-11-11 20:49:59.860 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 2
+2026-11-11 20:49:59.866 Debug JsHostObjectProxy: Init: JsHostObjectProxy.Init 3
+2026-11-11 20:49:59.866 Debug JsInteropProvider: AddJsHostObjectCore: AddJsHostObjectCore 3
+2026-11-11 20:49:59.867 Debug Application: ConnectWebView 3
+2026-11-11 20:49:59.908 Debug WebViewAdapterElectron: SetStartInfo: SetStartInfo 1
+2026-11-11 20:49:59.936 Debug WebViewAdapterElectron: SetStartInfo: SetStartInfo 2
+2026-11-11 20:49:59.937 Debug Application: ConnectWebView 4
+2026-11-11 20:49:59.952 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IAppHost_0.apphost (1)
+2026-11-11 20:50:00.048 Info Application: Calling OnAppReady for plugin Client resource strings provider plugin (clientresourcestrings)
+2026-11-11 20:50:00.049 Info Application: Calling OnAppReady for plugin Input Devices UI (inputdevicesui)
+2026-11-11 20:50:00.049 Info Application: Calling OnAppReady for plugin App Diagnostics Plugin (appdiagnosticsplugin)
+2026-11-11 20:50:00.050 Info Application: Calling OnAppReady for plugin Linux MPRI2 Integration (linuxmediasession)
+2026-11-11 20:50:00.085 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: NativeAppHost.supportsAsync - ID: 8 - Thread: 6
+2026-11-11 20:50:00.087 Warn Application: IsFeatureSupported: the specified feature 'test' does not exist in the features enum.
+2026-11-11 20:50:00.087 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: NativeAppHost.supportsAsync - ID: 8 - Thread: 11
+2026-11-11 20:50:00.095 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: NativeAppHost.supportsAsync - ID: 8
+2026-11-11 20:50:01.889 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: NativeFeatures.findServersAsync - ID: 54 - Thread: 11
+2026-11-11 20:50:01.899 Debug FeatureServerLocator: FindServers: Request Packet 'who is EmbyServer? | emby' sent to 255.255.255.255 via 'System.Net.NetworkInformation.UnixUnicastIPAddressInformation'
+2026-11-11 20:50:01.902 Debug FeatureServerLocator: FindServers: Request Packet 'who is EmbyServer? | emby' sent to 255.255.255.255 via 'System.Net.NetworkInformation.UnixUnicastIPAddressInformation'
+2026-11-11 20:50:01.905 Debug FeatureServerLocator: Receive:   >> Response: {"Address":"http://192.168.2.47:8096","Id":"d95d122b59ce4e0d9586cde276b6160c","Name":"Myles' Emby Servarr"}
+2026-11-11 20:50:01.908 Debug FeatureServerLocator: Receive:   >> Response: {"Address":"http://172.18.0.1:8096","Id":"d95d122b59ce4e0d9586cde276b6160c","Name":"Myles' Emby Servarr"}
+2026-11-11 20:50:02.904 Debug FeatureServerLocator: FindServers: Found 2 servers
+2026-11-11 20:50:02.904 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: NativeFeatures.findServersAsync - ID: 54 - Thread: 15
+2026-11-11 20:50:02.910 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: NativeFeatures.findServersAsync - ID: 54
+2026-11-11 20:50:05.057 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - ICurrentPlayer_1.currentPlayer (1)
+2026-11-11 20:50:05.088 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.init (2)
+2026-11-11 20:50:05.092 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.playbackstart (3)
+2026-11-11 20:50:05.096 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.playbackstop (4)
+2026-11-11 20:50:05.099 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.pause (5)
+2026-11-11 20:50:05.102 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.unpause (6)
+2026-11-11 20:50:05.104 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.statechange (7)
+2026-11-11 20:50:05.105 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_1.timeupdate (8)
+2026-11-11 20:50:05.106 Info Application: Calling OnAppReady for plugin MPV Video Player (MpvVideo)
+2026-11-11 20:50:05.106 Info Application: Calling OnAppReady for feature FeatureServerLocator
+2026-11-11 20:50:05.107 Info Application: Calling OnAppReady for feature FeatureWakeOnLan
+2026-11-11 20:50:05.107 Info Application: Calling OnAppReady for feature FeatureFileInput
+2026-11-11 20:50:05.107 Info Application: Calling OnAppReady for feature FeatureExitElectron
+2026-11-11 20:50:05.107 Info Application: Calling OnAppReady for feature FeatureShutdownElectron
+2026-11-11 20:50:05.109 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IToast_2.toast (1)
+2026-11-11 20:50:05.130 Info Application: Calling OnAppReady for feature FeatureRestartElectron
+2026-11-11 20:50:05.131 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IToast_3.toast (1)
+2026-11-11 20:50:05.136 Info Application: Calling OnAppReady for feature FeatureSleepElectron
+2026-11-11 20:50:05.136 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IToast_4.toast (1)
+2026-11-11 20:50:05.143 Info Application: Calling OnAppReady for feature FeatureShellOpenUrlElectron
+2026-11-11 20:50:05.143 Info Application: Calling OnAppReady for feature FeaturePlaybackStopOnSleep
+2026-11-11 20:50:05.161 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IPlaybackManager_5.playbackManager (1)
+2026-11-11 20:50:05.167 Info Application: Calling OnAppReady for feature FeatureCultureControl
+2026-11-11 20:50:05.177 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IConnectionManager_6.connectionManager (1)
+2026-11-11 20:50:05.191 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IUserSettings_7.userSettings (1)
+2026-11-11 20:50:05.201 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IGlobalize_8.globalize (1)
+2026-11-11 20:50:05.209 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - IConnectionManager_6.localusersignedin (2)
+2026-11-11 20:50:05.211 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - IUserSettings_7.change (2)
+2026-11-11 20:50:05.215 Info Application: Calling OnAppReady for feature FeatureDefaultLayoutEelectron
+2026-11-11 20:50:05.215 Info Application: Calling OnAppReady for feature FeatureCredentialsSync
+2026-11-11 20:50:05.216 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IConnectionManager_9.connectionManager (1)
+2026-11-11 20:50:05.223 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - IConnectionManager_9.credentialsupdated (2)
+2026-11-11 20:50:05.226 Info Application: Calling OnAppReady for feature FeatureScreenSaverInhibitorX11
+2026-11-11 20:50:07.952 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: PlayerMpvVideo.getDeviceProfile - ID: 84 - Thread: 15
+2026-11-11 20:50:08.046 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: PlayerMpvVideo.getDeviceProfile - ID: 84 - Thread: 15
+2026-11-11 20:50:08.051 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: PlayerMpvVideo.getDeviceProfile - ID: 84
+2026-11-11 20:50:08.213 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: PlayerMpvVideo.play - ID: 142 - Thread: 11
+2026-11-11 20:50:08.243 Debug MpvPlayerAdapter: GetWindowHandle: Returning Native Window Handle: 73400321
+2026-11-11 20:50:08.243 Debug CoreMpvPlayer: .ctor [2 - 0 11]: ctor1
+2026-11-11 20:50:08.247 Error CoreMpvPlayer: CoreMpvPlayer.HandleError [2 - 7F30640D7EA0 11]: [property not found] error setting property: osc = False
+2026-11-11 20:50:08.248 Error CoreMpvPlayer: CoreMpvPlayer.HandleError [2 - 7F30640D7EA0 11]: [property not found] error setting property: load-stats-overlay = False
+2026-11-11 20:50:08.248 Error CoreMpvPlayer: CoreMpvPlayer.HandleError [2 - 7F30640D7EA0 11]: [property not found] error setting property: load-osd-console = False
+2026-11-11 20:50:08.248 Error CoreMpvPlayer: CoreMpvPlayer.HandleError [2 - 7F30640D7EA0 11]: [property not found] error setting property: ytdl = False
+2026-11-11 20:50:08.251 Debug CoreMpvPlayer: .ctor [2 - 7F30640D7EA0 11]: ctor1-exit
+2026-11-11 20:50:08.253 Debug MpvAspectRatioController: OnConnect: Enter
+2026-11-11 20:50:08.254 Debug MpvAspectRatioController: OnConnect: Exit
+2026-11-11 20:50:08.254 Debug MpvPlayerAdapter: GetWindowHandle: Returning Native Window Handle: 73400321
+2026-11-11 20:50:08.261 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IAppRouter_10.appRouter (1)
+2026-11-11 20:50:08.278 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IPlaybackManager_11.playbackManager (1)
+2026-11-11 20:50:08.293 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IUserSettings_12.userSettings (1)
+2026-11-11 20:50:08.311 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IUserSettings_12.getSubtitleAppearanceSettings (2)
+2026-11-11 20:50:08.425 Debug MpvOptionsController: ApplyQualityOptions: qualityOptions.VideoOutput: LinuxDefault
+2026-11-11 20:50:08.425 Debug MpvOptionsController: ApplyQualityOptions: qualityOptions.VideoOutputValue: gpu-next,xv,x11
+2026-11-11 20:50:08.428 Debug CoreMpvPlayer: LoadFile [2 - 7F30640D7EA0 6]: LoadFile http://192.168.2.47:8096/emby/videos/5307/original.mkv?DeviceId=0bd7d174692f4c2788587386747bd019&MediaSourceId=mediasource_5307&PlaySessionId=f3ddd573b3174a7f925262205d5c624d&api_key=4a081390e75e4263b81bbee3e08c9dbf
+2026-11-11 20:50:08.429 Debug CoreMpvPlayer: LoadFile [2 - 7F30640D7EA0 6]: LoadFile http://192.168.2.47:8096/emby/videos/5307/original.mkv?DeviceId=0bd7d174692f4c2788587386747bd019&MediaSourceId=mediasource_5307&PlaySessionId=f3ddd573b3174a7f925262205d5c624d&api_key=4a081390e75e4263b81bbee3e08c9dbf
+2026-11-11 20:50:09.205 Debug MpvStreamController: SetAudioStreamIndex: setAudioStreamIndex 1
+2026-11-11 20:50:09.205 Debug MpvStreamController: SetAudioStreamIndex: Setting selected audio track to 1
+2026-11-11 20:50:09.205 Debug MpvStreamController: SetSubtitleStreamIndex: setSubtitleStreamIndex 4
+2026-11-11 20:50:09.205 Debug MpvStreamController: SetSubtitleStreamIndex: New subtitle stream is embedded.
+2026-11-11 20:50:09.206 Debug MpvStreamController: EnableEmbeddedSubtitleTrack: Setting selected subtitle track to 1
+2026-11-11 20:50:09.207 Debug CoreMpvPlayer: Play [2 - 7F30640D7EA0 6]: Play
+2026-11-11 20:50:09.210 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: PlayerMpvVideo.play - ID: 142 - Thread: 6
+2026-11-11 20:50:09.212 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: PlayerMpvVideo.play - ID: 142
+2026-11-11 20:50:09.216 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IGlobalize_8.getCurrentLocale (2)
+2026-11-11 20:50:09.270 Debug MprisRoot: WatchPropertiesAsync: WatchPropertiesAsync!!!!
+2026-11-11 20:50:09.270 Debug MprisPlayerImpl: WatchPropertiesAsync: WatchPropertiesAsync!!!!
+2026-11-11 20:50:09.378 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IGlobalize_8.getCurrentDateTimeLocale (3)
+2026-11-11 20:50:09.383 Debug FeatureCultureControl: ProcessCultureChange: CurrentCulture set to en-GB - CurrenUItCulture set to en-GB 
+2026-11-11 20:50:09.389 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - ICurrentPlayer_1.getImageUrl (9)
+2026-11-11 20:50:09.709 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IAppRouter_10.showVideoOsd (2)
+2026-11-11 20:50:10.228 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - ICurrentPlayer_13.currentPlayer (1)
+2026-11-11 20:50:10.267 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_13.playbackstart (2)
+2026-11-11 20:50:10.269 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_13.playbackstop (3)
+2026-11-11 20:50:10.272 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_13.pause (4)
+2026-11-11 20:50:10.274 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_13.unpause (5)
+2026-11-11 20:50:10.277 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleRegisterEventOneWay - ICurrentPlayer_13.statechange (6)
+2026-11-11 20:50:10.280 Info Application: Calling OnAppReady for feature FeatureGetWindowStateElectronX11
+2026-11-11 20:50:10.283 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleCreateInstance - IFullscreenManager_14.fullscreenManager (1)
+2026-11-11 20:50:10.291 Info Application: Calling OnAppReady for feature FeatureSetWindowStateElectron
+2026-11-11 20:50:10.291 Info Application: Calling OnAppReady for feature AppCommandHandlerElectron
+2026-11-11 20:50:10.291 Debug Application: ConnectWebView: complete
+2026-11-11 20:50:10.291 Info Application: ==== STARTUP COMPLETE ====
+2026-11-11 20:50:15.106 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (2)
+2026-11-11 20:50:20.712 Info FeatureScreenSaverInhibitorX11: FeatureScreenSaverInhibitorX11.OnPlaybackActiveChangedAsync: Screensaver inhibitor enabled
+2026-11-11 20:50:33.318 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IAppRouter_10.showVideoOsd (3)
+2026-11-11 20:50:51.639 Warn ApplicationStateMonitor: App_BrowserWindowBlur
+2026-11-11 20:51:19.617 Warn ApplicationStateMonitor: App_BrowserWindowFocus
+2026-11-11 20:51:26.794 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (3)
+2026-11-11 20:51:27.354 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (4)
+2026-11-11 20:51:28.080 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (5)
+2026-11-11 20:51:29.540 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (6)
+2026-11-11 20:51:30.230 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (7)
+2026-11-11 20:51:31.659 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (8)
+2026-11-11 20:51:32.375 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (9)
+2026-11-11 20:51:36.407 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: PlayerMpvVideo.stop - ID: 606 - Thread: 6
+2026-11-11 20:51:36.409 Debug CoreMpvPlayer: Stop [2 - 7F30640D7EA0 20]: Stop
+2026-11-11 20:51:36.428 Debug MpvAspectRatioController: OnDisconnect: Enter
+2026-11-11 20:51:36.428 Debug MpvAspectRatioController: OnDisconnect: Exit
+2026-11-11 20:51:36.428 Debug CoreMpvPlayer: DisposeAsync [2 - 7F30640D7EA0 20]: DisposeAsync
+2026-11-11 20:51:36.429 Debug CoreMpvPlayer: EventLoop [2 - 7F30640D7EA0 19]: EventLoop: isDisposing detected, exiting loop
+2026-11-11 20:51:36.429 Debug CoreMpvPlayer: OnShutdown [2 - 7F30640D7EA0 19]: OnShutdown
+2026-11-11 20:51:36.432 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: PlayerMpvVideo.stop - ID: 606 - Thread: 20
+2026-11-11 20:51:36.434 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: PlayerMpvVideo.stop - ID: 606
+2026-11-11 20:51:38.341 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: PlayerMpvVideo.getDeviceProfile - ID: 630 - Thread: 20
+2026-11-11 20:51:38.361 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: PlayerMpvVideo.getDeviceProfile - ID: 630 - Thread: 20
+2026-11-11 20:51:38.364 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: PlayerMpvVideo.getDeviceProfile - ID: 630
+2026-11-11 20:51:39.431 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: PlayerMpvVideo.getDeviceProfile - ID: 646 - Thread: 22
+2026-11-11 20:51:39.433 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: PlayerMpvVideo.getDeviceProfile - ID: 646 - Thread: 22
+2026-11-11 20:51:39.436 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: PlayerMpvVideo.getDeviceProfile - ID: 646
+2026-11-11 20:51:39.492 Info FeatureScreenSaverInhibitorX11: FeatureScreenSaverInhibitorX11.OnPlaybackActiveChangedAsync: Screensaver inhibitor disabled
+2026-11-11 20:51:39.531 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: PlayerMpvVideo.getDeviceProfile - ID: 719 - Thread: 11
+2026-11-11 20:51:39.533 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: PlayerMpvVideo.getDeviceProfile - ID: 719 - Thread: 11
+2026-11-11 20:51:39.535 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: PlayerMpvVideo.getDeviceProfile - ID: 719
+2026-11-11 20:51:39.538 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method start invoke: PlayerMpvVideo.play - ID: 721 - Thread: 22
+2026-11-11 20:51:39.542 Debug MpvPlayerAdapter: GetWindowHandle: Returning Native Window Handle: 73400321
+2026-11-11 20:51:39.542 Debug CoreMpvPlayer: .ctor [3 - 0 22]: ctor1
+2026-11-11 20:51:39.545 Error CoreMpvPlayer: CoreMpvPlayer.HandleError [3 - 7F3070461F00 22]: [property not found] error setting property: osc = False
+2026-11-11 20:51:39.545 Error CoreMpvPlayer: CoreMpvPlayer.HandleError [3 - 7F3070461F00 22]: [property not found] error setting property: load-stats-overlay = False
+2026-11-11 20:51:39.545 Error CoreMpvPlayer: CoreMpvPlayer.HandleError [3 - 7F3070461F00 22]: [property not found] error setting property: load-osd-console = False
+2026-11-11 20:51:39.545 Error CoreMpvPlayer: CoreMpvPlayer.HandleError [3 - 7F3070461F00 22]: [property not found] error setting property: ytdl = False
+2026-11-11 20:51:39.549 Debug CoreMpvPlayer: .ctor [3 - 7F3070461F00 22]: ctor1-exit
+2026-11-11 20:51:39.549 Debug MpvAspectRatioController: OnConnect: Enter
+2026-11-11 20:51:39.549 Debug MpvAspectRatioController: OnConnect: Exit
+2026-11-11 20:51:39.549 Debug MpvPlayerAdapter: GetWindowHandle: Returning Native Window Handle: 73400321
+2026-11-11 20:51:39.550 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IUserSettings_12.getSubtitleAppearanceSettings (3)
+2026-11-11 20:51:39.639 Debug MpvOptionsController: ApplyQualityOptions: qualityOptions.VideoOutput: LinuxDefault
+2026-11-11 20:51:39.639 Debug MpvOptionsController: ApplyQualityOptions: qualityOptions.VideoOutputValue: gpu-next,xv,x11
+2026-11-11 20:51:39.639 Debug CoreMpvPlayer: .ctor [4 - 0 11]: ctor2
+2026-11-11 20:51:39.642 Debug CoreMpvPlayer: .ctor [4 - 7F306C0F6420 11]: ctor2-exit
+2026-11-11 20:51:39.642 Debug CoreMpvPlayer: CommandNoThrow [4 - 7F306C0F6420 11]: CommandNoThrow: set d3d11-adapter help
+2026-11-11 20:51:39.653 Debug CoreMpvPlayer: CommandNoThrow [4 - 7F306C0F6420 11]: CommandNoThrow: set gpu-context help
+2026-11-11 20:51:39.715 Debug CoreMpvPlayer: DisposeAsync [4 - 7F306C0F6420 11]: DisposeAsync
+2026-11-11 20:51:39.715 Debug CoreMpvPlayer: EventLoop [4 - 7F306C0F6420 24]: EventLoop: isDisposing detected, exiting loop
+2026-11-11 20:51:39.715 Debug CoreMpvPlayer: OnShutdown [4 - 7F306C0F6420 24]: OnShutdown
+2026-11-11 20:51:39.715 Debug CoreMpvPlayer: LoadFile [3 - 7F3070461F00 11]: LoadFile http://192.168.2.47:8096/emby/videos/5307/original.mkv?DeviceId=0bd7d174692f4c2788587386747bd019&MediaSourceId=mediasource_5307&PlaySessionId=f83a6362934142ccbd4a017c0cedcbc7&api_key=4a081390e75e4263b81bbee3e08c9dbf
+2026-11-11 20:51:39.715 Debug CoreMpvPlayer: LoadFile [3 - 7F3070461F00 11]: LoadFile http://192.168.2.47:8096/emby/videos/5307/original.mkv?DeviceId=0bd7d174692f4c2788587386747bd019&MediaSourceId=mediasource_5307&PlaySessionId=f83a6362934142ccbd4a017c0cedcbc7&api_key=4a081390e75e4263b81bbee3e08c9dbf
+2026-11-11 20:51:40.205 Debug MpvStreamController: SetAudioStreamIndex: setAudioStreamIndex 1
+2026-11-11 20:51:40.205 Debug MpvStreamController: SetAudioStreamIndex: Setting selected audio track to 1
+2026-11-11 20:51:40.205 Debug MpvStreamController: SetSubtitleStreamIndex: setSubtitleStreamIndex 4
+2026-11-11 20:51:40.205 Debug MpvStreamController: SetSubtitleStreamIndex: New subtitle stream is embedded.
+2026-11-11 20:51:40.205 Debug MpvStreamController: EnableEmbeddedSubtitleTrack: Setting selected subtitle track to 1
+2026-11-11 20:51:40.205 Debug CoreMpvPlayer: Play [3 - 7F3070461F00 20]: Play
+2026-11-11 20:51:40.205 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return: PlayerMpvVideo.play - ID: 721 - Thread: 20
+2026-11-11 20:51:40.206 Info JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeAsync: Async method return2: PlayerMpvVideo.play - ID: 721
+2026-11-11 20:51:40.335 Warn JsHostObjectProxy: JsHostObjectProxy.HandleMethodInvokeSync: Invocation of PlayerMpvVideo.getVolume took 100 ms
+2026-11-11 20:51:40.407 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - ICurrentPlayer_1.getImageUrl (10)
+2026-11-11 20:51:40.732 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IAppRouter_10.showVideoOsd (4)
+2026-11-11 20:51:43.044 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (10)
+2026-11-11 20:51:43.414 Info FeatureScreenSaverInhibitorX11: FeatureScreenSaverInhibitorX11.OnPlaybackActiveChangedAsync: Screensaver inhibitor enabled
+2026-11-11 20:51:43.811 Debug WebMessageBroker: PostMessageAsync: PostMessage: ModuleMethodInvokeAsync - IFullscreenManager_14.triggerFullScreenChange (11)
+2026-11-11 20:51:59.072 Warn ApplicationStateMonitor: App_BrowserWindowBlur
+2026-11-11 20:52:05.644 Warn ApplicationStateMonitor: App_BrowserWindowFocus
+2026-11-11 20:52:13.764 Warn MainViewLinux: MainWindow_OnClose
+2026-11-11 20:52:13.786 Debug MpvAspectRatioController: OnDisconnect: Enter
+2026-11-11 20:52:13.786 Debug MpvAspectRatioController: OnDisconnect: Exit
+2026-11-11 20:52:13.786 Debug CoreMpvPlayer: DisposeAsync [3 - 7F3070461F00 6]: DisposeAsync
+2026-11-11 20:52:13.787 Debug CoreMpvPlayer: EventLoop [3 - 7F3070461F00 23]: EventLoop: isDisposing detected, exiting loop
+2026-11-11 20:52:13.787 Debug CoreMpvPlayer: OnShutdown [3 - 7F3070461F00 23]: OnShutdown
+2026-11-11 20:52:13.804 Debug MainViewLinux: Shutdown: Attempting to dispose Electron socket
+2026-11-11 20:52:13.805 Debug MainViewLinux: Shutdown: Electron socket disposed
+2026-11-11 20:52:13.824 Warn MainViewLinux: MainWindow_OnClosed: Before underlay close
+2026-11-11 20:52:13.832 Warn MainViewLinux: MainWindow_OnClosed: After underlay close
+2026-11-11 20:52:13.832 Debug MainViewLinux: MainWindow_OnClosed: after TrySetResult
+2026-11-11 20:52:13.832 Debug MainViewLinux: MainWindow_Run: after await tcsRun

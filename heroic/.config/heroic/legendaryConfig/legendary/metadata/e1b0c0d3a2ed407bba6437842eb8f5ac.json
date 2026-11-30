@@ -1,0 +1,655 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "c8ehnmj",
+        "isBase": true,
+        "totalAchievements": 21,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "boss1Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/e03adbbf18676b864e5e533aae0ee9ff",
+          "name": "boss1",
+          "rarity": {
+            "percent": 99
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "The first boss has been defeated",
+          "unlockedDisplayName": "Farewell",
+          "unlockedIconId": "boss1.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/0c0680159273705d0c230d74f1cc3a3f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "boss2Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/2720b1a5743f28e27b5e648c78a04cfa",
+          "name": "boss2",
+          "rarity": {
+            "percent": 49
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The second boss has been defeated",
+          "unlockedDisplayName": "Hands Off",
+          "unlockedIconId": "boss2.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/d68f8dfefffe81c7bacbef1c620e8a1f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "boss3Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/80982b774ea8f86513bbfd709f14ea4a",
+          "name": "boss3",
+          "rarity": {
+            "percent": 34
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The third boss has been defeated",
+          "unlockedDisplayName": "Not So Fresh Fish",
+          "unlockedIconId": "boss3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/d6e1cfe2301b8e27e3900521ba021473"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "boss5Locked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/8bc11a92c8328aa3d81bf734e1780a84",
+          "name": "boss5",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "The final boss has been defeated",
+          "unlockedDisplayName": "Goodbye",
+          "unlockedIconId": "boss5.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/445a9885afcc67f9a3b508953a8b4295"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The huntress has fulfilled her destiny",
+          "lockedDisplayName": "The Huntress\u2019s End",
+          "lockedIconId": "chasseuseLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/44ac2db8f8e37cf6b5255a7306a013cf",
+          "name": "chasseuse",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The huntress has fulfilled her destiny",
+          "unlockedDisplayName": "The Huntress\u2019s End",
+          "unlockedIconId": "chasseuse.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/7e74254d26e1b7b65620c752caf65bad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The knight has fulfilled his destiny",
+          "lockedDisplayName": "The Knight\u2019s End",
+          "lockedIconId": "chevalierLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/8b53dabc8a1b5f87a254bd55116fe542",
+          "name": "chevalier",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The knight has fulfilled his destiny",
+          "unlockedDisplayName": "The Knight\u2019s End",
+          "unlockedIconId": "chevalier.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/cc2b105d2687191516dfeed04d1dc2a5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have used the die in a creative way",
+          "lockedDisplayName": "Clever",
+          "lockedIconId": "diceLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/36bf5fc63d0a99571419ff6981501c6f",
+          "name": "dice",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You have used the die in a creative way",
+          "unlockedDisplayName": "Clever",
+          "unlockedIconId": "dice.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/458e329b908b0f679fc35b680d0dbdbc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have found the magic flute",
+          "lockedDisplayName": "Magic Item",
+          "lockedIconId": "fluteLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/9ac32356ec1b15d5f46f510d9794bcd4",
+          "name": "flute",
+          "rarity": {
+            "percent": 44
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You have found the magic flute",
+          "unlockedDisplayName": "Magic Item",
+          "unlockedIconId": "flute.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/f2793834197b0a554562920ec6043dfb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The warrior has fulfilled her destiny",
+          "lockedDisplayName": "The Warrior\u2019s End",
+          "lockedIconId": "guerriereLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/d7bc325aaf53d9f0b0d7b10403dbb602",
+          "name": "guerriere",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The warrior has fulfilled her destiny",
+          "unlockedDisplayName": "The Warrior\u2019s End",
+          "unlockedIconId": "guerriere.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/2be1ba7e803562b37cee2da06ac9d461"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have crushed 100 insects",
+          "lockedDisplayName": "Insectophobia",
+          "lockedIconId": "insectesLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/078caa45abe51dcd8b997b4805f2c868",
+          "name": "insectes",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You have crushed 100 insects",
+          "unlockedDisplayName": "Insectophobia",
+          "unlockedIconId": "insectes.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/532f78241523d3ff9fbfcf829d6def75"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The lizard has fulfilled his destiny",
+          "lockedDisplayName": "The Lizard\u2019s End",
+          "lockedIconId": "lezardLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/3d5ab8e684787f548ff6dacd23ca7c5f",
+          "name": "lezard",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The lizard has fulfilled his destiny",
+          "unlockedDisplayName": "The Lizard\u2019s End",
+          "unlockedIconId": "lezard.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/177fd0163abd03f0ac237904eadb029e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have teased the goblin many times",
+          "lockedDisplayName": "An Unlikely Ally",
+          "lockedIconId": "lutinLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/3b64b944334bd8b2331a4009da1df9d8",
+          "name": "lutin",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You have teased the goblin many times",
+          "unlockedDisplayName": "An Unlikely Ally",
+          "unlockedIconId": "lutin.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/7c414f0d01682aece74fc34ce22144f4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The mage has fulfilled their destiny",
+          "lockedDisplayName": "The Mage\u2019s End",
+          "lockedIconId": "magicienLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/35a263bbeb4e0c7b5dbd66fa0b94e856",
+          "name": "magicien",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The mage has fulfilled their destiny",
+          "unlockedDisplayName": "The Mage\u2019s End",
+          "unlockedIconId": "magicien.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/65f840e92a288a786630c3bf9ec21cd1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have listened to all of the beggar\u2019s stories",
+          "lockedDisplayName": "A Long Tale",
+          "lockedIconId": "mendiantLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/367554b1cda917e71a606b6a9c6a2e87",
+          "name": "mendiant",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You have listened to all of the beggar\u2019s stories",
+          "unlockedDisplayName": "A Long Tale",
+          "unlockedIconId": "mendiant.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/8c8fc874091cb1d92a6c4caeeb340be2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "neutreLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/4df6f989700bcaf463f6efa162c75162",
+          "name": "neutre",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You have found the door at the bottom of the dungeon",
+          "unlockedDisplayName": "Hope Rekindled",
+          "unlockedIconId": "neutre.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/8cd58b0dea7a85a38652e5ada081a5ae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The peasant has fulfilled his destiny",
+          "lockedDisplayName": "The Peasant\u2019s End",
+          "lockedIconId": "paysanLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/80faf667e6b80e2b52eb71220a4627ec",
+          "name": "paysan",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The peasant has fulfilled his destiny",
+          "unlockedDisplayName": "The Peasant\u2019s End",
+          "unlockedIconId": "paysan.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/69e86aa3fb05467f1c00a734677ba2f4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have spent 1,000 coins at the merchant",
+          "lockedDisplayName": "Best Customer",
+          "lockedIconId": "piecesVendeuseLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/522766935c185cf28b4b17708bf9bedb",
+          "name": "piecesVendeuse",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You have spent 1,000 coins at the merchant",
+          "unlockedDisplayName": "Best Customer",
+          "unlockedIconId": "piecesVendeuse.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/e5fced04ccecc2609af8d62f1989400f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "porteLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/addff3e63d79cd0423023e2650adecd1",
+          "name": "porte",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "You have opened the path to the sun",
+          "unlockedDisplayName": "The Divine Gate",
+          "unlockedIconId": "porte.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/41557c5316b2a9f6a73f81ccec3c0a27"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have accumulated more than 5,000 coins",
+          "lockedDisplayName": "Hoarder",
+          "lockedIconId": "richeLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/a217268caee15be870381374148e5836",
+          "name": "riche",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "You have accumulated more than 5,000 coins",
+          "unlockedDisplayName": "Hoarder",
+          "unlockedIconId": "riche.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/a6ca68086a46cfd2a25f5943b554277e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The vampire has fulfilled her destiny",
+          "lockedDisplayName": "The Vampire\u2019s End",
+          "lockedIconId": "vampireLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/99095e51707a12d7871de13888ae503b",
+          "name": "vampire",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "The vampire has fulfilled her destiny",
+          "unlockedDisplayName": "The Vampire\u2019s End",
+          "unlockedIconId": "vampire.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/1ffe15891ccc3660b21369619e2d78b8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "vendeuseKillLocked.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/249ce563a33484d665422d6a1a57898d",
+          "name": "vendeuseKill",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You got rid of the merchant",
+          "unlockedDisplayName": "Worst Customer",
+          "unlockedIconId": "vendeuseKill.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/30d70e74bab1498686aba69969a6c19e/ce5d3cf74f36450cb7136952dc5b520f/icons/999213d634a16f600f510fede2e4dd5e"
+        }
+      }
+    ],
+    "namespace": "ce5d3cf74f36450cb7136952dc5b520f",
+    "platinum_rarity": {
+      "percent": 1
+    },
+    "total_achievements": 21,
+    "total_product_xp": 1000
+  },
+  "app_name": "e1b0c0d3a2ed407bba6437842eb8f5ac",
+  "app_title": "Sol Cesto",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "e1b0c0d3a2ed407bba6437842eb8f5ac",
+      "asset_id": "e1b0c0d3a2ed407bba6437842eb8f5ac",
+      "build_version": "1.01.4b",
+      "catalog_item_id": "b85e9ee20a59499c9db50b2454408038",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "58d2b7eb49ce43159e3c2ec6e93c1f5c",
+        "update_type": "PATCH"
+      },
+      "namespace": "ce5d3cf74f36450cb7136952dc5b520f",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567xezC6OpnM27dSrO8I3CBgAcN",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2026-05-26T13:36:34.143Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "SolCesto"
+      }
+    },
+    "description": "Sol Cesto is a tactical and frantic roguelite where mastering your luck is key. Choose a hero, upgrade them using cursed teeth and magical items, and descend to the bottom of an ever-changing dungeon. In this dark world, every action has consequences\u2026",
+    "developer": "Goblinz Studio SAS",
+    "developerId": "o-7jby5x5ez3xmyf5qhgur72hlye379e",
+    "endOfSupport": false,
+    "entitlementName": "b85e9ee20a59499c9db50b2454408038",
+    "entitlementType": "EXECUTABLE",
+    "id": "b85e9ee20a59499c9db50b2454408038",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Sol Cesto Offer",
+        "height": 1440,
+        "md5": "5f3168820619dd9b3c045416a428f998",
+        "size": 1306199,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-07-16T12:42:37.238Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/30d70e74bab1498686aba69969a6c19e/sol-cesto-1dn6h.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Sol Cesto Offer",
+        "height": 1600,
+        "md5": "846565175ed394c9da893c09d39bd184",
+        "size": 1583449,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-07-16T12:42:37.129Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/30d70e74bab1498686aba69969a6c19e/sol-cesto-zdplw.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-07-30T13:52:23.751Z",
+    "mainGameItemList": [],
+    "namespace": "ce5d3cf74f36450cb7136952dc5b520f",
+    "releaseInfo": [
+      {
+        "appId": "e1b0c0d3a2ed407bba6437842eb8f5ac",
+        "id": "12e5ff8a-07bb-4fb6-9dc6-863e2735cb56",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Sol Cesto",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "98c9279e6991445ba48569ac372268f5"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "POLYGONC69c07c9d5782V5",
+  "app_title": "POLYGON - City Pack",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "POLYGONC69c07c9d5782V5",
+      "asset_id": "POLYGONC69c07c9d5782V5",
+      "build_version": "5.9.0-55720849+++UE5+Dev-Marketplace-Windows",
+      "catalog_item_id": "a11c8133533742d78ca8c77018680716",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "89efe5924d3d467c839449ab6ab52e7f",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "categories": [
+      {
+        "path": "asset-format/game-engine"
+      },
+      {
+        "path": "type/format-item"
+      },
+      {
+        "path": "asset-format/game-engine/unreal-engine"
+      },
+      {
+        "path": "type"
+      },
+      {
+        "path": "asset-format"
+      }
+    ],
+    "creationDate": "2024-09-26T01:48:40.118Z",
+    "customAttributes": {
+      "ListingIdentifier": {
+        "type": "STRING",
+        "value": "d38cfdd2-8dcf-4dd8-b9d4-83663129bb02"
+      }
+    },
+    "description": "POLYGON - City Pack",
+    "developer": "Synty Studios",
+    "developerId": "o-29b47e8273466d845fe4f1bf60220e",
+    "endOfSupport": false,
+    "entitlementName": "a11c8133533742d78ca8c77018680716",
+    "entitlementType": "AUDIENCE",
+    "id": "a11c8133533742d78ca8c77018680716",
+    "itemType": "DURABLE",
+    "keyImages": [],
+    "lastModifiedDate": "2026-08-27T18:05:39.065Z",
+    "mainGameItemList": [],
+    "namespace": "89efe5924d3d467c839449ab6ab52e7f",
+    "releaseInfo": [
+      {
+        "appId": "POLYGONC69c07c9d5782V5",
+        "compatibleApps": [
+          "UE_5.3",
+          "UE_5.4",
+          "UE_5.5",
+          "UE_5.6",
+          "UE_5.7",
+          "UE_5.8"
+        ],
+        "dateAdded": "2026-08-27T01:51:27.146Z",
+        "id": "3b0e5e35a080449581feebf6aa27e571",
+        "platform": [
+          "Windows",
+          "Mac",
+          "Linux",
+          "HTML5",
+          "Win32"
+        ],
+        "releaseNote": "Convert Cascade particle effects to Niagara\nConvert characters to the UE4 mannequin rig",
+        "versionTitle": "1.13.0"
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "POLYGON - City Pack",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

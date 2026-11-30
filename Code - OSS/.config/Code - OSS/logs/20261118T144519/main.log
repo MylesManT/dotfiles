@@ -1,0 +1,11 @@
+2026-11-18 15:45:19.710 [info] StorageMainService: creating application shared storage
+2026-11-18 15:45:19.848 [info] [shared storage] Creating shared storage database at '/home/myles/.vscode-oss-shared/sharedStorage/state.vscdb' (wasCreated: false)
+2026-11-18 15:45:19.848 [info] [shared storage] Initializing fallback application storage (path: /home/myles/.config/Code - OSS/User/globalStorage/state.vscdb)
+2026-11-18 15:45:19.893 [info] [shared storage] Fallback application storage initialized with 94 items
+2026-11-18 15:45:19.895 [info] update#setState disabled
+2026-11-18 15:45:19.896 [info] update#ctor - updates are disabled as there is no update URL
+2026-11-18 15:45:20.792 [info] AgentHostProcessManager: agent host started
+2026-11-18 15:45:21.366 [error] [AgentHost:stderr] (node:69049) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+
+2026-11-18 16:31:36.975 [info] Extension host with pid 69111 exited with code: 0, signal: unknown.

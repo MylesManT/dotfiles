@@ -1,0 +1,30 @@
+[Data Source]
+DisplayName=muncht@gmail.com
+Enabled=true
+Parent=c4ee048b551ffe7ea758f2648fddf4ef767dcea0
+
+[Mail Submission]
+SentFolder=folder://local/Sent
+TransportUid=d8abbf32e7365a15013cae9937d49f153abefc8e
+RepliesToOriginFolder=false
+UseSentFolder=true
+
+[Mail Composition]
+Bcc=
+Cc=
+DraftsFolder=folder://local/Drafts
+ReplyStyle=default
+SignImip=true
+TemplatesFolder=
+StartBottom=inconsistent
+TopSignature=inconsistent
+Language=
+ComposerMode=
+
+[Mail Identity]
+Address=muncht@gmail.com
+Aliases=
+Name=muncht@gmail.com
+Organization=
+ReplyTo=
+SignatureUid=none

@@ -1,0 +1,815 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "76nlj17",
+        "isBase": true,
+        "totalAchievements": 27,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enter the castle",
+          "lockedDisplayName": "The Fall",
+          "lockedIconId": "Ach_01_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/292f983d107e34887aca5a9cdac07a03",
+          "name": "ACH_01_CompleteTutorial",
+          "rarity": {
+            "percent": 70
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enter the castle",
+          "unlockedDisplayName": "The Fall",
+          "unlockedIconId": "Ach_01_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/8f6bedb3d02ab4811c3757771fff5a5f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Open the gate in the undergrowth",
+          "lockedDisplayName": "The Beneath",
+          "lockedIconId": "Ach_02_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/a62e18c0ebbacc46f3d1f184f5e6332d",
+          "name": "ACH_02_OpenRootsGate",
+          "rarity": {
+            "percent": 61
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Open the gate in the undergrowth",
+          "unlockedDisplayName": "The Beneath",
+          "unlockedIconId": "Ach_02_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/8c85a2d287dc3d68533dab44cf8a9d10"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_03_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/49493b50574118ba947f97ba541a5e81",
+          "name": "ACH_03_DefeatEggplant",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat DJ Eggplant",
+          "unlockedDisplayName": "The Vegetable",
+          "unlockedIconId": "Ach_03_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/625ada9ca9358fb646ece42bd77d8710"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_04_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/ef331cf4714de4425e6371f4433f496d",
+          "name": "ACH_04_DemolitionTraining",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete your demolition training",
+          "unlockedDisplayName": "The Mandatory Training",
+          "unlockedIconId": "Ach_04_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/fea31afcf2c1fa7afff61b6a90f9755b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Feed Zig more stardust",
+          "lockedDisplayName": "The Big Zig",
+          "lockedIconId": "Ach_05_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/54dbca423327dbb587d41b445e650843",
+          "name": "ACH_05_FeedStarEater1",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Feed Zig more stardust",
+          "unlockedDisplayName": "The Big Zig",
+          "unlockedIconId": "Ach_05_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/fefd61c139d8484dea4c237cbc73a699"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_06_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/f5d6c2964bd37e32dad8fcdcfbea5a87",
+          "name": "ACH_06_DefeatHabanero",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeat Habanero",
+          "unlockedDisplayName": "The Fish",
+          "unlockedIconId": "Ach_06_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/bea43a92f12fa4845368973cfbdc3150"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_07_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/705a3cd63d638d9abe0570205762feaa",
+          "name": "ACH_07_DefeatPrisonBoss",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Impress the Thief Prince",
+          "unlockedDisplayName": "The Thief",
+          "unlockedIconId": "Ach_07_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/47dae9c1403eb57a50728cf7a73d0689"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Feed Zig even more stardust",
+          "lockedDisplayName": "The Long Zig",
+          "lockedIconId": "Ach_08_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/3f5be09fbdb2db32d5774cf50aee1fc0",
+          "name": "ACH_08_FeedStarEater2",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Feed Zig even more stardust",
+          "unlockedDisplayName": "The Long Zig",
+          "unlockedIconId": "Ach_08_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/5fea4974869ca6b93fd7402f54448e34"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_09_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/4baf6e303aeaeb7bf92c38cfc725dd01",
+          "name": "ACH_09_DefeatMadness",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Calm the scared minim",
+          "unlockedDisplayName": "The Fear",
+          "unlockedIconId": "Ach_09_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/11a9e8ab58479bc0de46c79e4fa44713"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Feed Zig lots more stardust",
+          "lockedDisplayName": "The Massive Zig",
+          "lockedIconId": "Ach_10_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/6c8973ca80f605dc0d43314529ae0427",
+          "name": "ACH_10_FeedStarEater3",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Feed Zig lots more stardust",
+          "unlockedDisplayName": "The Massive Zig",
+          "unlockedIconId": "Ach_10_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/3c67b473b4bfca049fc16f5f351d46a5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_11_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/06703d3ff7a668631caaa03ef92a04b1",
+          "name": "ACH_11_DefeatKing",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Defeat King Ferdinand I",
+          "unlockedDisplayName": "The End?",
+          "unlockedIconId": "Ach_11_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/783063d8cf772a480ea95e0e595ed793"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_12_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/3564201b0f96cc6e40c0c9ba2c2ec7a7",
+          "name": "ACH_12_OpenDevilDoor",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Open the demon door",
+          "unlockedDisplayName": "The Demon",
+          "unlockedIconId": "Ach_12_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/f9829c65689cc9a642419ae3770df520"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_13_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/8cafa73b7c6b797d516c3aad5795c8cd",
+          "name": "ACH_13_GameEnder",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Create the game ender",
+          "unlockedDisplayName": "The Game Ender",
+          "unlockedIconId": "Ach_13_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/941a4071e5c895682473fc6902d9be66"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Banish King Ferdinand I",
+          "lockedDisplayName": "The End",
+          "lockedIconId": "Ach_14_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/b75548f561be02e435392790748b37ef",
+          "name": "ACH_14_DefeatKingWithGecko",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Banish King Ferdinand I",
+          "unlockedDisplayName": "The End",
+          "unlockedIconId": "Ach_14_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/7f744d1f1dc77d2c21964f6765a7d387"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Feed Zig all the stardust",
+          "lockedDisplayName": "The Infinite Zig",
+          "lockedIconId": "Ach_15_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/730b13e21b0201ad8e7aa6b07d0ec12c",
+          "name": "ACH_15_FeedStarEater4",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Feed Zig all the stardust",
+          "unlockedDisplayName": "The Infinite Zig",
+          "unlockedIconId": "Ach_15_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/67386e2d85eceeebff2593e27eddeed3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_16_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/30f3172fd3ed218e0b5ca46e5382a792",
+          "name": "ACH_16_UnlockMeoo",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Meoo",
+          "unlockedDisplayName": "The Ghost",
+          "unlockedIconId": "Ach_16_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/1d9edb0857519005b7b078f4f9434115"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock Maniac",
+          "lockedDisplayName": "The Super Crazy Guitar Maniac",
+          "lockedIconId": "Ach_17_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/5f9fa8a161d05fa039cb03faa3ed6795",
+          "name": "ACH_17_UnlockManiac",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock Maniac",
+          "unlockedDisplayName": "The Super Crazy Guitar Maniac",
+          "unlockedIconId": "Ach_17_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/76dd6acee368b1117c6326a27bb957e4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "Ach_18_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/fb3aaf03c5dd118f17c1524695f00cb0",
+          "name": "ACH_18_PlaySongInGarage",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play a song in the game garage",
+          "unlockedDisplayName": "The Garage",
+          "unlockedIconId": "Ach_18_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/0b13e2f6f092871e5b2895f096bcc953"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a perfect medal in the music lab",
+          "lockedDisplayName": "The Perfectionist",
+          "lockedIconId": "Ach_19_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/1a0d4de2250cd6e4a1a1969792fb1d6e",
+          "name": "ACH_19_PerfectMedal",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a perfect medal in the music lab",
+          "unlockedDisplayName": "The Perfectionist",
+          "unlockedIconId": "Ach_19_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/d3f0323afeb12b703b37842c7d8095d0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 25 medal points in the music lab",
+          "lockedDisplayName": "The Musician",
+          "lockedIconId": "Ach_20_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/d7d3ee45b098fc77f3bf95fff9f1ef42",
+          "name": "ACH_20_MedalPoints1",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn 25 medal points in the music lab",
+          "unlockedDisplayName": "The Musician",
+          "unlockedIconId": "Ach_20_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/4741b398d43e89d785d0a1399c58ed13"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 50 medal points in the music lab",
+          "lockedDisplayName": "The Performer",
+          "lockedIconId": "Ach_21_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/3cd15015326a4e0a3f070bbd10e63440",
+          "name": "ACH_21_MedalPoints2",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn 50 medal points in the music lab",
+          "unlockedDisplayName": "The Performer",
+          "unlockedIconId": "Ach_21_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/85e96cb32da0201c9e45d2f9866bfe2f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 100 medal points in the music lab",
+          "lockedDisplayName": "The Prodigy",
+          "lockedIconId": "Ach_22_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/566b94c2f90a695e78d9e0fa998906a9",
+          "name": "ACH_22_MedalPoints3",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Earn 100 medal points in the music lab",
+          "unlockedDisplayName": "The Prodigy",
+          "unlockedIconId": "Ach_22_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/01c3a823f4f47e079b6117cfe1373dd0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play a round of Versus Race",
+          "lockedDisplayName": "The Race",
+          "lockedIconId": "Ach_23_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/8ad9d227ca2d796061e6ca9625f04bfc",
+          "name": "ACH_23_PlayVersusRace",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play a round of Versus Race",
+          "unlockedDisplayName": "The Race",
+          "unlockedIconId": "Ach_23_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/46a71e59193a98ca089f2c78f6d593c0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play a round of Versus Chaos",
+          "lockedDisplayName": "The Egg Whistle Battle Thing",
+          "lockedIconId": "Ach_24_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/d7c12daee5a4022331d0b8cd1c1245bd",
+          "name": "ACH_24_PlayVersusBattle",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play a round of Versus Chaos",
+          "unlockedDisplayName": "The Egg Whistle Battle Thing",
+          "unlockedIconId": "Ach_24_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/b7dd5fadc93b95faa13342cfde8ee96f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use the other team's egg against them in Versus Chaos",
+          "lockedDisplayName": "The Humiliation",
+          "lockedIconId": "Ach_25_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/b586705704eee2f6e97fa263576f0534",
+          "name": "ACH_25_VersusBattleEggSteal",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use the other team's egg against them in Versus Chaos",
+          "unlockedDisplayName": "The Humiliation",
+          "unlockedIconId": "Ach_25_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/8e9c054ab0bce344160e6a515da1aa12"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play a song in the music lab",
+          "lockedDisplayName": "The Lab",
+          "lockedIconId": "Ach_26_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/c02516f17fbe9eb8ba8781a34d96f047",
+          "name": "ACH_26_PlaySongInCleanRoom",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Play a song in the music lab",
+          "unlockedDisplayName": "The Lab",
+          "unlockedIconId": "Ach_26_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/efbd59c0091590cd2d8c3e2019980d23"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get three stars on every level, with everyone playing on PRO difficulty",
+          "lockedDisplayName": "The Professional",
+          "lockedIconId": "Ach_27_NotGot_ST_256.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/06196b946c89056f8342eb4f3ac1fc30",
+          "name": "ACH_27_AllLevelsPro",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Get three stars on every level, with everyone playing on PRO difficulty",
+          "unlockedDisplayName": "The Professional",
+          "unlockedIconId": "Ach_27_ST_256.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3e4cea34f89d440d97cf22ddf6c122f2/048550a9623d4824894430a2c2823e02/icons/7573b97dafd9ad3ca284ac3aca0a0bb1"
+        }
+      }
+    ],
+    "namespace": "048550a9623d4824894430a2c2823e02",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 27,
+    "total_product_xp": 1000
+  },
+  "app_name": "8c5172fc5e454598aab78a4a19791638",
+  "app_title": "SUPER CRAZY RHYTHM CASTLE",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "8c5172fc5e454598aab78a4a19791638",
+      "asset_id": "8c5172fc5e454598aab78a4a19791638",
+      "build_version": "1.0.1.2.1",
+      "catalog_item_id": "3e165bcb3f2a4924b58c75350c6e0987",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "20e923ca7fcb4ba8bde64cdd0311da67",
+        "update_type": "PATCH"
+      },
+      "namespace": "048550a9623d4824894430a2c2823e02",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-03-25T01:13:23.897Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Second Impact Games/Rhythm Castle/Epic/{EpicId}/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "SUPERCRAZYRHYTHMCASTbIyaQ"
+      }
+    },
+    "description": "It\u2019s Super Crazy Rhythm Castle, the chaotic rhythm adventure! A puzzling co-op mashup unlike anything you've ever heard. Solo, or with a band of up to three friends \u2026 \u2026 Can you conquer the castle?",
+    "developer": "KONAMI",
+    "developerId": "o-snd8ledlra6sytkbbve7h5uwuxuytv",
+    "endOfSupport": false,
+    "entitlementName": "3e165bcb3f2a4924b58c75350c6e0987",
+    "entitlementType": "EXECUTABLE",
+    "id": "3e165bcb3f2a4924b58c75350c6e0987",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "SUPER CRAZY RHYTHM CASTLE Offer",
+        "height": 1440,
+        "md5": "51e6337a8ed4249f282bd566c1f78ce1",
+        "size": 1184142,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-06-10T08:35:13.953Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/3e4cea34f89d440d97cf22ddf6c122f2/super-crazy-rhythm-castle-sub3n.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download SUPER CRAZY RHYTHM CASTLE Offer",
+        "height": 1600,
+        "md5": "207eb4942e52498907ed5de957150388",
+        "size": 730642,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-06-10T08:35:21.723Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/3e4cea34f89d440d97cf22ddf6c122f2/super-crazy-rhythm-castle-1gsn4.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-07-31T07:14:04.927Z",
+    "mainGameItemList": [],
+    "namespace": "048550a9623d4824894430a2c2823e02",
+    "releaseInfo": [
+      {
+        "appId": "8c5172fc5e454598aab78a4a19791638",
+        "id": "61f67b2fa15643a2a6726e52c45b2488",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "SUPER CRAZY RHYTHM CASTLE",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "5a81d90d242c4989a96f0f0d25164127"
+    },
+    "rev": 1
+  }
+}

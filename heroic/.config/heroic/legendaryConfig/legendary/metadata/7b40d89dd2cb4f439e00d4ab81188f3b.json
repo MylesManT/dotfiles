@@ -1,0 +1,1464 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "3fcpmbm",
+        "isBase": true,
+        "totalAchievements": 45,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all characters",
+          "lockedDisplayName": "''Hello there!''",
+          "lockedIconId": "TROP032a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/2a313c857d5e583d2ff34bfa9b03b972",
+          "name": "COLLECT_ALL_CHARACTERS",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all characters",
+          "unlockedDisplayName": "''Hello there!''",
+          "unlockedIconId": "TROP032.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/756a2076165cca5d250f2c2c7451ca0b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect 1000 Kyber Bricks",
+          "lockedDisplayName": "''You may fire when ready''",
+          "lockedIconId": "TROP031a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/8d85546986ac0407b4425f0e28370a4c",
+          "name": "COLLECT_ALL_KYBERBRICKS",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Collected 1000 Kyber Bricks",
+          "unlockedDisplayName": "''You may fire when ready''",
+          "unlockedIconId": "TROP031.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/fd0f61111a38d0fb26093291a49034c9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect every datacard",
+          "lockedDisplayName": "''What have you done with those plans?''",
+          "lockedIconId": "TROP030a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/d3499ef9ece9dc776f6c388089658cfe",
+          "name": "COLLECT_EVERY_DATACARD",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected every datacard",
+          "unlockedDisplayName": "''What have you done with those plans?''",
+          "unlockedIconId": "TROP030.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/d4f4fba586ad9652e10735ace5a9def6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve a combat multiplier score of 30",
+          "lockedDisplayName": "''I don't like you either!''",
+          "lockedIconId": "TROP045a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/e3e56108262fe9ffb0010e99f98ec080",
+          "name": "COMBAT_MULTIPLIER_OF_30",
+          "rarity": {
+            "percent": 56
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Achieved a combat multiplier score of 30",
+          "unlockedDisplayName": "''I don't like you either!''",
+          "unlockedIconId": "TROP045.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/bfb05937a6300d2e15d9503918f6a03b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all events on Ahch-To, Endor, Kef Bir and Exegol",
+          "lockedDisplayName": "Unknown Regions",
+          "lockedIconId": "TROP020a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/110cd7ce1206cb3a10ccb02fdef308f0",
+          "name": "COMPLETE_AHCHTO_ENDOR_KEF_EXEGOL",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all events on Ahch-To, Endor, Kef Bir and Exegol",
+          "unlockedDisplayName": "Unknown Regions",
+          "unlockedIconId": "TROP020.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/13cdc28c37fbb3c9b4dbd758117d2b6e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all Galaxy Challenges",
+          "lockedDisplayName": "''Do or do not. There is no try''",
+          "lockedIconId": "TROP035a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/289b2be7019e08d8f27bc17248454de6",
+          "name": "COMPLETE_ALL_GALAXY_CHALLENGES",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all Galaxy Challenges",
+          "unlockedDisplayName": "''Do or do not. There is no try''",
+          "unlockedIconId": "TROP035.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/3984eb687a1c84bb5635a154dbbafb51"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all of the events in the Galaxy",
+          "lockedDisplayName": "''See you around, kid''",
+          "lockedIconId": "TROP033a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/69a5e512672f5fc1f2acad5d455ab0e5",
+          "name": "COMPLETE_ALL_GALAXY_EVENTS",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Completed all of the events in the Galaxy",
+          "unlockedDisplayName": "''See you around, kid''",
+          "unlockedIconId": "TROP033.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/cbcad0a30a5cdbc40cbb21c7f42f7933"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all the GNK droid escort missions",
+          "lockedDisplayName": "''GONK!''",
+          "lockedIconId": "TROP047a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/d1edb0901fe6dafef435e7ccd93d9d4f",
+          "name": "COMPLETE_ALL_GNK",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all the GNK droid escort missions",
+          "unlockedDisplayName": "''GONK!''",
+          "unlockedIconId": "TROP047.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/04cd23d61ab540ea8c215ea5a5549fe6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all races in the Galaxy",
+          "lockedDisplayName": "''The fastest hunk of junk in the galaxy''",
+          "lockedIconId": "TROP034a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/6c5eb6ac2a1c065f9d1e43266182c510",
+          "name": "COMPLETE_ALL_HUB_RACES",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all races in the Galaxy",
+          "unlockedDisplayName": "''The fastest hunk of junk in the galaxy''",
+          "unlockedIconId": "TROP034.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/c45d68b9fa3fa7daf7f0927efdeebcb1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all events on Bespin, Crait and Hoth",
+          "lockedDisplayName": "Greater Javin",
+          "lockedIconId": "TROP014a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/43a5468d75a7668cfa9d2fa207da92d2",
+          "name": "COMPLETE_BESPIN_CRAIT_HOTH",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all events on Bespin, Crait and Hoth",
+          "unlockedDisplayName": "Greater Javin",
+          "unlockedIconId": "TROP014.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/4a34014db36094097dd1228ac34ed260"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all events on Cantonica, Yavin 4 and Ajan Kloss",
+          "lockedDisplayName": "New Territories",
+          "lockedIconId": "TROP015a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/b7d72260c61c1153c2aa118083581ead",
+          "name": "COMPLETE_CANTONICA_YAVIN_AJAN",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all events on Cantonica, Yavin 4 and Ajan Kloss",
+          "unlockedDisplayName": "New Territories",
+          "unlockedIconId": "TROP015.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/0cc1867a31fd338746cd8842dc89cfc8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all events on Coruscant, Jakku and Takodana",
+          "lockedDisplayName": "The Interior",
+          "lockedIconId": "TROP017a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/ea2264045d1f94955e3127754da5658c",
+          "name": "COMPLETE_CORUSCANT_JAKKU_TAKODANA",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all events on Coruscant, Jakku and Takodana",
+          "unlockedDisplayName": "The Interior",
+          "unlockedIconId": "TROP017.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/95bb68c6344cf04153fdee7edcc81046"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all events on Dagobah, Mustafar, Utapau",
+          "lockedDisplayName": "Western Reaches",
+          "lockedIconId": "TROP021a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/13d6d7570aa2d26ea676c863d024d53a",
+          "name": "COMPLETE_DAGOBAH_MUSTAFAR_UTAPAU",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all events on Dagobah, Mustafar, Utapau",
+          "unlockedDisplayName": "Western Reaches",
+          "unlockedIconId": "TROP021.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/cc026ec996e28be81e4919d08495cd22"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all events on D'Qar, Naboo and Pasaana",
+          "lockedDisplayName": "Trailing Sectors",
+          "lockedIconId": "TROP019a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/510e93f2c689bd4d4b70af1f0b0d1163",
+          "name": "COMPLETE_DQAR_NABOO_PASAANA",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all events on D'Qar, Naboo and Pasaana",
+          "unlockedDisplayName": "Trailing Sectors",
+          "unlockedIconId": "TROP019.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/388bc5e6ebe28fc392be25301334a4c3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete ''Episode I - The Phantom Menace''",
+          "lockedDisplayName": "The Phantom Menace",
+          "lockedIconId": "TROP002a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/07437c5bb704c51b303220dad861f587",
+          "name": "COMPLETE_EPISODE_1",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed ''Episode I - The Phantom Menace''",
+          "unlockedDisplayName": "The Phantom Menace",
+          "unlockedIconId": "TROP002.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/74a009f10c096f6b6372358edaec4fef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete ''Episode II - Attack of the Clones''",
+          "lockedDisplayName": "Attack of the Clones",
+          "lockedIconId": "TROP003a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/289d03f7927838bedc14c4540960869f",
+          "name": "COMPLETE_EPISODE_2",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed ''Episode II - Attack of the Clones''",
+          "unlockedDisplayName": "Attack of the Clones",
+          "unlockedIconId": "TROP003.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/db42473bd4ad67fd18cda43061577fa8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete ''Episode III - Revenge of the Sith''",
+          "lockedDisplayName": "Revenge of the Sith",
+          "lockedIconId": "TROP004a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/128ecb1e1594007244a627e3a9637d4a",
+          "name": "COMPLETE_EPISODE_3",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed ''Episode III - Revenge of the Sith''",
+          "unlockedDisplayName": "Revenge of the Sith",
+          "unlockedIconId": "TROP004.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/6f596dbfc0022220495d73b938ff1372"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete ''Episode IV - A New Hope''",
+          "lockedDisplayName": "A New Hope",
+          "lockedIconId": "TROP005a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/7faa0a5fec5edd78af2de340d2f3d10d",
+          "name": "COMPLETE_EPISODE_4",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed ''Episode IV - A New Hope''",
+          "unlockedDisplayName": "A New Hope",
+          "unlockedIconId": "TROP005.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/c9787c36f4afa56031a3273092af792d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete ''Episode V - The Empire Strikes Back''",
+          "lockedDisplayName": "The Empire Strikes Back",
+          "lockedIconId": "TROP006a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/a90c0f445fab21f349611b523826f98b",
+          "name": "COMPLETE_EPISODE_5",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed ''Episode V - The Empire Strikes Back''",
+          "unlockedDisplayName": "The Empire Strikes Back",
+          "unlockedIconId": "TROP006.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/d78817972172ec07bdea5059f51b6454"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete ''Episode VI - Return of the Jedi''",
+          "lockedDisplayName": "Return of the Jedi",
+          "lockedIconId": "TROP007a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/45cc5f0ef69cf8fc978ef136b345bebb",
+          "name": "COMPLETE_EPISODE_6",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed ''Episode VI - Return of the Jedi''",
+          "unlockedDisplayName": "Return of the Jedi",
+          "unlockedIconId": "TROP007.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/da947c6a04bbed2922db2d77b2b21baf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete ''Episode VII - The Force Awakens''",
+          "lockedDisplayName": "The Force Awakens",
+          "lockedIconId": "TROP008a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/3b22155ad660086d08c6ba35f97dd2bf",
+          "name": "COMPLETE_EPISODE_7",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed ''Episode VII - The Force Awakens''",
+          "unlockedDisplayName": "The Force Awakens",
+          "unlockedIconId": "TROP008.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/699573a0f19b14a6038cd31738fa74c8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete ''Episode VIII - The Last Jedi''",
+          "lockedDisplayName": "The Last Jedi",
+          "lockedIconId": "TROP009a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/d3d2a0222f29f98ce2750e5686d155c5",
+          "name": "COMPLETE_EPISODE_8",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed ''Episode VIII - The Last Jedi''",
+          "unlockedDisplayName": "The Last Jedi",
+          "unlockedIconId": "TROP009.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/bb2e075c8516418e6928812bb7143471"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete ''Episode IX - The Rise of Skywalker''",
+          "lockedDisplayName": "The Rise of Skywalker",
+          "lockedIconId": "TROP010a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/b7640d6c375aea57a9e57ca4bd5bd267",
+          "name": "COMPLETE_EPISODE_9",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed ''Episode IX - The Rise of Skywalker''",
+          "unlockedDisplayName": "The Rise of Skywalker",
+          "unlockedIconId": "TROP010.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/669173b6154f7ae0ea886a293c66f441"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all the Jawa's ''Faulty Droid'' missions on Tatooine",
+          "lockedDisplayName": "''Hey, what are you trying to push on us?''",
+          "lockedIconId": "TROP046a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/99ade365f38c4b434b770c2084f947f8",
+          "name": "COMPLETE_FAULTYDROID_ON_TATOOINE",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all the Jawa's ''Faulty Droid'' missions on Tatooine",
+          "unlockedDisplayName": "''Hey, what are you trying to push on us?''",
+          "unlockedIconId": "TROP046.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/08ec563a5bce2448772e9b0b18742da2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a flight level without dying",
+          "lockedDisplayName": "''I can fly anything''",
+          "lockedIconId": "TROP048a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/1451b50f05cc9cb9541315f5b38883c4",
+          "name": "COMPLETE_FLIGHT_LEVEL_WITHOUT_DYING",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed a flight level without dying",
+          "unlockedDisplayName": "''I can fly anything''",
+          "unlockedIconId": "TROP048.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/8f50f3184eae2bd3e77cd48320f58d69"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all events on Geonosis and Tatooine",
+          "lockedDisplayName": "The Arkanis Sector",
+          "lockedIconId": "TROP013a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/3acb090a5628343ba87543fd9ccc61dc",
+          "name": "COMPLETE_GEONOSIS_TATOOINE",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all events on Geonosis and Tatooine",
+          "unlockedDisplayName": "The Arkanis Sector",
+          "unlockedIconId": "TROP013.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/445aa72b279da1fe8e1b04151d316be8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all events on Kamino",
+          "lockedDisplayName": "Rishi Maze",
+          "lockedIconId": "TROP016a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/85d798c59f5db0be967533b146fb399b",
+          "name": "COMPLETE_KAMINO",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all events on Kamino",
+          "unlockedDisplayName": "Rishi Maze",
+          "unlockedIconId": "TROP016.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/9456a10c3871cdd512af9bfffc1df23c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all events on Kashyyyk and Kijimi",
+          "lockedDisplayName": "The Slice",
+          "lockedIconId": "TROP018a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/a833c89f07fe48f071787cec3483de47",
+          "name": "COMPLETE_KASHYYYK_KIJIMI",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all events on Kashyyyk and Kijimi",
+          "unlockedDisplayName": "The Slice",
+          "unlockedIconId": "TROP018.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/70f9420f4ab3162e5b3de9f9c805b23c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete The Skywalker Saga",
+          "lockedDisplayName": "''It's true... all of it''",
+          "lockedIconId": "TROP011a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/89ebe7baa151b4ee4eb6830d2edbe1ca",
+          "name": "COMPLETE_SKYWALKER_SAGA",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Completed The Skywalker Saga",
+          "unlockedDisplayName": "''It's true... all of it''",
+          "unlockedIconId": "TROP011.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/c75af18489e0823fd02e5aacf9979f19"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create 25 disguises as a Hero character",
+          "lockedDisplayName": "''A little short for a Stormtrooper...''",
+          "lockedIconId": "TROP044a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/47ee43746cfc1e7b73aa25ada04a281c",
+          "name": "CREATE_25_REBEL_DISGUISES",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Created 25 disguises as a Hero character",
+          "unlockedDisplayName": "''A little short for a Stormtrooper...''",
+          "unlockedIconId": "TROP044.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/9e6010f2acd99bd47bd671e2beaaf3a8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 3 enemies at the same time with an explosion",
+          "lockedDisplayName": "''Aggressive Negotiations''",
+          "lockedIconId": "TROP042a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/ce2b4dd55f3ee890a768689847214aa3",
+          "name": "DEFEAT_3_ENEMIES_WITH_ONE_FORCE",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated 3 enemies at the same time with an explosion",
+          "unlockedDisplayName": "''Aggressive Negotiations''",
+          "unlockedIconId": "TROP042.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/f67fbc45e34170b561b2c6bcea5ce946"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Destroy 100 TIE fighters",
+          "lockedDisplayName": "''Get the crews to their fighters''",
+          "lockedIconId": "TROP041a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/1bcc866b273e4cf239ed00ac454cb3d2",
+          "name": "DESTROY_100_TIE_FIGHTERS",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Destroyed 100 TIE fighters",
+          "unlockedDisplayName": "''Get the crews to their fighters''",
+          "unlockedIconId": "TROP041.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/d5bceac43dc4682f6da7829c84522e9b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 10,000,000,000 studs",
+          "lockedDisplayName": "''Only one business in the Galaxy...''",
+          "lockedIconId": "TROP040a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/dcc81721ca3fea4800e14b62a364a298",
+          "name": "EARN_10B_STUDS",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earned 10,000,000,000 studs",
+          "unlockedDisplayName": "''Only one business in the Galaxy...''",
+          "unlockedIconId": "TROP040.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/417d54d5abc16dbd6a529fe27526bc21"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn 17,000 studs",
+          "lockedDisplayName": "''You guys got yourself a ship!''",
+          "lockedIconId": "TROP039a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/52c1eb70accd62082c93556b3d0c6527",
+          "name": "EARN_17K_STUDS",
+          "rarity": {
+            "percent": 82
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earned 17,000 studs",
+          "unlockedDisplayName": "''You guys got yourself a ship!''",
+          "unlockedIconId": "TROP039.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/4a8cbf4511aec05d10630dc4fffef9c2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fully upgrade all of the character classes",
+          "lockedDisplayName": "''Power! Unlimited power!''",
+          "lockedIconId": "TROP029a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/9368d39c6761b38ec5a9489bdfa4c3bf",
+          "name": "FULLY_UPGRADE_ALL_CHAR_CLASSES",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fully upgraded all of the character classes",
+          "unlockedDisplayName": "''Power! Unlimited power!''",
+          "unlockedIconId": "TROP029.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/05b6d9b7cb10ade490d3a9707e049af1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fully upgrade a character class",
+          "lockedDisplayName": "''Raw, untamed power''",
+          "lockedIconId": "TROP028a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/9c59efaabb6a48f19b3485d5d9416032/icons/91c8674427a504552eada1f044787b77",
+          "name": "FULLY_UPGRADE_ONE_CHAR_CLASS",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fully upgraded a character class",
+          "unlockedDisplayName": "''Raw, untamed power''",
+          "unlockedIconId": "TROP028.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/undefined/9c59efaabb6a48f19b3485d5d9416032/icons/5b10dbad45baa049593f066dfe76baf6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use Jedi Mind Tricks to make 5 people fight simultaneously in the Cantina",
+          "lockedDisplayName": "''Jedi Business''",
+          "lockedIconId": "TROP037a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/d8d7469f160a075fd46c72ccc591c416",
+          "name": "JEDI_MIND_TRICKS_CANTINA",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Used Jedi Mind Tricks to make 5 people fight simultaneously in the Cantina",
+          "unlockedDisplayName": "''Jedi Business''",
+          "unlockedIconId": "TROP037.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/916f4639dcc34a359f845f5232b4003b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all 'Level Challenges'",
+          "lockedDisplayName": "''No more training, do you require''",
+          "lockedIconId": "TROP025a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/c67aa1bc58d19f1fabe80f4eb04487e8",
+          "name": "LEVEL_CHALLENGES_ALL_LEVELS",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all 'Level Challenges'",
+          "unlockedDisplayName": "''No more training, do you require''",
+          "unlockedIconId": "TROP025.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/054b692fd7b452267922d2a966cfa745"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all 'Level Challenges' in a single level",
+          "lockedDisplayName": "''Impressive, most impressive''",
+          "lockedIconId": "TROP024a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/a74790c4a8de519f99a9a18f4c4658e7",
+          "name": "LEVEL_CHALLENGES_ONE_LEVEL",
+          "rarity": {
+            "percent": 32
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all 'Level Challenges' in a single level",
+          "unlockedDisplayName": "''Impressive, most impressive''",
+          "unlockedIconId": "TROP024.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/047fd619f8583ac10972c5b69a36f6e2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all Minikits",
+          "lockedDisplayName": "''You needn't worry about your reward''",
+          "lockedIconId": "TROP027a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/9db7bdf48f49513a9d5f14faf31fff27",
+          "name": "MINIKITS_ALL_LEVELS",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all Minikits",
+          "unlockedDisplayName": "''You needn't worry about your reward''",
+          "unlockedIconId": "TROP027.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/deef380ca7243ff9fa0304889bcdec08"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all Minikits in a single level",
+          "lockedDisplayName": "''A fine addition to my collection''",
+          "lockedIconId": "TROP026a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/209742e6c41a2feeb6cdf7fab7fc413c",
+          "name": "MINIKITS_ONE_LEVEL",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collected all Minikits in a single level",
+          "unlockedDisplayName": "''A fine addition to my collection''",
+          "unlockedIconId": "TROP026.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/223233bb13b07cc8d167a2c9ff7e0b10"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Ride all creatures throughout the Galaxy",
+          "lockedDisplayName": "''I've never seen a real one!''",
+          "lockedIconId": "TROP038a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/e3ac61e74ae04d0640c823979c204afb",
+          "name": "RIDE_ALL_CREATURES",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Rode all creatures throughout the Galaxy",
+          "unlockedDisplayName": "''I've never seen a real one!''",
+          "unlockedIconId": "TROP038.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/9eb41826c77eb543d04537e4ae622082"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Shoot helmets off 50 enemies",
+          "lockedDisplayName": "''And who gave you permission...?''",
+          "lockedIconId": "TROP043a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/99157d7ea00093d6811508316340e26b",
+          "name": "SHOOT_50_ENEMIES_HATS",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Shot helmets off 50 enemies",
+          "unlockedDisplayName": "''And who gave you permission...?''",
+          "unlockedIconId": "TROP043.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/7d8612f516538bbcd8f2b7e9fe8b5ed4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve True Jedi in every level",
+          "lockedDisplayName": "''Now I am the Master''",
+          "lockedIconId": "TROP023a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/a8d7075d2c5bb1a18234c5bf8c3de173",
+          "name": "TRUE_JEDI_ALL_LEVELS",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Achieved True Jedi in every level",
+          "unlockedDisplayName": "''Now I am the Master''",
+          "unlockedIconId": "TROP023.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/9a2c3c09f92a3fd0b438c8777e6f1718"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve True Jedi in a single level",
+          "lockedDisplayName": "''You think you're some kind of Jedi?''",
+          "lockedIconId": "TROP022a.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/0de9a7a3dee40c8c284e6bedea309206",
+          "name": "TRUE_JEDI_ONE_LEVEL",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Achieved True Jedi in any level",
+          "unlockedDisplayName": "''You think you're some kind of Jedi?''",
+          "unlockedIconId": "TROP022.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/0b43b779c42a46f2a520d8aa5ea0fe7c/9c59efaabb6a48f19b3485d5d9416032/icons/dcdf56421bf26b5a2a086f75f9439d4c"
+        }
+      }
+    ],
+    "namespace": "9c59efaabb6a48f19b3485d5d9416032",
+    "platinum_rarity": {
+      "percent": 0.2
+    },
+    "total_achievements": 45,
+    "total_product_xp": 1000
+  },
+  "app_name": "7b40d89dd2cb4f439e00d4ab81188f3b",
+  "app_title": "LEGO\u00ae Star Wars\u2122: Classic Obi-Wan",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "7b40d89dd2cb4f439e00d4ab81188f3b",
+      "asset_id": "7b40d89dd2cb4f439e00d4ab81188f3b",
+      "build_version": "1.0.0.3",
+      "catalog_item_id": "e8c72d870a3645fcbc5534271210c8a5",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "77374421ba6e497ba4a02bbec2ea73b0"
+      },
+      "namespace": "9c59efaabb6a48f19b3485d5d9416032",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "addons"
+      }
+    ],
+    "creationDate": "2022-03-02T17:57:01.283Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "LSWClassicObiWan"
+      }
+    },
+    "description": "LEGO\u00ae Star Wars\u2122: Classic Obi-Wan",
+    "developer": "Warner Bros.",
+    "developerId": "o-7kyv8uwtz74njnl544kbxzt5xqephw",
+    "endOfSupport": false,
+    "entitlementName": "e8c72d870a3645fcbc5534271210c8a5",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "e8c72d870a3645fcbc5534271210c8a5",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "cf290c43f32bc30b613f187e051b4f6f",
+        "size": 857203,
+        "type": "DieselGameBox",
+        "uploadedDate": "2022-03-16T19:17:42.143Z",
+        "url": "https://cdn1.epicgames.com/item/9c59efaabb6a48f19b3485d5d9416032/EN_TTGames_LSWSS_Obi_Wan_CP_S3_2560x1440_22_0311 (1)_2560x1440-cf290c43f32bc30b613f187e051b4f6f",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "27ea71b15a6305dd810aa0429baed571",
+        "size": 672693,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-03-16T19:17:46.204Z",
+        "url": "https://cdn1.epicgames.com/item/9c59efaabb6a48f19b3485d5d9416032/EN_TTGames_LSWSS_Obi_Wan_CP_S4_1200x1600_22_0311 (1)_1200x1600-27ea71b15a6305dd810aa0429baed571",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2022-11-01T17:22:07.071Z",
+    "mainGameItem": {
+      "ageGatings": {},
+      "applicationId": "",
+      "categories": [
+        {
+          "path": "games"
+        },
+        {
+          "path": "applications"
+        }
+      ],
+      "creationDate": "2022-01-26T19:01:11.769Z",
+      "customAttributes": {
+        "CanRunOffline": {
+          "type": "STRING",
+          "value": "true"
+        },
+        "CanSkipKoreanIdVerification": {
+          "type": "STRING",
+          "value": "true"
+        },
+        "CloudSaveFolder": {
+          "type": "STRING",
+          "value": "{AppData}/../Roaming/Warner Bros. Interactive Entertainment/LEGO Star Wars - The Skywalker Saga/SAVEDGAMES/EPIC/{EpicID}/"
+        },
+        "FolderName": {
+          "type": "STRING",
+          "value": "LEGOStarWarsTSS"
+        },
+        "MonitorPresence": {
+          "type": "STRING",
+          "value": "false"
+        },
+        "PresenceId": {
+          "type": "STRING",
+          "value": "9c59efaabb6a48f19b3485d5d9416032"
+        },
+        "RequirementsJson": {
+          "type": "STRING",
+          "value": "[]"
+        },
+        "UseAccessControl": {
+          "type": "STRING",
+          "value": "false"
+        }
+      },
+      "description": "LEGO\u00ae Star Wars\u2122: The Skywalker Saga",
+      "developer": "Warner Bros.",
+      "developerId": "o-7kyv8uwtz74njnl544kbxzt5xqephw",
+      "endOfSupport": false,
+      "entitlementName": "709536796ff5489a97c4574b9d6bda24",
+      "entitlementType": "EXECUTABLE",
+      "eulaIds": [
+        "egstore"
+      ],
+      "id": "709536796ff5489a97c4574b9d6bda24",
+      "itemType": "DURABLE",
+      "keyImages": [
+        {
+          "height": 1600,
+          "md5": "fba27b1ae598e355c3ad42d04d9025ba",
+          "size": 905997,
+          "type": "DieselGameBoxTall",
+          "uploadedDate": "2022-03-16T18:59:03.722Z",
+          "url": "https://cdn1.epicgames.com/item/9c59efaabb6a48f19b3485d5d9416032/EGS_LEGOStarWarsTheSkywalkerSaga_TTGames_S2_1200x1600-fba27b1ae598e355c3ad42d04d9025ba",
+          "width": 1200
+        },
+        {
+          "height": 1440,
+          "md5": "ae89e9c91aec1e461148f93f25b828ed",
+          "size": 975965,
+          "type": "DieselGameBox",
+          "uploadedDate": "2022-04-07T22:33:50.432Z",
+          "url": "https://cdn1.epicgames.com/item/9c59efaabb6a48f19b3485d5d9416032/EGS_LEGOStarWarsTheSkywalkerSaga_TTGames_S1_2560x1440_2560x1440-ae89e9c91aec1e461148f93f25b828ed",
+          "width": 2560
+        }
+      ],
+      "lastModifiedDate": "2022-11-01T17:22:07.036Z",
+      "mainGameItemList": [],
+      "namespace": "9c59efaabb6a48f19b3485d5d9416032",
+      "releaseInfo": [
+        {
+          "appId": "c390e58246ea4a778acd26473a489b48",
+          "id": "3aa8aa4f0af948468c7296c4ae99dc5c",
+          "platform": [
+            "Windows"
+          ]
+        }
+      ],
+      "requiresSecureAccount": false,
+      "status": "ACTIVE",
+      "title": "LEGO\u00ae Star Wars\u2122: The Skywalker Saga",
+      "unsearchable": true
+    },
+    "mainGameItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "games"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2022-01-26T19:01:11.769Z",
+        "customAttributes": {
+          "CanRunOffline": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "CanSkipKoreanIdVerification": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "CloudSaveFolder": {
+            "type": "STRING",
+            "value": "{AppData}/../Roaming/Warner Bros. Interactive Entertainment/LEGO Star Wars - The Skywalker Saga/SAVEDGAMES/EPIC/{EpicID}/"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "LEGOStarWarsTSS"
+          },
+          "MonitorPresence": {
+            "type": "STRING",
+            "value": "false"
+          },
+          "PresenceId": {
+            "type": "STRING",
+            "value": "9c59efaabb6a48f19b3485d5d9416032"
+          },
+          "RequirementsJson": {
+            "type": "STRING",
+            "value": "[]"
+          },
+          "UseAccessControl": {
+            "type": "STRING",
+            "value": "false"
+          }
+        },
+        "description": "LEGO\u00ae Star Wars\u2122: The Skywalker Saga",
+        "developer": "Warner Bros.",
+        "developerId": "o-7kyv8uwtz74njnl544kbxzt5xqephw",
+        "endOfSupport": false,
+        "entitlementName": "709536796ff5489a97c4574b9d6bda24",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "709536796ff5489a97c4574b9d6bda24",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1600,
+            "md5": "fba27b1ae598e355c3ad42d04d9025ba",
+            "size": 905997,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2022-03-16T18:59:03.722Z",
+            "url": "https://cdn1.epicgames.com/item/9c59efaabb6a48f19b3485d5d9416032/EGS_LEGOStarWarsTheSkywalkerSaga_TTGames_S2_1200x1600-fba27b1ae598e355c3ad42d04d9025ba",
+            "width": 1200
+          },
+          {
+            "height": 1440,
+            "md5": "ae89e9c91aec1e461148f93f25b828ed",
+            "size": 975965,
+            "type": "DieselGameBox",
+            "uploadedDate": "2022-04-07T22:33:50.432Z",
+            "url": "https://cdn1.epicgames.com/item/9c59efaabb6a48f19b3485d5d9416032/EGS_LEGOStarWarsTheSkywalkerSaga_TTGames_S1_2560x1440_2560x1440-ae89e9c91aec1e461148f93f25b828ed",
+            "width": 2560
+          }
+        ],
+        "lastModifiedDate": "2022-11-01T17:22:07.036Z",
+        "mainGameItemList": [],
+        "namespace": "9c59efaabb6a48f19b3485d5d9416032",
+        "releaseInfo": [
+          {
+            "appId": "c390e58246ea4a778acd26473a489b48",
+            "id": "3aa8aa4f0af948468c7296c4ae99dc5c",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "LEGO\u00ae Star Wars\u2122: The Skywalker Saga",
+        "unsearchable": true
+      }
+    ],
+    "namespace": "9c59efaabb6a48f19b3485d5d9416032",
+    "releaseInfo": [
+      {
+        "appId": "7b40d89dd2cb4f439e00d4ab81188f3b",
+        "id": "fca4508220034c7da956f34f4725ab5b",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "LEGO\u00ae Star Wars\u2122: Classic Obi-Wan",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

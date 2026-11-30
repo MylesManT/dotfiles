@@ -1,0 +1,113 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "stargazer",
+  "app_title": "Magic The Gathering Arena",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "stargazer",
+      "asset_id": "stargazer",
+      "build_version": "14672.1335447",
+      "catalog_item_id": "3debdea646834df18a900bcbe76b9013",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "5fdcc0dc67294af3be740f362bd976fd",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2019-05-20T18:23:14.550Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "MagicTheGathering"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "{}"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Magic The Gathering Arena",
+    "developer": "Wizards of the Coast",
+    "developerId": "o-xlb74ml56wsa5dcfcgrpvu4ywndlmm",
+    "endOfSupport": false,
+    "entitlementName": "3debdea646834df18a900bcbe76b9013",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "3debdea646834df18a900bcbe76b9013",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "21e915ad5ce916c678f54a131214ec70",
+        "size": 490844,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-07-07T13:03:16.581Z",
+        "url": "https://cdn1.epicgames.com/item/5fdcc0dc67294af3be740f362bd976fd/EGS_MagicTheGatheringArena_WizardsoftheCoast_S1_2560x1440-6cb48c88a7f2448ea54c525bbd0ef1dd",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "d96739b80cc4b1e1ab4a0907e444bc33",
+        "size": 435542,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-07-07T13:03:22.519Z",
+        "url": "https://cdn1.epicgames.com/item/5fdcc0dc67294af3be740f362bd976fd/EGS_MagicTheGatheringArena_WizardsoftheCoast_S2_1200x1600-97f7fff6e18e4ace81f73ed052ae05d7",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-07-07T13:08:38.301Z",
+    "mainGameItemList": [],
+    "namespace": "5fdcc0dc67294af3be740f362bd976fd",
+    "releaseInfo": [
+      {
+        "appId": "stargazer",
+        "dateAdded": "2019-08-15T00:00:00.000Z",
+        "id": "281de43179d84854802776d0a732efad",
+        "platform": [
+          "Windows",
+          "Mac",
+          "Win32"
+        ]
+      }
+    ],
+    "status": "ACTIVE",
+    "title": "Magic The Gathering Arena",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

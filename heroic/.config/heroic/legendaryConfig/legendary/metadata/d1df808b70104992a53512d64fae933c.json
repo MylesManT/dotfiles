@@ -1,0 +1,481 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "59fko80",
+        "isBase": true,
+        "totalAchievements": 14,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 200,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all games",
+          "lockedDisplayName": "Heir of the Belmont clan",
+          "lockedIconId": "5492aacd90017d5b484b85dc0b5eaeef1be5448c.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/b75e1abf398c6eb26e689def9c084742",
+          "name": "MEDAL_ALLCLEARED",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete all games",
+          "unlockedDisplayName": "Heir of the Belmont clan",
+          "unlockedIconId": "2268275c3fcc91ecc73b14e7ec158822e3a0b7cb.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/ae2d7eb14c9328c2eb8e5a3361196398"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play each game",
+          "lockedDisplayName": "Better to whip a candle than to curse the darkness",
+          "lockedIconId": "474554e9fad69290114bbaad86c93f4a4d81bafc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/74938f9f28c4be22f0a643ca66953478",
+          "name": "MEDAL_ALLPLAYED",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Play each game",
+          "unlockedDisplayName": "Better to whip a candle than to curse the darkness",
+          "unlockedIconId": "ef961342581baf00644937afbc7c343c9fa0bd31.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/a0e89046f12526931575440513492e43"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania",
+          "lockedDisplayName": "The Cursed Simon Belmont",
+          "lockedIconId": "3165f9c8c0f935a5b41e078d86b0240882255221.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/27f4e1a63decc78c4f1a9b84368dea12",
+          "name": "MEDAL_CV1CLEAR",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania",
+          "unlockedDisplayName": "The Cursed Simon Belmont",
+          "unlockedIconId": "07964844acae002be843512281299f48c11c9e12.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/db57f691adea7b231d94f5a0600a889b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania II Simon's Quest",
+          "lockedDisplayName": "And so the ghastly night has come to an end",
+          "lockedIconId": "9ab67ad6a6ec8f9ad2bdd1798751b66bc8bb075c.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/de3644506fc02d22f2cc6379f724abae",
+          "name": "MEDAL_CV2CLEAR",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania II Simon's Quest",
+          "unlockedDisplayName": "And so the ghastly night has come to an end",
+          "unlockedIconId": "38d1cb85c8d4448a520575ee570f9f55473a2a15.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/c9365b46fb6028ef76b187bf4732e256"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania III Dracula's Curse with Alucard",
+          "lockedDisplayName": "Forgive me, Father",
+          "lockedIconId": "09804f1051ec9032a18f5b3daffadf0fe9b28ba6.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/fe886189667c12a6505196d75aba31ee",
+          "name": "MEDAL_CV3CLEAR_ALCD",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania III Dracula's Curse with Alucard",
+          "unlockedDisplayName": "Forgive me, Father",
+          "unlockedIconId": "b95b83ab3449061fe1d129f9e194197c087a4b82.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/b2315c4fbb1afdbedb17084a3678f62f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania III Dracula's Curse with Grant DaNasty",
+          "lockedDisplayName": "May my family rest in peace",
+          "lockedIconId": "abba9692dbd88d18710c785dfe3db31220206bc0.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/a7305f863814f4ad0099c82185065fd4",
+          "name": "MEDAL_CV3CLEAR_GRNT",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania III Dracula's Curse with Grant DaNasty",
+          "unlockedDisplayName": "May my family rest in peace",
+          "unlockedIconId": "3f4735f9002c4c6701f3cb22fea62569352340f3.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/5c68ee007cb62f63766008e8bb87aea7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania III Dracula's Curse only with Trevor Belmont",
+          "lockedDisplayName": "The Vampire Killer is all I need",
+          "lockedIconId": "9973a02012a89a0ccbdec758f6b7505cfe9f67d1.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/f8e8620533a6a68f9e9c119e15399b10",
+          "name": "MEDAL_CV3CLEAR_SOLO",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania III Dracula's Curse only with Trevor Belmont",
+          "unlockedDisplayName": "The Vampire Killer is all I need",
+          "unlockedIconId": "094d5a42c168d40088db818123991a1fdc5abf9c.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/2061cce89c2501bde60c54a3c064511a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania III Dracula's Curse with Sypha Belnades",
+          "lockedDisplayName": "Intertwined fates",
+          "lockedIconId": "9e1a783086b9892eaa23e756588c556bd079d690.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/878b7666712f337872a691743ed774c5",
+          "name": "MEDAL_CV3CLEAR_SYPH",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania III Dracula's Curse with Sypha Belnades",
+          "unlockedDisplayName": "Intertwined fates",
+          "unlockedIconId": "5e3d82c41c4c45889ebe0c66a4007a1ab5239223.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/8bea957b0590a70ecd4f59378a9c4546"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Super Castlevania IV",
+          "lockedDisplayName": "With only your whip and courage",
+          "lockedIconId": "1ea8b0ddbdbec7669e94a490880c741b459cfeaa.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/a9e553bb312abb0be2b73632b899b443",
+          "name": "MEDAL_CV4CLEAR",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Super Castlevania IV",
+          "unlockedDisplayName": "With only your whip and courage",
+          "unlockedIconId": "0553153833258e4455816ff1341bc3a0de988cd4.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/a2ae2fc7e096dbe54d4f58b7f5b2d3a9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania The Adventure",
+          "lockedDisplayName": "Birth of a legend",
+          "lockedIconId": "9ab67ad6a6ec8f9ad2bdd1798751b66bc8bb075c.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/13343a1b846f8d2b739e9b1e327f0436",
+          "name": "MEDAL_CVADV1CLEAR",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania The Adventure",
+          "unlockedDisplayName": "Birth of a legend",
+          "unlockedIconId": "38d1cb85c8d4448a520575ee570f9f55473a2a15.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/742755bf55e5c0dcecdeae6db8aa03b2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania II Belmont's Revenge",
+          "lockedDisplayName": "Rise again, Soleil",
+          "lockedIconId": "cacd224d393c155566951ce65dd158c69c74b52e.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/ff34b04e0f26ca96d8aba5b0dc99b73f",
+          "name": "MEDAL_CVADV2CLEAR",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania II Belmont's Revenge",
+          "unlockedDisplayName": "Rise again, Soleil",
+          "unlockedIconId": "75534e89e079a4cabde7b633f7638d5ec2d90c32.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/f4efaf8047d3f21719cea025596b942f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Kid Dracula",
+          "lockedDisplayName": "I am king!",
+          "lockedIconId": "6e73524603d6d08d10e77c27cf1c51d6d780a7bc.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/3c5a33a9dd12239d4e06362486478927",
+          "name": "MEDAL_KDCLEAR",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Kid Dracula",
+          "unlockedDisplayName": "I am king!",
+          "unlockedIconId": "024269f381b4952330351bc13947a2b5dbdca5a0.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/fe63e4b7490910619e8cf1fa67d1b9f0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania Bloodlines as Eric Lecarde",
+          "lockedDisplayName": "You are now avenged, Gwendolyn",
+          "lockedIconId": "969c449b209b78f1d0d4f211dbbd70f48b5f0333.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/8cf3dee2f2e7b8e7960b911a702c8494",
+          "name": "MEDAL_VKCLEAR_ELIC",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania Bloodlines as Eric Lecarde",
+          "unlockedDisplayName": "You are now avenged, Gwendolyn",
+          "unlockedIconId": "7c5b3b48338d38e4f2ab998322ed380d03d7e97b.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/50d88ef1f70d23dca2ab623dae2f93ca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete Castlevania Bloodlines as John Morris",
+          "lockedDisplayName": "It took a left-handed Belmont to set things right",
+          "lockedIconId": "bbe033805a6df93348ac1175f69ebdd50e1ad56f.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/0c77b1a34b4713eca85f8ca3e039cae7",
+          "name": "MEDAL_VKCLEAR_JOHN",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete Castlevania Bloodlines as John Morris",
+          "unlockedDisplayName": "It took a left-handed Belmont to set things right",
+          "unlockedIconId": "f4319a55dc9e4732d4b281d7e8bfc2480cca6159.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/1ff2f74ba0ef4019b6905d8abe268819/247d4d4b4e424afd9b474334fe450a43/icons/823abcd065d41b49878bc353efd99656"
+        }
+      }
+    ],
+    "namespace": "247d4d4b4e424afd9b474334fe450a43",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 14,
+    "total_product_xp": 1000
+  },
+  "app_name": "d1df808b70104992a53512d64fae933c",
+  "app_title": "Castlevania Anniversary Collection",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "d1df808b70104992a53512d64fae933c",
+      "asset_id": "d1df808b70104992a53512d64fae933c",
+      "build_version": "1.1.005",
+      "catalog_item_id": "62da4c1440ae445093f1d650c3a5cc8c",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "af2ce6678da04dada60f958acc2252f2",
+        "update_type": "PATCH"
+      },
+      "namespace": "247d4d4b4e424afd9b474334fe450a43",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-09-07T01:05:29.248Z",
+    "customAttributes": {
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../Roaming/Konami/CastlevaniaAnniversaryCollection/{EpicID}/SaveData/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "CastlevaniaAnniversaXJ2A3"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "100"
+      }
+    },
+    "description": "Castlevania Anniversary Collection",
+    "developer": "KONAMI",
+    "developerId": "o-snd8ledlra6sytkbbve7h5uwuxuytv",
+    "endOfSupport": false,
+    "entitlementName": "62da4c1440ae445093f1d650c3a5cc8c",
+    "entitlementType": "EXECUTABLE",
+    "id": "62da4c1440ae445093f1d650c3a5cc8c",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Castlevania Anniversary Collection Offer",
+        "height": 1440,
+        "md5": "5a2a25faa597f1c48d7d6879c985c07b",
+        "size": 2622146,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-06-14T08:28:11.963Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-b2t74.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Castlevania Anniversary Collection Offer",
+        "height": 1600,
+        "md5": "87ac463e55df816ae5e7b6c90284111b",
+        "size": 3348361,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-06-14T08:18:57.418Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/1ff2f74ba0ef4019b6905d8abe268819/castlevania-anniversary-collection-1opye.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-07-03T04:25:57.952Z",
+    "mainGameItemList": [],
+    "namespace": "247d4d4b4e424afd9b474334fe450a43",
+    "releaseInfo": [
+      {
+        "appId": "d1df808b70104992a53512d64fae933c",
+        "id": "310609f539c8434fbe024967a89fd68e",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Castlevania Anniversary Collection",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "c375e68f5f5a4cfa8c1d8840066f9a92"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,2713 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "5240afh",
+        "isBase": true,
+        "totalAchievements": 100,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have won the Manager of the Month award 10 times",
+          "lockedDisplayName": "Best in the Business",
+          "lockedIconId": "achievement_10_manager_of_the_month_awards_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/3b72de63a5ca8bbb880bcd77b7808534",
+          "name": "achievement_10_manager_of_the_month_awards",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You have won the Manager of the Month award 10 times",
+          "unlockedDisplayName": "Best in the Business",
+          "unlockedIconId": "achievement_10_manager_of_the_month_awards.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/b591f06e937e11cf3c292a92286c4816"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won 10 consecutive competitive matches",
+          "lockedDisplayName": "You're on Fire",
+          "lockedIconId": "achievement_10_match_winning_streak_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/eaf699b0a17488be6194b4a1f13e09f1",
+          "name": "achievement_10_match_winning_streak",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won 10 consecutive competitive matches",
+          "unlockedDisplayName": "You're on Fire",
+          "unlockedIconId": "achievement_10_match_winning_streak.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/069d8c9e13e14ba13ea229e0a755c034"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team went unbeaten for 10 competitive matches",
+          "lockedDisplayName": "Unbeatable!",
+          "lockedIconId": "achievement_10_matches_without_losing_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/cd26b85d42e419e64da407766b3f5581",
+          "name": "achievement_10_matches_without_losing",
+          "rarity": {
+            "percent": 31
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team went unbeaten for 10 competitive matches",
+          "unlockedDisplayName": "Unbeatable!",
+          "unlockedIconId": "achievement_10_matches_without_losing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/28a96f9749338e6c7622c37f2bcc12d3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You stayed at one club for 10 seasons",
+          "lockedDisplayName": "Part of the Furniture",
+          "lockedIconId": "achievement_10_seasons_at_one_club_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e955a5fb1383857447744dbda416e766",
+          "name": "achievement_10_seasons_at_one_club",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You stayed at one club for 10 seasons",
+          "unlockedDisplayName": "Part of the Furniture",
+          "unlockedIconId": "achievement_10_seasons_at_one_club.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5f5eb992fcdef9867405cfd1d0ab68dc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won 20 Manager of the Year awards",
+          "lockedDisplayName": "Immortality",
+          "lockedIconId": "achievement_20_manager_of_the_year_awards_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/262d3d80f5dc494b554738ad52b83b94",
+          "name": "achievement_20_manager_of_the_year_awards",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won 20 Manager of the Year awards",
+          "unlockedDisplayName": "Immortality",
+          "unlockedIconId": "achievement_20_manager_of_the_year_awards.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/06786692608769288814dd35fd43b1b0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team went unbeaten for 20 competitive matches",
+          "lockedDisplayName": "On a Roll",
+          "lockedIconId": "achievement_20_matches_without_losing_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/729c1d96f3d1d562e416cf1184aa5bac",
+          "name": "achievement_20_matches_without_losing",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team went undefeated for 20 matches",
+          "unlockedDisplayName": "On a Roll",
+          "unlockedIconId": "achievement_20_matches_without_losing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/aeeb799dfce2445e9f4452bfdd94e4e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team went unbeaten for 30 competitive matches",
+          "lockedDisplayName": "Top Form",
+          "lockedIconId": "achievement_30_matches_without_losing_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/4895cea90ed60bea89674db85314a857",
+          "name": "achievement_30_matches_without_losing",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team went unbeaten for 30 competitive matches",
+          "unlockedDisplayName": "Top Form",
+          "unlockedIconId": "achievement_30_matches_without_losing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/d074050b5f82149c28b3a65f16a3b0ef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You had three players selected in the Team Of The Year",
+          "lockedDisplayName": "Tremendous Trio",
+          "lockedIconId": "achievement_3_players_in_team_of_the_year_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/174b80df27f60ba842586f4e32682d6d",
+          "name": "achievement_3_players_in_team_of_the_year",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You had three players selected in the Team Of The Year",
+          "unlockedDisplayName": "Tremendous Trio",
+          "unlockedIconId": "achievement_3_players_in_team_of_the_year.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/1f48459d8f64e8fc91081ea3fbb67a0d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team went five consecutive competitive matches without conceding a goal",
+          "lockedDisplayName": "Parked The Bus",
+          "lockedIconId": "achievement_5_clean_sheets_in_a_row_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/2a22d68b336f638ac6e58582ad688582",
+          "name": "achievement_5_clean_sheets_in_a_row",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team went five consecutive competitive matches without conceding a goal",
+          "unlockedDisplayName": "Parked The Bus",
+          "unlockedIconId": "achievement_5_clean_sheets_in_a_row.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e4d337b645b4c197fa9b0ea68ca757e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won five Manager of the Year awards",
+          "lockedDisplayName": "Legend",
+          "lockedIconId": "achievement_5_manager_of_the_year_awards_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/ba3629823d11d69846fa16da9948b902",
+          "name": "achievement_5_manager_of_the_year_awards",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won five Manager of the Year awards",
+          "unlockedDisplayName": "Legend",
+          "unlockedIconId": "achievement_5_manager_of_the_year_awards.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/72a1c5918be1370a05ac7602779aba42"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You had five players named in Team of the Week",
+          "lockedDisplayName": "Team Performance",
+          "lockedIconId": "achievement_5_players_in_team_of_the_week_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/fbf39a2a518c2d1094281a6c87c00017",
+          "name": "achievement_5_players_in_team_of_the_week",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You had five players named in Team of the Week",
+          "unlockedDisplayName": "Team Performance",
+          "unlockedIconId": "achievement_5_players_in_team_of_the_week.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/a2338e4f0adcce209247e5ee79744823"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You took a negative transfer budget team into positive transfer budget",
+          "lockedDisplayName": "Back In The Black",
+          "lockedIconId": "achievement_back_in_the_black_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/13b839f5652eb56fe59e78b1b9429d73",
+          "name": "achievement_back_in_the_black",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You took a negative transfer budget team into positive transfer budget",
+          "unlockedDisplayName": "Back In The Black",
+          "unlockedIconId": "achievement_back_in_the_black.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/29ac7c0fd75278464f8dfd2cc22d7066"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You beat a rival team",
+          "lockedDisplayName": "\"I Would Love It If We Beat Them\"",
+          "lockedIconId": "achievement_beat_a_rival_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/a5083f5b18354e9d97e5c93ee7a33a2e",
+          "name": "achievement_beat_a_rival",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You beat a rival team",
+          "unlockedDisplayName": "\"I Would Love It If We Beat Them\"",
+          "unlockedIconId": "achievement_beat_a_rival.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/efcc3d3f5357187c526b1b52552fb6c0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team won a competitive match by at least five goals",
+          "lockedDisplayName": "Thumping",
+          "lockedIconId": "achievement_big_win_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/b7bfe1429fb9a57b256f391c8561e1c2",
+          "name": "achievement_big_win",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team won a competitive match by at least five goals",
+          "unlockedDisplayName": "Thumping",
+          "unlockedIconId": "achievement_big_win.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/dbae182f50e64a68bf6daf9e9b366999"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You beat another Network player in a league match",
+          "lockedDisplayName": "Bragging Rights",
+          "lockedIconId": "achievement_bragging_rights_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/213ba61d9cb14b430e6451a3a08ecfd8",
+          "name": "achievement_bragging_rights",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You beat another Network player in a league match",
+          "unlockedDisplayName": "Bragging Rights",
+          "unlockedIconId": "achievement_bragging_rights.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/505477936514e87368ef73f7696dd004"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You bought a player for \u00a350 million or more",
+          "lockedDisplayName": "Splashing the Cash",
+          "lockedIconId": "achievement_buy_50_million_plus_player_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/4143aabaab599ba686a6cae7be68955d",
+          "name": "achievement_buy_50_million_plus_player",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You bought a player for \u00a350 million or more",
+          "unlockedDisplayName": "Splashing the Cash",
+          "unlockedIconId": "achievement_buy_50_million_plus_player.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/487b6f0804ff6ec8fde07ee62eb27e14"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won 100 competitive matches",
+          "lockedDisplayName": "Centurion",
+          "lockedIconId": "achievement_centurion_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/8b3d6f26f05f423f1202a3f8eff4cd80",
+          "name": "achievement_centurion",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won 100 competitive matches",
+          "unlockedDisplayName": "Centurion",
+          "unlockedIconId": "achievement_centurion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0d67b2cf990540546b4d713a3e99a98f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You played a competitive match without conceding a goal",
+          "lockedDisplayName": "Clean Sheet",
+          "lockedIconId": "achievement_clean_sheet_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/fe33e5d435d7409d90437cf8e1dd7946",
+          "name": "achievement_clean_sheet",
+          "rarity": {
+            "percent": 42
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You played a competitive match without conceding a goal",
+          "unlockedDisplayName": "Clean Sheet",
+          "unlockedIconId": "achievement_clean_sheet.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/c825e3831694e871681fee792c1d3c99"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won the Club World Cup",
+          "lockedDisplayName": "World Beaters",
+          "lockedIconId": "achievement_club_world_cup_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/6317d5951365af1d15b4dbecb170884f",
+          "name": "achievement_club_world_cup",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won the Club World Cup",
+          "unlockedDisplayName": "World Beaters",
+          "unlockedIconId": "achievement_club_world_cup.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/f34ca01ce07905234486dc3b2327017b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a top continental club competition",
+          "lockedDisplayName": "Continental Champions",
+          "lockedIconId": "achievement_continental_champions_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/211e9314c1306a411d4f84d1bb5a31e2",
+          "name": "achievement_continental_champions",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a top continental club competition",
+          "unlockedDisplayName": "Continental Champions",
+          "unlockedIconId": "achievement_continental_champions.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/05fa589d7e17dd21e24aef85d83bfabb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You knocked another Network player out of a cup",
+          "lockedDisplayName": "Cupset Between Friends",
+          "lockedIconId": "achievement_cupset_between_friends_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e2fc22a5e50c80883431203dded145ef",
+          "name": "achievement_cupset_between_friends",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You knocked another Network player out of a cup",
+          "unlockedDisplayName": "Cupset Between Friends",
+          "unlockedIconId": "achievement_cupset_between_friends.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/2cc4864e41d414e4fe9033aae40bfc21"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a nation's top league and cup competition in the same season",
+          "lockedDisplayName": "Do The Double",
+          "lockedIconId": "achievement_do_the_double_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/57f2402b17d9a90292d90abdce91cd1f",
+          "name": "achievement_do_the_double",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a nation's top league and cup competition in the same season",
+          "unlockedDisplayName": "Do The Double",
+          "unlockedIconId": "achievement_do_the_double.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/6faf3b32b19d62124eaf1f263e0de0a8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You requested a visualisation graph from your data analyst",
+          "lockedDisplayName": "Drilling Down",
+          "lockedIconId": "achievement_drilling_down_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/1471163e92727557ca4804582cb32f67",
+          "name": "achievement_drilling_down",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You requested a visualisation graph from your data analyst",
+          "unlockedDisplayName": "Drilling Down",
+          "unlockedIconId": "achievement_drilling_down.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/f0aa5258d397976cd96d6c2263b52033"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You started a full eleven of home-grown players",
+          "lockedDisplayName": "Eleven of Our Own",
+          "lockedIconId": "achievement_eleven_of_our_own_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/1d47261edde6aa4fa08f0187fd227397",
+          "name": "achievement_eleven_of_our_own",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You started a full eleven of home-grown players",
+          "unlockedDisplayName": "Eleven of Our Own",
+          "unlockedIconId": "achievement_eleven_of_our_own.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/7ff23b402aed42a56af282eb4ea040d2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team scored their first goal in a competitive match in a network save",
+          "lockedDisplayName": "First Goal Network",
+          "lockedIconId": "achievement_first_goal_network_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/a71235ab57140908549413c08938a22a",
+          "name": "achievement_first_goal_network",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team scored their first goal in a competitive match in a network save",
+          "unlockedDisplayName": "First Goal Network",
+          "unlockedIconId": "achievement_first_goal_network.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/ca2965a04f96002ee99f6a28745fc4e7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won your first competitive match in a network save",
+          "lockedDisplayName": "First Win Network",
+          "lockedIconId": "achievement_first_win_network_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/571216c7d966c1adc66c851bddfdb30a",
+          "name": "achievement_first_win_network",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won your first competitive match in a network save",
+          "unlockedDisplayName": "First Win Network",
+          "unlockedIconId": "achievement_first_win_network.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/7e84ba471ce78a05b619e89ca09e6e8e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won your first match in Versus Mode",
+          "lockedDisplayName": "First Win Versus",
+          "lockedIconId": "achievement_first_win_versus_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/caae58c4ab2144a212f6c78f54649244",
+          "name": "achievement_first_win_versus",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won your first match in Versus Mode",
+          "unlockedDisplayName": "First Win Versus",
+          "unlockedIconId": "achievement_first_win_versus.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5818db137e86874e222d815df4154608"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "The board have evaluated your performance as superb and worthy of an A Grade",
+          "lockedDisplayName": "Full Faith",
+          "lockedIconId": "achievement_full_board_confidence_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/499425ad2fc84161c1cbdc5e02a72718",
+          "name": "achievement_full_board_confidence",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "The board have evaluated your performance as superb and worthy of an A Grade",
+          "unlockedDisplayName": "Full Faith",
+          "unlockedIconId": "achievement_full_board_confidence.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0bccc38dd58633ba7012207ef3657347"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won promotion from the bottom to the top division in a nation",
+          "lockedDisplayName": "Started From the Bottom",
+          "lockedIconId": "achievement_gain_bottom_to_top_promotion_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/d21ed39acdf2a0103b2ac6a7f7d68455",
+          "name": "achievement_gain_bottom_to_top_promotion",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won promotion from the bottom to the top division in a nation",
+          "unlockedDisplayName": "Started From the Bottom",
+          "unlockedIconId": "achievement_gain_bottom_to_top_promotion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/a792967be40d2d4714349119473f0009"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You made it into the worldwide hall of fame",
+          "lockedDisplayName": "World Renowned",
+          "lockedIconId": "achievement_get_into_hall_of_fame_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0386ade0f2311e14d389a8199a9de9c6",
+          "name": "achievement_get_into_hall_of_fame",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You made it into the worldwide hall of fame",
+          "unlockedDisplayName": "World Renowned",
+          "unlockedIconId": "achievement_get_into_hall_of_fame.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/1913d97a2afb7c2be885371e6e7635c1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You were offered a job in senior international management",
+          "lockedDisplayName": "National Service",
+          "lockedIconId": "achievement_get_offered_an_international_manager_job_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/91fbfc2838bbfec42112298ebe209541",
+          "name": "achievement_get_offered_an_international_manager_job",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You were offered a job in senior international management",
+          "unlockedDisplayName": "National Service",
+          "unlockedIconId": "achievement_get_offered_an_international_manager_job.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/42787a9b2be6b6306735af542b965bb1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a competition with domestic clubs or international teams from different nations",
+          "lockedDisplayName": "Globetrotter",
+          "lockedIconId": "achievement_globetrotter_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0437fd04508ab9b5df6ff524edca7f0a",
+          "name": "achievement_globetrotter",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a competition with domestic clubs or international teams from different nations",
+          "unlockedDisplayName": "Globetrotter",
+          "unlockedIconId": "achievement_globetrotter.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/c61d0764d1039f024b3405d33de37f4e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your player won a goal of the month award",
+          "lockedDisplayName": "What A Goal!",
+          "lockedIconId": "achievement_goal_of_the_month_award_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/68ee9d96c3d11636e8fc0ef23f3a9d07",
+          "name": "achievement_goal_of_the_month_award",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your player won a goal of the month award",
+          "unlockedDisplayName": "What A Goal!",
+          "unlockedIconId": "achievement_goal_of_the_month_award.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0fefd46de49ac534437577b973d033e1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your player won the goal of the season award",
+          "lockedDisplayName": "Superb Strike",
+          "lockedIconId": "achievement_goal_of_the_season_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e305eebf6fd23e9d18c06e4e0b71de70",
+          "name": "achievement_goal_of_the_season",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your player won the goal of the season award",
+          "unlockedDisplayName": "Superb Strike",
+          "unlockedIconId": "achievement_goal_of_the_season.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/721d43e7dd837c35a8920b181fb4a226"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team scored in 20 consecutive competitive matches",
+          "lockedDisplayName": "Goal Rush",
+          "lockedIconId": "achievement_goal_scored_in_20_consecutive_matches_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/ba5ba92262a4c3c2aaa028b364d2b95b",
+          "name": "achievement_goal_scored_in_20_consecutive_matches",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team scored in 20 consecutive competitive matches",
+          "unlockedDisplayName": "Goal Rush",
+          "unlockedIconId": "achievement_goal_scored_in_20_consecutive_matches.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/2c98e2fc31e5db166b1486cd03d904c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team scored in 30 consecutive competitive matches",
+          "lockedDisplayName": "Irresistible Force",
+          "lockedIconId": "achievement_goal_scored_in_30_consecutive_matches_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/c826f5b774be8ee82a95ad50e568212a",
+          "name": "achievement_goal_scored_in_30_consecutive_matches",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team scored in 30 consecutive competitive matches",
+          "unlockedDisplayName": "Irresistible Force",
+          "unlockedIconId": "achievement_goal_scored_in_30_consecutive_matches.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/347b61f72e58141a5608d4dbb00a4519"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your player scored a hat-trick in a competitive match",
+          "lockedDisplayName": "Hat-trick",
+          "lockedIconId": "achievement_hattrick_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/3350b7e7b94fb01aed62874258577dc5",
+          "name": "achievement_hattrick",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your player scored a hat-trick in a competitive match",
+          "unlockedDisplayName": "Hat-trick",
+          "unlockedIconId": "achievement_hattrick.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/cef5f12016592f10696477999cf24e13"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team won a match against another network player",
+          "lockedDisplayName": "T\u00eate-\u00e0-t\u00eate",
+          "lockedIconId": "achievement_head_to_head_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/f0c95228fff733ecf50536d6161c480a",
+          "name": "achievement_head_to_head",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team won a match against another network player",
+          "unlockedDisplayName": "T\u00eate-\u00e0-t\u00eate",
+          "unlockedIconId": "achievement_head_to_head.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/559c89821062dd5ccdc6d4878d046c39"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You retrained a player to be a natural in a new position",
+          "lockedDisplayName": "They're a Natural",
+          "lockedIconId": "achievement_hes_a_natural_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/d95e2f00f6abfe342032e9c5b40e605e",
+          "name": "achievement_hes_a_natural",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You retrained a player to be a natural in a new position",
+          "unlockedDisplayName": "They're a Natural",
+          "unlockedIconId": "achievement_hes_a_natural.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e1183cc31f9e397fa0c81a186f3aa03c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team set a new division record for most matches without conceding",
+          "lockedDisplayName": "Impenetrable",
+          "lockedIconId": "achievement_impenetrable_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/99809c7674896321618e0bba9b4b79fb",
+          "name": "achievement_impenetrable",
+          "rarity": {
+            "percent": 22
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team set a new division record for most matches without conceding",
+          "unlockedDisplayName": "Impenetrable",
+          "unlockedIconId": "achievement_impenetrable.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/7cf7ff66c9ccbbfa6f531e67b482b6de"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team conceded the fewest league goals over an entire season",
+          "lockedDisplayName": "Immovable Object",
+          "lockedIconId": "achievement_least_goals_conceded_in_league_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/914ecf0858f8a76723442719134c384d",
+          "name": "achievement_least_goals_conceded_in_league",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team conceded the fewest league goals over an entire season",
+          "unlockedDisplayName": "Immovable Object",
+          "unlockedIconId": "achievement_least_goals_conceded_in_league.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/94c5cbba92183c352720be2b5f95aacb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a Manager of the Month award",
+          "lockedDisplayName": "Flavour Of The Month",
+          "lockedIconId": "achievement_manager_of_the_month_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e87c06b89310943c4510b0bfef91b1fa",
+          "name": "achievement_manager_of_the_month",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a Manager of the Month award",
+          "unlockedDisplayName": "Flavour Of The Month",
+          "unlockedIconId": "achievement_manager_of_the_month.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/8dd1c8178b38d23fcff2fef8d8f09227"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won the Manager Of The Year award",
+          "lockedDisplayName": "The Special One",
+          "lockedIconId": "achievement_manager_of_the_year_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/fa1d7e8f698a1cc2aa1e2285e0ba36ec",
+          "name": "achievement_manager_of_the_year",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won the Manager Of The Year award",
+          "unlockedDisplayName": "The Special One",
+          "unlockedIconId": "achievement_manager_of_the_year.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/32ed50a866f1f52a4454c933d0b23599"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You finished above another Network player in the league",
+          "lockedDisplayName": "Mini League Champion",
+          "lockedIconId": "achievement_mini_league_champion_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/faa4a137d825449c7e532b8a125d04e5",
+          "name": "achievement_mini_league_champion",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You finished above another Network player in the league",
+          "unlockedDisplayName": "Mini League Champion",
+          "unlockedIconId": "achievement_mini_league_champion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/ed8d84494c8b3033efca7e60d2011fff"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team scored the most league goals over an entire season",
+          "lockedDisplayName": "Unstoppable Force",
+          "lockedIconId": "achievement_most_goals_scored_in_league_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0c8d1b0ab047eb4d2a537ca400dc2e78",
+          "name": "achievement_most_goals_scored_in_league",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team scored the most league goals over an entire season",
+          "unlockedDisplayName": "Unstoppable Force",
+          "unlockedIconId": "achievement_most_goals_scored_in_league.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e0e3cf1823df36f2b66da65505dce11f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team talk had a positive effect on the team",
+          "lockedDisplayName": "Motivational Speaker",
+          "lockedIconId": "achievement_motivational_speaker_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/a56b0d69c80e36bb3f3eeca1df82b8db",
+          "name": "achievement_motivational_speaker",
+          "rarity": {
+            "percent": 58
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team talk had a positive effect on the team",
+          "unlockedDisplayName": "Motivational Speaker",
+          "unlockedIconId": "achievement_motivational_speaker.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5d052b3fe6606b02f42703024d7cacc8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You retained a trophy",
+          "lockedDisplayName": "Name on the Trophy",
+          "lockedIconId": "achievement_name_on_the_trophy_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/02854fe1b46012cef168ecc3a6d35e72",
+          "name": "achievement_name_on_the_trophy",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You retained a trophy",
+          "unlockedDisplayName": "Name on the Trophy",
+          "unlockedIconId": "achievement_name_on_the_trophy.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/845fb0c9553c55f3c42ed7db0298f369"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team set a new division record for most points in a season",
+          "lockedDisplayName": "One for the Record Books",
+          "lockedIconId": "achievement_one_for_the_record_books_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/eb9d6d3efcc018a02f61030c1e52d354",
+          "name": "achievement_one_for_the_record_books",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team set a new division record for most points in a season",
+          "unlockedDisplayName": "One for the Record Books",
+          "unlockedIconId": "achievement_one_for_the_record_books.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/6df2e67260916bf1e04b8e1207f5edaf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team scored from a set piece routine that was worked on in match preparation",
+          "lockedDisplayName": "One From the Training Ground",
+          "lockedIconId": "achievement_one_from_the_training_ground_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/4acf995bf67f1ca52995e37c3f7c8ef7",
+          "name": "achievement_one_from_the_training_ground",
+          "rarity": {
+            "percent": 42
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team scored from a set piece routine that was worked on in match preparation",
+          "unlockedDisplayName": "One From the Training Ground",
+          "unlockedIconId": "achievement_one_from_the_training_ground.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/d7c7a0c368b41556f1b7e57d3086ddce"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You gave a player under the age of 23 their league debut",
+          "lockedDisplayName": "One Of Our Own",
+          "lockedIconId": "achievement_one_of_our_own_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/bd3534b0663f18197df34c882a8ad572",
+          "name": "achievement_one_of_our_own",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You gave a player under the age of 23 their league debut",
+          "unlockedDisplayName": "One Of Our Own",
+          "unlockedIconId": "achievement_one_of_our_own.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/19e52368d91d9f1b08bd82718a855377"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You hired a new member of staff",
+          "lockedDisplayName": "One of Us, One of Us!",
+          "lockedIconId": "achievement_one_of_us_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/743515d098c622b169a7960af75ddac6",
+          "name": "achievement_one_of_us",
+          "rarity": {
+            "percent": 50
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You hired a new member of staff",
+          "unlockedDisplayName": "One of Us, One of Us!",
+          "unlockedIconId": "achievement_one_of_us.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/b02ba7249871e01e3d9d8a0eed49be0f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team kept 20 clean sheets in the league in a single season",
+          "lockedDisplayName": "Parked The Tank",
+          "lockedIconId": "achievement_parked_the_tank_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/d09c414c9a31a2b41116de4f69ad7f88",
+          "name": "achievement_parked_the_tank",
+          "rarity": {
+            "percent": 14
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team kept 20 clean sheets in the league in a single season",
+          "unlockedDisplayName": "Parked The Tank",
+          "unlockedIconId": "achievement_parked_the_tank.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/b3f69ffb094244295169b25873ee1a40"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have a happy squad",
+          "lockedDisplayName": "People Pleaser",
+          "lockedIconId": "achievement_people_pleaser_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0ebdea0e2475deda8112401c6d905cdd",
+          "name": "achievement_people_pleaser",
+          "rarity": {
+            "percent": 48
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You have a happy squad",
+          "unlockedDisplayName": "People Pleaser",
+          "unlockedIconId": "achievement_people_pleaser.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/888339858d53de9c7febcb2431304fca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You have superb support from your players",
+          "lockedDisplayName": "Total Support",
+          "lockedIconId": "achievement_perfect_managerial_support_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/65aec8c524ba30f74775b3e3e3236722",
+          "name": "achievement_perfect_managerial_support",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You have superb support from your players",
+          "unlockedDisplayName": "Total Support",
+          "unlockedIconId": "achievement_perfect_managerial_support.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/17136c8cc6f071fa6959ee48ff6d7c48"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You signed a player who was scouted from your recruitment focus",
+          "lockedDisplayName": "Planned Signing",
+          "lockedIconId": "achievement_planned_signing_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0378dde3f0f30a4dcd9f5b2b2a0c3df8",
+          "name": "achievement_planned_signing",
+          "rarity": {
+            "percent": 33
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You signed a player who was scouted from your recruitment focus",
+          "unlockedDisplayName": "Planned Signing",
+          "unlockedIconId": "achievement_planned_signing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/35f538c084b9767d1097dfd5dcce4e6e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You signed a player you added to your squad planner",
+          "lockedDisplayName": "Planning Ahead",
+          "lockedIconId": "achievement_planning_ahead_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/ab1983a8c4286f83ff3bbe514f3f82b8",
+          "name": "achievement_planning_ahead",
+          "rarity": {
+            "percent": 36
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You signed a player you added to your squad planner",
+          "unlockedDisplayName": "Planning Ahead",
+          "unlockedIconId": "achievement_planning_ahead.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/df95658ca1935c89c0d0107c18ac6b16"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Congratulations! You played Football Manager for 30 seasons",
+          "lockedDisplayName": "Value for Money",
+          "lockedIconId": "achievement_played_30_seasons_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0bfeee0308d3c24786dd9f151a09062e",
+          "name": "achievement_played_30_seasons",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Congratulations! You played Football Manager for 30 seasons",
+          "unlockedDisplayName": "Value for Money",
+          "unlockedIconId": "achievement_played_30_seasons.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/131302bca65921e5a65c4967682c47dc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You had a player selected in the Team Of The Year",
+          "lockedDisplayName": "Star Player",
+          "lockedIconId": "achievement_player_in_team_of_the_year_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/ce589f30d0c61f7f54b0d36d7704153c",
+          "name": "achievement_player_in_team_of_the_year",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You had a player selected in the Team Of The Year",
+          "unlockedDisplayName": "Star Player",
+          "unlockedIconId": "achievement_player_in_team_of_the_year.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/1a9fe6abae688a089d44baca4c51dd5e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You reached full effectiveness in a set piece routine",
+          "lockedDisplayName": "Putting in the Hours",
+          "lockedIconId": "achievement_putting_in_the_hours_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/8f40bf0ede2d3726d7eb5091c379d192",
+          "name": "achievement_putting_in_the_hours",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You reached full effectiveness in a set piece routine",
+          "unlockedDisplayName": "Putting in the Hours",
+          "unlockedIconId": "achievement_putting_in_the_hours.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/974dd4542c35738e68d2730fb9caa847"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team set a new division record for most goals scored in a season",
+          "lockedDisplayName": "Racked Them Up",
+          "lockedIconId": "achievement_racked_them_up_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0978b0f8146d1b77e489d92eabe138a7",
+          "name": "achievement_racked_them_up",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team set a new division record for most goals scored in a season",
+          "unlockedDisplayName": "Racked Them Up",
+          "unlockedIconId": "achievement_racked_them_up.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/185c8bd8070945abeb78ed53533e82d1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team scored the most set piece goals in the league in a season",
+          "lockedDisplayName": "Raining Chaos",
+          "lockedIconId": "achievement_raining_chaos.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/05f00c80c49a4ef7b15420e5e2d4b0ee",
+          "name": "achievement_raining_chaos",
+          "rarity": {
+            "percent": 21
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team scored the most set piece goals in the league in a season",
+          "unlockedDisplayName": "Raining Chaos",
+          "unlockedIconId": "achievement_raining_chaos_locked.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/99fffd1ce925bf298c222bd371053340"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You became the greatest manager of all-time!",
+          "lockedDisplayName": "The Greatest",
+          "lockedIconId": "achievement_reach_top_of_hall_of_fame_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/451208209983af4a0f152a7e6860adfd",
+          "name": "achievement_reach_top_of_hall_of_fame",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You became the greatest manager of all-time!",
+          "unlockedDisplayName": "The Greatest",
+          "unlockedIconId": "achievement_reach_top_of_hall_of_fame.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/99a73ee07885046f22652e6a97080c55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You broke your club's record transfer fee received for a player",
+          "lockedDisplayName": "Record Sale",
+          "lockedIconId": "achievement_record_sale_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/f9828bc6d7f852744ce0185b833f397b",
+          "name": "achievement_record_sale",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You broke your club's record transfer fee received for a player",
+          "unlockedDisplayName": "Record Sale",
+          "unlockedIconId": "achievement_record_sale.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/90c38324f71dc080c93427b1b76c97bd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You broke your club's record transfer fee spent on a player",
+          "lockedDisplayName": "Record Signing",
+          "lockedIconId": "achievement_record_signing_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/3e0e48ae5ec85e06f6f8638c2a860d06",
+          "name": "achievement_record_signing",
+          "rarity": {
+            "percent": 29
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You broke your club's record transfer fee spent on a player",
+          "unlockedDisplayName": "Record Signing",
+          "unlockedIconId": "achievement_record_signing.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/b62980c1b83dd8744e5c881621bda4e3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team scored in 10 consecutive competitive matches",
+          "lockedDisplayName": "Scoring Streak",
+          "lockedIconId": "achievement_score_a_goal_in_10_consecutive_matches_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/8383685141c870a8bb6b7b9c73fe755e",
+          "name": "achievement_score_a_goal_in_10_consecutive_matches",
+          "rarity": {
+            "percent": 34
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team scored in 10 consecutive competitive matches",
+          "unlockedDisplayName": "Scoring Streak",
+          "unlockedIconId": "achievement_score_a_goal_in_10_consecutive_matches.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5329c5c43bc6f624354d384a341d7f85"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You sold a player for \u00a350 million or more",
+          "lockedDisplayName": "Cash to Burn",
+          "lockedIconId": "achievement_sell_50_million_plus_player_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/dc42ccfcfa56f9cd3f3c9a5eb810ae89",
+          "name": "achievement_sell_50_million_plus_player",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You sold a player for \u00a350 million or more",
+          "unlockedDisplayName": "Cash to Burn",
+          "unlockedIconId": "achievement_sell_50_million_plus_player.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/8faf7b4b3b296bde2ed1d621137c4f36"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You sold a player",
+          "lockedDisplayName": "Off the Books",
+          "lockedIconId": "achievement_sell_player_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/d024346c59cd19b08d29bd67810e7670",
+          "name": "achievement_sell_player",
+          "rarity": {
+            "percent": 41
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You sold a player",
+          "unlockedDisplayName": "Off the Books",
+          "unlockedIconId": "achievement_sell_player.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/fb1fdeaa6a6914494d32c7991b14354f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You accumulated more than 5 xG in a match",
+          "lockedDisplayName": "Shots For Days",
+          "lockedIconId": "achievement_shots_for_days_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5c90e76cac69f8b283f047bf7b72e77d",
+          "name": "achievement_shots_for_days",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You accumulated more than 5 xG in a match",
+          "unlockedDisplayName": "Shots For Days",
+          "unlockedIconId": "achievement_shots_for_days.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/633512a8627b321b67ac0deda2b7c405"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You signed a player who previously played for another Network player",
+          "lockedDisplayName": "Second Hand Signing",
+          "lockedIconId": "achievement_signed_a_player_from_another_network_user_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e984e2ed0e6679e24679bf339b64cfa5",
+          "name": "achievement_signed_a_player_from_another_network_user",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You signed a player who previously played for another Network player",
+          "unlockedDisplayName": "Second Hand Signing",
+          "unlockedIconId": "achievement_signed_a_player_from_another_network_user.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/62f16ade7bebf17fc0e7bf433b3cfa64"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You attained a high level of team cohesion",
+          "lockedDisplayName": "Squad Goals",
+          "lockedIconId": "achievement_squad_goals_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/53ea98cf7709808b4574dfd9fd584c3e",
+          "name": "achievement_squad_goals",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You attained a high level of team cohesion",
+          "unlockedDisplayName": "Squad Goals",
+          "unlockedIconId": "achievement_squad_goals.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/4e8f817639140875098bf517cc4f1d34"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "5 players successfully completed targets you set for them",
+          "lockedDisplayName": "Stay on Target",
+          "lockedIconId": "achievement_stay_on_target_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/b281d4d1b7ab4accc334c4c1f33db069",
+          "name": "achievement_stay_on_target",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "5 players successfully completed targets you set for them",
+          "unlockedDisplayName": "Stay on Target",
+          "unlockedIconId": "achievement_stay_on_target.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5acf01f188fac6c9dadc0ef9c9151436"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your player scored after being brought on",
+          "lockedDisplayName": "Super-Sub",
+          "lockedIconId": "achievement_super_sub_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/d032ee390e92deb1441899c2f79259a6",
+          "name": "achievement_super_sub",
+          "rarity": {
+            "percent": 41
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your player scored after being brought on",
+          "unlockedDisplayName": "Super-Sub",
+          "unlockedIconId": "achievement_super_sub.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/90b5f6690fdf077622bda779f4db0af4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You sold a player using an intermediary to negotiate the transfer",
+          "lockedDisplayName": "The Fixer",
+          "lockedIconId": "achievement_the_fixer_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/1b91cd52a431eab8bcf471351e6e03ed",
+          "name": "achievement_the_fixer",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You sold a player using an intermediary to negotiate the transfer",
+          "unlockedDisplayName": "The Fixer",
+          "unlockedIconId": "achievement_the_fixer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/237d857e61f48411e79edc1e06a90454"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a game with at least a total of one xG lower than your opponent",
+          "lockedDisplayName": "The Only Stat That Matters",
+          "lockedIconId": "achievement_the_only_stat_that_matters_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e12c019fc3e9129340c1fe92428f947c",
+          "name": "achievement_the_only_stat_that_matters",
+          "rarity": {
+            "percent": 27
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a game with at least a total of one xG lower than your opponent",
+          "unlockedDisplayName": "The Only Stat That Matters",
+          "unlockedIconId": "achievement_the_only_stat_that_matters.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/bdcb2aacfc935b001fe5985b16e2c249"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You gained high supporter confidence",
+          "lockedDisplayName": "The People's Champion",
+          "lockedIconId": "achievement_the_peoples_champion_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/f20e0877d8091de3a4a371ae3c888b85",
+          "name": "achievement_the_peoples_champion",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You gained high supporter confidence",
+          "unlockedDisplayName": "The People's Champion",
+          "unlockedIconId": "achievement_the_peoples_champion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/7b7157678d0e11dfbbe7a3f67a8c2456"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You received a positive reaction from a team meeting",
+          "lockedDisplayName": "The Player Whisperer",
+          "lockedIconId": "achievement_the_player_whisperer_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/c5eed6d97950730c5bdfdb170edccc3a",
+          "name": "achievement_the_player_whisperer",
+          "rarity": {
+            "percent": 65
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You received a positive reaction from a team meeting",
+          "unlockedDisplayName": "The Player Whisperer",
+          "unlockedIconId": "achievement_the_player_whisperer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/1a96f1e64d6ec05cf5bd3cd9ee5fa966"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won 3 matches in a versus mode competition",
+          "lockedDisplayName": "The Real Deal",
+          "lockedIconId": "achievement_the_unstoppables_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/27f29fbb70c981a02c44bd85a5b3d3a7",
+          "name": "achievement_the_unstoppables",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won 3 matches in a versus mode competition",
+          "unlockedDisplayName": "The Real Deal",
+          "unlockedIconId": "achievement_the_unstoppables.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/237c6d6d585b4bd11a705d5cd0bf21bc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your player was the top league goalscorer over an entire season",
+          "lockedDisplayName": "Goal Machine",
+          "lockedIconId": "achievement_top_goalscorer_in_league_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e0b17eee8f76762fdc37d4214385ed79",
+          "name": "achievement_top_goalscorer_in_league",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your player was the top league goalscorer over an entire season",
+          "unlockedDisplayName": "Goal Machine",
+          "unlockedIconId": "achievement_top_goalscorer_in_league.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/2bdf780cc7e20c7bf1ff9d8557e652ff"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team played the entire season without losing a league game",
+          "lockedDisplayName": "Invincible!",
+          "lockedIconId": "achievement_undefeated_season_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/bf687244eb8986ae209fba4a6d3292bc",
+          "name": "achievement_undefeated_season",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team played the entire season without losing a league game",
+          "unlockedDisplayName": "Invincible!",
+          "unlockedIconId": "achievement_undefeated_season.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/69c9e6f5845c08271adad1524264eb77"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You unlocked all achievements",
+          "lockedDisplayName": "GOAT",
+          "lockedIconId": "achievement_unlock_all_achievements_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e8218e5d8ca5c1fa82fbdde46cf6d85e",
+          "name": "achievement_unlock_all_achievements",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You unlocked all achievements",
+          "unlockedDisplayName": "GOAT",
+          "unlockedIconId": "achievement_unlock_all_achievements.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/95d229286ee65dc4ed469171896d2747"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a tournament in Versus Mode",
+          "lockedDisplayName": "Versus Champ",
+          "lockedIconId": "achievement_versus_champ_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5e4f4a53257e5392f2113ab4381d7e72",
+          "name": "achievement_versus_champ",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a tournament in Versus Mode",
+          "unlockedDisplayName": "Versus Champ",
+          "unlockedIconId": "achievement_versus_champ.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/e1056814fab82fe1ba658409e8bfed18"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your team conceded the fewest set piece goals in a season",
+          "lockedDisplayName": "Well Drilled",
+          "lockedIconId": "achievement_well_drilled_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/12ab8cbbbd2bc7beea8ea8d2203faae3",
+          "name": "achievement_well_drilled",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your team conceded the fewest set piece goals in a season",
+          "unlockedDisplayName": "Well Drilled",
+          "unlockedIconId": "achievement_well_drilled.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0c874f664fe912ec5ea7206646b7c780"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You successfully negotiated a higher fee for a player",
+          "lockedDisplayName": "Wheeler Dealer",
+          "lockedIconId": "achievement_wheeler_dealer_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/86aae436b8c272be483079ea1dd28037",
+          "name": "achievement_wheeler_dealer",
+          "rarity": {
+            "percent": 34
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You successfully negotiated a higher fee for a player",
+          "unlockedDisplayName": "Wheeler Dealer",
+          "unlockedIconId": "achievement_wheeler_dealer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/f68a595e7a8c195f567756a2eba91057"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won three consecutive top division league titles",
+          "lockedDisplayName": "Domination",
+          "lockedIconId": "achievement_win_3_consecutive_league_titles_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/13da4e96246e6512df5ddcd57bdf38cc",
+          "name": "achievement_win_3_consecutive_league_titles",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won three consecutive top division league titles",
+          "unlockedDisplayName": "Domination",
+          "unlockedIconId": "achievement_win_3_consecutive_league_titles.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/db3579e5a53d05aebd93f35b1a0b1bf4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a competitive match after being two or more goals down at half-time",
+          "lockedDisplayName": "A Game of Two Halves",
+          "lockedIconId": "achievement_win_a_match_after_being_2_goals_behind_at_half_time_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/fe9b267200cdf113b5d85a6454c60aaf",
+          "name": "achievement_win_a_match_after_being_2_goals_behind_at_half_time",
+          "rarity": {
+            "percent": 16
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a competitive match after being two or more goals down at half-time",
+          "unlockedDisplayName": "A Game of Two Halves",
+          "unlockedIconId": "achievement_win_a_match_after_being_2_goals_behind_at_half_time.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/89f6f39c071dfe54c0af96b7e3488dd6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won your Fantasy Draft competition against your friends",
+          "lockedDisplayName": "Beat Your Mates",
+          "lockedIconId": "achievement_win_fantasy_draft_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/c6df50eac41defc3d06ac7743adda791",
+          "name": "achievement_win_fantasy_draft",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won your Fantasy Draft competition against your friends",
+          "unlockedDisplayName": "Beat Your Mates",
+          "unlockedIconId": "achievement_win_fantasy_draft.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/eb8d78637944d51f66aa7872af6b0e6a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won 20 competitions",
+          "lockedDisplayName": "Trophy Hoarder",
+          "lockedIconId": "achievement_won_20_cup_competitions_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/4ead9c9bfd71965fb222c03c150ea301",
+          "name": "achievement_won_20_cup_competitions",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won 20 competitions",
+          "unlockedDisplayName": "Trophy Hoarder",
+          "unlockedIconId": "achievement_won_20_cup_competitions.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/231a86a94d80e7927bf08d2f31335aad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You guided your team to victory in a competitive fixture",
+          "lockedDisplayName": "First Victory",
+          "lockedIconId": "achievement_won_a_match_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/8c4d9f89c9789b166f3dae4cf76d69a2",
+          "name": "achievement_won_a_match",
+          "rarity": {
+            "percent": 43
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You guided your team to victory in a competitive fixture",
+          "unlockedDisplayName": "First Victory",
+          "unlockedIconId": "achievement_won_a_match.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5234dd2c2143b14bfdd7aab1d0675fb5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a major continental international tournament",
+          "lockedDisplayName": "Freedom of the Country",
+          "lockedIconId": "achievement_won_international_championship_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/aff51c274ad2efed5196b054ba561d0f",
+          "name": "achievement_won_international_championship",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a major continental international tournament",
+          "unlockedDisplayName": "Freedom of the Country",
+          "unlockedIconId": "achievement_won_international_championship.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/53f19ef086f7c1dfa9b019d7783f9645"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You guided your team to promotion in a domestic league",
+          "lockedDisplayName": "You're Up!",
+          "lockedIconId": "achievement_won_promotion_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/8512c40a9407907c4f43c33ef26af9e6",
+          "name": "achievement_won_promotion",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You guided your team to promotion in a domestic league",
+          "unlockedDisplayName": "You're Up!",
+          "unlockedIconId": "achievement_won_promotion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/77f54d2ea821f4a53d6eb4a0a81c3f99"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a top domestic cup",
+          "lockedDisplayName": "Cup Glory!",
+          "lockedIconId": "achievement_won_top_domestic_cup_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/212b57e90d23b5e4166c598b2addacce",
+          "name": "achievement_won_top_domestic_cup",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a top domestic cup",
+          "unlockedDisplayName": "Cup Glory!",
+          "unlockedIconId": "achievement_won_top_domestic_cup.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/3dc2ba800ce6a9a7b872d6eab3944db1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won the World Cup",
+          "lockedDisplayName": "On Top of the World",
+          "lockedIconId": "achievement_won_world_cup_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/2e08a23ee88ab15a2b69e06f8df4d8a2",
+          "name": "achievement_won_world_cup",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won the World Cup",
+          "unlockedDisplayName": "On Top of the World",
+          "unlockedIconId": "achievement_won_world_cup.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/fe64a0ea1fbffae2750e936a5db82394"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Your player won the World Player Of The Year award",
+          "lockedDisplayName": "Best in the World",
+          "lockedIconId": "achievement_world_player_of_the_year_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/17fa851640cd743c31ebd8a8959b061a",
+          "name": "achievement_world_player_of_the_year",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Your player won the World Player Of The Year award",
+          "unlockedDisplayName": "Best in the World",
+          "unlockedIconId": "achievement_world_player_of_the_year.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/03d32f44781cb2a9f2b2739a378b564b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You made a transfer the supporters are extremely happy with",
+          "lockedDisplayName": "You Can Buy Happiness",
+          "lockedIconId": "achievement_you_can_buy_happiness_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/3c6b26d73dd7a57a6a8f34e49424d5d3",
+          "name": "achievement_you_can_buy_happiness",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You made a transfer the supporters are extremely happy with",
+          "unlockedDisplayName": "You Can Buy Happiness",
+          "unlockedIconId": "achievement_you_can_buy_happiness.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5f118a0d1a191eb0eb78602ee43ca356"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You earned more than \u00a3100m in your career as a manager",
+          "lockedDisplayName": "The Rich Get Richer",
+          "lockedIconId": "career_earnings_over_100_million_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/baea4b455409e8717e8d5baf36386303",
+          "name": "career_earnings_over_100_million",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You earned more than \u00a3100m in your career as a manager",
+          "unlockedDisplayName": "The Rich Get Richer",
+          "unlockedIconId": "career_earnings_over_100_million.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/300769c06dbfab00dcd685f13389b54c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You earned more than \u00a310m in your career as a manager",
+          "lockedDisplayName": "Money, Money, Money",
+          "lockedIconId": "career_earnings_over_10_million_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/f2b937a3e01c72b786437a3bb01e3b0c",
+          "name": "career_earnings_over_10_million",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You earned more than \u00a310m in your career as a manager",
+          "unlockedDisplayName": "Money, Money, Money",
+          "unlockedIconId": "career_earnings_over_10_million.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/0b8b8cbb811e70de04d64db39f88a7bd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won 10 Fantasy Draft matches online",
+          "lockedDisplayName": "Draft Dominator",
+          "lockedIconId": "fantasy_draft_draft_dominator_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/dddad0e5514854730f52387b38d1b683",
+          "name": "fantasy_draft_draft_dominator",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won 10 Fantasy Draft matches online",
+          "unlockedDisplayName": "Draft Dominator",
+          "unlockedIconId": "fantasy_draft_draft_dominator.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/acf3a02aef9ab83f87d298ca13535c7e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a domestic league title",
+          "lockedDisplayName": "Championes",
+          "lockedIconId": "placeholder_achievement_championes_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/35a7b65d95e1508f068a24520f85f6ae",
+          "name": "placeholder_achievement_championes",
+          "rarity": {
+            "percent": 24
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a domestic league title",
+          "unlockedDisplayName": "Championes",
+          "unlockedIconId": "placeholder_achievement_championes.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/7bfd8d432d2d3584cfd7767dfe094d30"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You signed your first player",
+          "lockedDisplayName": "#DoneDeal",
+          "lockedIconId": "placeholder_achievement_signed_a_player_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/a2e3798b8f1262a5ed836322dc7f9204",
+          "name": "placeholder_achievement_signed_a_player",
+          "rarity": {
+            "percent": 42
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You signed your first player",
+          "unlockedDisplayName": "#DoneDeal",
+          "unlockedIconId": "placeholder_achievement_signed_a_player.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/5b9d1e158923084e8e3eb40ea67a1a15"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "You won a match against a player you previously sold",
+          "lockedDisplayName": "We Meet Again",
+          "lockedIconId": "placeholder_achievement_we_meet_again_locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/b44c1b61b46d1ea724bc95ffd73eb59a",
+          "name": "placeholder_achievement_we_meet_again",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "You won a match against a player you previously sold",
+          "unlockedDisplayName": "We Meet Again",
+          "unlockedIconId": "placeholder_achievement_we_meet_again.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/9a8b45f55d1e4d36b4cf472f88a4ecfb/610a546d4e204215a0b9a1c8a382bacb/icons/aec7148b8fb10bb798e83e47faa23c9d"
+        }
+      }
+    ],
+    "namespace": "610a546d4e204215a0b9a1c8a382bacb",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 100,
+    "total_product_xp": 1000
+  },
+  "app_name": "7e9ca4940ed0427699f687f538d8f72d",
+  "app_title": "Football Manager 2024 Resource archiver",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "7e9ca4940ed0427699f687f538d8f72d",
+      "asset_id": "7e9ca4940ed0427699f687f538d8f72d",
+      "build_version": "2935-win-epic-resource_archiver",
+      "catalog_item_id": "a3575fda30c34f1fba24f5f6c7ddb2e1",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "610a546d4e204215a0b9a1c8a382bacb",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2023-07-27T23:43:27.458Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "FM24resourcearchiver"
+      },
+      "OwnershipToken": {
+        "type": "STRING",
+        "value": "true"
+      }
+    },
+    "description": "Football Manager 2024 Resource archiver",
+    "developer": "SEGA of Europe",
+    "developerId": "o-q3zwbk8kbbbgar9ql3x7d43rjj8bjl",
+    "endOfSupport": false,
+    "entitlementName": "a3575fda30c34f1fba24f5f6c7ddb2e1",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "a3575fda30c34f1fba24f5f6c7ddb2e1",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "c21d7b57642ee99366491c641a1fa02a",
+        "size": 477674,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-11-06T14:09:20.167Z",
+        "url": "https://cdn1.epicgames.com/item/610a546d4e204215a0b9a1c8a382bacb/ProductLandscapeImage2560x1440-ra_2560x1440-c21d7b57642ee99366491c641a1fa02a",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "fb5b0224e70de7ba5c4ac53facfb6b08",
+        "size": 263670,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-11-06T14:09:23.512Z",
+        "url": "https://cdn1.epicgames.com/item/610a546d4e204215a0b9a1c8a382bacb/ProductPortraitImage1200x1600-ra_1200x1600-fb5b0224e70de7ba5c4ac53facfb6b08",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2023-11-06T14:57:24.310Z",
+    "mainGameItemList": [],
+    "namespace": "610a546d4e204215a0b9a1c8a382bacb",
+    "releaseInfo": [
+      {
+        "appId": "7e9ca4940ed0427699f687f538d8f72d",
+        "compatibleApps": [],
+        "dateAdded": "2023-07-31T13:57:29.991Z",
+        "id": "7aac13fa3d6c4d2bb2902eb5ab690c4e",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Football Manager 2024 Resource archiver",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

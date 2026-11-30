@@ -1,0 +1,1766 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "ammcm",
+        "isBase": true,
+        "totalAchievements": 54,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Accept a power of the deep zee",
+          "lockedDisplayName": "A zee-change",
+          "lockedIconId": "locked_a-zee-change.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/aee604ce61216a59acb2b5c9e4a55323",
+          "name": "ach_abysschange",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Accept a power of the deep zee",
+          "unlockedDisplayName": "A zee-change",
+          "unlockedIconId": "a-zee-change.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/69a748b00cf1c255072f47f0c3827052"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Perform an abyssal ritual to encounter Lady Black",
+          "lockedDisplayName": "The Lady's Parlour",
+          "lockedIconId": "locked_the-ladys-parlour.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/4ecbca29aae4438a31eea58ca0cecb1d",
+          "name": "ach_abysslady",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Perform an abyssal ritual to encounter Lady Black",
+          "unlockedDisplayName": "The Lady's Parlour",
+          "unlockedIconId": "the-ladys-parlour.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/adb7b4b0ec10984bac133f0fdfd96c55"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve Admiralty's Favour 10",
+          "lockedDisplayName": "Rules the Waves",
+          "lockedIconId": "locked_Rules-the-Waves.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/845d38463556eadaea1e518d682f6460",
+          "name": "ach_admirality10",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Achieve Admiralty's Favour 10",
+          "unlockedDisplayName": "Rules the Waves",
+          "unlockedIconId": "Rules-the-Waves.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/320c2f636d401e69a00869add13d512a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Achieve Antiquarian 10",
+          "lockedDisplayName": "Old Unhappy Far-Off Things",
+          "lockedIconId": "locked_Old-Unhappy-Far-Off-Things.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/bbb1caaa00f43181dec2efc61ea92b1e",
+          "name": "ach_antiquarian10",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Achieve Antiquarian 10",
+          "unlockedDisplayName": "Old Unhappy Far-Off Things",
+          "unlockedIconId": "Old-Unhappy-Far-Off-Things.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/7911014ec7c246b17bfbb73319584fd8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Escape underwater combat by resurfacing",
+          "lockedDisplayName": "A buoyant escape",
+          "lockedIconId": "locked_a-buoyant-escape.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/0359f64b848168e3fa2c853cd761f826",
+          "name": "ach_combuoy",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Escape underwater combat by resurfacing",
+          "unlockedDisplayName": "A buoyant escape",
+          "unlockedIconId": "a-buoyant-escape.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/8f868c312b0ff75cd3253e992acd139d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Come face to face with the Constant Companion",
+          "lockedDisplayName": "What lies beneath",
+          "lockedIconId": "locked_what-lies-beneath.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/860f844576a9733060dc1e9af9e5195f",
+          "name": "ach_constant",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Come face to face with the Constant Companion",
+          "unlockedDisplayName": "What lies beneath",
+          "unlockedIconId": "what-lies-beneath.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/31a15af0832a6aecebf94bb0dd0b67c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all of Drownie Love-song, Drownie Counterpoint and Drownie Hymn",
+          "lockedDisplayName": "A Drownie devotee",
+          "lockedIconId": "locked_a-drownie-devotee.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/6098e3740648ce54798b60755a405e8c",
+          "name": "ach_contdrownie",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all of Drownie Love-song, Drownie Counterpoint and Drownie Hymn",
+          "unlockedDisplayName": "A Drownie devotee",
+          "unlockedIconId": "a-drownie-devotee.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/8dc28c36c3aecf31f95990860d065187"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Zubmariner ambition",
+          "lockedDisplayName": "Romans 6:9",
+          "lockedIconId": "locked_romans-6-9.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/7d4f3096e84e2e9d798af4192f7fa1ee",
+          "name": "ach_controman",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete the Zubmariner ambition",
+          "unlockedDisplayName": "Romans 6:9",
+          "unlockedIconId": "romans-6-9.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/35ddc9eeb851a1195ee6b29040737d28"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Suffer Salt's Curse",
+          "lockedDisplayName": "Salt's Curse",
+          "lockedIconId": "locked_Salts-Curse.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/e6e265be28a553d8f4d8820365586be6",
+          "name": "ach_cursesalt",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Suffer Salt's Curse",
+          "unlockedDisplayName": "Salt's Curse",
+          "unlockedIconId": "Salts-Curse.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/18588b698d8373d370105e2d94ad4476"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Suffer Stone's Curse",
+          "lockedDisplayName": "Stone's Curse",
+          "lockedIconId": "locked_Stones-Curse.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/709ede8142b751cb3e8a32fd0a22ab5b",
+          "name": "ach_cursestone",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Suffer Stone's Curse",
+          "unlockedDisplayName": "Stone's Curse",
+          "unlockedIconId": "Stones-Curse.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/22561c44b6d392dc77ac306978b6827d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Suffer Storm's Curse",
+          "lockedDisplayName": "Storm's Curse",
+          "lockedIconId": "locked_Storms-Curse.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/d63b9edb70287b078dd5df9b6684a707",
+          "name": "ach_cursestorm",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Suffer Storm's Curse",
+          "unlockedDisplayName": "Storm's Curse",
+          "unlockedIconId": "Storms-Curse.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/d154818693aca39e6b74691914a7d4fe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "locked_HE-SUN-THE-SUN-THE-SUN-T.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/3d335c217b6d66d914d5aba719605469",
+          "name": "ach_dawnmachine",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover the Dawn Machine",
+          "unlockedDisplayName": "HE SUN THE SUN THE SUN T",
+          "unlockedIconId": "HE-SUN-THE-SUN-THE-SUN-T.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/6271883b3ee8c1ddc85144a91ef54602"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be killed by the Constant Companion",
+          "lockedDisplayName": "Ofermod",
+          "lockedIconId": "locked_ofermod.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/4aca58cf884b3949cde8fbfbd87f6355",
+          "name": "ach_deathofermod",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Be killed by the Constant Companion",
+          "unlockedDisplayName": "Ofermod",
+          "unlockedIconId": "ofermod.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/94f11b214b6378d67b027cde10260c2d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Be killed by an underwater creature",
+          "lockedDisplayName": "Consider Phlebas",
+          "lockedIconId": "locked_consider-phlebas.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/7dbdbf43a85b73888f7de5c40b4ecd5e",
+          "name": "ach_deathphlebas",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Be killed by an underwater creature",
+          "unlockedDisplayName": "Consider Phlebas",
+          "unlockedIconId": "consider-phlebas.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/6fa65c7d645e344cccbd183e178c2412"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Die of suffocation",
+          "lockedDisplayName": "Death By Water",
+          "lockedIconId": "locked_death-by-water.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/b9e9d19736e55a4d256c882fcc6e7f25",
+          "name": "ach_deathwat",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Die of suffocation",
+          "unlockedDisplayName": "Death By Water",
+          "unlockedIconId": "death-by-water.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/34d57e032bc24bcca8152602da033a12"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Die for the first time",
+          "lockedDisplayName": "Sink Beneath the Waves",
+          "lockedIconId": "locked_Sink-Beneath-The-Waves.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/83fe3073194c52ffdea20af68530c649",
+          "name": "ach_die1",
+          "rarity": {
+            "percent": 36
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Die for the first time",
+          "unlockedDisplayName": "Sink Beneath the Waves",
+          "unlockedIconId": "Sink-Beneath-The-Waves.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/b6c0e2e3a5a8f79b4abd2d54569197bd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Die 10 times in an unbroken lineage",
+          "lockedDisplayName": "Never Stop Sinking...",
+          "lockedIconId": "locked_Never-Stop-Sinking.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/e0ad6edb0baa89690abfaa2b5e5a254a",
+          "name": "ach_die10",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Die 10 times in an unbroken lineage",
+          "unlockedDisplayName": "Never Stop Sinking...",
+          "unlockedIconId": "Never-Stop-Sinking.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/17c5a88f75f745a2155af660307313d0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Die 5 times in an unbroken lineage",
+          "lockedDisplayName": "Sink Beneath the Waves. Again.",
+          "lockedIconId": "locked_Sink-Beneath-the-Waves-Again.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/f17d5b99867482e200896d55b0672fc5",
+          "name": "ach_die5",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Die 5 times in an unbroken lineage",
+          "unlockedDisplayName": "Sink Beneath the Waves. Again.",
+          "unlockedIconId": "Sink-Beneath-the-Waves-Again.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/320b6c834a1de51b26996f0a6b801549"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Venture beneath the waves",
+          "lockedDisplayName": "Frightful, sheer, no-man-fathomed",
+          "lockedIconId": "locked_frightful-sheer-no-man-fathomed.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/84bff9720f24a6412a30e62134c004c1",
+          "name": "ach_dive",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Venture beneath the waves",
+          "unlockedDisplayName": "Frightful, sheer, no-man-fathomed",
+          "unlockedIconId": "frightful-sheer-no-man-fathomed.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/5f69591119df64a9feaa30754268cee2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Acquire the Eschatologue-class Dreadnaught",
+          "lockedDisplayName": "We're Gonna Need a Bigger Boat",
+          "lockedIconId": "locked_Were-Gonna-Need-A-Bigger-Boat.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/b47dd8d81d0a3fc1f497f462d869664f",
+          "name": "ach_dreadnaught",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Acquire the Eschatologue-class Dreadnaught",
+          "unlockedDisplayName": "We're Gonna Need a Bigger Boat",
+          "unlockedIconId": "Were-Gonna-Need-A-Bigger-Boat.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/15f4afd8ebdd5f8e36365a23cdf46664"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "locked_Roaring-Rise.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/a65b87a5fba876c5fdebda382e7c75b6",
+          "name": "ach_eye",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover 'The Eye'",
+          "unlockedDisplayName": "Roaring Rise",
+          "unlockedIconId": "Roaring-Rise.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/06ab35700474d2079ac14a0d3c9a292b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "locked_The-Fall-of-the-House.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/63c88c4811e255b33ca883b96ccc6084",
+          "name": "ach_hunterskeep",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "See Hunter's Keep burn",
+          "unlockedDisplayName": "The Fall of the House",
+          "unlockedIconId": "The-Fall-of-the-House.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/1fce32c716a72d6322e1370ee682abfa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game without saving manually",
+          "lockedDisplayName": "I am the Captain of my Soul",
+          "lockedIconId": "locked_I-am-the-Captain-of-my-Soul.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/ee066b233e2e7857c5d44f83b1d82649",
+          "name": "ach_invictus",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete the game without saving manually",
+          "unlockedDisplayName": "I am the Captain of my Soul",
+          "unlockedIconId": "I-am-the-Captain-of-my-Soul.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/fdc63ba0bc8f2751e7108bff1de110ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "locked_Come-Closer.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/a83ff25b6210ea855f7728769cd0d716",
+          "name": "ach_ladylilac",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Recruit the imaginary officer",
+          "unlockedDisplayName": "Come Closer",
+          "unlockedIconId": "Come-Closer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/6598a37aa516635b1d56645f5aae98fb"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take the Correspondent legacy",
+          "lockedDisplayName": "Correspondent",
+          "lockedIconId": "locked_Correspondent.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/75d0ba7dd7e2b1aab8fd3dda4dc43822",
+          "name": "ach_legacycorrespondent",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take the Correspondent legacy",
+          "unlockedDisplayName": "Correspondent",
+          "unlockedIconId": "Correspondent.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/7a8ace2a7e16402f88187cf861a94ec3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take the Pupil legacy",
+          "lockedDisplayName": "Pupil",
+          "lockedIconId": "locked_Pupil.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/aa3851f0167396bc6a3fb185270fdf0a",
+          "name": "ach_legacypupil",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take the Pupil legacy",
+          "unlockedDisplayName": "Pupil",
+          "unlockedIconId": "Pupil.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/7952b81aaead4de6cc6d7649dd7505da"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take the Rival legacy",
+          "lockedDisplayName": "Rival",
+          "lockedIconId": "locked_Rival.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/c33d424947ab3f0d2bcc8837606b65bd",
+          "name": "ach_legacyrival",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take the Rival legacy",
+          "unlockedDisplayName": "Rival",
+          "unlockedIconId": "Rival.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/7644cd24231ebbae9217cd2728af8ff7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take the Salvager legacy",
+          "lockedDisplayName": "Salvager",
+          "lockedIconId": "locked_Salvager.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/917c16e750b042e41afe659b26dff052",
+          "name": "ach_legacysalvager",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take the Salvager legacy",
+          "unlockedDisplayName": "Salvager",
+          "unlockedIconId": "Salvager.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/e0fc12c0099b7427bbe8fbdd4b6ff326"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Take the Shipmate legacy",
+          "lockedDisplayName": "Shipmate",
+          "lockedIconId": "locked_Shipmate.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/ba848238955fa39b233352d26b0a2049",
+          "name": "ach_legacyshipmate",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Take the Shipmate legacy",
+          "unlockedDisplayName": "Shipmate",
+          "unlockedIconId": "Shipmate.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/b186574f9cb6ed46a14959691b6a5ec8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Download new stories",
+          "lockedDisplayName": "Open Your Ears",
+          "lockedIconId": "locked_open-your-ears.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/6a7a15b67330525d17482118c25d1d2d",
+          "name": "ach_newstories",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Download new stories",
+          "unlockedDisplayName": "Open Your Ears",
+          "unlockedIconId": "open-your-ears.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/8eb822201bda95f23948d8144c8cb16d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Low Barnet",
+          "lockedDisplayName": "The Bell Tolls",
+          "lockedIconId": "locked_the-bell-tolls.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/9fd3c3ae20c39a8216de1c4a9cd5a1e2",
+          "name": "ach_portbell",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Low Barnet",
+          "unlockedDisplayName": "The Bell Tolls",
+          "unlockedIconId": "the-bell-tolls.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/d47334c16bdd16270bdc9a7ae03bc8b0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Scrimshander",
+          "lockedDisplayName": "His bones in whispers",
+          "lockedIconId": "locked_his-bones-in-whispers.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/78b2ff59062d1549ca9a14f5cae8f889",
+          "name": "ach_portbones",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Scrimshander",
+          "unlockedDisplayName": "His bones in whispers",
+          "unlockedIconId": "his-bones-in-whispers.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/6bd7c6d67953a206fdced11cab191bc3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Dahut",
+          "lockedDisplayName": "The beauty of the deep",
+          "lockedIconId": "locked_the-beauty-of-the-deep.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/ff997c42ab806ff5d1651dd3d6cf7626",
+          "name": "ach_portdeep",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Dahut",
+          "unlockedDisplayName": "The beauty of the deep",
+          "unlockedIconId": "the-beauty-of-the-deep.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/10b9b665eb1d66d98d94e90d992cb3cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Nook",
+          "lockedDisplayName": "The dragon in the zee",
+          "lockedIconId": "locked_the-dragon-in-the-zee.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/d10df022ac30d0e5761d7df8dc599499",
+          "name": "ach_portdragon",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Nook",
+          "unlockedDisplayName": "The dragon in the zee",
+          "unlockedIconId": "the-dragon-in-the-zee.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/8beb728b7e18e6baa29b58c6e5e7c1ea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover The Gant Pole",
+          "lockedDisplayName": "Thanks for all the fish",
+          "lockedIconId": "locked_thanks-for-all-the-fish.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/513dc3920d2a69aa752f5cf00df0e968",
+          "name": "ach_portfish",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover The Gant Pole",
+          "unlockedDisplayName": "Thanks for all the fish",
+          "unlockedIconId": "thanks-for-all-the-fish.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/a92492212ccbbd4d765e46a9efe94796"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Wrack",
+          "lockedDisplayName": "Knife, Cup and Bone",
+          "lockedIconId": "locked_knife-cup-and-bone.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/e08585ce4ba3efbb5dbae6c71621b7a1",
+          "name": "ach_portknife",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Wrack",
+          "unlockedDisplayName": "Knife, Cup and Bone",
+          "unlockedIconId": "knife-cup-and-bone.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/4f90c17f493b0073b3c1ecd7aad0da8b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Hideaway",
+          "lockedDisplayName": "Leviathan",
+          "lockedIconId": "locked_leviathan.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/40a1e4417fd0b53fceac15a0159a4d99",
+          "name": "ach_portleviathan",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Hideaway",
+          "unlockedDisplayName": "Leviathan",
+          "unlockedIconId": "leviathan.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/2cf333d93fd5a20fe464f005ca840209"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Anthe",
+          "lockedDisplayName": "Those are pearls that were his eyes",
+          "lockedIconId": "locked_those-are-pearls-that-were-his-eyes.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/37b93b2ad2f1eec1f92cad56396c0fa1",
+          "name": "ach_portpearls",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Anthe",
+          "unlockedDisplayName": "Those are pearls that were his eyes",
+          "unlockedIconId": "those-are-pearls-that-were-his-eyes.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/1fec8fb9ede4f9a44207ac09b816d524"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Aigul",
+          "lockedDisplayName": "No regrets",
+          "lockedIconId": "locked_no-regrets.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/4522111e9e4d8c6112f85f54fdce5857",
+          "name": "ach_portregret",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Aigul",
+          "unlockedDisplayName": "No regrets",
+          "unlockedIconId": "no-regrets.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/4a0d2927871fd5ea3fce5e9ecec675d7"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Rosegate",
+          "lockedDisplayName": "Rosewater sailor",
+          "lockedIconId": "locked_rosewater-sailor.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/9332f7974c8c6771efe6a6170972468b",
+          "name": "ach_portrose",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Rosegate",
+          "unlockedDisplayName": "Rosewater sailor",
+          "unlockedIconId": "rosewater-sailor.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/f88a436be115ea39fe4fea130edf0907"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Discover Undercrow",
+          "lockedDisplayName": "Under the zee",
+          "lockedIconId": "locked_under-the-zee.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/11c0955d926a669a3fb3faf15dd85134",
+          "name": "ach_portunder",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Discover Undercrow",
+          "unlockedDisplayName": "Under the zee",
+          "unlockedIconId": "under-the-zee.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/9d20326b82bbdf1d0fe3706499ed2dd4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Send your child to zee",
+          "lockedDisplayName": "Zee Fever",
+          "lockedIconId": "locked_Zee-Fever.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/997c41f1513527cbc7935d04f23b8e8c",
+          "name": "ach_scion",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Send your child to zee",
+          "unlockedDisplayName": "Zee Fever",
+          "unlockedIconId": "Zee-Fever.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/ffde91cf24bc7bf468ffe57c6d07324f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game without ever choosing a past",
+          "lockedDisplayName": "A Past Wreathed in Shadows",
+          "lockedIconId": "locked_A-Past-Wreathed-in-Shadows.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/90cfd7410405544aa49c90c05628a32b",
+          "name": "ach_stranger",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the game without ever choosing a past",
+          "unlockedDisplayName": "A Past Wreathed in Shadows",
+          "unlockedIconId": "A-Past-Wreathed-in-Shadows.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/cbde5c68f857bddedfe02faf94e3f51b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "locked_The-Ascent-of-Man.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/3e920248fdcb43a79b6c3210de9c300d",
+          "name": "ach_surface",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Visit the Surface",
+          "unlockedDisplayName": "The Ascent of Man",
+          "unlockedIconId": "The-Ascent-of-Man.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/68d90345a88f81031c95f9b5c82f5e71"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Woo a sweetheart in London",
+          "lockedDisplayName": "Sweet Sorrow",
+          "lockedIconId": "locked_Sweet-Sorrow.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/916d9d5c2fea23aade84311177150348",
+          "name": "ach_sweetheart",
+          "rarity": {
+            "percent": 18
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Woo a sweetheart in London",
+          "unlockedDisplayName": "Sweet Sorrow",
+          "unlockedIconId": "Sweet-Sorrow.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/9be394234b72ee9dfabc620dba4331f9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Let your terror reach 100",
+          "lockedDisplayName": "Lose Your Mind",
+          "lockedIconId": "locked_Lose-Your-Mind.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/01aa7af5f2bfed6169cc9d74fdd5dcb9",
+          "name": "ach_terror100",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Let your terror reach 100",
+          "unlockedDisplayName": "Lose Your Mind",
+          "unlockedIconId": "locked_Lose-Your-Mind.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/01aa7af5f2bfed6169cc9d74fdd5dcb9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Let your terror reach 90",
+          "lockedDisplayName": "Thou, All-Shaking Thunder",
+          "lockedIconId": "locked_Thou-All-Shaking-Thunder.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/3bceb6432c448bccfb9404a58d49ddde",
+          "name": "ach_terror90",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Let your terror reach 90",
+          "unlockedDisplayName": "Thou, All-Shaking Thunder",
+          "unlockedIconId": "Thou-All-Shaking-Thunder.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/58507632b88188377b439d48775a301a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use underwater currents to bear you on your way",
+          "lockedDisplayName": "A current under zee",
+          "lockedIconId": "locked_a-current-under-zee.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/f5ea86f2f3ebb74f3cbd9b4919c6c6b4",
+          "name": "ach_undercurrent",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use underwater currents to bear you on your way",
+          "unlockedDisplayName": "A current under zee",
+          "unlockedIconId": "a-current-under-zee.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/ad33ebc449e595423e237ffc47496980"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use an oasis to increase your oxygen levels",
+          "lockedDisplayName": "Depth charge",
+          "lockedIconId": "locked_depth-charge.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/0d69706661ff6c3c0f2394bce05f7820",
+          "name": "ach_underdepth",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Use an oasis to increase your oxygen levels",
+          "unlockedDisplayName": "Depth charge",
+          "unlockedIconId": "depth-charge.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/581777c19e4bb0b4f16efe07f62bcfd2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Avoid being killed by the Unexploded Unclear Bomb",
+          "lockedDisplayName": "Under pressure",
+          "lockedIconId": "locked_under-pressure.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/32ec47447c79adb0962fc2e3cf1512c3",
+          "name": "ach_underpressure",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Avoid being killed by the Unexploded Unclear Bomb",
+          "unlockedDisplayName": "Under pressure",
+          "unlockedIconId": "under-pressure.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/c6eb69c95f7016bbc03ddbb3454bf747"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create an ironclad will",
+          "lockedDisplayName": "Sound Mind?",
+          "lockedIconId": "locked_Sound-Mind.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/006fe0500dad132a8bd402ed182d4f3a",
+          "name": "ach_will",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Create an ironclad will",
+          "unlockedDisplayName": "Sound Mind?",
+          "unlockedIconId": "Sound-Mind.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/dd63a64bf0c503c1f4c7d15a064d9e51"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend one year out at zee in an unbroken lineage",
+          "lockedDisplayName": "One Year at Zee",
+          "lockedIconId": "locked_One-Year-at-Zee.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/0a61105decec6cc96d37241331e587a4",
+          "name": "ach_year1",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend one year out at zee in an unbroken lineage",
+          "unlockedDisplayName": "One Year at Zee",
+          "unlockedIconId": "One-Year-at-Zee.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/89b439f64c750029f177652617c892f3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 70,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend ten years out at zee in an unbroken lineage",
+          "lockedDisplayName": "Ten Years at Zee",
+          "lockedIconId": "locked_Ten-Years-at-Zee.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/754cc72edf7fe9b17dfbf925b6a943e4",
+          "name": "ach_year10",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Spend ten years out at zee in an unbroken lineage",
+          "unlockedDisplayName": "Ten Years at Zee",
+          "unlockedIconId": "Ten-Years-at-Zee.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/442afe1b1da3f2b6fcec4eda67cded9a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spend five years out at zee in an unbroken lineage",
+          "lockedDisplayName": "Five Years at Zee",
+          "lockedIconId": "locked_Five-Years-at-Zee.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/1719f66e9f1bfb1442380262a72a780c",
+          "name": "ach_year5",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Spend five years out at zee in an unbroken lineage",
+          "unlockedDisplayName": "Five Years at Zee",
+          "unlockedIconId": "Five-Years-at-Zee.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/4fa035f348d142c0bb6f401d14a32e0f/f672c20984f04f69936e6057feefe3d1/icons/145761032b2ec7a434837a196e887c22"
+        }
+      }
+    ],
+    "namespace": "f672c20984f04f69936e6057feefe3d1",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 54,
+    "total_product_xp": 1000
+  },
+  "app_name": "2420b50453144c07b3b847fff941275d",
+  "app_title": "Sunless Sea",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "2420b50453144c07b3b847fff941275d",
+      "asset_id": "2420b50453144c07b3b847fff941275d",
+      "build_version": "3.0.0.31-Windows",
+      "catalog_item_id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "43982f3335e3495c9502ac4c03731438"
+      },
+      "namespace": "f672c20984f04f69936e6057feefe3d1",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567xhkd8BPhZrOgP2RsFzyoab3v",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-03-31T16:31:49.567Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/../LocalLow/Failbetter Games/Sunless Sea/saves/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/unity.Failbetter Games.Sunless Sea/saves/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "SunlessSea"
+      },
+      "MaxSizeMB": {
+        "type": "STRING",
+        "value": "50000"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "f672c20984f04f69936e6057feefe3d1"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Sunless Sea",
+    "developer": "Failbetter Games",
+    "developerId": "o-rtt3u6nfx2dlvv3zuwr53utk9gjz82",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2024-03-31T16:31:49.569Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "RheniumDLCAudience",
+        "developer": "Failbetter Games",
+        "developerId": "o-rtt3u6nfx2dlvv3zuwr53utk9gjz82",
+        "endOfSupport": false,
+        "entitlementName": "e7c54e75be5e40eeb6dbed2a5348d5d5",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "e7c54e75be5e40eeb6dbed2a5348d5d5",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2026-10-20T13:45:48.100Z",
+        "mainGameItem": {
+          "id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+          "namespace": "f672c20984f04f69936e6057feefe3d1",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+            "namespace": "f672c20984f04f69936e6057feefe3d1",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "f672c20984f04f69936e6057feefe3d1",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "RheniumDLCAudience",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-08-08T00:18:03.361Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "RheniumDLCAudience Buffer executable",
+        "developer": "Failbetter Games",
+        "developerId": "o-rtt3u6nfx2dlvv3zuwr53utk9gjz82",
+        "endOfSupport": false,
+        "entitlementName": "1b7877b3b9644f73b352098dd1361d45",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "1b7877b3b9644f73b352098dd1361d45",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-08-08T00:18:03.361Z",
+        "mainGameItem": {
+          "id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+          "namespace": "f672c20984f04f69936e6057feefe3d1",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+            "namespace": "f672c20984f04f69936e6057feefe3d1",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "f672c20984f04f69936e6057feefe3d1",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "RheniumDLCAudience Buffer executable",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-09-17T23:02:41.085Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "Sunless Sea - Zubmariner RheniumDLCAudience BUFFER",
+        "developer": "Failbetter Games",
+        "developerId": "o-rtt3u6nfx2dlvv3zuwr53utk9gjz82",
+        "endOfSupport": false,
+        "entitlementName": "f6ce7fe4f48f459e9aace0648136a3b4",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "f6ce7fe4f48f459e9aace0648136a3b4",
+        "itemType": "DURABLE",
+        "keyImages": [],
+        "lastModifiedDate": "2025-09-17T23:02:41.085Z",
+        "mainGameItem": {
+          "id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+          "namespace": "f672c20984f04f69936e6057feefe3d1",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+            "namespace": "f672c20984f04f69936e6057feefe3d1",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "f672c20984f04f69936e6057feefe3d1",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Sunless Sea - Zubmariner RheniumDLCAudience BUFFER",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "addons"
+          }
+        ],
+        "creationDate": "2025-09-19T16:59:41.677Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "RheniumDLCAudience Buffer",
+        "developer": "Failbetter Games",
+        "developerId": "o-rtt3u6nfx2dlvv3zuwr53utk9gjz82",
+        "endOfSupport": false,
+        "entitlementName": "70b90b84d398466398bbc047c79347ca",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "70b90b84d398466398bbc047c79347ca",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "alt": "Sunless Sea Sunless Sea - Zubmariner Offer",
+            "height": 1440,
+            "md5": "cd4b511bb78421b9fd219852a07393d2",
+            "size": 847319,
+            "type": "DieselGameBox",
+            "uploadedDate": "2025-09-19T17:00:31.778Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/4fa035f348d142c0bb6f401d14a32e0f/sunless-sea-17zhv.jpg",
+            "width": 2560
+          },
+          {
+            "alt": "Download Sunless Sea Sunless Sea - Zubmariner Offer",
+            "height": 1600,
+            "md5": "95563ab46481a92881d9c8d02beef56e",
+            "size": 439967,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2025-09-19T17:00:31.279Z",
+            "url": "https://cdn1.epicgames.com/spt-assets/4fa035f348d142c0bb6f401d14a32e0f/sunless-sea-4tv4h.jpg",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-10-20T13:45:48.100Z",
+        "mainGameItem": {
+          "id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+          "namespace": "f672c20984f04f69936e6057feefe3d1",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+            "namespace": "f672c20984f04f69936e6057feefe3d1",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "f672c20984f04f69936e6057feefe3d1",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "RheniumDLCAudience Buffer",
+        "unsearchable": true
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "dd9cc5214b904e5e92c5fe664ff2cf14",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "dd9cc5214b904e5e92c5fe664ff2cf14",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "af1c9bc575a90fb04f6acf5db6e93019",
+        "size": 483666,
+        "type": "DieselGameBox",
+        "uploadedDate": "2021-02-22T20:44:42.273Z",
+        "url": "https://cdn1.epicgames.com/f672c20984f04f69936e6057feefe3d1/item/EGS_SunlessSea_FailbetterGames_S1-2560x1440-af1c9bc575a90fb04f6acf5db6e93019.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "68d9c3a68026b8542212f0e69f04f741",
+        "size": 461549,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-02-22T20:44:55.990Z",
+        "url": "https://cdn1.epicgames.com/f672c20984f04f69936e6057feefe3d1/item/EGS_SunlessSea_FailbetterGames_S2-1200x1600-68d9c3a68026b8542212f0e69f04f741.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-09-25T15:28:13.239Z",
+    "mainGameItemList": [],
+    "namespace": "f672c20984f04f69936e6057feefe3d1",
+    "releaseInfo": [
+      {
+        "appId": "2420b50453144c07b3b847fff941275d",
+        "id": "e4a64af9c87d4bf9ad7f6ad2894a0eff",
+        "platform": [
+          "Win32",
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Sunless Sea",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "984bdd82cc6747eca569afc698dfd3a4"
+    },
+    "rev": 1
+  }
+}

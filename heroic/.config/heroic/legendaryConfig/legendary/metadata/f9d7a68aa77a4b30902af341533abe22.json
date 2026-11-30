@@ -1,0 +1,1430 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "631ndc2",
+        "isBase": true,
+        "totalAchievements": 50,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish the Prologue.",
+          "lockedDisplayName": "Grand Opening",
+          "lockedIconId": "ACHIEVEMENT_01_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/9f859df561608237e91a610fa0db8929",
+          "name": "ACHIEVEMENT_01",
+          "rarity": {
+            "percent": 53
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finished the Prologue.",
+          "unlockedDisplayName": "Grand Opening",
+          "unlockedIconId": "ACHIEVEMENT_01.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/0785e87951b960272335d53757141cd2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Solve the mystery of the missing London Bridge.",
+          "lockedDisplayName": "Perfect Illusion",
+          "lockedIconId": "ACHIEVEMENT_02_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/7bc379a068bdf82699f8640f6e2613bf",
+          "name": "ACHIEVEMENT_02",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Solved the mystery of the missing London Bridge.",
+          "unlockedDisplayName": "Perfect Illusion",
+          "unlockedIconId": "ACHIEVEMENT_02.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/f775a5951d70bee630e73b6309cd07a3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Investigate STEEM Headquarters.",
+          "lockedDisplayName": "Lion Tamer",
+          "lockedIconId": "ACHIEVEMENT_03_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/37d13c2e26fb619da955a38ee108ecc7",
+          "name": "ACHIEVEMENT_03",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finished the investigation at STEEM Headquarters.",
+          "unlockedDisplayName": "Lion Tamer",
+          "unlockedIconId": "ACHIEVEMENT_03.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/6ac65bf8df6279e4f084428e003f91ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Attend the STEEM press event.",
+          "lockedDisplayName": "One More Thing...",
+          "lockedIconId": "ACHIEVEMENT_04_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/bd8dca70cc11478718ae5fdb2caff453",
+          "name": "ACHIEVEMENT_04",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Attended the STEEM press event.",
+          "unlockedDisplayName": "One More Thing...",
+          "unlockedIconId": "ACHIEVEMENT_04.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/fc5f36a23c1f2511b44127f33519b8e8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Confront Eli Edwards at the Circus Mecanique.",
+          "lockedDisplayName": "Circus Versus Circus",
+          "lockedIconId": "ACHIEVEMENT_05_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/2b81d5ed9b323bafe95c9d4716bc01bf",
+          "name": "ACHIEVEMENT_05",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Confronted Eli Edwards at the Circus Mecanique.",
+          "unlockedDisplayName": "Circus Versus Circus",
+          "unlockedIconId": "ACHIEVEMENT_05.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/d301ae4bf4bca785cb47e06d682c60df"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reveal the secret of the Big Ben.",
+          "lockedDisplayName": "Around the Clock",
+          "lockedIconId": "ACHIEVEMENT_06_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/74dd963076fc9e48c36cf9d93c648398",
+          "name": "ACHIEVEMENT_06",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Revealed the secret of the Big Ben.",
+          "unlockedDisplayName": "Around the Clock",
+          "unlockedIconId": "ACHIEVEMENT_06.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/4498aa8b071ebcbab60bf73c6687ce13"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Announce your first Circus Show at the Circus Tent.",
+          "lockedDisplayName": "Circus Electrique Proudly Presents...",
+          "lockedIconId": "ACHIEVEMENT_07_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/4bd4a5434fb5912cf4df86922201872c",
+          "name": "ACHIEVEMENT_07",
+          "rarity": {
+            "percent": 54
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Announced your first Circus Show at the Circus Tent.",
+          "unlockedDisplayName": "Circus Electrique Proudly Presents...",
+          "unlockedIconId": "ACHIEVEMENT_07.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/dc0f5e19d6e6d5159e27edfcddc8804e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level up any building.",
+          "lockedDisplayName": "Built in a Day",
+          "lockedIconId": "ACHIEVEMENT_08_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/4f4ce0f5c3cb6b0bb75b654ea86f4567",
+          "name": "ACHIEVEMENT_08",
+          "rarity": {
+            "percent": 34
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Levelled up a building.",
+          "unlockedDisplayName": "Built in a Day",
+          "unlockedIconId": "ACHIEVEMENT_08.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/0f153a4238a3772ef33d69e2436adeb9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level up any skill of any performer.",
+          "lockedDisplayName": "Path of Learning",
+          "lockedIconId": "ACHIEVEMENT_09_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/9aa5285f991f97a604561b06ae0c6365",
+          "name": "ACHIEVEMENT_09",
+          "rarity": {
+            "percent": 52
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Levelled up a skill of a performer.",
+          "unlockedDisplayName": "Path of Learning",
+          "unlockedIconId": "ACHIEVEMENT_09.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/37b167898d2b203b1fa893a19e3344cc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use a Time Capsule on any district.",
+          "lockedDisplayName": "Time Travel!",
+          "lockedIconId": "ACHIEVEMENT_10_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/49a7411110033f75bc0d2f6924c0e57d",
+          "name": "ACHIEVEMENT_10",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Used a Time Capsule on a district.",
+          "unlockedDisplayName": "Time Travel!",
+          "unlockedIconId": "ACHIEVEMENT_10.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/45de95f875338ad552e0a59738efca31"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Open a hidden route by winning the shell game.",
+          "lockedDisplayName": "Lucky Day",
+          "lockedIconId": "ACHIEVEMENT_11_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/d9c13a194ca8b287a806361000607fab",
+          "name": "ACHIEVEMENT_11",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Opened a hidden route by winning the shell game.",
+          "unlockedDisplayName": "Lucky Day",
+          "unlockedIconId": "ACHIEVEMENT_11.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/5cc4b551d341b9ad3087bc02b44cdeef"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn the main prize from the fans.",
+          "lockedDisplayName": "Fan Service",
+          "lockedIconId": "ACHIEVEMENT_12_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/a6affeb738566f823d83b932b7842b02",
+          "name": "ACHIEVEMENT_12",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earned the main prize from the fans.",
+          "unlockedDisplayName": "Fan Service",
+          "unlockedIconId": "ACHIEVEMENT_12.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/1fec0ccd75a16ea7ac0bb23c27e6b489"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a pub fight.",
+          "lockedDisplayName": "Bar Brawler",
+          "lockedIconId": "ACHIEVEMENT_13_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/6ce8ec29afb24377444e93c9ccd2b4f0",
+          "name": "ACHIEVEMENT_13",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won a pub fight.",
+          "unlockedDisplayName": "Bar Brawler",
+          "unlockedIconId": "ACHIEVEMENT_13.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/87e15c0ea2c1082b408c4fc542bc9c81"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Solve a problem in the city without fighting.",
+          "lockedDisplayName": "More Brain Than Brawn",
+          "lockedIconId": "ACHIEVEMENT_14_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/86db0ecc1d5c9d33fc34866d5a3b8940",
+          "name": "ACHIEVEMENT_14",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Solved a problem in the city without fighting.",
+          "unlockedDisplayName": "More Brain Than Brawn",
+          "unlockedIconId": "ACHIEVEMENT_14.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/859bd3ccc8dccba92cedf07166dd402c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Play a battle in any of the Clubs.",
+          "lockedDisplayName": "Club Member",
+          "lockedIconId": "ACHIEVEMENT_15_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/d1c979b6baf4f81cc88cec71af28da19",
+          "name": "ACHIEVEMENT_15",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Played a battle in any of the Clubs.",
+          "unlockedDisplayName": "Club Member",
+          "unlockedIconId": "ACHIEVEMENT_15.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/01ec237e07c85bfe958663f36d7714bc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win the last battle in any of the Clubs.",
+          "lockedDisplayName": "Club Champion",
+          "lockedIconId": "ACHIEVEMENT_16_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/f371477eb07c7f71788ad16a9809e668",
+          "name": "ACHIEVEMENT_16",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won the last battle in any of the Clubs.",
+          "unlockedDisplayName": "Club Champion",
+          "unlockedIconId": "ACHIEVEMENT_16.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/40b4d67626e9fb347b98374f0c36bfe3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Have at least 12 performers in your roster.",
+          "lockedDisplayName": "Dirty Dozen",
+          "lockedIconId": "ACHIEVEMENT_17_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/3b79e428bf808c5d3f51ee1dae5fab69",
+          "name": "ACHIEVEMENT_17",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Had 12 performers in your roster.",
+          "unlockedDisplayName": "Dirty Dozen",
+          "unlockedIconId": "ACHIEVEMENT_17.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/27539fe5cc635814821f5249ccbdf77f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level up to level 10 with any performer.",
+          "lockedDisplayName": "Accomplished Veteran",
+          "lockedIconId": "ACHIEVEMENT_18_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/475992affe408ef85b4050c898bcbef0",
+          "name": "ACHIEVEMENT_18",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Levelled up to level 10 with a performer.",
+          "unlockedDisplayName": "Accomplished Veteran",
+          "unlockedIconId": "ACHIEVEMENT_18.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/a86cc0d6d66d331224c3dc4d03c48ce1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Level up all skills of any performer to maximum level.",
+          "lockedDisplayName": "Unmatched Skills",
+          "lockedIconId": "ACHIEVEMENT_19_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/83a015159a55b920e8a53a5cf902e82d",
+          "name": "ACHIEVEMENT_19",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Levelled up all skills of a performer to maximum level.",
+          "unlockedDisplayName": "Unmatched Skills",
+          "unlockedIconId": "ACHIEVEMENT_19.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/97e1307ae45caa37c67c1600618bcead"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 100% completion in the first district.",
+          "lockedDisplayName": "Hundred Percent First",
+          "lockedIconId": "ACHIEVEMENT_20_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/ea40846712a263529b656721902c9181",
+          "name": "ACHIEVEMENT_20",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reached 100% completion in the first district.",
+          "unlockedDisplayName": "Hundred Percent First",
+          "unlockedIconId": "ACHIEVEMENT_20.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/625992b52b34b6189c6592829c78d5d5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 100% completion in the second district.",
+          "lockedDisplayName": "Hundred Percent Second",
+          "lockedIconId": "ACHIEVEMENT_21_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/a09efcc59679c3663174df28fa99299b",
+          "name": "ACHIEVEMENT_21",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reached 100% completion in the second district.",
+          "unlockedDisplayName": "Hundred Percent Second",
+          "unlockedIconId": "ACHIEVEMENT_21.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/ba353d4885cfa07882f7e84f5b99336b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 100% completion in the third district.",
+          "lockedDisplayName": "Hundred Percent Third",
+          "lockedIconId": "ACHIEVEMENT_22_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/8c6edc935aa739c3742742fe0120353c",
+          "name": "ACHIEVEMENT_22",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reached 100% completion in the third district.",
+          "unlockedDisplayName": "Hundred Percent Third",
+          "unlockedIconId": "ACHIEVEMENT_22.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/7f3e27c37052fde0f4f4a79a106a2f6d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 100% completion in the fourth district.",
+          "lockedDisplayName": "Hundred Percent Fourth",
+          "lockedIconId": "ACHIEVEMENT_23_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/c1a577a77f7c721547112c04275c3170",
+          "name": "ACHIEVEMENT_23",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reached 100% completion in the fourth district.",
+          "unlockedDisplayName": "Hundred Percent Fourth",
+          "unlockedIconId": "ACHIEVEMENT_23.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/2a090ca8301e0702c988e6419d2d6207"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 100% completion in the fifth district.",
+          "lockedDisplayName": "Hundred Percent Fifth",
+          "lockedIconId": "ACHIEVEMENT_24_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/fd2cd4ac9dc2741a79bdb90c89aab7d1",
+          "name": "ACHIEVEMENT_24",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reached 100% completion in the fifth district.",
+          "unlockedDisplayName": "Hundred Percent Fifth",
+          "unlockedIconId": "ACHIEVEMENT_24.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/0e7d1a7ad456130349464833bcb8e12d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 100% completion in the sixth district.",
+          "lockedDisplayName": "Hundred Percent Sixth",
+          "lockedIconId": "ACHIEVEMENT_25_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/0a6ae70758b904c98bb1100139e09cf1",
+          "name": "ACHIEVEMENT_25",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reached 100% completion in the sixth district.",
+          "unlockedDisplayName": "Hundred Percent Sixth",
+          "unlockedIconId": "ACHIEVEMENT_25.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/acdb777c1ba07197706a887fdacdb0a0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the maximum Circus Fame level.",
+          "lockedDisplayName": "Circus Maximus",
+          "lockedIconId": "ACHIEVEMENT_26_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/998065c4e03c3362741c90df5341e056",
+          "name": "ACHIEVEMENT_26",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reached the maximum Circus Fame level.",
+          "unlockedDisplayName": "Circus Maximus",
+          "unlockedIconId": "ACHIEVEMENT_26.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/7db5a318c32164e3a4320e3f62caf802"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game on Easy difficulty.",
+          "lockedDisplayName": "City Savior",
+          "lockedIconId": "ACHIEVEMENT_27_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/c6113a831ea37572bd02f02dcbfe7622",
+          "name": "ACHIEVEMENT_27",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed the game on Easy difficulty.",
+          "unlockedDisplayName": "City Savior",
+          "unlockedIconId": "ACHIEVEMENT_27.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/9d24071172da969faebab7759bde5278"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game on Normal difficulty.",
+          "lockedDisplayName": "Victorian Victor",
+          "lockedIconId": "ACHIEVEMENT_28_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/025541f92f659ff88da8259b91669b2b",
+          "name": "ACHIEVEMENT_28",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed the game on Normal difficulty.",
+          "unlockedDisplayName": "Victorian Victor",
+          "unlockedIconId": "ACHIEVEMENT_28.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/e9f15587a06b16fa65405a21fb212342"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the game on Hard difficulty.",
+          "lockedDisplayName": "London Liberator",
+          "lockedIconId": "ACHIEVEMENT_29_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/9f8b61de7bab2d601213d5a814a8fda0",
+          "name": "ACHIEVEMENT_29",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Completed the game on Hard difficulty.",
+          "unlockedDisplayName": "London Liberator",
+          "unlockedIconId": "ACHIEVEMENT_29.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/885272f1754fe4926f3a8c6f86a4f98a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become king of the first district.",
+          "lockedDisplayName": "King of District 1",
+          "lockedIconId": "ACHIEVEMENT_30_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/57ba62c99b8cbe57c2527a20729f80c9",
+          "name": "ACHIEVEMENT_30",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Became king of the first district.",
+          "unlockedDisplayName": "King of District 1",
+          "unlockedIconId": "ACHIEVEMENT_30.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/9e9dcd2202a47063aa20d39f75eee151"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become king of the second district.",
+          "lockedDisplayName": "King of District 2",
+          "lockedIconId": "ACHIEVEMENT_31_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/7ef71b8866439424ae0f826eb06968d5",
+          "name": "ACHIEVEMENT_31",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Became king of the second district.",
+          "unlockedDisplayName": "King of District 2",
+          "unlockedIconId": "ACHIEVEMENT_31.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/a77861a51b8bd5d6cd109f7943cbfb73"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become king of the third district.",
+          "lockedDisplayName": "King of District 3",
+          "lockedIconId": "ACHIEVEMENT_32_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/735258b83372d8c1980986f60dfc7ab0",
+          "name": "ACHIEVEMENT_32",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Became king of the third district.",
+          "unlockedDisplayName": "King of District 3",
+          "unlockedIconId": "ACHIEVEMENT_32.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/1acbf0869954862a279c727f72fa4f72"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become king of the fourth district.",
+          "lockedDisplayName": "King of District 4",
+          "lockedIconId": "ACHIEVEMENT_33_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/9abe14e6a9dffc6a371b0c57b4e25833",
+          "name": "ACHIEVEMENT_33",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Became king of the fourth district.",
+          "unlockedDisplayName": "King of District 4",
+          "unlockedIconId": "ACHIEVEMENT_33.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/7f2f0da694da1d2fca227789a49d7f06"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become king of the fifth district.",
+          "lockedDisplayName": "King of District 5",
+          "lockedIconId": "ACHIEVEMENT_34_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/95ca132ce9614838dad137db32d0d5d7",
+          "name": "ACHIEVEMENT_34",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Became king of the fifth district.",
+          "unlockedDisplayName": "King of District 5",
+          "unlockedIconId": "ACHIEVEMENT_34.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/69e95f7ff98a7769f925da0e7f98325c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Become king of the sixth district.",
+          "lockedDisplayName": "King of District 6",
+          "lockedIconId": "ACHIEVEMENT_35_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/f1707acd348ce82fdbb5f3d521a41070",
+          "name": "ACHIEVEMENT_35",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Became king of the sixth district.",
+          "unlockedDisplayName": "King of District 6",
+          "unlockedIconId": "ACHIEVEMENT_35.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/8411a0e4cd29e2ead4954ea5fb827fb9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win the last battle in all of the Clubs.",
+          "lockedDisplayName": "Grand Slam",
+          "lockedIconId": "ACHIEVEMENT_36_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/c46cf794954ad13b41c0d17db4d25256",
+          "name": "ACHIEVEMENT_36",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Won the last battle in all of the Clubs.",
+          "unlockedDisplayName": "Grand Slam",
+          "unlockedIconId": "ACHIEVEMENT_36.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/8f1dd49c1e8d456a090ecf089898e45e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fulfil the maximum potential of a Circus Show with at least 4 performers.",
+          "lockedDisplayName": "Flawless Presentation",
+          "lockedIconId": "ACHIEVEMENT_37_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/711d8b98cbb8bb7da1478bcb33a4416d",
+          "name": "ACHIEVEMENT_37",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fulfilled the maximum potential of a Circus Show with at least 4 performers.",
+          "unlockedDisplayName": "Flawless Presentation",
+          "unlockedIconId": "ACHIEVEMENT_37.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/cd9f900e5bacf3fae4d49c1806117371"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Announce a Circus Show with 3 x 7 star rating.",
+          "lockedDisplayName": "The Greatest Show",
+          "lockedIconId": "ACHIEVEMENT_38_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/368cccaee39b215868867f76d8182ef5",
+          "name": "ACHIEVEMENT_38",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Announced  Circus Show with 3 x 7 star rating.",
+          "unlockedDisplayName": "The Greatest Show",
+          "unlockedIconId": "ACHIEVEMENT_38.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/4bf62b782837c846297f264220a0f522"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Announce a circus show with fully filled chemistry bar.",
+          "lockedDisplayName": "Perfect Chemistry",
+          "lockedIconId": "ACHIEVEMENT_39_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/5957b049879030240c3074438a8a2b3f",
+          "name": "ACHIEVEMENT_39",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Announced a circus show with fully filled chemistry bar.",
+          "unlockedDisplayName": "Perfect Chemistry",
+          "unlockedIconId": "T_achi512_39.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/3b25dcb530324b0cefc366b5a73e4bbe"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Hire a paperboy to boost Circus Show results.",
+          "lockedDisplayName": "Marketing Manager",
+          "lockedIconId": "ACHIEVEMENT_40_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/27b08ba8f8dd32d9812ed151b2dd2498",
+          "name": "ACHIEVEMENT_40",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Hired a paperboy to boost Circus Show results.",
+          "unlockedDisplayName": "Marketing Manager",
+          "unlockedIconId": "ACHIEVEMENT_40.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/6a6808d3d4f4a29d1dbed0f1997190af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win your first battle.",
+          "lockedDisplayName": "Self Defense",
+          "lockedIconId": "ACHIEVEMENT_41_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/95375aa2061e53b04a896111d130d915",
+          "name": "ACHIEVEMENT_41",
+          "rarity": {
+            "percent": 79
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won your first battle.",
+          "unlockedDisplayName": "Self Defense",
+          "unlockedIconId": "ACHIEVEMENT_41.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/b56cf29ee87aabfcd89e1ee660d2aaae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Eliminate four enemies at the same time by using a Super Skill in a battle.",
+          "lockedDisplayName": "Devastating Blow",
+          "lockedIconId": "ACHIEVEMENT_42_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/ace34484b84fecce62e7f992bfb6e53a",
+          "name": "ACHIEVEMENT_42",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Eliminated four enemies at the same time by using a Super Skill in a battle.",
+          "unlockedDisplayName": "Devastating Blow",
+          "unlockedIconId": "ACHIEVEMENT_42.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/86e8eeecfee46715befe19bb6b7d3a7e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fully fill the Amazemeter.",
+          "lockedDisplayName": "Amazing!",
+          "lockedIconId": "ACHIEVEMENT_43_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/662b26398090072de1433833dd81a798",
+          "name": "ACHIEVEMENT_43",
+          "rarity": {
+            "percent": 11
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fully filled the Amazemeter.",
+          "unlockedDisplayName": "Amazing!",
+          "unlockedIconId": "ACHIEVEMENT_43.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/6297793c34b3d3e06ceae76fb86b5cd9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a battle with only one of your performers standing until the end.",
+          "lockedDisplayName": "Last Man Standing",
+          "lockedIconId": "ACHIEVEMENT_44_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/f26fb565a9dbb9c9c9581efc0b43972b",
+          "name": "ACHIEVEMENT_44",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won a battle with only one of your performers standing until the end.",
+          "unlockedDisplayName": "Last Man Standing",
+          "unlockedIconId": "ACHIEVEMENT_44.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/857a0183cb4ffe455dae5ec3e3aaab1b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a battle with all performers standing and having full devotion in the end.",
+          "lockedDisplayName": "Spirits High",
+          "lockedIconId": "ACHIEVEMENT_45_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/2f80634de524f3704dfd878dede41220",
+          "name": "ACHIEVEMENT_45",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won a battle with all performers standing and having full devotion in the end.",
+          "unlockedDisplayName": "Spirits High",
+          "unlockedIconId": "ACHIEVEMENT_45.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/bc0cf98eea74d7765748f90ae61dfa4a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use all skills of all performer at least once in a single battle.",
+          "lockedDisplayName": "Versatile Tactics",
+          "lockedIconId": "ACHIEVEMENT_46_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/efa7c488eeacb19eeaa12294b5e28dad",
+          "name": "ACHIEVEMENT_46",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Used all skills of all performer at least once in a single battle.",
+          "unlockedDisplayName": "Versatile Tactics",
+          "unlockedIconId": "ACHIEVEMENT_46.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/709f1ee0f8cf80197c856b5c093961f9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use at least 5 movement actions in a single battle.",
+          "lockedDisplayName": "Mobile Infantry",
+          "lockedIconId": "ACHIEVEMENT_47_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/57e0355af09dd06a6f82768121cb2518",
+          "name": "ACHIEVEMENT_47",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Used at least 5 movement actions in a single battle.",
+          "unlockedDisplayName": "Mobile Infantry",
+          "unlockedIconId": "ACHIEVEMENT_47.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/e5d7b7088b8cfc587841c9933e6e1f16"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Defeat 1000 enemies.",
+          "lockedDisplayName": "Vicious Busters",
+          "lockedIconId": "ACHIEVEMENT_48_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/3d73b2ce5653a50aa6cdf8fff766fb4b",
+          "name": "ACHIEVEMENT_48",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Defeated 1000 enemies.",
+          "unlockedDisplayName": "Vicious Busters",
+          "unlockedIconId": "ACHIEVEMENT_48.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/f208695431a5688539142b6a9e62b6fa"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a battle with four clowns in your team.",
+          "lockedDisplayName": "Clown Care",
+          "lockedIconId": "ACHIEVEMENT_49_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/7eb5d8aa8b8317c1ad7293b605612270",
+          "name": "ACHIEVEMENT_49",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won a battle with four clowns in your team.",
+          "unlockedDisplayName": "Clown Care",
+          "unlockedIconId": "ACHIEVEMENT_49.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/4b04895a25a3bbc24b4b6d784ed2d526"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a battle with four former Circus Mecanique performers in your team.",
+          "lockedDisplayName": "Guest Stars",
+          "lockedIconId": "ACHIEVEMENT_50_lock.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/9f3c755a23745ca8e6225f039c7ce746",
+          "name": "ACHIEVEMENT_50",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Won a battle with four former Circus Mecanique performers in your team.",
+          "unlockedDisplayName": "Guest Stars",
+          "unlockedIconId": "ACHIEVEMENT_50.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/89ce9d64de184bcbbd12b0b1031aa2d4/396a808f269241aba0fe2ad322ebd6d5/icons/90d5e3120922262191c16571573f9d5a"
+        }
+      }
+    ],
+    "namespace": "396a808f269241aba0fe2ad322ebd6d5",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 50,
+    "total_product_xp": 1000
+  },
+  "app_name": "f9d7a68aa77a4b30902af341533abe22",
+  "app_title": "Circus Electrique",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "f9d7a68aa77a4b30902af341533abe22",
+      "asset_id": "f9d7a68aa77a4b30902af341533abe22",
+      "build_version": "0.1.3611.21444",
+      "catalog_item_id": "3324006765f34f57a408996ad2e592b5",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "396a808f269241aba0fe2ad322ebd6d5",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567WEH4GXiXV8iKulOAwl4D1UcB",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2021-11-11T22:25:13.151Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/CircusElectrique/Saved/SaveGames/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "CircusElectrique"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "396a808f269241aba0fe2ad322ebd6d5"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Circus Electrique",
+    "developer": "Zen Studios",
+    "developerId": "o-r7rf64mtq3yr8uhhvdf8sba3hpqbj2",
+    "endOfSupport": false,
+    "entitlementName": "3324006765f34f57a408996ad2e592b5",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "3324006765f34f57a408996ad2e592b5",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1600,
+        "md5": "50d47b0e40abc0190539fc491f204e23",
+        "size": 931004,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2021-12-01T15:57:39.469Z",
+        "url": "https://cdn1.epicgames.com/item/396a808f269241aba0fe2ad322ebd6d5/EGS_CircusElectrique_ZenStudios_S2_1200x1600-50d47b0e40abc0190539fc491f204e23",
+        "width": 1200
+      },
+      {
+        "height": 1440,
+        "md5": "0f035a36376dd51b907662f4cd121553",
+        "size": 958308,
+        "type": "DieselGameBoxWide",
+        "uploadedDate": "2021-12-01T15:57:42.620Z",
+        "url": "https://cdn1.epicgames.com/item/396a808f269241aba0fe2ad322ebd6d5/EGS_CircusElectrique_ZenStudios_S1_2560x1440-0f035a36376dd51b907662f4cd121553",
+        "width": 2560
+      }
+    ],
+    "lastModifiedDate": "2025-09-09T09:58:36.885Z",
+    "mainGameItemList": [],
+    "namespace": "396a808f269241aba0fe2ad322ebd6d5",
+    "releaseInfo": [
+      {
+        "appId": "f9d7a68aa77a4b30902af341533abe22",
+        "id": "903c0f6b66484b2382b5fc45b2cfc769",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Circus Electrique",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

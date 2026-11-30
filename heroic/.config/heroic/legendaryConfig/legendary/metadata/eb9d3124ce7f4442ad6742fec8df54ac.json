@@ -1,0 +1,764 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "3pd989a",
+        "isBase": true,
+        "totalAchievements": 19,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Use 500 layers in the Livery Designer",
+          "lockedDisplayName": "TSW7: Livery Layer Leader",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/a82793a837fca05e1a6e27af675a8eea",
+          "name": "ACH_500_LAYERS_USED",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Use 500 layers in the Livery Designer",
+          "unlockedDisplayName": "TSW7: Livery Layer Leader",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Livery_Layer_Leader.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/755292065122f9958cf2cc2ce0215ff6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete any set of route tasks",
+          "lockedDisplayName": "TSW7: Taskmaster",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/dfbdbfbbb867f78800b7386e8ea4bc7d",
+          "name": "ACH_COMPLETED_COLLECTIBLE_SETS_1",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete any set of route tasks",
+          "unlockedDisplayName": "TSW7: Taskmaster",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Taskmaster.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/5a885f465090d3c85f24d074bd5fbf47"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 1 of your created scenarios",
+          "lockedDisplayName": "TSW7: Quality Assurance",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/7110935a02eb2c330b343bba4304ea0e",
+          "name": "ACH_CREATED_SCENARIOS_COMPLETED_1",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 1 of your created scenarios",
+          "unlockedDisplayName": "TSW7: Quality Assurance",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_QualityAssurance.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/1c0beb50f6bf273873e8a62b737af116"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 100 miles within the speed limit",
+          "lockedDisplayName": "TSW7: Centurion",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/eb5ffc53a203cc37ae1b76ec8130e8cf",
+          "name": "ACH_DISTANCE_DRIVEN_100",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Drive any locomotive for 100 miles within the speed limit",
+          "unlockedDisplayName": "TSW7: Centurion",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Centurion.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/438f045954b3693683c65eca2dcf44a2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 20 miles within the speed limit",
+          "lockedDisplayName": "TSW7: Score!",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/b2ba6f85780a7fe14c6ba4e362774cc6",
+          "name": "ACH_DISTANCE_DRIVEN_20",
+          "rarity": {
+            "percent": 30
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive any locomotive for 20 miles within the speed limit",
+          "unlockedDisplayName": "TSW7: Score!",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Score.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/e29f04bf19bfdc3815fba8f99d259660"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 250 miles within the speed limit",
+          "lockedDisplayName": "TSW7: Intuition",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/9e59c24f2a43f64ea0e9289f70991293",
+          "name": "ACH_DISTANCE_DRIVEN_250",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Drive any locomotive for 250 miles within the speed limit",
+          "unlockedDisplayName": "TSW7: Intuition",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Intuition.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/b98a1304b0da6850061b863c8ac80361"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 5 miles within the speed limit",
+          "lockedDisplayName": "TSW7: Pathfinder",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/8c95b2c7df72ca5657a4aa15ff1a0a7f",
+          "name": "ACH_DISTANCE_DRIVEN_5",
+          "rarity": {
+            "percent": 35
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Drive any locomotive for 5 miles within the speed limit",
+          "unlockedDisplayName": "TSW7: Pathfinder",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Pathfinder.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/cae3b838252d037ecab821ce528f3631"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 50 miles within the speed limit",
+          "lockedDisplayName": "TSW7: Achieving Gold",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/b2c59180eb1c1a8b0c56235ff44aa9ec",
+          "name": "ACH_DISTANCE_DRIVEN_50",
+          "rarity": {
+            "percent": 28
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Drive any locomotive for 50 miles within the speed limit",
+          "unlockedDisplayName": "TSW7: Achieving Gold",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_AchievingGold.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/6ef25c0ae1a6adcbb749c2e3f2b6f41d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 150,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Drive any locomotive for 500 miles within the speed limit",
+          "lockedDisplayName": "TSW7: Proclaimer",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/a03193bc8e3932058d4babac4318a1b7",
+          "name": "ACH_DISTANCE_DRIVEN_500",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Drive any locomotive for 500 miles within the speed limit",
+          "unlockedDisplayName": "TSW7: Proclaimer",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Proclaimer.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/27cb4e8703001f70d8d2c5fb2510d4f2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach Driver Level 2",
+          "lockedDisplayName": "TSW7: First Step",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/a7e54aa9c6f3ee55f76c3ee394b27c86",
+          "name": "ACH_DRIVER_LEVEL_2",
+          "rarity": {
+            "percent": 53
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Driver Level 2",
+          "unlockedDisplayName": "TSW7: First Step",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_FirstStep.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/3ee2dbe1eeb7f118192a90af0ea6f987"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete your first scenario in Beginner Mode",
+          "lockedDisplayName": "TSW7: First Success",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/e3737405e53fa34291e18c55ec400c41",
+          "name": "ACH_FIRST_BEGINNER_SCENARIO_COMPLETE",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete your first scenario in Beginner Mode",
+          "unlockedDisplayName": "TSW7: First Success",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_FirstSuccess.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/3700f7a9d27d49c44695ecbe8e472fea"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete your first scenario in Expert Mode",
+          "lockedDisplayName": "TSW7: Top Link!",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/5bc493622a98725ea51bf105e46e6736",
+          "name": "ACH_FIRST_EXPERT_SCENARIO_COMPLETE",
+          "rarity": {
+            "percent": 6
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Complete your first scenario in Expert Mode",
+          "unlockedDisplayName": "TSW7: Top Link!",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_TopLink.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/b980f596aae41ad45ac08e35367e17ad"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Capture your first photo using the Photo Mode",
+          "lockedDisplayName": "TSW7: Trainspotting",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/62c7edd192eafb98a5bd34b5745e3cb1",
+          "name": "ACH_FIRST_PHOTOMODE_PHOTO",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Capture your first photo using the Photo Mode",
+          "unlockedDisplayName": "TSW7: Trainspotting",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Trainspotting.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/1921047495bb88510138bf771d6dce5a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete your first scenario in Standard Mode",
+          "lockedDisplayName": "TSW7: Setting the Standard",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/0e2d1a973d866800427640b01ab04f39",
+          "name": "ACH_FIRST_STANDARD_SCENARIO_COMPLETE",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete your first scenario in Standard Mode",
+          "unlockedDisplayName": "TSW7: Setting the Standard",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_SettingTheStandard.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/f86148110eaa4fac3ab63dd245c325e5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create your first reskin in the Livery Designer",
+          "lockedDisplayName": "TSW7: Artist",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/e2698624b071704aa47e6539cbc37148",
+          "name": "ACH_RESKINS_CREATED_1",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Create your first reskin in the Livery Designer",
+          "unlockedDisplayName": "TSW7: Artist",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Artist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/26672d9e4bf05d0de55bc96b8ff87fda"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Create your first scenario in the Scenario Planner",
+          "lockedDisplayName": "TSW7: Cunning Plan",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/774845233533c80c179673c24807c6c8",
+          "name": "ACH_SCENARIOS_CREATED_1",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Create your first scenario in the Scenario Planner",
+          "unlockedDisplayName": "TSW7: Cunning Plan",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_CunningPlan.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/3d6d03e2c084adb87d8a1f3a6b06555c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete a scenario using your own created livery",
+          "lockedDisplayName": "TSW7: Exhibitionist",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/45f4c0aca534c59855e11529c938ca2e",
+          "name": "ACH_SCENARIO_WITH_LIVERY_COMPLETED_1",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete a scenario using your own created livery",
+          "unlockedDisplayName": "TSW7: Exhibitionist",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Exhibitionist.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/23eb7abdcd43c647dac2064569660307"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 1 Training Module",
+          "lockedDisplayName": "TSW7: Freshman!",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/67b2536066596a34bdb6ff6f7660704c",
+          "name": "ACH_TUTORIALS_COMPLETED_1",
+          "rarity": {
+            "percent": 54
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 1 Training Module",
+          "unlockedDisplayName": "TSW7: Freshman!",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_ItsMyFirstDay.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/01b272859977707f6030cbb88d86c3d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 4 Training Modules",
+          "lockedDisplayName": "TSW7: Graduate",
+          "lockedIconId": "Locked.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/4ef410e96b7ceb44cbe15b6e47c9c3b3",
+          "name": "ACH_TUTORIALS_COMPLETED_4",
+          "rarity": {
+            "percent": 26
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 4 Training Modules",
+          "unlockedDisplayName": "TSW7: Graduate",
+          "unlockedIconId": "ND26_CORE_Achievements_Epic_Graduate.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/a5767005ee454c45b8ab927f719e3e74/58eb386001624553a5c2c6fdd9b47fd5/icons/155cf4cbd4cb6d24942b32e476638d14"
+        }
+      }
+    ],
+    "namespace": "58eb386001624553a5c2c6fdd9b47fd5",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 19,
+    "total_product_xp": 1000
+  },
+  "app_name": "eb9d3124ce7f4442ad6742fec8df54ac",
+  "app_title": "Train Sim World\u00ae 7: Bakerloo Line",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "eb9d3124ce7f4442ad6742fec8df54ac",
+      "asset_id": "eb9d3124ce7f4442ad6742fec8df54ac",
+      "build_version": "1.0.1",
+      "catalog_item_id": "c65c110f486d4f7d902867d0e79fef39",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "aea6c69a8a1c455995de20713ddc46fd"
+      },
+      "namespace": "58eb386001624553a5c2c6fdd9b47fd5",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "",
+    "categories": [
+      {
+        "path": "addons"
+      }
+    ],
+    "creationDate": "2026-05-12T19:47:15.798Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "BakerlooLine"
+      }
+    },
+    "description": "Train Sim World\u00ae 7: Bakerloo Line",
+    "developer": "Dovetail Games",
+    "developerId": "o-hsu3hatj83tj7fpcykxyf7tn6ypg3e",
+    "endOfSupport": false,
+    "entitlementName": "c65c110f486d4f7d902867d0e79fef39",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "c65c110f486d4f7d902867d0e79fef39",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "8067f64a8465f5e93bc903a6370b49af",
+        "size": 1012920,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-07-28T13:35:14.500Z",
+        "url": "https://cdn1.epicgames.com/item/58eb386001624553a5c2c6fdd9b47fd5/EGS_TrainSimWorld7BakerlooLine_DovetailGames_DLC_S1_2560x1440-05d06106bd7d45e5ae1b1fd7e2babd34",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "ccdcc5c8e89099c7faeec55090349221",
+        "size": 444180,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-07-28T13:35:18.813Z",
+        "url": "https://cdn1.epicgames.com/item/58eb386001624553a5c2c6fdd9b47fd5/EGS_TrainSimWorld7BakerlooLine_DovetailGames_DLC_S2_1200x1600-f70093c4c7994aeeaf8bfd729abcd3c7",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-09-15T17:07:46.831Z",
+    "mainGameItem": {
+      "ageGatings": {},
+      "applicationId": "fghi4567gcHMGw8HuRlmAyZbp5yrqdnJ",
+      "categories": [
+        {
+          "path": "games"
+        },
+        {
+          "path": "applications"
+        }
+      ],
+      "creationDate": "2026-05-07T15:20:46.650Z",
+      "customAttributes": {
+        "CanSkipKoreanIdVerification": {
+          "type": "STRING",
+          "value": "true"
+        },
+        "FolderName": {
+          "type": "STRING",
+          "value": "TrainSimWorld7"
+        },
+        "MonitorPresence": {
+          "type": "STRING",
+          "value": "false"
+        },
+        "PresenceId": {
+          "type": "STRING",
+          "value": "58eb386001624553a5c2c6fdd9b47fd5"
+        },
+        "RequirementsJson": {
+          "type": "STRING",
+          "value": "[]"
+        }
+      },
+      "description": "Train Sim World\u00ae 7",
+      "developer": "Dovetail Games",
+      "developerId": "o-hsu3hatj83tj7fpcykxyf7tn6ypg3e",
+      "endOfSupport": false,
+      "entitlementName": "c4e225abcdf947a2b3daf68cb35fe62b",
+      "entitlementType": "EXECUTABLE",
+      "eulaIds": [
+        "egstore"
+      ],
+      "id": "c4e225abcdf947a2b3daf68cb35fe62b",
+      "itemType": "DURABLE",
+      "keyImages": [
+        {
+          "height": 1440,
+          "md5": "b2f02560716507db327ae36264755e4e",
+          "size": 856279,
+          "type": "DieselGameBox",
+          "uploadedDate": "2026-08-04T12:51:58.188Z",
+          "url": "https://cdn1.epicgames.com/item/58eb386001624553a5c2c6fdd9b47fd5/EGS_TrainSimWorld7StandardEdition_DovetailGames_S1_2560x1440-f8083f44414e440faaf76763cf98666e",
+          "width": 2560
+        },
+        {
+          "height": 1600,
+          "md5": "1c6973d20acceb32adc239bac11ae140",
+          "size": 455704,
+          "type": "DieselGameBoxTall",
+          "uploadedDate": "2026-08-04T12:52:01.456Z",
+          "url": "https://cdn1.epicgames.com/item/58eb386001624553a5c2c6fdd9b47fd5/EGS_TrainSimWorld7StandardEdition_DovetailGames_S2_1200x1600-127267ab8b854e9c9f758cd803d73fdd",
+          "width": 1200
+        }
+      ],
+      "lastModifiedDate": "2026-11-03T14:52:21.366Z",
+      "mainGameItemList": [],
+      "namespace": "58eb386001624553a5c2c6fdd9b47fd5",
+      "releaseInfo": [
+        {
+          "appId": "d6e52d1a231d4f4ca18dc8cfe2d3bc5c",
+          "id": "652d4ef8f7e14a9abaea6fd708ff4914",
+          "platform": [
+            "Windows"
+          ]
+        }
+      ],
+      "requiresSecureAccount": false,
+      "status": "ACTIVE",
+      "title": "Train Sim World\u00ae 7",
+      "unsearchable": true
+    },
+    "mainGameItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "fghi4567gcHMGw8HuRlmAyZbp5yrqdnJ",
+        "categories": [
+          {
+            "path": "games"
+          },
+          {
+            "path": "applications"
+          }
+        ],
+        "creationDate": "2026-05-07T15:20:46.650Z",
+        "customAttributes": {
+          "CanSkipKoreanIdVerification": {
+            "type": "STRING",
+            "value": "true"
+          },
+          "FolderName": {
+            "type": "STRING",
+            "value": "TrainSimWorld7"
+          },
+          "MonitorPresence": {
+            "type": "STRING",
+            "value": "false"
+          },
+          "PresenceId": {
+            "type": "STRING",
+            "value": "58eb386001624553a5c2c6fdd9b47fd5"
+          },
+          "RequirementsJson": {
+            "type": "STRING",
+            "value": "[]"
+          }
+        },
+        "description": "Train Sim World\u00ae 7",
+        "developer": "Dovetail Games",
+        "developerId": "o-hsu3hatj83tj7fpcykxyf7tn6ypg3e",
+        "endOfSupport": false,
+        "entitlementName": "c4e225abcdf947a2b3daf68cb35fe62b",
+        "entitlementType": "EXECUTABLE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "c4e225abcdf947a2b3daf68cb35fe62b",
+        "itemType": "DURABLE",
+        "keyImages": [
+          {
+            "height": 1440,
+            "md5": "b2f02560716507db327ae36264755e4e",
+            "size": 856279,
+            "type": "DieselGameBox",
+            "uploadedDate": "2026-08-04T12:51:58.188Z",
+            "url": "https://cdn1.epicgames.com/item/58eb386001624553a5c2c6fdd9b47fd5/EGS_TrainSimWorld7StandardEdition_DovetailGames_S1_2560x1440-f8083f44414e440faaf76763cf98666e",
+            "width": 2560
+          },
+          {
+            "height": 1600,
+            "md5": "1c6973d20acceb32adc239bac11ae140",
+            "size": 455704,
+            "type": "DieselGameBoxTall",
+            "uploadedDate": "2026-08-04T12:52:01.456Z",
+            "url": "https://cdn1.epicgames.com/item/58eb386001624553a5c2c6fdd9b47fd5/EGS_TrainSimWorld7StandardEdition_DovetailGames_S2_1200x1600-127267ab8b854e9c9f758cd803d73fdd",
+            "width": 1200
+          }
+        ],
+        "lastModifiedDate": "2026-11-03T14:52:21.366Z",
+        "mainGameItemList": [],
+        "namespace": "58eb386001624553a5c2c6fdd9b47fd5",
+        "releaseInfo": [
+          {
+            "appId": "d6e52d1a231d4f4ca18dc8cfe2d3bc5c",
+            "id": "652d4ef8f7e14a9abaea6fd708ff4914",
+            "platform": [
+              "Windows"
+            ]
+          }
+        ],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Train Sim World\u00ae 7",
+        "unsearchable": true
+      }
+    ],
+    "namespace": "58eb386001624553a5c2c6fdd9b47fd5",
+    "releaseInfo": [
+      {
+        "appId": "eb9d3124ce7f4442ad6742fec8df54ac",
+        "id": "0b0bc6459eac41e2aedbd7bd359c50e2",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Train Sim World\u00ae 7: Bakerloo Line",
+    "unsearchable": true
+  },
+  "sidecar": null
+}

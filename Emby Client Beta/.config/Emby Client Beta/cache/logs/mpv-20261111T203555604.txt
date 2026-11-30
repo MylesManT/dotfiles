@@ -1,0 +1,2494 @@
+[cplayer] Setting option 'background' = "color" (flags = 0) -> 0
+[cplayer] Setting option 'border-background' = "color" (flags = 0) -> 0
+[cplayer] Setting option 'background-color' = "#000000" (flags = 0) -> 0
+[cplayer] Setting option 'wid' = 73400321 (flags = 0) -> 0
+[cplayer] Setting option 'input-default-bindings' = false (flags = 0) -> 0
+[cplayer] Setting option 'input-builtin-bindings' = false (flags = 0) -> 0
+[cplayer] Setting option 'osd-level' = 0 (flags = 0) -> 0
+[cplayer] Setting option 'video-osd' = false (flags = 0) -> 0
+[cplayer] Setting option 'volume-max' = 100.000000 (flags = 0) -> 0
+[cplayer] Setting option 'force-window' = false (flags = 0) -> 0
+[cplayer] Setting option 'config' = false (flags = 0) -> 0
+[cplayer] Setting option 'config-dir' = "" (flags = 0) -> 0
+[cplayer] Setting option 'autoload-files' = false (flags = 0) -> 0
+[cplayer] Setting option 'load-scripts' = false (flags = 0) -> 0
+[cplayer] Setting option 'hwdec-codecs' = "all" (flags = 0) -> 0
+[cplayer] Setting option 'user-agent' = "Emby Beta/2.325.0" (flags = 0) -> 0
+[cplayer] Setting option 'audio-client-name' = "Emby Client Beta" (flags = 0) -> 0
+[cplayer] mpv v0.39.0-dirty Copyright © 2000-2024 mpv/MPlayer/mplayer2 projects
+[cplayer] libplacebo version: v7.349.0 (v7.349.0)
+[cplayer] FFmpeg version: n7.1
+[cplayer] FFmpeg library versions:
+[cplayer]    libavcodec      61.19.100
+[cplayer]    libavdevice     61.3.100
+[cplayer]    libavfilter     10.4.100
+[cplayer]    libavformat     61.7.100
+[cplayer]    libavutil       59.39.100
+[cplayer]    libswresample   5.3.100
+[cplayer]    libswscale      8.3.100
+[cplayer] Configuration: -Dbuild-date=false '-Dc_link_args=['"'"'-Wl,-O1,--sort-common,--as-needed,-z,relro,-z,now'"'"', '"'"'-static-libgcc'"'"', '"'"'-static-libstdc++'"'"', '"'"'-Wl,-Bsymbolic'"'"', '"'"'-L/home/embybuilder/Buildbot/x64/staging/lib'"'"', '"'"'-Wl,-rpath-link,/home/embybuilder/Buildbot/x64/staging/lib'"'"', '"'"'-Wl,-Bsymbolic'"'"', '"'"'-Wl,-Bstatic'"'"','"'"'-lstdc++'"'"','"'"'-l:libgcc_eh.a'"'"','"'"'-Wl,-Bdynamic'"'"', '"'"'-Wl,--as-needed'"'"']' -Dcplayer=true -Djpeg=disabled -Dlibmpv=true -Dvector=enabled -Dmanpage-build=disabled -Dvulkan=enabled -Dwayland=disabled -Dx11=enabled -Dvaapi=enabled -Dvaapi-drm=enabled -Dvaapi-x11=enabled -Dvaapi-wayland=disabled -Ddmabuf-wayland=disabled -Degl-x11=enabled -Degl-wayland=disabled -Degl-drm=enabled -Degl=enabled -Ddrm=enabled -Dgbm=enabled -Duchardet=enabled -Dzimg=enabled -Dlibbluray=disabled -Ddvdnav=enabled -Dpipewire=disabled -Dcuda-hwaccel=enabled -Dxv=enabled -Dbuildtype=release -Dprefix=/home/embybuilder/Buildbot/x64/mpv-x64/staging --cross-file=/home/embybuilder/Buildbot/x64/meson/cross.txt
+[cplayer] List of enabled features: alsa cplugins cuda-hwaccel cuda-interop dmabuf-interop-gl drm dvbin dvdnav egl egl-drm egl-x11 ffmpeg ffnvcodec gbm gl glibc-thread-name glob glob-posix gpl iconv lcms2 libass libavdevice libdl libplacebo linux-fstatfs memrchr posix ppoll pthread-condattr-setclock pulse uchardet vaapi vaapi-drm vaapi-x11 vector vk-khr-display vt.h vulkan x11 xv zimg zimg-st428 zlib
+[global] home path: '' -> '-'
+[global] user path: '~~home/' -> ''
+[global] user path: '~~old_home/' -> ''
+[cplayer] Set property: idle=true -> 1
+[cplayer] Set property: volume=100.000000 -> 1
+[cplayer] Set property: wid=73400321 -> 1
+[cplayer] Set property: sub-fonts-dir="/opt/Emby-Beta/resources/bin/Assets/Fonts" -> 1
+[cplayer] Set property: sub-font="Go Noto Emby" -> 1
+[cplayer] Set property: sub-font-size=55.000000 -> 1
+[cplayer] Set property: sub-back-color="0/0/0/0" -> 1
+[cplayer] Set property: sub-color="#FFFF00" -> 1
+
+Media Source:
+{
+    "Chapters": [
+        {
+            "StartPositionTicks": 0,
+            "Name": "Opening",
+            "ImageTag": "b3c20a527fc1ad4abac55e65566206f5_0",
+            "MarkerType": "Chapter",
+            "ChapterIndex": 0
+        },
+        {
+            "StartPositionTicks": 0,
+            "Name": "Intro Start",
+            "ImageTag": "b3c20a527fc1ad4abac55e65566206f5_0",
+            "MarkerType": "IntroStart",
+            "ChapterIndex": 1
+        },
+        {
+            "StartPositionTicks": 1087064676,
+            "Name": "Intro End",
+            "ImageTag": "b3c20a527fc1ad4abac55e65566206f5_0",
+            "MarkerType": "IntroEnd",
+            "ChapterIndex": 2
+        },
+        {
+            "StartPositionTicks": 1099200000,
+            "Name": "Episode",
+            "ImageTag": "b3c20a527fc1ad4abac55e65566206f5_0",
+            "MarkerType": "Chapter",
+            "ChapterIndex": 3
+        },
+        {
+            "StartPositionTicks": 17360500000,
+            "Name": "Ending",
+            "ImageTag": "b3c20a527fc1ad4abac55e65566206f5_0",
+            "MarkerType": "Chapter",
+            "ChapterIndex": 4
+        }
+    ],
+    "Protocol": "File",
+    "Id": "mediasource_5307",
+    "Path": "/mnt/onepace/One Pace/Season 12/One Pace - S12E01 - Adventure on Little Garden.mkv",
+    "EncoderProtocol": "0",
+    "Type": "Default",
+    "ProbeProtocol": "0",
+    "Container": "mkv",
+    "Size": 752305266,
+    "Name": "One Pace - S12E01 - Adventure on Little Garden",
+    "IsRemote": false,
+    "HasMixedProtocols": false,
+    "RunTimeTicks": 18071040000,
+    "SupportsTranscoding": true,
+    "SupportsDirectStream": true,
+    "SupportsDirectPlay": true,
+    "IsInfiniteStream": false,
+    "RequiresOpening": false,
+    "RequiresClosing": false,
+    "RequiresLooping": false,
+    "SupportsProbing": true,
+    "Video3DFormat": "0",
+    "MediaStreams": [
+        {
+            "Codec": "hevc",
+            "Language": "jpn",
+            "ColorTransfer": "bt709",
+            "ColorPrimaries": "bt709",
+            "ColorSpace": "bt709",
+            "TimeBase": "1/1000",
+            "VideoRange": "SDR",
+            "DisplayTitle": "1080p HEVC",
+            "DisplayLanguage": "Japanese",
+            "IsInterlaced": false,
+            "BitRate": 3330434,
+            "BitDepth": 10,
+            "RefFrames": 1,
+            "IsDefault": true,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Height": 1080,
+            "Width": 1440,
+            "AverageFrameRate": 23.976025,
+            "RealFrameRate": 23.976025,
+            "Profile": "Main 10",
+            "Type": "Video",
+            "AspectRatio": "4:3",
+            "Index": 0,
+            "IsExternal": false,
+            "DeliveryMethod": "0",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Protocol": "File",
+            "PixelFormat": "yuv420p10le",
+            "Level": 120,
+            "IsAnamorphic": false,
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "aac",
+            "Language": "jpn",
+            "TimeBase": "1/1000",
+            "Title": "Japanese",
+            "DisplayTitle": "Japanese AAC stereo (Default)",
+            "DisplayLanguage": "Japanese",
+            "IsInterlaced": false,
+            "ChannelLayout": "stereo",
+            "BitRate": 192000,
+            "Channels": 2,
+            "SampleRate": 48000,
+            "IsDefault": true,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Profile": "LC",
+            "Type": "Audio",
+            "Index": 1,
+            "IsExternal": false,
+            "DeliveryMethod": "0",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "aac",
+            "Language": "eng",
+            "TimeBase": "1/1000",
+            "Title": "English",
+            "DisplayTitle": "English AAC stereo",
+            "DisplayLanguage": "English",
+            "IsInterlaced": false,
+            "ChannelLayout": "stereo",
+            "BitRate": 192000,
+            "Channels": 2,
+            "SampleRate": 48000,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Profile": "LC",
+            "Type": "Audio",
+            "Index": 2,
+            "IsExternal": false,
+            "DeliveryMethod": "0",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "aac",
+            "Language": "spa",
+            "TimeBase": "1/1000",
+            "Title": "Spanish",
+            "DisplayTitle": "Spanish AAC stereo",
+            "DisplayLanguage": "Spanish",
+            "IsInterlaced": false,
+            "ChannelLayout": "stereo",
+            "BitRate": 192000,
+            "Channels": 2,
+            "SampleRate": 48000,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Profile": "LC",
+            "Type": "Audio",
+            "Index": 3,
+            "IsExternal": false,
+            "DeliveryMethod": "0",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ass",
+            "Language": "eng",
+            "TimeBase": "1/1000",
+            "Title": "English",
+            "DisplayTitle": "English (Default ASS)",
+            "DisplayLanguage": "English",
+            "IsInterlaced": false,
+            "IsDefault": true,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Subtitle",
+            "Index": 4,
+            "IsExternal": false,
+            "DeliveryMethod": "Embed",
+            "DeliveryFormat": "ass",
+            "IsTextSubtitleStream": true,
+            "SupportsExternalStream": true,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "InternalStream"
+        },
+        {
+            "Codec": "ass",
+            "Language": "eng",
+            "TimeBase": "1/1000",
+            "Title": "Signs and Songs",
+            "DisplayTitle": "English (Forced ASS)",
+            "DisplayLanguage": "English",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": true,
+            "IsHearingImpaired": false,
+            "Type": "Subtitle",
+            "Index": 5,
+            "IsExternal": false,
+            "DeliveryMethod": "Embed",
+            "DeliveryFormat": "ass",
+            "IsTextSubtitleStream": true,
+            "SupportsExternalStream": true,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "InternalStream"
+        },
+        {
+            "Codec": "ass",
+            "Language": "fre",
+            "TimeBase": "1/1000",
+            "Title": "French",
+            "DisplayTitle": "French (ASS)",
+            "DisplayLanguage": "French",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Subtitle",
+            "Index": 6,
+            "IsExternal": false,
+            "DeliveryMethod": "Embed",
+            "DeliveryFormat": "ass",
+            "IsTextSubtitleStream": true,
+            "SupportsExternalStream": true,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "InternalStream"
+        },
+        {
+            "Codec": "ass",
+            "Language": "ara",
+            "TimeBase": "1/1000",
+            "Title": "Arabic",
+            "DisplayTitle": "Arabic (ASS)",
+            "DisplayLanguage": "Arabic",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Subtitle",
+            "Index": 7,
+            "IsExternal": false,
+            "DeliveryMethod": "Embed",
+            "DeliveryFormat": "ass",
+            "IsTextSubtitleStream": true,
+            "SupportsExternalStream": true,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "InternalStream"
+        },
+        {
+            "Codec": "ass",
+            "Language": "ger",
+            "TimeBase": "1/1000",
+            "Title": "German",
+            "DisplayTitle": "German (ASS)",
+            "DisplayLanguage": "German",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Subtitle",
+            "Index": 8,
+            "IsExternal": false,
+            "DeliveryMethod": "Embed",
+            "DeliveryFormat": "ass",
+            "IsTextSubtitleStream": true,
+            "SupportsExternalStream": true,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "InternalStream"
+        },
+        {
+            "Codec": "ass",
+            "Language": "ita",
+            "TimeBase": "1/1000",
+            "Title": "Italian",
+            "DisplayTitle": "Italian (ASS)",
+            "DisplayLanguage": "Italian",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Subtitle",
+            "Index": 9,
+            "IsExternal": false,
+            "DeliveryMethod": "Embed",
+            "DeliveryFormat": "ass",
+            "IsTextSubtitleStream": true,
+            "SupportsExternalStream": true,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "InternalStream"
+        },
+        {
+            "Codec": "ass",
+            "Language": "spa",
+            "TimeBase": "1/1000",
+            "Title": "Spanish",
+            "DisplayTitle": "Spanish (ASS)",
+            "DisplayLanguage": "Spanish",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Subtitle",
+            "Index": 10,
+            "IsExternal": false,
+            "DeliveryMethod": "Embed",
+            "DeliveryFormat": "ass",
+            "IsTextSubtitleStream": true,
+            "SupportsExternalStream": true,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "InternalStream"
+        },
+        {
+            "Codec": "ass",
+            "Language": "spa",
+            "TimeBase": "1/1000",
+            "Title": "Spanish Signs and Songs",
+            "DisplayTitle": "Spanish (Forced ASS)",
+            "DisplayLanguage": "Spanish",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": true,
+            "IsHearingImpaired": false,
+            "Type": "Subtitle",
+            "Index": 11,
+            "IsExternal": false,
+            "DeliveryMethod": "Embed",
+            "DeliveryFormat": "ass",
+            "IsTextSubtitleStream": true,
+            "SupportsExternalStream": true,
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 0,
+            "SubtitleLocationType": "InternalStream"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Agency-Jazeera",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 12,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/12/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Agency-Jazeera.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 86824,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "AgencyFBBold_0",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 13,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/13/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "AgencyFBBold_0.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 59012,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Al-Jazeera-Arabic-Bold",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 14,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/14/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Al-Jazeera-Arabic-Bold.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 51604,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Bahij Nassim Bold",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 15,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/15/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Bahij Nassim Bold.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 359908,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Bahij_TheSansArabic-SemiBold",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 16,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/16/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Bahij_TheSansArabic-SemiBold.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 306884,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "DUBAI-BOLD",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 17,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/17/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "DUBAI-BOLD.TTF",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 179268,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "otf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "FOT_Greco_Std_DB_Strp",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 18,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/18/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "otf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "FOT_Greco_Std_DB_Strp.otf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 65444,
+            "MimeType": "application/vnd.ms-opentype",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Hacen Digital Arabia LT",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 19,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/19/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Hacen Digital Arabia LT.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 104852,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Impress_BT_Pace_Regular",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 20,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/20/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Impress_BT_Pace_Regular.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 56460,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "K Farnaz",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 21,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/21/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "K Farnaz.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 70840,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "KhalidArtbold",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 22,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/22/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "KhalidArtbold.TTF",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 93456,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "augie",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 23,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/23/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "augie.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 54308,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "BradBunchRemastered",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 24,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/24/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "BradBunchRemastered.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 40368,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Diego1",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 25,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/25/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Diego1.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 126740,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "otf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "HoboStd",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 26,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/26/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "otf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "HoboStd.otf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 30416,
+            "MimeType": "application/vnd.ms-opentype",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "IMPRESS-BT-42347",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 27,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/27/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "IMPRESS-BT-42347.TTF",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 55728,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "otf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "KozMinPro-Heavy",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 28,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/28/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "otf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "KozMinPro-Heavy.otf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 4271692,
+            "MimeType": "application/vnd.ms-opentype",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "MERKIN_",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 29,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/29/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "MERKIN_.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 86296,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "OP_SKULL_KARA",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 30,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/30/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "OP_SKULL_KARA.TTF",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 5656,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "playboy_edit",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 31,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/31/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "playboy_edit.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 80264,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "second breakfast",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 32,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/32/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "second breakfast.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 67148,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Chinacat",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 33,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/33/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Chinacat.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 67960,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "DFPGiHi-W7-Strp",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 34,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/34/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "DFPGiHi-W7-Strp.TTF",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 45028,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Duality",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 35,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/35/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Duality.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 175016,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "otf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "FOT-Greco Std B Strp",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 36,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/36/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "otf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "FOT-Greco Std B Strp.otf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 87764,
+            "MimeType": "application/vnd.ms-opentype",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "ImpressBT-Pace-Italics",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 37,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/37/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "ImpressBT-Pace-Italics.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 47492,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "M+1c",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 38,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/38/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "M+1c.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 68012,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        },
+        {
+            "Codec": "ttf",
+            "TimeBase": "1/90000",
+            "DisplayTitle": "Paper Johnny Eins",
+            "IsInterlaced": false,
+            "IsDefault": false,
+            "IsForced": false,
+            "IsHearingImpaired": false,
+            "Type": "Attachment",
+            "Index": 39,
+            "IsExternal": false,
+            "DeliveryMethod": "External",
+            "DeliveryUrl": "/Videos/5307/mediasource_5307/Attachments/39/Stream?api_key=4a081390e75e4263b81bbee3e08c9dbf",
+            "DeliveryFormat": "ttf",
+            "IsTextSubtitleStream": false,
+            "SupportsExternalStream": false,
+            "Path": "Paper Johnny Eins.ttf",
+            "Protocol": "File",
+            "ExtendedVideoType": "None",
+            "ExtendedVideoSubType": "None",
+            "ExtendedVideoSubTypeDescription": "None",
+            "AttachmentSize": 38672,
+            "MimeType": "application/x-truetype-font",
+            "SubtitleLocationType": "0"
+        }
+    ],
+    "Formats": [
+        
+    ],
+    "Bitrate": 3330434,
+    "Timestamp": "0",
+    "RequiredHttpHeaders": {
+        
+    },
+    "DirectStreamUrl": "/videos/5307/original.mkv?DeviceId=0bd7d174692f4c2788587386747bd019&MediaSourceId=mediasource_5307&PlaySessionId=bbad26ecf9894d1cb8801c5ccd51f989&api_key=4a081390e75e4263b81bbee3e08c9dbf",
+    "AddApiKeyToDirectStreamUrl": false,
+    "ReadAtNativeFramerate": false,
+    "DefaultAudioStreamIndex": 1,
+    "DefaultSubtitleStreamIndex": 4,
+    "ItemId": "5307"
+}
+
+Configured Quality Options:
+    QualityPreference: Customize    (Default: Balanced)
+    HwaMode: NvDec    (Default: Software)
+    FilteringMode: HardwareOnly    (Default: Software)
+    VideoOutputDownScaling: Bicubic    (Default: Bilinear)
+    AllowDelayedPeakDetect: True    (Default: False)
+
+Configured Video Options:
+
+
+Configured Audio Options:
+    SpeakerLayout: Layout51    (Default: Auto)
+
+
+[cplayer] Set property: audio-display="no" -> 1
+[cplayer] Set property: keep-open="yes" -> 1
+[cplayer] Set property: speed=1.000000 -> 1
+[cplayer] Set property: sub-delay=0.000000 -> 1
+[cplayer] Set property: vo="gpu-next,xv,x11" -> 1
+[cplayer] Set property: gpu-context="" -> 1
+[cplayer] Set property: scale="bilinear" -> 1
+[cplayer] Set property: cscale="" -> 1
+[cplayer] Set property: dscale="bicubic" -> 1
+[cplayer] Set property: hdr-compute-peak="no" -> 1
+[cplayer] Set property: tone-mapping="auto" -> 1
+[cplayer] Set property: hdr-contrast-recovery=0.000000 -> 1
+[cplayer] Set property: audio-exclusive=false -> 1
+[cplayer] Set property: audio-channels="5.1,stereo" -> 1
+[cplayer] Set property: ad-lavc-ac3drc=0.000000 -> 1
+[cplayer] Set property: volume=100.000000 -> 1
+[cplayer] Set property: sub-create-cc-track=false -> 1
+[cplayer] Set property: start="0" -> 1
+[cplayer] Run command: loadfile, flags=64, args=[url="http://192.168.2.47:8096/emby/videos/5307/original.mkv?DeviceId=0bd7d174692f4c2788587386747bd019&MediaSourceId=mediasource_5307&PlaySessionId=bbad26ecf9894d1cb8801c5ccd51f989&api_key=4a081390e75e4263b81bbee3e08c9dbf", flags="replace", index="-1", options=""]
+[global] state path: 'watch_later' -> '-'
+[stream_callback] Opening http://192.168.2.47:8096/emby/videos/5307/original.mkv?DeviceId=0bd7d174692f4c2788587386747bd019&MediaSourceId=mediasource_5307&PlaySessionId=bbad26ecf9894d1cb8801c5ccd51f989&api_key=4a081390e75e4263b81bbee3e08c9dbf
+[ffmpeg] Opening http://192.168.2.47:8096/emby/videos/5307/original.mkv?DeviceId=0bd7d174692f4c2788587386747bd019&MediaSourceId=mediasource_5307&PlaySessionId=bbad26ecf9894d1cb8801c5ccd51f989&api_key=4a081390e75e4263b81bbee3e08c9dbf
+[ffmpeg] tcp: Starting connection attempt to 192.168.2.47 port 8096
+[ffmpeg] tcp: Successfully connected to 192.168.2.47 port 8096
+[ffmpeg] Could not set AVOption tls_verify='0'
+[ffmpeg] resize stream to 131072 bytes, drop 0 bytes
+[ffmpeg] Mime-type: 'video/x-matroska'
+[ffmpeg] Stream opened successfully.
+[demux] Trying demuxers for level=normal.
+[demux] Trying demuxer: directory (force-level: normal)
+[demux] Trying demuxer: disc (force-level: normal)
+[demux] Trying demuxer: edl (force-level: normal)
+[demux] Trying demuxer: cue (force-level: normal)
+[demux] Trying demuxer: rawaudio (force-level: normal)
+[demux] Trying demuxer: rawvideo (force-level: normal)
+[demux] Trying demuxer: mkv (force-level: normal)
+[mkv] Found the head...
+[mkv] + a segment...
+[mkv] Parsing seek head...
+[mkv] |+ segment information...
+[mkv] float 1807104.000000
+[mkv] | + muxing app: libebml v1.4.5 + libmatroska v1.7.1
+[mkv] | + writing app: mkvmerge v90.0 ('Hanging On') 64-bit
+[mkv] | + timecode scale: 1000000
+[mkv] | + duration: 1807.104s
+[mkv] | + segment uid ce f0 32 b5 f6 6b 3c 46 b2 1e e9 49 fe b7 ce 59
+[mkv] |+ segment tracks...
+[mkv] float 48000.000000
+[mkv] float 48000.000000
+[mkv] float 48000.000000
+[mkv] | + a track...
+[mkv] |  + Track number: 1
+[mkv] |  + Track type: Video
+[mkv] |  + Video track
+[mkv] |   + Display width: 1440
+[mkv] |   + Display height: 1080
+[mkv] |   + Pixel width: 1440
+[mkv] |   + Pixel height: 1080
+[mkv] |  + Codec ID: V_MPEGH/ISO/HEVC
+[mkv] |  + CodecPrivate, length 2215
+[mkv] |  + LanguageBCP47: ja
+[mkv] |  + Default duration: 41.708ms ( = 23.976 fps)
+[mkv] | + a track...
+[mkv] |  + Track number: 2
+[mkv] |  + Name: Japanese
+[mkv] |  + Track type: Audio
+[mkv] |  + Audio track
+[mkv] |   + Sampling frequency: 48000.000000
+[mkv] |   + Channels: 2
+[mkv] |  + Codec ID: A_AAC
+[mkv] |  + CodecPrivate, length 2
+[mkv] |  + LanguageBCP47: ja
+[mkv] |  + Default duration: 21.333ms ( = 46.875 fps)
+[mkv] | + a track...
+[mkv] |  + Track number: 3
+[mkv] |  + Name: English
+[mkv] |  + Track type: Audio
+[mkv] |  + Audio track
+[mkv] |   + Sampling frequency: 48000.000000
+[mkv] |   + Channels: 2
+[mkv] |  + Codec ID: A_AAC
+[mkv] |  + CodecPrivate, length 2
+[mkv] |  + LanguageBCP47: en
+[mkv] |  + Default flag: 0
+[mkv] |  + Default duration: 21.333ms ( = 46.875 fps)
+[mkv] | + a track...
+[mkv] |  + Track number: 4
+[mkv] |  + Name: Spanish
+[mkv] |  + Track type: Audio
+[mkv] |  + Audio track
+[mkv] |   + Sampling frequency: 48000.000000
+[mkv] |   + Channels: 2
+[mkv] |  + Codec ID: A_AAC
+[mkv] |  + CodecPrivate, length 2
+[mkv] |  + LanguageBCP47: es
+[mkv] |  + Default flag: 0
+[mkv] |  + Default duration: 21.333ms ( = 46.875 fps)
+[mkv] | + a track...
+[mkv] |  + Track number: 5
+[mkv] |  + Name: English
+[mkv] |  + Track type: Subtitle
+[mkv] |  + Codec ID: S_TEXT/ASS
+[mkv] |  + CodecPrivate, length 2410
+[mkv] |  + LanguageBCP47: en
+[mkv] | + a track...
+[mkv] |  + Track number: 6
+[mkv] |  + Name: Signs and Songs
+[mkv] |  + Track type: Subtitle
+[mkv] |  + Codec ID: S_TEXT/ASS
+[mkv] |  + CodecPrivate, length 1515
+[mkv] |  + LanguageBCP47: en
+[mkv] |  + Default flag: 0
+[mkv] |  + Forced flag: 1
+[mkv] | + a track...
+[mkv] |  + Track number: 7
+[mkv] |  + Name: French
+[mkv] |  + Track type: Subtitle
+[mkv] |  + Codec ID: S_TEXT/ASS
+[mkv] |  + CodecPrivate, length 2748
+[mkv] |  + LanguageBCP47: fr
+[mkv] |  + Default flag: 0
+[mkv] | + a track...
+[mkv] |  + Track number: 8
+[mkv] |  + Name: Arabic
+[mkv] |  + Track type: Subtitle
+[mkv] |  + Codec ID: S_TEXT/ASS
+[mkv] |  + CodecPrivate, length 4163
+[mkv] |  + LanguageBCP47: ar
+[mkv] |  + Default flag: 0
+[mkv] | + a track...
+[mkv] |  + Track number: 9
+[mkv] |  + Name: German
+[mkv] |  + Track type: Subtitle
+[mkv] |  + Codec ID: S_TEXT/ASS
+[mkv] |  + CodecPrivate, length 2796
+[mkv] |  + LanguageBCP47: de
+[mkv] |  + Default flag: 0
+[mkv] | + a track...
+[mkv] |  + Track number: 10
+[mkv] |  + Name: Italian
+[mkv] |  + Track type: Subtitle
+[mkv] |  + Codec ID: S_TEXT/ASS
+[mkv] |  + CodecPrivate, length 2796
+[mkv] |  + LanguageBCP47: it
+[mkv] |  + Default flag: 0
+[mkv] | + a track...
+[mkv] |  + Track number: 11
+[mkv] |  + Name: Spanish
+[mkv] |  + Track type: Subtitle
+[mkv] |  + Codec ID: S_TEXT/ASS
+[mkv] |  + CodecPrivate, length 4818
+[mkv] |  + LanguageBCP47: es
+[mkv] |  + Default flag: 0
+[mkv] | + a track...
+[mkv] |  + Track number: 12
+[mkv] |  + Name: Spanish Signs and Songs
+[mkv] |  + Track type: Subtitle
+[mkv] |  + Codec ID: S_TEXT/ASS
+[mkv] |  + CodecPrivate, length 4767
+[mkv] |  + LanguageBCP47: es
+[mkv] |  + Default flag: 0
+[mkv] |  + Forced flag: 1
+[mkv] Parsing attachments...
+[mkv] Attachment: Agency-Jazeera.ttf, application/x-truetype-font, 86824 bytes
+[mkv] Attachment: AgencyFBBold_0.ttf, application/x-truetype-font, 59012 bytes
+[mkv] Attachment: Al-Jazeera-Arabic-Bold.ttf, application/x-truetype-font, 51604 bytes
+[mkv] Attachment: Bahij Nassim Bold.ttf, application/x-truetype-font, 359908 bytes
+[mkv] Attachment: Bahij_TheSansArabic-SemiBold.ttf, application/x-truetype-font, 306884 bytes
+[mkv] Attachment: DUBAI-BOLD.TTF, application/x-truetype-font, 179268 bytes
+[mkv] Attachment: FOT_Greco_Std_DB_Strp.otf, application/vnd.ms-opentype, 65444 bytes
+[mkv] Attachment: Hacen Digital Arabia LT.ttf, application/x-truetype-font, 104852 bytes
+[mkv] Attachment: Impress_BT_Pace_Regular.ttf, application/x-truetype-font, 56460 bytes
+[mkv] Attachment: K Farnaz.ttf, application/x-truetype-font, 70840 bytes
+[mkv] Attachment: KhalidArtbold.TTF, application/x-truetype-font, 93456 bytes
+[mkv] Attachment: augie.ttf, application/x-truetype-font, 54308 bytes
+[mkv] Attachment: BradBunchRemastered.ttf, application/x-truetype-font, 40368 bytes
+[mkv] Attachment: Diego1.ttf, application/x-truetype-font, 126740 bytes
+[mkv] Attachment: HoboStd.otf, application/vnd.ms-opentype, 30416 bytes
+[mkv] Attachment: IMPRESS-BT-42347.TTF, application/x-truetype-font, 55728 bytes
+[mkv] Attachment: KozMinPro-Heavy.otf, application/vnd.ms-opentype, 4271692 bytes
+[mkv] Attachment: MERKIN_.ttf, application/x-truetype-font, 86296 bytes
+[mkv] Attachment: OP_SKULL_KARA.TTF, application/x-truetype-font, 5656 bytes
+[mkv] Attachment: playboy_edit.ttf, application/x-truetype-font, 80264 bytes
+[mkv] Attachment: second breakfast.ttf, application/x-truetype-font, 67148 bytes
+[mkv] Attachment: Chinacat.ttf, application/x-truetype-font, 67960 bytes
+[mkv] Attachment: DFPGiHi-W7-Strp.TTF, application/x-truetype-font, 45028 bytes
+[mkv] Attachment: Duality.ttf, application/x-truetype-font, 175016 bytes
+[mkv] Attachment: FOT-Greco Std B Strp.otf, application/vnd.ms-opentype, 87764 bytes
+[mkv] Attachment: ImpressBT-Pace-Italics.ttf, application/x-truetype-font, 47492 bytes
+[mkv] Attachment: M+1c.ttf, application/x-truetype-font, 68012 bytes
+[mkv] Attachment: Paper Johnny Eins.ttf, application/x-truetype-font, 38672 bytes
+[mkv] Parsing chapters...
+[mkv] New edition 0
+[mkv] Default edition flag: 0
+[mkv] Ordered chapter flag: 0
+[mkv] Chapter 0 from 00:00:00.000000000 to 00:00:00.000000000, Opening
+[mkv] Chapter 1 from 00:01:49.920000000 to 00:00:00.000000000, Episode
+[mkv] Chapter 2 from 00:28:56.050000000 to 00:00:00.000000000, Ending
+[mkv] |+ found cluster
+[mkv] Seeking to 751243104 to read header element 0x1c53bb6b.
+[ffmpeg] stream level seek from 6832128 to 751243104
+[ffmpeg] tcp: Starting connection attempt to 192.168.2.47 port 8096
+[ffmpeg] tcp: Successfully connected to 192.168.2.47 port 8096
+[mkv] Parsing cues...
+[mkv] Seeking to 752302000 to read header element 0x1254c367.
+[ffmpeg] stream level seek from 752305266 to 6820141
+[ffmpeg] tcp: Starting connection attempt to 192.168.2.47 port 8096
+[ffmpeg] tcp: Successfully connected to 192.168.2.47 port 8096
+[mkv] All headers are parsed!
+[demux] Detected file format: Matroska
+[cplayer] Opening done: http://192.168.2.47:8096/emby/videos/5307/original.mkv?DeviceId=0bd7d174692f4c2788587386747bd019&MediaSourceId=mediasource_5307&PlaySessionId=bbad26ecf9894d1cb8801c5ccd51f989&api_key=4a081390e75e4263b81bbee3e08c9dbf
+[mkv] select track 0
+[mkv] select track 1
+[mkv] select track 4
+[cplayer] ● Video  --vid=1  --vlang=ja  (hevc 1440x1080 23.976 fps) [default]
+[cplayer] ● Audio  --aid=1  --alang=ja  'Japanese' (aac 2ch 48000 Hz) [default]
+[cplayer] ○ Audio  --aid=2  --alang=en  'English' (aac 2ch 48000 Hz)
+[cplayer] ○ Audio  --aid=3  --alang=es  'Spanish' (aac 2ch 48000 Hz)
+[cplayer] ● Subs   --sid=1  --slang=en  'English' (ass) [default]
+[cplayer] ○ Subs   --sid=2  --slang=en  'Signs and Songs' (ass) [forced]
+[cplayer] ○ Subs   --sid=3  --slang=fr  'French' (ass)
+[cplayer] ○ Subs   --sid=4  --slang=ar  'Arabic' (ass)
+[cplayer] ○ Subs   --sid=5  --slang=de  'German' (ass)
+[cplayer] ○ Subs   --sid=6  --slang=it  'Italian' (ass)
+[cplayer] ○ Subs   --sid=7  --slang=es  'Spanish' (ass)
+[cplayer] ○ Subs   --sid=8  --slang=es  'Spanish Signs and Songs' (ass) [forced]
+[display-tags] File tags:
+[display-tags]  Title: Little Garden 01 - Adventure on Little Garden
+[vo/gpu-next] Probing for best GPU context.
+[vo/gpu-next/auto] Initializing GPU context 'auto'
+[vo/gpu-next/opengl] Initializing GPU context 'x11egl'
+[vo/gpu-next/x11] X11 opening display: :0
+[vo/gpu-next/x11] X11 running at 1920x1080 (":0" => local display)
+[vo/gpu-next/x11] Display 0 (HDMI-A-1): [0, 0, 1920, 1080] @ 59.876192 FPS
+[vo/gpu-next/x11] Current display FPS: 59.876192
+[vo/gpu-next/opengl] EGL_VERSION=1.5
+[vo/gpu-next/opengl] EGL_VENDOR=NVIDIA
+[vo/gpu-next/opengl] EGL_CLIENT_APIS=OpenGL_ES OpenGL
+[vo/gpu-next/opengl] Trying to create Desktop OpenGL context.
+[vo/gpu-next/opengl] Chosen EGLConfig:
+[vo/gpu-next/opengl]   EGL_CONFIG_ID=0x18
+[vo/gpu-next/opengl]   EGL_RED_SIZE=0x8
+[vo/gpu-next/opengl]   EGL_GREEN_SIZE=0x8
+[vo/gpu-next/opengl]   EGL_BLUE_SIZE=0x8
+[vo/gpu-next/opengl]   EGL_ALPHA_SIZE=0x0
+[vo/gpu-next/opengl]   EGL_COLOR_BUFFER_TYPE=0x308e
+[vo/gpu-next/opengl]   EGL_CONFIG_CAVEAT=0x3038
+[vo/gpu-next/opengl]   EGL_CONFORMANT=0x4d
+[vo/gpu-next/opengl]   EGL_NATIVE_VISUAL_ID=0x23
+[vo/gpu-next/opengl] Choosing visual EGL config 0x18, visual ID 0x23
+[vo/gpu-next/x11] The XPresent extension was found.
+[vo/gpu-next/x11] XPresent disabled.
+[vo/gpu-next/opengl] GL_VERSION='4.4.0 NVIDIA 580.196.07'
+[vo/gpu-next/opengl] Detected desktop OpenGL 4.4.
+[vo/gpu-next/opengl] GL_VENDOR='NVIDIA Corporation'
+[vo/gpu-next/opengl] GL_RENDERER='NVIDIA GeForce GTX 970/PCIe/SSE2'
+[vo/gpu-next/opengl] GL_SHADING_LANGUAGE_VERSION='4.40 NVIDIA via Cg compiler'
+[vo/gpu-next/opengl] Combined OpenGL extensions string:
+[vo/gpu-next/opengl] EGL_ANDROID_native_fence_sync EGL_EXT_buffer_age EGL_EXT_client_sync EGL_EXT_create_context_robustness EGL_EXT_image_dma_buf_import EGL_EXT_image_dma_buf_import_modifiers EGL_MESA_image_dma_buf_export EGL_EXT_output_base EGL_EXT_output_drm EGL_EXT_protected_content EGL_EXT_stream_consumer_egloutput EGL_EXT_stream_acquire_mode EGL_EXT_sync_reuse EGL_IMG_context_priority EGL_KHR_config_attribs EGL_KHR_create_context_no_error EGL_KHR_context_flush_control EGL_KHR_create_context EGL_KHR_fence_sync EGL_KHR_get_all_proc_addresses EGL_KHR_partial_update EGL_KHR_swap_buffers_with_damage EGL_KHR_no_config_context EGL_KHR_gl_colorspace EGL_KHR_gl_renderbuffer_image EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_3D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_image EGL_KHR_image_base EGL_KHR_reusable_sync EGL_KHR_stream EGL_KHR_stream_attrib EGL_KHR_stream_consumer_gltexture EGL_KHR_stream_cross_process_fd EGL_KHR_stream_fifo EGL_KHR_stream_producer_eglsurface EGL_KHR_surfaceless_context EGL_KHR_wait_sync EGL_NV_nvrm_fence_sync EGL_NV_quadruple_buffer EGL_NV_stream_consumer_eglimage EGL_NV_stream_cross_display EGL_NV_stream_cross_object EGL_NV_stream_cross_process EGL_NV_stream_cross_system EGL_NV_stream_dma EGL_NV_stream_flush EGL_NV_stream_metadata EGL_NV_stream_remote EGL_NV_stream_reset EGL_NV_stream_socket EGL_NV_stream_socket_inet EGL_NV_stream_socket_unix EGL_NV_stream_sync EGL_NV_stream_fifo_next EGL_NV_stream_fifo_synchronous EGL_NV_stream_consumer_gltexture_yuv EGL_NV_stream_attrib EGL_NV_stream_origin EGL_NV_system_time EGL_NV_output_drm_flip_event EGL_NV_triple_buffer EGL_NV_robustness_video_memory_purge EGL_WL_bind_wayland_display EGL_WL_wayland_eglstream GL_AMD_multi_draw_indirect GL_AMD_seamless_cubemap_per_texture GL_AMD_vertex_shader_viewport_index GL_AMD_vertex_shader_layer GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_bindless_texture GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_color_buffer_float GL_ARB_compressed_texture_pixel_storage GL_ARB_conservative_depth GL_ARB_compute_shader GL_ARB_compute_variable_group_size GL_ARB_conditional_render_inverted GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_distance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_depth_texture GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_ARB_draw_buffers_blend GL_ARB_draw_indirect GL_ARB_draw_elements_base_vertex GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_ES2_compatibility GL_ARB_ES3_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragment_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_program GL_ARB_fragment_program_shadow GL_ARB_fragment_shader GL_ARB_fragment_shader_interlock GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_geometry_shader4 GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_imaging GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_multisample GL_ARB_multitexture GL_ARB_occlusion_query GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel_buffer_object GL_ARB_point_parameters GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoking_vertex GL_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_locations GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shading_language_100 GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_shadow GL_ARB_sparse_buffer GL_ARB_sparse_texture GL_ARB_sparse_texture2 GL_ARB_sparse_texture_clamp GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL_ARB_tessellation_shader GL_ARB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_buffer_range GL_ARB_texture_compression GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map GL_ARB_texture_cube_map_array GL_ARB_texture_env_add GL_ARB_texture_env_combine GL_ARB_texture_env_crossbar GL_ARB_texture_env_dot3 GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_mirrored_repeat GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_feedback_overflow_query GL_ARB_transpose_matrix GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_program GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ARB_window_pos GL_ATI_draw_buffers GL_ATI_texture_float GL_ATI_texture_mirror_once GL_S3_s3tc GL_EXT_texture_env_add GL_EXT_abgr GL_EXT_bgra GL_EXT_bindable_uniform GL_EXT_blend_color GL_EXT_blend_equation_separate GL_EXT_blend_func_separate GL_EXT_blend_minmax GL_EXT_blend_subtract GL_EXT_compiled_vertex_array GL_EXT_Cg_shader GL_EXT_depth_bounds_test GL_EXT_direct_state_access GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_draw_range_elements GL_EXT_EGL_image_storage GL_EXT_fog_coord GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXTX_framebuffer_mixed_formats GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_geometry_shader4 GL_EXT_gpu_program_parameters GL_EXT_gpu_shader4 GL_EXT_multi_draw_arrays GL_EXT_multiview_texture_multisample GL_EXT_multiview_timer_query GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_packed_pixels GL_EXT_pixel_buffer_object GL_EXT_point_parameters GL_EXT_polygon_offset_clamp GL_EXT_post_depth_coverage GL_EXT_provoking_vertex GL_EXT_raster_multisample GL_EXT_rescale_normal GL_EXT_secondary_color GL_EXT_separate_shader_objects GL_EXT_separate_specular_color GL_EXT_shader_image_load_formatted GL_EXT_shader_image_load_store GL_EXT_shader_integer_mix GL_EXT_shadow_funcs GL_EXT_sparse_texture2 GL_EXT_stencil_two_side GL_EXT_stencil_wrap GL_EXT_texture3D GL_EXT_texture_array GL_EXT_texture_buffer_object GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_latc GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_cube_map GL_EXT_texture_edge_clamp GL_EXT_texture_env_combine GL_EXT_texture_env_dot3 GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture_integer GL_EXT_texture_lod GL_EXT_texture_lod_bias GL_EXT_texture_mirror_clamp GL_EXT_texture_object GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback2 GL_EXT_vertex_array GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_EXT_window_rectangles GL_EXT_import_sync_object GL_NV_robustness_video_memory_purge GL_IBM_rasterpos_clip GL_IBM_texture_mirrored_repeat GL_KHR_context_flush_control GL_KHR_debug GL_EXT_memory_object GL_EXT_memory_object_fd GL_NV_memory_object_sparse GL_KHR_parallel_shader_compile GL_KHR_no_error GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_EXT_semaphore GL_EXT_semaphore_fd GL_NV_timeline_semaphore GL_KHR_shader_subgroup GL_KTX_buffer_region GL_NV_alpha_to_coverage_dither_control GL_NV_bindless_multi_draw_indirect GL_NV_bindless_multi_draw_indirect_count GL_NV_bindless_texture GL_NV_blend_equation_advanced GL_NV_blend_equation_advanced_coherent GL_NV_blend_minmax_factor GL_NV_blend_square GL_NV_command_list GL_NV_compute_program5 GL_NV_conditional_render GL_NV_conservative_raster GL_NV_conservative_raster_dilate GL_NV_copy_depth_to_color GL_NV_copy_image GL_NV_depth_buffer_float GL_NV_depth_clamp GL_NV_draw_texture GL_NV_draw_vulkan_image GL_NV_ES1_1_compatibility GL_NV_ES3_1_compatibility GL_NV_explicit_multisample GL_NV_feature_query GL_NV_fence GL_NV_fill_rectangle GL_NV_float_buffer GL_NV_fog_distance GL_NV_fragment_coverage_to_color GL_NV_fragment_program GL_NV_fragment_program_option GL_NV_fragment_program2 GL_NV_fragment_shader_interlock GL_NV_framebuffer_mixed_samples GL_NV_framebuffer_multisample_coverage GL_NV_geometry_shader4 GL_NV_geometry_shader_passthrough GL_NV_gpu_program4 GL_NV_internalformat_sample_query GL_NV_gpu_program4_1 GL_NV_gpu_program5 GL_NV_gpu_program5_mem_extended GL_NV_gpu_program_fp64 GL_NV_gpu_program_multiview GL_NV_gpu_shader5 GL_NV_half_float GL_NV_light_max_exponent GL_NV_memory_attachment GL_NV_multisample_coverage GL_NV_multisample_filter_hint GL_NV_occlusion_query GL_NV_packed_depth_stencil GL_NV_parameter_buffer_object GL_NV_parameter_buffer_object2 GL_NV_path_rendering GL_NV_path_rendering_shared_edge GL_NV_point_sprite GL_NV_primitive_restart GL_NV_query_resource GL_NV_query_resource_tag GL_NV_register_combiners GL_NV_register_combiners2 GL_NV_sample_locations GL_NV_sample_mask_override_coverage GL_NV_shader_atomic_counters GL_NV_shader_atomic_float GL_NV_shader_atomic_fp16_vector GL_NV_shader_atomic_int64 GL_NV_shader_buffer_load GL_NV_shader_storage_buffer_object GL_NV_shader_subgroup_partitioned GL_NV_texgen_reflection GL_NV_texture_barrier GL_NV_texture_compression_vtc GL_NV_texture_env_combine4 GL_NV_texture_multisample GL_NV_texture_rectangle GL_NV_texture_rectangle_compressed GL_NV_texture_shader GL_NV_texture_shader2 GL_NV_texture_shader3 GL_NV_transform_feedback GL_NV_transform_feedback2 GL_NV_uniform_buffer_unified_memory GL_NV_uniform_buffer_std430_layout GL_NV_vertex_attrib_integer_64bit GL_NV_vertex_buffer_unified_memory GL_NV_vertex_program GL_NV_vertex_program1_1 GL_NV_vertex_program2 GL_NV_vertex_program2_option GL_NV_vertex_program3 GL_NV_viewport_array2 GL_NV_viewport_swizzle GL_NVX_conditional_render GL_NV_gpu_multicast GL_NVX_progress_fence GL_NVX_gpu_memory_info GL_NVX_nvenc_interop GL_NV_shader_thread_group GL_NV_shader_thread_shuffle GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_OES_EGL_image GL_OVR_multiview GL_OVR_multiview2 GL_SGIS_generate_mipmap GL_SGIS_texture_lod GL_SGIX_depth_texture GL_SGIX_shadow GL_SUN_slice_accum
+[vo/gpu-next/opengl] Loaded extension GL_KHR_debug.
+[vo/gpu-next/libplacebo] Initialized libplacebo v7.349.0 (v7.349.0) (API v349)
+[vo/gpu-next/libplacebo] Detected OpenGL version strings:
+[vo/gpu-next/libplacebo]     GL_VERSION:  4.4.0 NVIDIA 580.196.07
+[vo/gpu-next/libplacebo]     GL_VENDOR:   NVIDIA Corporation
+[vo/gpu-next/libplacebo]     GL_RENDERER: NVIDIA GeForce GTX 970/PCIe/SSE2
+[vo/gpu-next/libplacebo]     GL_EXTENSIONS:
+[vo/gpu-next/libplacebo]         GL_AMD_multi_draw_indirect
+[vo/gpu-next/libplacebo]         GL_AMD_seamless_cubemap_per_texture
+[vo/gpu-next/libplacebo]         GL_AMD_vertex_shader_viewport_index
+[vo/gpu-next/libplacebo]         GL_AMD_vertex_shader_layer
+[vo/gpu-next/libplacebo]         GL_ARB_arrays_of_arrays
+[vo/gpu-next/libplacebo]         GL_ARB_base_instance
+[vo/gpu-next/libplacebo]         GL_ARB_bindless_texture
+[vo/gpu-next/libplacebo]         GL_ARB_blend_func_extended
+[vo/gpu-next/libplacebo]         GL_ARB_buffer_storage
+[vo/gpu-next/libplacebo]         GL_ARB_clear_buffer_object
+[vo/gpu-next/libplacebo]         GL_ARB_clear_texture
+[vo/gpu-next/libplacebo]         GL_ARB_clip_control
+[vo/gpu-next/libplacebo]         GL_ARB_color_buffer_float
+[vo/gpu-next/libplacebo]         GL_ARB_compressed_texture_pixel_storage
+[vo/gpu-next/libplacebo]         GL_ARB_conservative_depth
+[vo/gpu-next/libplacebo]         GL_ARB_compute_shader
+[vo/gpu-next/libplacebo]         GL_ARB_compute_variable_group_size
+[vo/gpu-next/libplacebo]         GL_ARB_conditional_render_inverted
+[vo/gpu-next/libplacebo]         GL_ARB_copy_buffer
+[vo/gpu-next/libplacebo]         GL_ARB_copy_image
+[vo/gpu-next/libplacebo]         GL_ARB_cull_distance
+[vo/gpu-next/libplacebo]         GL_ARB_debug_output
+[vo/gpu-next/libplacebo]         GL_ARB_depth_buffer_float
+[vo/gpu-next/libplacebo]         GL_ARB_depth_clamp
+[vo/gpu-next/libplacebo]         GL_ARB_depth_texture
+[vo/gpu-next/libplacebo]         GL_ARB_derivative_control
+[vo/gpu-next/libplacebo]         GL_ARB_direct_state_access
+[vo/gpu-next/libplacebo]         GL_ARB_draw_buffers
+[vo/gpu-next/libplacebo]         GL_ARB_draw_buffers_blend
+[vo/gpu-next/libplacebo]         GL_ARB_draw_indirect
+[vo/gpu-next/libplacebo]         GL_ARB_draw_elements_base_vertex
+[vo/gpu-next/libplacebo]         GL_ARB_draw_instanced
+[vo/gpu-next/libplacebo]         GL_ARB_enhanced_layouts
+[vo/gpu-next/libplacebo]         GL_ARB_ES2_compatibility
+[vo/gpu-next/libplacebo]         GL_ARB_ES3_compatibility
+[vo/gpu-next/libplacebo]         GL_ARB_ES3_1_compatibility
+[vo/gpu-next/libplacebo]         GL_ARB_ES3_2_compatibility
+[vo/gpu-next/libplacebo]         GL_ARB_explicit_attrib_location
+[vo/gpu-next/libplacebo]         GL_ARB_explicit_uniform_location
+[vo/gpu-next/libplacebo]         GL_ARB_fragment_coord_conventions
+[vo/gpu-next/libplacebo]         GL_ARB_fragment_layer_viewport
+[vo/gpu-next/libplacebo]         GL_ARB_fragment_program
+[vo/gpu-next/libplacebo]         GL_ARB_fragment_program_shadow
+[vo/gpu-next/libplacebo]         GL_ARB_fragment_shader
+[vo/gpu-next/libplacebo]         GL_ARB_fragment_shader_interlock
+[vo/gpu-next/libplacebo]         GL_ARB_framebuffer_no_attachments
+[vo/gpu-next/libplacebo]         GL_ARB_framebuffer_object
+[vo/gpu-next/libplacebo]         GL_ARB_framebuffer_sRGB
+[vo/gpu-next/libplacebo]         GL_ARB_geometry_shader4
+[vo/gpu-next/libplacebo]         GL_ARB_get_program_binary
+[vo/gpu-next/libplacebo]         GL_ARB_get_texture_sub_image
+[vo/gpu-next/libplacebo]         GL_ARB_gl_spirv
+[vo/gpu-next/libplacebo]         GL_ARB_gpu_shader5
+[vo/gpu-next/libplacebo]         GL_ARB_gpu_shader_fp64
+[vo/gpu-next/libplacebo]         GL_ARB_gpu_shader_int64
+[vo/gpu-next/libplacebo]         GL_ARB_half_float_pixel
+[vo/gpu-next/libplacebo]         GL_ARB_half_float_vertex
+[vo/gpu-next/libplacebo]         GL_ARB_imaging
+[vo/gpu-next/libplacebo]         GL_ARB_indirect_parameters
+[vo/gpu-next/libplacebo]         GL_ARB_instanced_arrays
+[vo/gpu-next/libplacebo]         GL_ARB_internalformat_query
+[vo/gpu-next/libplacebo]         GL_ARB_internalformat_query2
+[vo/gpu-next/libplacebo]         GL_ARB_invalidate_subdata
+[vo/gpu-next/libplacebo]         GL_ARB_map_buffer_alignment
+[vo/gpu-next/libplacebo]         GL_ARB_map_buffer_range
+[vo/gpu-next/libplacebo]         GL_ARB_multi_bind
+[vo/gpu-next/libplacebo]         GL_ARB_multi_draw_indirect
+[vo/gpu-next/libplacebo]         GL_ARB_multisample
+[vo/gpu-next/libplacebo]         GL_ARB_multitexture
+[vo/gpu-next/libplacebo]         GL_ARB_occlusion_query
+[vo/gpu-next/libplacebo]         GL_ARB_occlusion_query2
+[vo/gpu-next/libplacebo]         GL_ARB_parallel_shader_compile
+[vo/gpu-next/libplacebo]         GL_ARB_pipeline_statistics_query
+[vo/gpu-next/libplacebo]         GL_ARB_pixel_buffer_object
+[vo/gpu-next/libplacebo]         GL_ARB_point_parameters
+[vo/gpu-next/libplacebo]         GL_ARB_point_sprite
+[vo/gpu-next/libplacebo]         GL_ARB_polygon_offset_clamp
+[vo/gpu-next/libplacebo]         GL_ARB_post_depth_coverage
+[vo/gpu-next/libplacebo]         GL_ARB_program_interface_query
+[vo/gpu-next/libplacebo]         GL_ARB_provoking_vertex
+[vo/gpu-next/libplacebo]         GL_ARB_query_buffer_object
+[vo/gpu-next/libplacebo]         GL_ARB_robust_buffer_access_behavior
+[vo/gpu-next/libplacebo]         GL_ARB_robustness
+[vo/gpu-next/libplacebo]         GL_ARB_sample_locations
+[vo/gpu-next/libplacebo]         GL_ARB_sample_shading
+[vo/gpu-next/libplacebo]         GL_ARB_sampler_objects
+[vo/gpu-next/libplacebo]         GL_ARB_seamless_cube_map
+[vo/gpu-next/libplacebo]         GL_ARB_seamless_cubemap_per_texture
+[vo/gpu-next/libplacebo]         GL_ARB_separate_shader_objects
+[vo/gpu-next/libplacebo]         GL_ARB_shader_atomic_counter_ops
+[vo/gpu-next/libplacebo]         GL_ARB_shader_atomic_counters
+[vo/gpu-next/libplacebo]         GL_ARB_shader_ballot
+[vo/gpu-next/libplacebo]         GL_ARB_shader_bit_encoding
+[vo/gpu-next/libplacebo]         GL_ARB_shader_clock
+[vo/gpu-next/libplacebo]         GL_ARB_shader_draw_parameters
+[vo/gpu-next/libplacebo]         GL_ARB_shader_group_vote
+[vo/gpu-next/libplacebo]         GL_ARB_shader_image_load_store
+[vo/gpu-next/libplacebo]         GL_ARB_shader_image_size
+[vo/gpu-next/libplacebo]         GL_ARB_shader_objects
+[vo/gpu-next/libplacebo]         GL_ARB_shader_precision
+[vo/gpu-next/libplacebo]         GL_ARB_shader_storage_buffer_object
+[vo/gpu-next/libplacebo]         GL_ARB_shader_subroutine
+[vo/gpu-next/libplacebo]         GL_ARB_shader_texture_image_samples
+[vo/gpu-next/libplacebo]         GL_ARB_shader_texture_lod
+[vo/gpu-next/libplacebo]         GL_ARB_shading_language_100
+[vo/gpu-next/libplacebo]         GL_ARB_shader_viewport_layer_array
+[vo/gpu-next/libplacebo]         GL_ARB_shading_language_420pack
+[vo/gpu-next/libplacebo]         GL_ARB_shading_language_include
+[vo/gpu-next/libplacebo]         GL_ARB_shading_language_packing
+[vo/gpu-next/libplacebo]         GL_ARB_shadow
+[vo/gpu-next/libplacebo]         GL_ARB_sparse_buffer
+[vo/gpu-next/libplacebo]         GL_ARB_sparse_texture
+[vo/gpu-next/libplacebo]         GL_ARB_sparse_texture2
+[vo/gpu-next/libplacebo]         GL_ARB_sparse_texture_clamp
+[vo/gpu-next/libplacebo]         GL_ARB_spirv_extensions
+[vo/gpu-next/libplacebo]         GL_ARB_stencil_texturing
+[vo/gpu-next/libplacebo]         GL_ARB_sync
+[vo/gpu-next/libplacebo]         GL_ARB_tessellation_shader
+[vo/gpu-next/libplacebo]         GL_ARB_texture_barrier
+[vo/gpu-next/libplacebo]         GL_ARB_texture_border_clamp
+[vo/gpu-next/libplacebo]         GL_ARB_texture_buffer_object
+[vo/gpu-next/libplacebo]         GL_ARB_texture_buffer_object_rgb32
+[vo/gpu-next/libplacebo]         GL_ARB_texture_buffer_range
+[vo/gpu-next/libplacebo]         GL_ARB_texture_compression
+[vo/gpu-next/libplacebo]         GL_ARB_texture_compression_bptc
+[vo/gpu-next/libplacebo]         GL_ARB_texture_compression_rgtc
+[vo/gpu-next/libplacebo]         GL_ARB_texture_cube_map
+[vo/gpu-next/libplacebo]         GL_ARB_texture_cube_map_array
+[vo/gpu-next/libplacebo]         GL_ARB_texture_env_add
+[vo/gpu-next/libplacebo]         GL_ARB_texture_env_combine
+[vo/gpu-next/libplacebo]         GL_ARB_texture_env_crossbar
+[vo/gpu-next/libplacebo]         GL_ARB_texture_env_dot3
+[vo/gpu-next/libplacebo]         GL_ARB_texture_filter_anisotropic
+[vo/gpu-next/libplacebo]         GL_ARB_texture_filter_minmax
+[vo/gpu-next/libplacebo]         GL_ARB_texture_float
+[vo/gpu-next/libplacebo]         GL_ARB_texture_gather
+[vo/gpu-next/libplacebo]         GL_ARB_texture_mirror_clamp_to_edge
+[vo/gpu-next/libplacebo]         GL_ARB_texture_mirrored_repeat
+[vo/gpu-next/libplacebo]         GL_ARB_texture_multisample
+[vo/gpu-next/libplacebo]         GL_ARB_texture_non_power_of_two
+[vo/gpu-next/libplacebo]         GL_ARB_texture_query_levels
+[vo/gpu-next/libplacebo]         GL_ARB_texture_query_lod
+[vo/gpu-next/libplacebo]         GL_ARB_texture_rectangle
+[vo/gpu-next/libplacebo]         GL_ARB_texture_rg
+[vo/gpu-next/libplacebo]         GL_ARB_texture_rgb10_a2ui
+[vo/gpu-next/libplacebo]         GL_ARB_texture_stencil8
+[vo/gpu-next/libplacebo]         GL_ARB_texture_storage
+[vo/gpu-next/libplacebo]         GL_ARB_texture_storage_multisample
+[vo/gpu-next/libplacebo]         GL_ARB_texture_swizzle
+[vo/gpu-next/libplacebo]         GL_ARB_texture_view
+[vo/gpu-next/libplacebo]         GL_ARB_timer_query
+[vo/gpu-next/libplacebo]         GL_ARB_transform_feedback2
+[vo/gpu-next/libplacebo]         GL_ARB_transform_feedback3
+[vo/gpu-next/libplacebo]         GL_ARB_transform_feedback_instanced
+[vo/gpu-next/libplacebo]         GL_ARB_transform_feedback_overflow_query
+[vo/gpu-next/libplacebo]         GL_ARB_transpose_matrix
+[vo/gpu-next/libplacebo]         GL_ARB_uniform_buffer_object
+[vo/gpu-next/libplacebo]         GL_ARB_vertex_array_bgra
+[vo/gpu-next/libplacebo]         GL_ARB_vertex_array_object
+[vo/gpu-next/libplacebo]         GL_ARB_vertex_attrib_64bit
+[vo/gpu-next/libplacebo]         GL_ARB_vertex_attrib_binding
+[vo/gpu-next/libplacebo]         GL_ARB_vertex_buffer_object
+[vo/gpu-next/libplacebo]         GL_ARB_vertex_program
+[vo/gpu-next/libplacebo]         GL_ARB_vertex_shader
+[vo/gpu-next/libplacebo]         GL_ARB_vertex_type_10f_11f_11f_rev
+[vo/gpu-next/libplacebo]         GL_ARB_vertex_type_2_10_10_10_rev
+[vo/gpu-next/libplacebo]         GL_ARB_viewport_array
+[vo/gpu-next/libplacebo]         GL_ARB_window_pos
+[vo/gpu-next/libplacebo]         GL_ATI_draw_buffers
+[vo/gpu-next/libplacebo]         GL_ATI_texture_float
+[vo/gpu-next/libplacebo]         GL_ATI_texture_mirror_once
+[vo/gpu-next/libplacebo]         GL_S3_s3tc
+[vo/gpu-next/libplacebo]         GL_EXT_texture_env_add
+[vo/gpu-next/libplacebo]         GL_EXT_abgr
+[vo/gpu-next/libplacebo]         GL_EXT_bgra
+[vo/gpu-next/libplacebo]         GL_EXT_bindable_uniform
+[vo/gpu-next/libplacebo]         GL_EXT_blend_color
+[vo/gpu-next/libplacebo]         GL_EXT_blend_equation_separate
+[vo/gpu-next/libplacebo]         GL_EXT_blend_func_separate
+[vo/gpu-next/libplacebo]         GL_EXT_blend_minmax
+[vo/gpu-next/libplacebo]         GL_EXT_blend_subtract
+[vo/gpu-next/libplacebo]         GL_EXT_compiled_vertex_array
+[vo/gpu-next/libplacebo]         GL_EXT_Cg_shader
+[vo/gpu-next/libplacebo]         GL_EXT_depth_bounds_test
+[vo/gpu-next/libplacebo]         GL_EXT_direct_state_access
+[vo/gpu-next/libplacebo]         GL_EXT_draw_buffers2
+[vo/gpu-next/libplacebo]         GL_EXT_draw_instanced
+[vo/gpu-next/libplacebo]         GL_EXT_draw_range_elements
+[vo/gpu-next/libplacebo]         GL_EXT_EGL_image_storage
+[vo/gpu-next/libplacebo]         GL_EXT_fog_coord
+[vo/gpu-next/libplacebo]         GL_EXT_framebuffer_blit
+[vo/gpu-next/libplacebo]         GL_EXT_framebuffer_multisample
+[vo/gpu-next/libplacebo]         GL_EXTX_framebuffer_mixed_formats
+[vo/gpu-next/libplacebo]         GL_EXT_framebuffer_multisample_blit_scaled
+[vo/gpu-next/libplacebo]         GL_EXT_framebuffer_object
+[vo/gpu-next/libplacebo]         GL_EXT_framebuffer_sRGB
+[vo/gpu-next/libplacebo]         GL_EXT_geometry_shader4
+[vo/gpu-next/libplacebo]         GL_EXT_gpu_program_parameters
+[vo/gpu-next/libplacebo]         GL_EXT_gpu_shader4
+[vo/gpu-next/libplacebo]         GL_EXT_multi_draw_arrays
+[vo/gpu-next/libplacebo]         GL_EXT_multiview_texture_multisample
+[vo/gpu-next/libplacebo]         GL_EXT_multiview_timer_query
+[vo/gpu-next/libplacebo]         GL_EXT_packed_depth_stencil
+[vo/gpu-next/libplacebo]         GL_EXT_packed_float
+[vo/gpu-next/libplacebo]         GL_EXT_packed_pixels
+[vo/gpu-next/libplacebo]         GL_EXT_pixel_buffer_object
+[vo/gpu-next/libplacebo]         GL_EXT_point_parameters
+[vo/gpu-next/libplacebo]         GL_EXT_polygon_offset_clamp
+[vo/gpu-next/libplacebo]         GL_EXT_post_depth_coverage
+[vo/gpu-next/libplacebo]         GL_EXT_provoking_vertex
+[vo/gpu-next/libplacebo]         GL_EXT_raster_multisample
+[vo/gpu-next/libplacebo]         GL_EXT_rescale_normal
+[vo/gpu-next/libplacebo]         GL_EXT_secondary_color
+[vo/gpu-next/libplacebo]         GL_EXT_separate_shader_objects
+[vo/gpu-next/libplacebo]         GL_EXT_separate_specular_color
+[vo/gpu-next/libplacebo]         GL_EXT_shader_image_load_formatted
+[vo/gpu-next/libplacebo]         GL_EXT_shader_image_load_store
+[vo/gpu-next/libplacebo]         GL_EXT_shader_integer_mix
+[vo/gpu-next/libplacebo]         GL_EXT_shadow_funcs
+[vo/gpu-next/libplacebo]         GL_EXT_sparse_texture2
+[vo/gpu-next/libplacebo]         GL_EXT_stencil_two_side
+[vo/gpu-next/libplacebo]         GL_EXT_stencil_wrap
+[vo/gpu-next/libplacebo]         GL_EXT_texture3D
+[vo/gpu-next/libplacebo]         GL_EXT_texture_array
+[vo/gpu-next/libplacebo]         GL_EXT_texture_buffer_object
+[vo/gpu-next/libplacebo]         GL_EXT_texture_compression_dxt1
+[vo/gpu-next/libplacebo]         GL_EXT_texture_compression_latc
+[vo/gpu-next/libplacebo]         GL_EXT_texture_compression_rgtc
+[vo/gpu-next/libplacebo]         GL_EXT_texture_compression_s3tc
+[vo/gpu-next/libplacebo]         GL_EXT_texture_cube_map
+[vo/gpu-next/libplacebo]         GL_EXT_texture_edge_clamp
+[vo/gpu-next/libplacebo]         GL_EXT_texture_env_combine
+[vo/gpu-next/libplacebo]         GL_EXT_texture_env_dot3
+[vo/gpu-next/libplacebo]         GL_EXT_texture_filter_anisotropic
+[vo/gpu-next/libplacebo]         GL_EXT_texture_filter_minmax
+[vo/gpu-next/libplacebo]         GL_EXT_texture_integer
+[vo/gpu-next/libplacebo]         GL_EXT_texture_lod
+[vo/gpu-next/libplacebo]         GL_EXT_texture_lod_bias
+[vo/gpu-next/libplacebo]         GL_EXT_texture_mirror_clamp
+[vo/gpu-next/libplacebo]         GL_EXT_texture_object
+[vo/gpu-next/libplacebo]         GL_EXT_texture_shadow_lod
+[vo/gpu-next/libplacebo]         GL_EXT_texture_shared_exponent
+[vo/gpu-next/libplacebo]         GL_EXT_texture_sRGB
+[vo/gpu-next/libplacebo]         GL_EXT_texture_sRGB_R8
+[vo/gpu-next/libplacebo]         GL_EXT_texture_sRGB_decode
+[vo/gpu-next/libplacebo]         GL_EXT_texture_storage
+[vo/gpu-next/libplacebo]         GL_EXT_texture_swizzle
+[vo/gpu-next/libplacebo]         GL_EXT_timer_query
+[vo/gpu-next/libplacebo]         GL_EXT_transform_feedback2
+[vo/gpu-next/libplacebo]         GL_EXT_vertex_array
+[vo/gpu-next/libplacebo]         GL_EXT_vertex_array_bgra
+[vo/gpu-next/libplacebo]         GL_EXT_vertex_attrib_64bit
+[vo/gpu-next/libplacebo]         GL_EXT_window_rectangles
+[vo/gpu-next/libplacebo]         GL_EXT_import_sync_object
+[vo/gpu-next/libplacebo]         GL_NV_robustness_video_memory_purge
+[vo/gpu-next/libplacebo]         GL_IBM_rasterpos_clip
+[vo/gpu-next/libplacebo]         GL_IBM_texture_mirrored_repeat
+[vo/gpu-next/libplacebo]         GL_KHR_context_flush_control
+[vo/gpu-next/libplacebo]         GL_KHR_debug
+[vo/gpu-next/libplacebo]         GL_EXT_memory_object
+[vo/gpu-next/libplacebo]         GL_EXT_memory_object_fd
+[vo/gpu-next/libplacebo]         GL_NV_memory_object_sparse
+[vo/gpu-next/libplacebo]         GL_KHR_parallel_shader_compile
+[vo/gpu-next/libplacebo]         GL_KHR_no_error
+[vo/gpu-next/libplacebo]         GL_KHR_robust_buffer_access_behavior
+[vo/gpu-next/libplacebo]         GL_KHR_robustness
+[vo/gpu-next/libplacebo]         GL_EXT_semaphore
+[vo/gpu-next/libplacebo]         GL_EXT_semaphore_fd
+[vo/gpu-next/libplacebo]         GL_NV_timeline_semaphore
+[vo/gpu-next/libplacebo]         GL_KHR_shader_subgroup
+[vo/gpu-next/libplacebo]         GL_KTX_buffer_region
+[vo/gpu-next/libplacebo]         GL_NV_alpha_to_coverage_dither_control
+[vo/gpu-next/libplacebo]         GL_NV_bindless_multi_draw_indirect
+[vo/gpu-next/libplacebo]         GL_NV_bindless_multi_draw_indirect_count
+[vo/gpu-next/libplacebo]         GL_NV_bindless_texture
+[vo/gpu-next/libplacebo]         GL_NV_blend_equation_advanced
+[vo/gpu-next/libplacebo]         GL_NV_blend_equation_advanced_coherent
+[vo/gpu-next/libplacebo]         GL_NV_blend_minmax_factor
+[vo/gpu-next/libplacebo]         GL_NV_blend_square
+[vo/gpu-next/libplacebo]         GL_NV_command_list
+[vo/gpu-next/libplacebo]         GL_NV_compute_program5
+[vo/gpu-next/libplacebo]         GL_NV_conditional_render
+[vo/gpu-next/libplacebo]         GL_NV_conservative_raster
+[vo/gpu-next/libplacebo]         GL_NV_conservative_raster_dilate
+[vo/gpu-next/libplacebo]         GL_NV_copy_depth_to_color
+[vo/gpu-next/libplacebo]         GL_NV_copy_image
+[vo/gpu-next/libplacebo]         GL_NV_depth_buffer_float
+[vo/gpu-next/libplacebo]         GL_NV_depth_clamp
+[vo/gpu-next/libplacebo]         GL_NV_draw_texture
+[vo/gpu-next/libplacebo]         GL_NV_draw_vulkan_image
+[vo/gpu-next/libplacebo]         GL_NV_ES1_1_compatibility
+[vo/gpu-next/libplacebo]         GL_NV_ES3_1_compatibility
+[vo/gpu-next/libplacebo]         GL_NV_explicit_multisample
+[vo/gpu-next/libplacebo]         GL_NV_feature_query
+[vo/gpu-next/libplacebo]         GL_NV_fence
+[vo/gpu-next/libplacebo]         GL_NV_fill_rectangle
+[vo/gpu-next/libplacebo]         GL_NV_float_buffer
+[vo/gpu-next/libplacebo]         GL_NV_fog_distance
+[vo/gpu-next/libplacebo]         GL_NV_fragment_coverage_to_color
+[vo/gpu-next/libplacebo]         GL_NV_fragment_program
+[vo/gpu-next/libplacebo]         GL_NV_fragment_program_option
+[vo/gpu-next/libplacebo]         GL_NV_fragment_program2
+[vo/gpu-next/libplacebo]         GL_NV_fragment_shader_interlock
+[vo/gpu-next/libplacebo]         GL_NV_framebuffer_mixed_samples
+[vo/gpu-next/libplacebo]         GL_NV_framebuffer_multisample_coverage
+[vo/gpu-next/libplacebo]         GL_NV_geometry_shader4
+[vo/gpu-next/libplacebo]         GL_NV_geometry_shader_passthrough
+[vo/gpu-next/libplacebo]         GL_NV_gpu_program4
+[vo/gpu-next/libplacebo]         GL_NV_internalformat_sample_query
+[vo/gpu-next/libplacebo]         GL_NV_gpu_program4_1
+[vo/gpu-next/libplacebo]         GL_NV_gpu_program5
+[vo/gpu-next/libplacebo]         GL_NV_gpu_program5_mem_extended
+[vo/gpu-next/libplacebo]         GL_NV_gpu_program_fp64
+[vo/gpu-next/libplacebo]         GL_NV_gpu_program_multiview
+[vo/gpu-next/libplacebo]         GL_NV_gpu_shader5
+[vo/gpu-next/libplacebo]         GL_NV_half_float
+[vo/gpu-next/libplacebo]         GL_NV_light_max_exponent
+[vo/gpu-next/libplacebo]         GL_NV_memory_attachment
+[vo/gpu-next/libplacebo]         GL_NV_multisample_coverage
+[vo/gpu-next/libplacebo]         GL_NV_multisample_filter_hint
+[vo/gpu-next/libplacebo]         GL_NV_occlusion_query
+[vo/gpu-next/libplacebo]         GL_NV_packed_depth_stencil
+[vo/gpu-next/libplacebo]         GL_NV_parameter_buffer_object
+[vo/gpu-next/libplacebo]         GL_NV_parameter_buffer_object2
+[vo/gpu-next/libplacebo]         GL_NV_path_rendering
+[vo/gpu-next/libplacebo]         GL_NV_path_rendering_shared_edge
+[vo/gpu-next/libplacebo]         GL_NV_point_sprite
+[vo/gpu-next/libplacebo]         GL_NV_primitive_restart
+[vo/gpu-next/libplacebo]         GL_NV_query_resource
+[vo/gpu-next/libplacebo]         GL_NV_query_resource_tag
+[vo/gpu-next/libplacebo]         GL_NV_register_combiners
+[vo/gpu-next/libplacebo]         GL_NV_register_combiners2
+[vo/gpu-next/libplacebo]         GL_NV_sample_locations
+[vo/gpu-next/libplacebo]         GL_NV_sample_mask_override_coverage
+[vo/gpu-next/libplacebo]         GL_NV_shader_atomic_counters
+[vo/gpu-next/libplacebo]         GL_NV_shader_atomic_float
+[vo/gpu-next/libplacebo]         GL_NV_shader_atomic_fp16_vector
+[vo/gpu-next/libplacebo]         GL_NV_shader_atomic_int64
+[vo/gpu-next/libplacebo]         GL_NV_shader_buffer_load
+[vo/gpu-next/libplacebo]         GL_NV_shader_storage_buffer_object
+[vo/gpu-next/libplacebo]         GL_NV_shader_subgroup_partitioned
+[vo/gpu-next/libplacebo]         GL_NV_texgen_reflection
+[vo/gpu-next/libplacebo]         GL_NV_texture_barrier
+[vo/gpu-next/libplacebo]         GL_NV_texture_compression_vtc
+[vo/gpu-next/libplacebo]         GL_NV_texture_env_combine4
+[vo/gpu-next/libplacebo]         GL_NV_texture_multisample
+[vo/gpu-next/libplacebo]         GL_NV_texture_rectangle
+[vo/gpu-next/libplacebo]         GL_NV_texture_rectangle_compressed
+[vo/gpu-next/libplacebo]         GL_NV_texture_shader
+[vo/gpu-next/libplacebo]         GL_NV_texture_shader2
+[vo/gpu-next/libplacebo]         GL_NV_texture_shader3
+[vo/gpu-next/libplacebo]         GL_NV_transform_feedback
+[vo/gpu-next/libplacebo]         GL_NV_transform_feedback2
+[vo/gpu-next/libplacebo]         GL_NV_uniform_buffer_unified_memory
+[vo/gpu-next/libplacebo]         GL_NV_uniform_buffer_std430_layout
+[vo/gpu-next/libplacebo]         GL_NV_vertex_attrib_integer_64bit
+[vo/gpu-next/libplacebo]         GL_NV_vertex_buffer_unified_memory
+[vo/gpu-next/libplacebo]         GL_NV_vertex_program
+[vo/gpu-next/libplacebo]         GL_NV_vertex_program1_1
+[vo/gpu-next/libplacebo]         GL_NV_vertex_program2
+[vo/gpu-next/libplacebo]         GL_NV_vertex_program2_option
+[vo/gpu-next/libplacebo]         GL_NV_vertex_program3
+[vo/gpu-next/libplacebo]         GL_NV_viewport_array2
+[vo/gpu-next/libplacebo]         GL_NV_viewport_swizzle
+[vo/gpu-next/libplacebo]         GL_NVX_conditional_render
+[vo/gpu-next/libplacebo]         GL_NV_gpu_multicast
+[vo/gpu-next/libplacebo]         GL_NVX_progress_fence
+[vo/gpu-next/libplacebo]         GL_NVX_gpu_memory_info
+[vo/gpu-next/libplacebo]         GL_NVX_nvenc_interop
+[vo/gpu-next/libplacebo]         GL_NV_shader_thread_group
+[vo/gpu-next/libplacebo]         GL_NV_shader_thread_shuffle
+[vo/gpu-next/libplacebo]         GL_KHR_blend_equation_advanced
+[vo/gpu-next/libplacebo]         GL_KHR_blend_equation_advanced_coherent
+[vo/gpu-next/libplacebo]         GL_OES_EGL_image
+[vo/gpu-next/libplacebo]         GL_OVR_multiview
+[vo/gpu-next/libplacebo]         GL_OVR_multiview2
+[vo/gpu-next/libplacebo]         GL_SGIS_generate_mipmap
+[vo/gpu-next/libplacebo]         GL_SGIS_texture_lod
+[vo/gpu-next/libplacebo]         GL_SGIX_depth_texture
+[vo/gpu-next/libplacebo]         GL_SGIX_shadow
+[vo/gpu-next/libplacebo]         GL_SUN_slice_accum
+[vo/gpu-next/libplacebo]     EGL_EXTENSIONS:
+[vo/gpu-next/libplacebo]         EGL_ANDROID_native_fence_sync
+[vo/gpu-next/libplacebo]         EGL_EXT_buffer_age
+[vo/gpu-next/libplacebo]         EGL_EXT_client_sync
+[vo/gpu-next/libplacebo]         EGL_EXT_create_context_robustness
+[vo/gpu-next/libplacebo]         EGL_EXT_image_dma_buf_import
+[vo/gpu-next/libplacebo]         EGL_EXT_image_dma_buf_import_modifiers
+[vo/gpu-next/libplacebo]         EGL_MESA_image_dma_buf_export
+[vo/gpu-next/libplacebo]         EGL_EXT_output_base
+[vo/gpu-next/libplacebo]         EGL_EXT_output_drm
+[vo/gpu-next/libplacebo]         EGL_EXT_protected_content
+[vo/gpu-next/libplacebo]         EGL_EXT_stream_consumer_egloutput
+[vo/gpu-next/libplacebo]         EGL_EXT_stream_acquire_mode
+[vo/gpu-next/libplacebo]         EGL_EXT_sync_reuse
+[vo/gpu-next/libplacebo]         EGL_IMG_context_priority
+[vo/gpu-next/libplacebo]         EGL_KHR_config_attribs
+[vo/gpu-next/libplacebo]         EGL_KHR_create_context_no_error
+[vo/gpu-next/libplacebo]         EGL_KHR_context_flush_control
+[vo/gpu-next/libplacebo]         EGL_KHR_create_context
+[vo/gpu-next/libplacebo]         EGL_KHR_fence_sync
+[vo/gpu-next/libplacebo]         EGL_KHR_get_all_proc_addresses
+[vo/gpu-next/libplacebo]         EGL_KHR_partial_update
+[vo/gpu-next/libplacebo]         EGL_KHR_swap_buffers_with_damage
+[vo/gpu-next/libplacebo]         EGL_KHR_no_config_context
+[vo/gpu-next/libplacebo]         EGL_KHR_gl_colorspace
+[vo/gpu-next/libplacebo]         EGL_KHR_gl_renderbuffer_image
+[vo/gpu-next/libplacebo]         EGL_KHR_gl_texture_2D_image
+[vo/gpu-next/libplacebo]         EGL_KHR_gl_texture_3D_image
+[vo/gpu-next/libplacebo]         EGL_KHR_gl_texture_cubemap_image
+[vo/gpu-next/libplacebo]         EGL_KHR_image
+[vo/gpu-next/libplacebo]         EGL_KHR_image_base
+[vo/gpu-next/libplacebo]         EGL_KHR_reusable_sync
+[vo/gpu-next/libplacebo]         EGL_KHR_stream
+[vo/gpu-next/libplacebo]         EGL_KHR_stream_attrib
+[vo/gpu-next/libplacebo]         EGL_KHR_stream_consumer_gltexture
+[vo/gpu-next/libplacebo]         EGL_KHR_stream_cross_process_fd
+[vo/gpu-next/libplacebo]         EGL_KHR_stream_fifo
+[vo/gpu-next/libplacebo]         EGL_KHR_stream_producer_eglsurface
+[vo/gpu-next/libplacebo]         EGL_KHR_surfaceless_context
+[vo/gpu-next/libplacebo]         EGL_KHR_wait_sync
+[vo/gpu-next/libplacebo]         EGL_NV_nvrm_fence_sync
+[vo/gpu-next/libplacebo]         EGL_NV_quadruple_buffer
+[vo/gpu-next/libplacebo]         EGL_NV_stream_consumer_eglimage
+[vo/gpu-next/libplacebo]         EGL_NV_stream_cross_display
+[vo/gpu-next/libplacebo]         EGL_NV_stream_cross_object
+[vo/gpu-next/libplacebo]         EGL_NV_stream_cross_process
+[vo/gpu-next/libplacebo]         EGL_NV_stream_cross_system
+[vo/gpu-next/libplacebo]         EGL_NV_stream_dma
+[vo/gpu-next/libplacebo]         EGL_NV_stream_flush
+[vo/gpu-next/libplacebo]         EGL_NV_stream_metadata
+[vo/gpu-next/libplacebo]         EGL_NV_stream_remote
+[vo/gpu-next/libplacebo]         EGL_NV_stream_reset
+[vo/gpu-next/libplacebo]         EGL_NV_stream_socket
+[vo/gpu-next/libplacebo]         EGL_NV_stream_socket_inet
+[vo/gpu-next/libplacebo]         EGL_NV_stream_socket_unix
+[vo/gpu-next/libplacebo]         EGL_NV_stream_sync
+[vo/gpu-next/libplacebo]         EGL_NV_stream_fifo_next
+[vo/gpu-next/libplacebo]         EGL_NV_stream_fifo_synchronous
+[vo/gpu-next/libplacebo]         EGL_NV_stream_consumer_gltexture_yuv
+[vo/gpu-next/libplacebo]         EGL_NV_stream_attrib
+[vo/gpu-next/libplacebo]         EGL_NV_stream_origin
+[vo/gpu-next/libplacebo]         EGL_NV_system_time
+[vo/gpu-next/libplacebo]         EGL_NV_output_drm_flip_event
+[vo/gpu-next/libplacebo]         EGL_NV_triple_buffer
+[vo/gpu-next/libplacebo]         EGL_NV_robustness_video_memory_purge
+[vo/gpu-next/libplacebo]         EGL_WL_bind_wayland_display
+[vo/gpu-next/libplacebo]         EGL_WL_wayland_eglstream
+[vo/gpu-next/libplacebo]     GL_SHADING_LANGUAGE_VERSION: 4.40 NVIDIA via Cg compiler
+[vo/gpu-next/libplacebo] EGL formats supported:
+[vo/gpu-next/libplacebo]     0x34324241(AB24)
+[vo/gpu-next/libplacebo]     0x34324258(XB24)
+[vo/gpu-next/libplacebo]     0x20203852(R8  )
+[vo/gpu-next/libplacebo]     0x38384752(RG88)
+[vo/gpu-next/libplacebo]     0x20363152(R16 )
+[vo/gpu-next/libplacebo]     0x32334752(RG32)
+[vo/gpu-next/libplacebo]     0x59565955(UYVY)
+[vo/gpu-next/libplacebo]     0x32315241(AR12)
+[vo/gpu-next/libplacebo]     0x32314241(AB12)
+[vo/gpu-next/libplacebo]     0x32314152(RA12)
+[vo/gpu-next/libplacebo]     0x32314142(BA12)
+[vo/gpu-next/libplacebo]     0x35315258(XR15)
+[vo/gpu-next/libplacebo]     0x35314258(XB15)
+[vo/gpu-next/libplacebo]     0x35315852(RX15)
+[vo/gpu-next/libplacebo]     0x35315842(BX15)
+[vo/gpu-next/libplacebo]     0x35315241(AR15)
+[vo/gpu-next/libplacebo]     0x35314241(AB15)
+[vo/gpu-next/libplacebo]     0x35314152(RA15)
+[vo/gpu-next/libplacebo]     0x35314142(BA15)
+[vo/gpu-next/libplacebo]     0x48344241(AB4H)
+[vo/gpu-next/libplacebo]     0x48344258(XB4H)
+[vo/gpu-next/libplacebo]     0x34325241(AR24)
+[vo/gpu-next/libplacebo]     0x34325258(XR24)
+[vo/gpu-next/libplacebo]     0x38424752(RGB8)
+[vo/gpu-next/libplacebo]     0x36314752(RG16)
+[vo/gpu-next/libplacebo]     0x36314742(BG16)
+[vo/gpu-next/libplacebo]     0x34324752(RG24)
+[vo/gpu-next/libplacebo]     0x34324742(BG24)
+[vo/gpu-next/libplacebo]     0x30335241(AR30)
+[vo/gpu-next/libplacebo]     0x34325852(RX24)
+[vo/gpu-next/libplacebo]     0x34325842(BX24)
+[vo/gpu-next/libplacebo]     0x34324152(RA24)
+[vo/gpu-next/libplacebo]     0x34324142(BA24)
+[vo/gpu-next/libplacebo]     0x30335258(XR30)
+[vo/gpu-next/libplacebo]     0x30334258(XB30)
+[vo/gpu-next/libplacebo]     0x30335852(RX30)
+[vo/gpu-next/libplacebo]     0x30335842(BX30)
+[vo/gpu-next/libplacebo]     0x30334152(RA30)
+[vo/gpu-next/libplacebo]     0x30334142(BA30)
+[vo/gpu-next/libplacebo]     0x31303152(R101)
+[vo/gpu-next/libplacebo]     0x30303152(R100)
+[vo/gpu-next/libplacebo]     0x30334241(AB30)
+[vo/gpu-next/libplacebo]     0x31303142(B101)
+[vo/gpu-next/libplacebo]     0x30303142(B100)
+[vo/gpu-next/libplacebo]     0x32315559(YU12)
+[vo/gpu-next/libplacebo]     0x3231564e(NV12)
+[vo/gpu-next/libplacebo]     0x3132564e(NV21)
+[vo/gpu-next/libplacebo]     0x3631564e(NV16)
+[vo/gpu-next/libplacebo]     0x3432564e(NV24)
+[vo/gpu-next/libplacebo]     0x30313050(P010)
+[vo/gpu-next/libplacebo]     0x30313250(P210)
+[vo/gpu-next/libplacebo]     0x32313050(P012)
+[vo/gpu-next/libplacebo]     0x31304448(HD01)
+[vo/gpu-next/libplacebo]     0x30444855(UHD0)
+[vo/gpu-next/libplacebo] GPU information:
+[vo/gpu-next/libplacebo]     GLSL version: 440
+[vo/gpu-next/libplacebo]       max_shmem_size:            49152
+[vo/gpu-next/libplacebo]       max_group_threads:         1536
+[vo/gpu-next/libplacebo]       max_group_size[0]:         1536
+[vo/gpu-next/libplacebo]       max_group_size[1]:         1024
+[vo/gpu-next/libplacebo]       max_group_size[2]:         64
+[vo/gpu-next/libplacebo]       subgroup_size:             0
+[vo/gpu-next/libplacebo]       min_gather_offset:         -32
+[vo/gpu-next/libplacebo]       max_gather_offset:         31
+[vo/gpu-next/libplacebo]     Limits:
+[vo/gpu-next/libplacebo]       thread_safe:               0
+[vo/gpu-next/libplacebo]       callbacks:                 1
+[vo/gpu-next/libplacebo]       max_buf_size:              18446744073709551615
+[vo/gpu-next/libplacebo]       max_ubo_size:              65536
+[vo/gpu-next/libplacebo]       max_ssbo_size:             2147483647
+[vo/gpu-next/libplacebo]       max_vbo_size:              18446744073709551615
+[vo/gpu-next/libplacebo]       max_mapped_size:           18446744073709551615
+[vo/gpu-next/libplacebo]       max_buffer_texels:         0
+[vo/gpu-next/libplacebo]       align_host_ptr:            0
+[vo/gpu-next/libplacebo]       host_cached:               1
+[vo/gpu-next/libplacebo]       max_tex_1d_dim:            16384
+[vo/gpu-next/libplacebo]       max_tex_2d_dim:            16384
+[vo/gpu-next/libplacebo]       max_tex_3d_dim:            2048
+[vo/gpu-next/libplacebo]       blittable_1d_3d:           0
+[vo/gpu-next/libplacebo]       buf_transfer:              1
+[vo/gpu-next/libplacebo]       align_tex_xfer_pitch:      4
+[vo/gpu-next/libplacebo]       align_tex_xfer_offset:     32
+[vo/gpu-next/libplacebo]       max_variable_comps:        4096
+[vo/gpu-next/libplacebo]       max_constants:             0
+[vo/gpu-next/libplacebo]       max_pushc_size:            0
+[vo/gpu-next/libplacebo]       align_vertex_stride:       1
+[vo/gpu-next/libplacebo]       max_dispatch[0]:           2147483647
+[vo/gpu-next/libplacebo]       max_dispatch[1]:           65535
+[vo/gpu-next/libplacebo]       max_dispatch[2]:           65535
+[vo/gpu-next/libplacebo]       fragment_queues:           1
+[vo/gpu-next/libplacebo]       compute_queues:            1
+[vo/gpu-next/libplacebo]     External API interop:
+[vo/gpu-next/libplacebo]       UUID: 00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00
+[vo/gpu-next/libplacebo]       PCI: 0000:00:00:0
+[vo/gpu-next/libplacebo]       buf export caps: 0x0
+[vo/gpu-next/libplacebo]       buf import caps: 0x0
+[vo/gpu-next/libplacebo]       tex export caps: 0x8
+[vo/gpu-next/libplacebo]       tex import caps: 0x8
+[vo/gpu-next/libplacebo]       sync export caps: 0x0
+[vo/gpu-next/libplacebo]       sync import caps: 0x0
+[vo/gpu-next/libplacebo] GPU texture formats:
+[vo/gpu-next/libplacebo]     NAME                 TYPE   SIZE COMP CAPS         EMU DEPTH         HOST_BITS     GLSL_TYPE  GLSL_FMT   FOURCC
+[vo/gpu-next/libplacebo]     r8                   UNORM  1    R    SsLRbBV--HWG n   {8  0  0  0 } {8  0  0  0 } float      r8         R8    
+[vo/gpu-next/libplacebo]     rg8                  UNORM  2    RG   SsLRbBV--HWG n   {8  8  0  0 } {8  8  0  0 } vec2       rg8        GR88  
+[vo/gpu-next/libplacebo]     rgba8                UNORM  4    RGBA SsLRbBV--HWG n   {8  8  8  8 } {8  8  8  8 } vec4       rgba8      AB24  
+[vo/gpu-next/libplacebo]     bgra8                UNORM  4    BGRA SsLRbBV--HWG n   {8  8  8  8 } {8  8  8  8 } vec4       rgba8      AR24  
+[vo/gpu-next/libplacebo]     r16                  UNORM  2    R    SsLRbBV--HWG n   {16 0  0  0 } {16 0  0  0 } float      r16        R16   
+[vo/gpu-next/libplacebo]     r16hf                FLOAT  2    R    SsLRbB---HWG n   {16 0  0  0 } {16 0  0  0 } float      r16f             
+[vo/gpu-next/libplacebo]     rg16                 UNORM  4    RG   SsLRbBV--HWG n   {16 16 0  0 } {16 16 0  0 } vec2       rg16       GR32  
+[vo/gpu-next/libplacebo]     rg16hf               FLOAT  4    RG   SsLRbB---HWG n   {16 16 0  0 } {16 16 0  0 } vec2       rg16f            
+[vo/gpu-next/libplacebo]     rgba16               UNORM  8    RGBA SsLRbBV--HWG n   {16 16 16 16} {16 16 16 16} vec4       rgba16     AB48  
+[vo/gpu-next/libplacebo]     rgba16hf             FLOAT  8    RGBA SsLRbB---HWG n   {16 16 16 16} {16 16 16 16} vec4       rgba16f    AB4H  
+[vo/gpu-next/libplacebo]     r32f                 FLOAT  4    R    SsLRbBV--HWG n   {32 0  0  0 } {32 0  0  0 } float      r32f             
+[vo/gpu-next/libplacebo]     rg32f                FLOAT  8    RG   SsLRbBV--HWG n   {32 32 0  0 } {32 32 0  0 } vec2       rg32f            
+[vo/gpu-next/libplacebo]     rgba32f              FLOAT  16   RGBA SsLRbBV--HWG n   {32 32 32 32} {32 32 32 32} vec4       rgba32f          
+[vo/gpu-next/libplacebo]     r8u                  UINT   1    R    Ss-R-BV--HWG n   {8  0  0  0 } {8  0  0  0 } uint       r8ui             
+[vo/gpu-next/libplacebo]     rg8u                 UINT   2    RG   Ss-R-BV--HWG n   {8  8  0  0 } {8  8  0  0 } uvec2      rg8ui            
+[vo/gpu-next/libplacebo]     rgba8u               UINT   4    RGBA Ss-R-BV--HWG n   {8  8  8  8 } {8  8  8  8 } uvec4      rgba8ui          
+[vo/gpu-next/libplacebo]     r16u                 UINT   2    R    Ss-R-BV--HWG n   {16 0  0  0 } {16 0  0  0 } uint       r16ui            
+[vo/gpu-next/libplacebo]     rg16u                UINT   4    RG   Ss-R-BV--HWG n   {16 16 0  0 } {16 16 0  0 } uvec2      rg16ui           
+[vo/gpu-next/libplacebo]     rgba16u              UINT   8    RGBA Ss-R-BV--HWG n   {16 16 16 16} {16 16 16 16} uvec4      rgba16ui         
+[vo/gpu-next/libplacebo]     r16f                 FLOAT  4    R    SsLRbB---HWG y   {16 0  0  0 } {32 0  0  0 } float      r16f             
+[vo/gpu-next/libplacebo]     rg16f                FLOAT  8    RG   SsLRbB---HWG y   {16 16 0  0 } {32 32 0  0 } vec2       rg16f            
+[vo/gpu-next/libplacebo]     rgba16f              FLOAT  16   RGBA SsLRbB---HWG y   {16 16 16 16} {32 32 32 32} vec4       rgba16f          
+[vo/gpu-next/libplacebo]     rgb8                 UNORM  3    RGB  S-LRbBV--H-G y   {8  8  8  0 } {8  8  8  0 } vec3                  BG24  
+[vo/gpu-next/libplacebo]     rgb16                UNORM  6    RGB  S-LRbBV--H-G y   {16 16 16 0 } {16 16 16 0 } vec3                        
+[vo/gpu-next/libplacebo]     rgb16hf              FLOAT  6    RGB  S-LRbB---H-G y   {16 16 16 0 } {16 16 16 0 } vec3                        
+[vo/gpu-next/libplacebo]     rgb16f               FLOAT  12   RGB  S-LRbB---H-G y   {16 16 16 0 } {32 32 32 0 } vec3                        
+[vo/gpu-next/libplacebo]     rgb32f               FLOAT  12   RGB  S-LRbBV--H-G y   {32 32 32 0 } {32 32 32 0 } vec3                        
+[vo/gpu-next/libplacebo]     rgb8u                UINT   3    RGB  S-----V--H-G y   {8  8  8  0 } {8  8  8  0 } uvec3                       
+[vo/gpu-next/libplacebo]     rgb16u               UINT   6    RGB  S-----V--H-G y   {16 16 16 0 } {16 16 16 0 } uvec3                       
+[global] cache path: '' -> '-'
+[global] cache path: '' -> '-'
+[vo/gpu-next] Assuming 59.876192 FPS for display sync.
+[vd] Container reported FPS: 23.976024
+[vd] Codec list:
+[vd]     hevc - HEVC (High Efficiency Video Coding)
+[vd]     hevc_v4l2m2m (hevc) - V4L2 mem2mem HEVC decoder wrapper
+[vd]     hevc_cuvid (hevc) - Nvidia CUVID HEVC decoder
+[vd] Opening decoder hevc
+[vd] No hardware decoding requested.
+[vd] Using software decoding.
+[vd] Detected 12 logical cores.
+[vd] Requesting 13 threads for decoding.
+[vd] Selected decoder: hevc - HEVC (High Efficiency Video Coding)
+[vf] User filter list:
+[vf]   (empty)
+[ad] Codec list:
+[ad]     aac - AAC (Advanced Audio Coding)
+[ad]     aac_fixed (aac) - AAC (Advanced Audio Coding)
+[ad] Opening decoder aac
+[ad] Requesting 1 threads for decoding.
+[ad] Selected decoder: aac - AAC (Advanced Audio Coding)
+[af] User filter list:
+[af]   (empty)
+[global] user path: '/opt/Emby-Beta/resources/bin/Assets/Fonts' -> '/opt/Emby-Beta/resources/bin/Assets/Fonts'
+[sub/ass] ASS library version: 0x1701000 (runtime 0x1701000)
+[sub/ass] libass API version: 0x1701000
+[sub/ass] libass source: tarball: 0.17.1
+[sub/ass] Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 10.2.0 (COMPLEX)
+[sub/ass] Setting up fonts...
+[sub/ass] Loading font file '/opt/Emby-Beta/resources/bin/Assets/Fonts/GoNotoEmby-Bold.ttf'
+[sub/ass] Loading font file '/opt/Emby-Beta/resources/bin/Assets/Fonts/GoNotoEmby-Regular.ttf'
+[sub/ass] Using font provider fontconfig
+[sub/ass] Done.
+[cplayer] Starting playback...
+[mkv] queuing seek to 0.000000
+[mkv] execute seek (to 0.000000 flags 32)
+[cplayer] hr-seek, skipping to 0.000000
+[mkv] seek done
+[mkv] stream 1: resize index to 128
+[mkv] stream 4: resize index to 128
+[af] [in] 48000Hz stereo 2ch floatp
+[af] [userspeed] 48000Hz stereo 2ch floatp
+[af] [userspeed] (disabled)
+[af] [convert] 48000Hz stereo 2ch floatp
+[vd] DR parameter change to 1440x1088 yuv420p10 align=64
+[vd] Allocating new (host-cached) DR image...
+[vd] ...failed..
+[vd] DR failed - disabling.
+[mkv] stream 0: resize index to 128
+[vd] Using software decoding.
+[vd] Decoder format: 1440x1080 yuv420p10 bt.709/bt.709/bt.1886/limited/auto CL=mpeg2/4/h264 crop=1440x1080+0+0
+[vd] Using container aspect ratio.
+[vf] [in] 1440x1080 yuv420p10 bt.709/bt.709/bt.1886/limited/display CL=mpeg2/4/h264 crop=1440x1080+0+0
+[vf] [userdeint] 1440x1080 yuv420p10 bt.709/bt.709/bt.1886/limited/display CL=mpeg2/4/h264 crop=1440x1080+0+0
+[vf] [userdeint] (disabled)
+[vf] [autorotate] 1440x1080 yuv420p10 bt.709/bt.709/bt.1886/limited/display CL=mpeg2/4/h264 crop=1440x1080+0+0
+[vf] [autorotate] (disabled)
+[vf] [convert] 1440x1080 yuv420p10 bt.709/bt.709/bt.1886/limited/display CL=mpeg2/4/h264 crop=1440x1080+0+0
+[vf] [convert] (disabled)
+[vf] [out] 1440x1080 yuv420p10 bt.709/bt.709/bt.1886/limited/display CL=mpeg2/4/h264 crop=1440x1080+0+0
+[ao] Trying audio driver 'pulse'
+[ao/pulse] requested format: 48000 Hz, stereo channels, floatp
+[ao/pulse] Library version: 17.0.0
+[ao/pulse] Proto: 35
+[ao/pulse] Server proto: 4294967295
+[ao/pulse] Channel layouts:
+[ao/pulse]  - #fl
+[ao/pulse]  - #fr
+[ao/pulse]  - #fc
+[ao/pulse]  - #lfe
+[ao/pulse]  - #bl
+[ao/pulse]  - #br
+[ao/pulse]  - #flc
+[ao/pulse]  - #frc
+[ao/pulse]  - #bc
+[ao/pulse]  - #sl
+[ao/pulse]  - #sr
+[ao/pulse]  - #tc
+[ao/pulse]  - #tfl
+[ao/pulse]  - #tfc
+[ao/pulse]  - #tfr
+[ao/pulse]  - #tbl
+[ao/pulse]  - #tbc
+[ao/pulse]  - #tbr
+[ao/pulse] result: stereo
+[ao/pulse] device buffer: 4800 samples.
+[ao/pulse] using soft-buffer of 9600 samples.
+[cplayer] AO: [pulse] 48000Hz stereo 2ch float
+[cplayer] AO: Description: PulseAudio audio output
+[autoconvert] inserting resampler
+[swresample] format change, reinitializing resampler
+[swresample] 48000Hz stereo floatp -> 48000Hz stereo float
+[af] [out] 48000Hz stereo 2ch float
+[cplayer] VO: [gpu-next] 1440x1080 yuv420p10
+[cplayer] VO: Description: Video output based on libplacebo
+[vo/gpu-next] reconfig to 1440x1080 yuv420p10 bt.709/bt.709/bt.1886/limited/display CL=mpeg2/4/h264 crop=1440x1080+0+0
+[vo/gpu-next] max content size: 1920x1080
+[vo/gpu-next] monitor size: 1920x1080
+[vo/gpu-next] Window size: 1920x1080 (Borders: l=0 t=0 r=0 b=0)
+[vo/gpu-next] Video source: 1440x1080 (1:1)
+[vo/gpu-next] Video display: (0, 0) 1440x1080 -> (240, 0) 1440x1080
+[vo/gpu-next] Video scale: 1.000000/1.000000
+[vo/gpu-next] OSD borders: l=240 t=0 r=240 b=0
+[vo/gpu-next] Video borders: l=240 t=0 r=240 b=0
+[sub/ass] fontselect: (Impress BT Pace, 400, 0) -> ImpressBT-Pace-Regular, 0, ImpressBT-Pace-Regular
+[vo/gpu-next/libplacebo] (Re)creating 1440x1080x0 texture with format r16: ../src/utils/upload.c:245
+[vo/gpu-next/libplacebo] (Re)creating 720x540x0 texture with format r16: ../src/utils/upload.c:245
+[vo/gpu-next/libplacebo] (Re)creating 720x540x0 texture with format r16: ../src/utils/upload.c:245
+[vo/gpu-next/libplacebo] LUT invalidated, regenerating..
+[vo/gpu-next/libplacebo] Spent 35.268 ms generating shader LUT
+[vo/gpu-next/libplacebo] Dithering to 8 bit depth
+[vo/gpu-next/libplacebo] vertex shader source:
+[vo/gpu-next/libplacebo] [  1] #version 440
+[vo/gpu-next/libplacebo] [  2] #extension GL_ARB_uniform_buffer_object : enable
+[vo/gpu-next/libplacebo] [  3] #extension GL_ARB_texture_gather : enable
+[vo/gpu-next/libplacebo] [  4] uniform  sampler2D _8002;
+[vo/gpu-next/libplacebo] [  5] uniform  sampler2D _4002;
+[vo/gpu-next/libplacebo] [  6] uniform  sampler2D _c002;
+[vo/gpu-next/libplacebo] [  7] uniform  sampler2D _7;
+[vo/gpu-next/libplacebo] [  8] layout(std140) uniform _d {
+[vo/gpu-next/libplacebo] [  9]     layout(offset=0) mat3 _4;
+[vo/gpu-next/libplacebo] [ 10]     layout(offset=48) vec3 _5;
+[vo/gpu-next/libplacebo] [ 11] };
+[vo/gpu-next/libplacebo] [ 12] layout(location=0) in vec2 _e;
+[vo/gpu-next/libplacebo] [ 13] layout(location=0) out vec2 _8003;
+[vo/gpu-next/libplacebo] [ 14] layout(location=1) in vec2 _f;
+[vo/gpu-next/libplacebo] [ 15] layout(location=1) out vec2 _4003;
+[vo/gpu-next/libplacebo] [ 16] layout(location=2) in vec2 _10;
+[vo/gpu-next/libplacebo] [ 17] layout(location=2) out vec2 _c003;
+[vo/gpu-next/libplacebo] [ 18] layout(location=3) in vec2 _11;
+[vo/gpu-next/libplacebo] [ 19] void main() {
+[vo/gpu-next/libplacebo] [ 20] _8003 = _e;
+[vo/gpu-next/libplacebo] [ 21] _4003 = _f;
+[vo/gpu-next/libplacebo] [ 22] _c003 = _10;
+[vo/gpu-next/libplacebo] [ 23] vec2 va_pos = _11; 
+[vo/gpu-next/libplacebo] [ 24] gl_Position = vec4(va_pos, 0.0, 1.0); 
+[vo/gpu-next/libplacebo] [ 25] }
+[vo/gpu-next/libplacebo] fragment shader source:
+[vo/gpu-next/libplacebo] [  1] #version 440
+[vo/gpu-next/libplacebo] [  2] #extension GL_ARB_uniform_buffer_object : enable
+[vo/gpu-next/libplacebo] [  3] #extension GL_ARB_texture_gather : enable
+[vo/gpu-next/libplacebo] [  4] uniform  sampler2D _8002;
+[vo/gpu-next/libplacebo] [  5] uniform  sampler2D _4002;
+[vo/gpu-next/libplacebo] [  6] uniform  sampler2D _c002;
+[vo/gpu-next/libplacebo] [  7] uniform  sampler2D _7;
+[vo/gpu-next/libplacebo] [  8] layout(std140) uniform _d {
+[vo/gpu-next/libplacebo] [  9]     layout(offset=0) mat3 _4;
+[vo/gpu-next/libplacebo] [ 10]     layout(offset=48) vec3 _5;
+[vo/gpu-next/libplacebo] [ 11] };
+[vo/gpu-next/libplacebo] [ 12] layout(location=0) in vec2 _8003;
+[vo/gpu-next/libplacebo] [ 13] layout(location=1) in vec2 _4003;
+[vo/gpu-next/libplacebo] [ 14] layout(location=2) in vec2 _c003;
+[vo/gpu-next/libplacebo] [ 15] layout(location=0) out vec4 out_color;
+[vo/gpu-next/libplacebo] [ 16] 
+[vo/gpu-next/libplacebo] [ 17] const float _2 = float(0.50000762939453125); 
+[vo/gpu-next/libplacebo] [ 18] const float _3 = float(0.06250095367431641); 
+[vo/gpu-next/libplacebo] [ 19] const float _8004 = float(64); 
+[vo/gpu-next/libplacebo] [ 20] vec4 _8001() {
+[vo/gpu-next/libplacebo] [ 21] // pl_shader_sample_direct                            
+[vo/gpu-next/libplacebo] [ 22] vec4 color = vec4(_8004) * textureLod(_8002, _8003, 0.0);   
+[vo/gpu-next/libplacebo] [ 23] return color;
+[vo/gpu-next/libplacebo] [ 24] }
+[vo/gpu-next/libplacebo] [ 25] 
+[vo/gpu-next/libplacebo] [ 26] const float _4004 = float(64); 
+[vo/gpu-next/libplacebo] [ 27] vec4 _4001() {
+[vo/gpu-next/libplacebo] [ 28] // pl_shader_sample_direct                            
+[vo/gpu-next/libplacebo] [ 29] vec4 color = vec4(_4004) * textureLod(_4002, _4003, 0.0);   
+[vo/gpu-next/libplacebo] [ 30] return color;
+[vo/gpu-next/libplacebo] [ 31] }
+[vo/gpu-next/libplacebo] [ 32] 
+[vo/gpu-next/libplacebo] [ 33] const float _c004 = float(64); 
+[vo/gpu-next/libplacebo] [ 34] vec4 _c001() {
+[vo/gpu-next/libplacebo] [ 35] // pl_shader_sample_direct                            
+[vo/gpu-next/libplacebo] [ 36] vec4 color = vec4(_c004) * textureLod(_c002, _c003, 0.0);   
+[vo/gpu-next/libplacebo] [ 37] return color;
+[vo/gpu-next/libplacebo] [ 38] }
+[vo/gpu-next/libplacebo] [ 39] 
+[vo/gpu-next/libplacebo] [ 40] #define _6(pos) (texelFetch(_7, ivec2(pos), 0).x)
+[vo/gpu-next/libplacebo] [ 41] const float _8 = float(64); 
+[vo/gpu-next/libplacebo] [ 42] const float _9 = float(64); 
+[vo/gpu-next/libplacebo] [ 43] const float _a = float(1); 
+[vo/gpu-next/libplacebo] [ 44] vec4 _1() {
+[vo/gpu-next/libplacebo] [ 45] vec4 color = vec4(_3, vec2(_2), 1.0);   
+[vo/gpu-next/libplacebo] [ 46] // pass_read_image                        
+[vo/gpu-next/libplacebo] [ 47] {                                         
+[vo/gpu-next/libplacebo] [ 48] vec4 tmp;                                 
+[vo/gpu-next/libplacebo] [ 49] tmp = _8001(); 
+[vo/gpu-next/libplacebo] [ 50] color[0] = tmp[0];
+[vo/gpu-next/libplacebo] [ 51] tmp = _4001(); 
+[vo/gpu-next/libplacebo] [ 52] color[1] = tmp[0];
+[vo/gpu-next/libplacebo] [ 53] tmp = _c001(); 
+[vo/gpu-next/libplacebo] [ 54] color[2] = tmp[0];
+[vo/gpu-next/libplacebo] [ 55] }
+[vo/gpu-next/libplacebo] [ 56] // pl_shader_decode_color 
+[vo/gpu-next/libplacebo] [ 57] { 
+[vo/gpu-next/libplacebo] [ 58] color.rgb = _4 * color.rgb + _5; 
+[vo/gpu-next/libplacebo] [ 59] }
+[vo/gpu-next/libplacebo] [ 60] // pl_shader_encode_color 
+[vo/gpu-next/libplacebo] [ 61] { 
+[vo/gpu-next/libplacebo] [ 62] }
+[vo/gpu-next/libplacebo] [ 63] // pl_shader_dither 
+[vo/gpu-next/libplacebo] [ 64] {                    
+[vo/gpu-next/libplacebo] [ 65] float bias;          
+[vo/gpu-next/libplacebo] [ 66] vec2 pos = fract(gl_FragCoord.xy * 1.0/_8); 
+[vo/gpu-next/libplacebo] [ 67] bias = _6(ivec2(pos * _9));
+[vo/gpu-next/libplacebo] [ 68] const float scale = 255.0; 
+[vo/gpu-next/libplacebo] [ 69] color = scale * color + vec4(bias);   
+[vo/gpu-next/libplacebo] [ 70] color = floor(color) * (1.0 / scale); 
+[vo/gpu-next/libplacebo] [ 71] } 
+[vo/gpu-next/libplacebo] [ 72] color *= vec4(1.0 / _a); 
+[vo/gpu-next/libplacebo] [ 73] vec4 _b = color;                 
+[vo/gpu-next/libplacebo] [ 74] color = vec4(0.0, 0.0, 0.0, 1.0); 
+[vo/gpu-next/libplacebo] [ 75] color[0] = _b[0]; 
+[vo/gpu-next/libplacebo] [ 76] color[1] = _b[1]; 
+[vo/gpu-next/libplacebo] [ 77] color[2] = _b[2]; 
+[vo/gpu-next/libplacebo] [ 78] return color;
+[vo/gpu-next/libplacebo] [ 79] }
+[vo/gpu-next/libplacebo] [ 80] 
+[vo/gpu-next/libplacebo] [ 81] void main() {
+[vo/gpu-next/libplacebo] [ 82] out_color = _1();
+[vo/gpu-next/libplacebo] [ 83] }
+[vo/gpu-next/libplacebo] shader compile log (status=1): 
+[vo/gpu-next/libplacebo] shader compile log (status=1): 
+[vo/gpu-next/libplacebo] shader link log (status=1): 
+[vo/gpu-next/libplacebo] Spent 0.321 ms compiling shader
+[cplayer] first video frame after restart shown
+[vo/gpu-next/libplacebo] (Re)creating 1440x1080x0 texture with format rgba16hf: src/renderer.c:3491
+[cplayer] Track switched:
+[cplayer]  ● Video  --vid=1  --vlang=ja  (hevc [Main 10] 1440x1080 23.976 fps) [default]
+[cplayer]  ● Audio  --aid=1  --alang=ja  'Japanese' (aac [LC] 2ch 48000 Hz) [default]
+[cplayer]  ○ Audio  --aid=2  --alang=en  'English' (aac 2ch 48000 Hz)
+[cplayer]  ○ Audio  --aid=3  --alang=es  'Spanish' (aac 2ch 48000 Hz)
+[cplayer]  ● Subs   --sid=1  --slang=en  'English' (ass) [default]
+[cplayer]  ○ Subs   --sid=2  --slang=en  'Signs and Songs' (ass) [forced]
+[cplayer]  ○ Subs   --sid=3  --slang=fr  'French' (ass)
+[cplayer]  ○ Subs   --sid=4  --slang=ar  'Arabic' (ass)
+[cplayer]  ○ Subs   --sid=5  --slang=de  'German' (ass)
+[cplayer]  ○ Subs   --sid=6  --slang=it  'Italian' (ass)
+[cplayer]  ○ Subs   --sid=7  --slang=es  'Spanish' (ass)
+[cplayer]  ○ Subs   --sid=8  --slang=es  'Spanish Signs and Songs' (ass) [forced]
+[cplayer] Set property: aid=1 -> 1
+[vo/gpu-next/libplacebo] vertex shader source:
+[vo/gpu-next/libplacebo] [  1] #version 440
+[vo/gpu-next/libplacebo] [  2] #extension GL_ARB_uniform_buffer_object : enable
+[vo/gpu-next/libplacebo] [  3] #extension GL_ARB_texture_gather : enable
+[vo/gpu-next/libplacebo] [  4] uniform  sampler2D _8002;
+[vo/gpu-next/libplacebo] [  5] uniform  sampler2D _4002;
+[vo/gpu-next/libplacebo] [  6] uniform  sampler2D _c002;
+[vo/gpu-next/libplacebo] [  7] layout(std140) uniform _7 {
+[vo/gpu-next/libplacebo] [  8]     layout(offset=0) mat3 _4;
+[vo/gpu-next/libplacebo] [  9]     layout(offset=48) vec3 _5;
+[vo/gpu-next/libplacebo] [ 10] };
+[vo/gpu-next/libplacebo] [ 11] layout(location=0) in vec2 _8;
+[vo/gpu-next/libplacebo] [ 12] layout(location=0) out vec2 _8003;
+[vo/gpu-next/libplacebo] [ 13] layout(location=1) in vec2 _9;
+[vo/gpu-next/libplacebo] [ 14] layout(location=1) out vec2 _4003;
+[vo/gpu-next/libplacebo] [ 15] layout(location=2) in vec2 _a;
+[vo/gpu-next/libplacebo] [ 16] layout(location=2) out vec2 _c003;
+[vo/gpu-next/libplacebo] [ 17] layout(location=3) in vec2 _b;
+[vo/gpu-next/libplacebo] [ 18] void main() {
+[vo/gpu-next/libplacebo] [ 19] _8003 = _8;
+[vo/gpu-next/libplacebo] [ 20] _4003 = _9;
+[vo/gpu-next/libplacebo] [ 21] _c003 = _a;
+[vo/gpu-next/libplacebo] [ 22] vec2 va_pos = _b; 
+[vo/gpu-next/libplacebo] [ 23] gl_Position = vec4(va_pos, 0.0, 1.0); 
+[vo/gpu-next/libplacebo] [ 24] }
+[vo/gpu-next/libplacebo] fragment shader source:
+[vo/gpu-next/libplacebo] [  1] #version 440
+[vo/gpu-next/libplacebo] [  2] #extension GL_ARB_uniform_buffer_object : enable
+[vo/gpu-next/libplacebo] [  3] #extension GL_ARB_texture_gather : enable
+[vo/gpu-next/libplacebo] [  4] uniform  sampler2D _8002;
+[vo/gpu-next/libplacebo] [  5] uniform  sampler2D _4002;
+[vo/gpu-next/libplacebo] [  6] uniform  sampler2D _c002;
+[vo/gpu-next/libplacebo] [  7] layout(std140) uniform _7 {
+[vo/gpu-next/libplacebo] [  8]     layout(offset=0) mat3 _4;
+[vo/gpu-next/libplacebo] [  9]     layout(offset=48) vec3 _5;
+[vo/gpu-next/libplacebo] [ 10] };
+[vo/gpu-next/libplacebo] [ 11] layout(location=0) in vec2 _8003;
+[vo/gpu-next/libplacebo] [ 12] layout(location=1) in vec2 _4003;
+[vo/gpu-next/libplacebo] [ 13] layout(location=2) in vec2 _c003;
+[vo/gpu-next/libplacebo] [ 14] layout(location=0) out vec4 out_color;
+[vo/gpu-next/libplacebo] [ 15] 
+[vo/gpu-next/libplacebo] [ 16] const float _2 = float(0.50000762939453125); 
+[vo/gpu-next/libplacebo] [ 17] const float _3 = float(0.06250095367431641); 
+[vo/gpu-next/libplacebo] [ 18] const float _8004 = float(64); 
+[vo/gpu-next/libplacebo] [ 19] vec4 _8001() {
+[vo/gpu-next/libplacebo] [ 20] // pl_shader_sample_direct                            
+[vo/gpu-next/libplacebo] [ 21] vec4 color = vec4(_8004) * textureLod(_8002, _8003, 0.0);   
+[vo/gpu-next/libplacebo] [ 22] return color;
+[vo/gpu-next/libplacebo] [ 23] }
+[vo/gpu-next/libplacebo] [ 24] 
+[vo/gpu-next/libplacebo] [ 25] const float _4004 = float(64); 
+[vo/gpu-next/libplacebo] [ 26] vec4 _4001() {
+[vo/gpu-next/libplacebo] [ 27] // pl_shader_sample_direct                            
+[vo/gpu-next/libplacebo] [ 28] vec4 color = vec4(_4004) * textureLod(_4002, _4003, 0.0);   
+[vo/gpu-next/libplacebo] [ 29] return color;
+[vo/gpu-next/libplacebo] [ 30] }
+[vo/gpu-next/libplacebo] [ 31] 
+[vo/gpu-next/libplacebo] [ 32] const float _c004 = float(64); 
+[vo/gpu-next/libplacebo] [ 33] vec4 _c001() {
+[vo/gpu-next/libplacebo] [ 34] // pl_shader_sample_direct                            
+[vo/gpu-next/libplacebo] [ 35] vec4 color = vec4(_c004) * textureLod(_c002, _c003, 0.0);   
+[vo/gpu-next/libplacebo] [ 36] return color;
+[vo/gpu-next/libplacebo] [ 37] }
+[vo/gpu-next/libplacebo] [ 38] 
+[vo/gpu-next/libplacebo] [ 39] vec4 _1() {
+[vo/gpu-next/libplacebo] [ 40] vec4 color = vec4(_3, vec2(_2), 1.0);   
+[vo/gpu-next/libplacebo] [ 41] // pass_read_image                        
+[vo/gpu-next/libplacebo] [ 42] {                                         
+[vo/gpu-next/libplacebo] [ 43] vec4 tmp;                                 
+[vo/gpu-next/libplacebo] [ 44] tmp = _8001(); 
+[vo/gpu-next/libplacebo] [ 45] color[0] = tmp[0];
+[vo/gpu-next/libplacebo] [ 46] tmp = _4001(); 
+[vo/gpu-next/libplacebo] [ 47] color[1] = tmp[0];
+[vo/gpu-next/libplacebo] [ 48] tmp = _c001(); 
+[vo/gpu-next/libplacebo] [ 49] color[2] = tmp[0];
+[vo/gpu-next/libplacebo] [ 50] }
+[vo/gpu-next/libplacebo] [ 51] // pl_shader_decode_color 
+[vo/gpu-next/libplacebo] [ 52] { 
+[vo/gpu-next/libplacebo] [ 53] color.rgb = _4 * color.rgb + _5; 
+[vo/gpu-next/libplacebo] [ 54] }
+[vo/gpu-next/libplacebo] [ 55] return color;
+[vo/gpu-next/libplacebo] [ 56] }
+[vo/gpu-next/libplacebo] [ 57] 
+[vo/gpu-next/libplacebo] [ 58] void main() {
+[vo/gpu-next/libplacebo] [ 59] out_color = _1();
+[vo/gpu-next/libplacebo] [ 60] }
+[cplayer] audio ready
+[cplayer] starting video playback
+[cplayer] delaying audio start 0.000000 vs. 0.000000, diff=0.000000
+[cplayer] playback restart complete @ 0.000000, audio=ready, video=playing
+[vo/gpu-next/libplacebo] shader compile log (status=1): 
+[vo/gpu-next/libplacebo] shader compile log (status=1): 
+[vo/gpu-next/libplacebo] shader link log (status=1): 
+[vo/gpu-next/libplacebo] Spent 0.847 ms compiling shader
+[vo/gpu-next/libplacebo] vertex shader source:
+[vo/gpu-next/libplacebo] [  1] #version 440
+[vo/gpu-next/libplacebo] [  2] #extension GL_ARB_texture_gather : enable
+[vo/gpu-next/libplacebo] [  3] uniform  sampler2D _2;
+[vo/gpu-next/libplacebo] [  4] uniform  sampler2D _6;
+[vo/gpu-next/libplacebo] [  5] uniform float _4;
+[vo/gpu-next/libplacebo] [  6] layout(location=0) in vec2 _d;
+[vo/gpu-next/libplacebo] [  7] layout(location=0) out vec2 _3;
+[vo/gpu-next/libplacebo] [  8] layout(location=1) in vec2 _e;
+[vo/gpu-next/libplacebo] [  9] void main() {
+[vo/gpu-next/libplacebo] [ 10] _3 = _d;
+[vo/gpu-next/libplacebo] [ 11] vec2 va_pos = _e; 
+[vo/gpu-next/libplacebo] [ 12] gl_Position = vec4(va_pos, 0.0, 1.0); 
+[vo/gpu-next/libplacebo] [ 13] }
+[vo/gpu-next/libplacebo] fragment shader source:
+[vo/gpu-next/libplacebo] [  1] #version 440
+[vo/gpu-next/libplacebo] [  2] #extension GL_ARB_texture_gather : enable
+[vo/gpu-next/libplacebo] [  3] uniform  sampler2D _2;
+[vo/gpu-next/libplacebo] [  4] uniform  sampler2D _6;
+[vo/gpu-next/libplacebo] [  5] uniform float _4;
+[vo/gpu-next/libplacebo] [  6] layout(location=0) in vec2 _3;
+[vo/gpu-next/libplacebo] [  7] layout(location=0) out vec4 out_color;
+[vo/gpu-next/libplacebo] [  8] 
+[vo/gpu-next/libplacebo] [  9] #define _5(pos) (texelFetch(_6, ivec2(pos), 0).x)
+[vo/gpu-next/libplacebo] [ 10] const float _7 = float(64); 
+[vo/gpu-next/libplacebo] [ 11] const float _8 = float(64); 
+[vo/gpu-next/libplacebo] [ 12] const float _9 = float(1); 
+[vo/gpu-next/libplacebo] [ 13] vec4 _1() {
+[vo/gpu-next/libplacebo] [ 14] vec4 color;                   
+[vo/gpu-next/libplacebo] [ 15] // pl_render_image_mix        
+[vo/gpu-next/libplacebo] [ 16] {                             
+[vo/gpu-next/libplacebo] [ 17] vec4 mix_color = vec4(0.0);   
+[vo/gpu-next/libplacebo] [ 18] color = textureLod(_2, _3, 0.0); 
+[vo/gpu-next/libplacebo] [ 19] mix_color += vec4(_4) * color; 
+[vo/gpu-next/libplacebo] [ 20] color = mix_color; 
+[vo/gpu-next/libplacebo] [ 21] }                  
+[vo/gpu-next/libplacebo] [ 22] // pl_shader_encode_color 
+[vo/gpu-next/libplacebo] [ 23] { 
+[vo/gpu-next/libplacebo] [ 24] }
+[vo/gpu-next/libplacebo] [ 25] // pl_shader_dither 
+[vo/gpu-next/libplacebo] [ 26] {                    
+[vo/gpu-next/libplacebo] [ 27] float bias;          
+[vo/gpu-next/libplacebo] [ 28] vec2 pos = fract(gl_FragCoord.xy * 1.0/_7); 
+[vo/gpu-next/libplacebo] [ 29] bias = _5(ivec2(pos * _8));
+[vo/gpu-next/libplacebo] [ 30] const float scale = 255.0; 
+[vo/gpu-next/libplacebo] [ 31] color = scale * color + vec4(bias);   
+[vo/gpu-next/libplacebo] [ 32] color = floor(color) * (1.0 / scale); 
+[vo/gpu-next/libplacebo] [ 33] } 
+[vo/gpu-next/libplacebo] [ 34] color *= vec4(1.0 / _9); 
+[vo/gpu-next/libplacebo] [ 35] vec4 _a = color;                 
+[vo/gpu-next/libplacebo] [ 36] color = vec4(0.0, 0.0, 0.0, 1.0); 
+[vo/gpu-next/libplacebo] [ 37] color[0] = _a[0]; 
+[vo/gpu-next/libplacebo] [ 38] color[1] = _a[1]; 
+[vo/gpu-next/libplacebo] [ 39] color[2] = _a[2]; 
+[vo/gpu-next/libplacebo] [ 40] return color;
+[vo/gpu-next/libplacebo] [ 41] }
+[vo/gpu-next/libplacebo] [ 42] 
+[vo/gpu-next/libplacebo] [ 43] void main() {
+[vo/gpu-next/libplacebo] [ 44] out_color = _1();
+[vo/gpu-next/libplacebo] [ 45] }
+[cplayer] starting audio playback
+[cplayer] Track switched:
+[cplayer]  ● Video  --vid=1  --vlang=ja  (hevc [Main 10] 1440x1080 23.976 fps) [default]
+[cplayer]  ● Audio  --aid=1  --alang=ja  'Japanese' (aac [LC] 2ch 48000 Hz) [default]
+[cplayer]  ○ Audio  --aid=2  --alang=en  'English' (aac 2ch 48000 Hz)
+[cplayer]  ○ Audio  --aid=3  --alang=es  'Spanish' (aac 2ch 48000 Hz)
+[cplayer]  ● Subs   --sid=1  --slang=en  'English' (ass) [default]
+[cplayer]  ○ Subs   --sid=2  --slang=en  'Signs and Songs' (ass) [forced]
+[cplayer]  ○ Subs   --sid=3  --slang=fr  'French' (ass)
+[cplayer]  ○ Subs   --sid=4  --slang=ar  'Arabic' (ass)
+[cplayer]  ○ Subs   --sid=5  --slang=de  'German' (ass)
+[cplayer]  ○ Subs   --sid=6  --slang=it  'Italian' (ass)
+[cplayer]  ○ Subs   --sid=7  --slang=es  'Spanish' (ass)
+[cplayer]  ○ Subs   --sid=8  --slang=es  'Spanish Signs and Songs' (ass) [forced]
+[cplayer] Set property: sid=1 -> 1
+[ao/pulse] starting AO
+[vo/gpu-next/libplacebo] shader compile log (status=1): 
+[vo/gpu-next/libplacebo] shader compile log (status=1): 
+[cplayer] Set property: start="0" -> 1
+[cplayer] Set property: pause=false -> 1
+[vo/gpu-next/libplacebo] shader link log (status=1): 
+[vo/gpu-next/libplacebo] Spent 0.680 ms compiling shader
+[vo/gpu-next/x11] Screensaver inhibition disabled in this build (no-op).
+[vo/gpu-next/libplacebo] (Re)creating 1440x1080x0 texture with format r16: ../src/utils/upload.c:245
+[vo/gpu-next/libplacebo] (Re)creating 720x540x0 texture with format r16: ../src/utils/upload.c:245
+[vo/gpu-next/libplacebo] (Re)creating 720x540x0 texture with format r16: ../src/utils/upload.c:245
+[vo/gpu-next/libplacebo] (Re)creating 1440x1080x0 texture with format r16: ../src/utils/upload.c:245
+[vo/gpu-next/libplacebo] (Re)creating 720x540x0 texture with format r16: ../src/utils/upload.c:245
+[vo/gpu-next/libplacebo] (Re)creating 720x540x0 texture with format r16: ../src/utils/upload.c:245
+[vo/gpu-next/libplacebo] Detected fps ratio 0.0040 below threshold 0.0100, disabling interpolation
+[vo/gpu-next/libplacebo] Estimated source FPS: 23.923, display FPS: 23.952
+[mkv] stream 1: resize index to 256
+[mkv] stream 1: resize index to 512
+[sub/ass] fontselect: (FOT-Greco Std B Strp, 700, 0) -> GrecoStd-BStrp, 0, GrecoStd-BStrp
+[vo/gpu-next/libplacebo] (Re)creating 976x243x0 texture with format r8: unknown
+[vo/gpu-next/libplacebo] vertex shader source:
+[vo/gpu-next/libplacebo] [  1] #version 440
+[vo/gpu-next/libplacebo] [  2] #extension GL_ARB_texture_gather : enable
+[vo/gpu-next/libplacebo] [  3] uniform  sampler2D _2;
+[vo/gpu-next/libplacebo] [  4] layout(location=0) in vec2 _8;
+[vo/gpu-next/libplacebo] [  5] layout(location=1) in vec2 _9;
+[vo/gpu-next/libplacebo] [  6] layout(location=1) out vec2 _5;
+[vo/gpu-next/libplacebo] [  7] layout(location=2) in vec4 _a;
+[vo/gpu-next/libplacebo] [  8] layout(location=2) out vec4 _6;
+[vo/gpu-next/libplacebo] [  9] void main() {
+[vo/gpu-next/libplacebo] [ 10] vec2 va_pos = _8; 
+[vo/gpu-next/libplacebo] [ 11] gl_Position = vec4(va_pos, 0.0, 1.0); 
+[vo/gpu-next/libplacebo] [ 12] _5 = _9;
+[vo/gpu-next/libplacebo] [ 13] _6 = _a;
+[vo/gpu-next/libplacebo] [ 14] }
+[vo/gpu-next/libplacebo] fragment shader source:
+[vo/gpu-next/libplacebo] [  1] #version 440
+[vo/gpu-next/libplacebo] [  2] #extension GL_ARB_texture_gather : enable
+[vo/gpu-next/libplacebo] [  3] uniform  sampler2D _2;
+[vo/gpu-next/libplacebo] [  4] layout(location=1) in vec2 _5;
+[vo/gpu-next/libplacebo] [  5] layout(location=2) in vec4 _6;
+[vo/gpu-next/libplacebo] [  6] layout(location=0) out vec4 out_color;
+[vo/gpu-next/libplacebo] [  7] #define pos _4
+[vo/gpu-next/libplacebo] [  8] #define coord _5
+[vo/gpu-next/libplacebo] [  9] #define osd_color _6
+[vo/gpu-next/libplacebo] [ 10] 
+[vo/gpu-next/libplacebo] [ 11] vec4 _1() {
+[vo/gpu-next/libplacebo] [ 12] // overlay 
+[vo/gpu-next/libplacebo] [ 13] vec4 color = osd_color; 
+[vo/gpu-next/libplacebo] [ 14] // pl_shader_decode_color 
+[vo/gpu-next/libplacebo] [ 15] { 
+[vo/gpu-next/libplacebo] [ 16] }
+[vo/gpu-next/libplacebo] [ 17] // pl_shader_encode_color 
+[vo/gpu-next/libplacebo] [ 18] { 
+[vo/gpu-next/libplacebo] [ 19] }
+[vo/gpu-next/libplacebo] [ 20] color.a *= textureLod(_2, coord, 0.0).r; 
+[vo/gpu-next/libplacebo] [ 21] vec4 _3 = color;                 
+[vo/gpu-next/libplacebo] [ 22] color = vec4(0.0, 0.0, 0.0, 1.0); 
+[vo/gpu-next/libplacebo] [ 23] color[0] = _3[0]; 
+[vo/gpu-next/libplacebo] [ 24] color[1] = _3[1]; 
+[vo/gpu-next/libplacebo] [ 25] color[2] = _3[2]; 
+[vo/gpu-next/libplacebo] [ 26] color.a = _3.a; 
+[vo/gpu-next/libplacebo] [ 27] return color;
+[vo/gpu-next/libplacebo] [ 28] }
+[vo/gpu-next/libplacebo] [ 29] 
+[vo/gpu-next/libplacebo] [ 30] void main() {
+[vo/gpu-next/libplacebo] [ 31] out_color = _1();
+[vo/gpu-next/libplacebo] [ 32] }
+[vo/gpu-next/libplacebo] shader compile log (status=1): 
+[vo/gpu-next/libplacebo] shader compile log (status=1): 
+[vo/gpu-next/libplacebo] shader link log (status=1): 
+[vo/gpu-next/libplacebo] Spent 42.730 ms compiling shader
+[vo/gpu-next/libplacebo] (Re)creating 986x243x0 texture with format r8: unknown
+[vo/gpu-next/libplacebo] (Re)creating 986x252x0 texture with format r8: unknown
+[cplayer] Set property: wid=-1 -> 1
+[cplayer] Set property: idle=false -> 1

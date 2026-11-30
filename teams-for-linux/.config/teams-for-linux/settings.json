@@ -1,0 +1,34 @@
+{
+	"app": {
+		"profiles": {
+			"list": [
+				{
+					"id": "bb5a046b-a7b9-4bcd-8afb-79ab70067683",
+					"name": "Myles Taylor",
+					"partition": "persist:teams-profile-bb5a046b-a7b9-4bcd-8afb-79ab70067683",
+					"avatarColor": "hsl(41, 65%, 45%)",
+					"avatarInitials": "ME",
+					"disableNotifications": false,
+					"muted": false,
+					"pinned": true
+				},
+				{
+					"id": "6245ea38-681b-41a5-bb90-f5e3c6c49623",
+					"name": "Work",
+					"partition": "persist:teams-profile-6245ea38-681b-41a5-bb90-f5e3c6c49623",
+					"avatarColor": "#972020",
+					"avatarInitials": "DMC",
+					"disableNotifications": false,
+					"muted": false,
+					"pinned": false
+				}
+			],
+			"activeId": "6245ea38-681b-41a5-bb90-f5e3c6c49623"
+		}
+	},
+	"warnings": {
+		"acknowledged": [
+			"a55b6f48b8b051fc"
+		]
+	}
+}

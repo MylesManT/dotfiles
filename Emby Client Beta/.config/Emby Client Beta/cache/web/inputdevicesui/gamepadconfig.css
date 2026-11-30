@@ -1,0 +1,82 @@
+﻿.base-state.reveal.testmode-base .keymap-textlabel {
+    transition: opacity 500ms linear;
+}
+
+.base-state .textlabel-exitmessage.exit-visible {
+    opacity: 1 !important;
+}
+
+.base-state marker path {
+    fill: var(--theme-accent-text-color) !important;
+}
+
+.base-state .keymap-label-line {
+    stroke: var(--theme-accent-text-color);
+}
+
+
+.base-state .keymap-textlabel {
+    font-family: inherit;
+    font-weight: 600;
+    font-variation-settings: "opsz" 28;
+    user-select: none;
+}
+
+.base-state.testmode .dirpoint.pressed {
+    filter: drop-shadow(0px 0px 0.3px var(--theme-accent-text-color)) !important;
+    transform: scale(3);
+    transform-origin: center;
+    transform-box: content-box;
+    stroke: var(--theme-accent-text-color) !important;
+    fill: #d3d3d3 !important;
+}
+
+.base-state.testmode .rcbuttonicon.pressed {
+    filter: drop-shadow(0px 0px 4px var(--theme-accent-text-color)) drop-shadow(0px 0px 4px var(--theme-accent-text-color))   !important;
+     filter: drop-shadow(0px 0px 4px var(--theme-accent-text-color))  drop-shadow(0px 0px 3px var(--theme-accent-text-color)) drop-shadow(0px 0px 2px var(--theme-accent-text-color)) drop-shadow(0px 0px 1px var(--theme-accent-text-color))   !important;
+    /* fill: white !important; */
+    /* scale: 1.0; */
+    /* transform-box: content-box; */
+    /* transform-origin: -340% -420%; */
+}
+
+.base-state.testmode #CommandChannels:has(.rcbuttonicon.pressed) #CommandChannelsHole,
+.base-state.testmode #CommandVolume:has(.rcbuttonicon.pressed) #CommandVolumeHole,
+.base-state.testmode #CommandDpad:has(.rcbuttonicon.pressed),
+.base-state.testmode #CommandDpad:has(.button.pressed) {
+    filter: drop-shadow(0px 0px 1px var(--theme-accent-text-color)) !important;
+    stroke: var(--theme-accent-text-color) !important;
+    stroke-width: 20px;
+}
+
+.base-state.testmode .button.pressed {
+    filter: drop-shadow(0px 0px 2px var(--theme-accent-text-color)) drop-shadow(0px 0px 6px var(--theme-accent-text-color));
+}
+
+.base-state.testmode .trigger.pressed {
+    /* box-shadow: inset aqua 3px 4px 5px 11px; */
+    filter: drop-shadow(0px 0px 6px var(--theme-accent-text-color));
+}
+
+.base-state.testmode .shoulder.pressed {
+    filter: drop-shadow(0px 0px 6px var(--theme-accent-text-color)) !important;
+}
+
+.base-state.testmode #path5086.pressed,
+.base-state.testmode #path5088.pressed {
+    filter: drop-shadow(0px 0px 6px var(--theme-accent-text-color));
+    fill: var(--theme-accent-text-color) !important;
+    opacity: 0.5;
+}
+
+.base-state.reveal.testmode .keymap-textlabel.pressed,
+.base-state.reveal.testmode .keymap-label-line.pressed,
+.base-state.reveal.testmode .keymap-line-group.pressed {
+    opacity: 1;
+}
+
+.base-state.reveal.testmode #DPad:has(.dirpoint.pressed),
+.base-state.reveal.testmode #ThumbStickLeft:has(.dirpoint.pressed),
+.base-state.reveal.testmode #ThumbStickRight:has(.dirpoint.pressed) {
+    filter: drop-shadow(0px 0px 6px var(--theme-accent-text-color)) !important;
+}

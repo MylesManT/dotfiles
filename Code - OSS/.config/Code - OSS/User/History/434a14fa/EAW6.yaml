@@ -1,0 +1,340 @@
+services:
+  seerr:
+    image: ghcr.io/seerr-team/seerr:latest
+    container_name: seerr
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+    volumes:
+      - ${CONFIG_DIR}/seerr-data:/app/config
+      - ${ROOT_DATA}/data/media:/data/media
+    ports:
+      - 5055:5055
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    restart: unless-stopped
+
+  #kometa:
+  #  image: kometateam/kometa:latest
+  #  container_name: kometa
+  #  environment:
+  #    - PUID=${PUID}
+  #    - PGID=${PGID}
+  #    - TZ=${TZ}
+  #  volumes:
+  #    - ${CONFIG_DIR}/kometa/config:/config
+  #    - ${ROOT_DATA}/data/media:/data/media
+  #  restart: unless-stopped
+
+  prowlarr:
+    image: ghcr.io/hotio/prowlarr:latest
+    container_name: prowlarr
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+    volumes:
+      - ${CONFIG_DIR}/prowlarr:/config
+    ports:
+      - 9696:9696
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    restart: unless-stopped
+
+  radarr:
+    image: ghcr.io/hotio/radarr:release
+    container_name: radarr
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+    volumes:
+      - ${CONFIG_DIR}/radarr:/config
+      - ${ROOT_DATA}/data:/data
+    ports:
+      - 7878:7878
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    restart: unless-stopped
+
+  sonarr:
+    image: ghcr.io/hotio/sonarr:nightly
+    container_name: sonarr
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+    ports:
+      - 8989:8989
+    volumes:
+      - ${CONFIG_DIR}/sonarr:/config
+      - ${ROOT_DATA}/data:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    restart: unless-stopped
+
+  qbittorrent:
+    image: qbittorrentofficial/qbittorrent-nox:latest
+    container_name: qbittorrent
+    network_mode: "service:gluetun"
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+      - WEBUI_PORT=8080
+      - QBT_LEGAL_NOTICE=confirm
+    volumes:
+      - ${CONFIG_DIR}/qbittorrent:/config
+      - ${ROOT_DATA}/data/torrents:/data/torrents
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    #ports:
+    # - 6881:6881/tcp
+    #- 6881:6881/udp
+    depends_on:
+      gluetun:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:8080"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+  flaresolverr:
+    image: ghcr.io/flaresolverr/flaresolverr:latest
+    container_name: flaresolverr
+    ports:
+      - 8191:8191
+    volumes:
+      - ${CONFIG_DIR}/flaresolverr:/config
+    environment:
+      - LOG_LEVEL=info
+      - CAPTCHA_SOLVER=none
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+    restart: unless-stopped
+
+  gluetun:
+    image: qmcgaw/gluetun:latest
+    container_name: gluetun
+    volumes:
+      - ${CONFIG_DIR}/gluetunvpn:/config
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    environment:
+      - VPN_SERVICE_PROVIDER=protonvpn
+      - VPN_TYPE=openvpn
+      - OPENVPN_USER=8sedvdgarl2eZd7C+pmp
+      - OPENVPN_PASSWORD=X8QQ67SdwjN8vCg8ZAoXQrwFoMiVxRwy
+      - SERVER_COUNTRIES=United States
+      - LOG_LEVEL=info
+      - VPN_PORT_FORWARDING=on
+      - VPN_PORT_FORWARDING_PROVIDER=protonvpn
+      - VPN_PORT_FORWARDING_ONLY=on
+    ports:
+      - 52558:52558/udp
+      - 52558:52558/tcp
+      - 8080:8080/tcp
+    restart: unless-stopped
+
+  bazarr:
+    container_name: bazarr
+    image: ghcr.io/hotio/bazarr:latest
+    ports:
+      - "6767:6767"
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - UMASK=002
+      - TZ=${TZ}
+      - WEBUI_PORTS=6767/tcp
+    volumes:
+      - ${CONFIG_DIR}/bazarr:/config
+      - ${ROOT_DATA}/data:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    restart: unless-stopped
+
+  notifiarr:
+    image: golift/notifiarr:latest
+    container_name: notifiarr
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+    volumes:
+      - ${CONFIG_DIR}/notifiarr:/config
+    ports:
+      - 5454:5454
+    hostname: notifiarr
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    restart: unless-stopped
+  emby:
+    image: emby/embyserver:latest
+    container_name: emby
+    network_mode: host
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+    volumes:
+      - ${CONFIG_DIR}/emby:/config
+      - ${ROOT_DATA}/data/media/tv:/mnt/tv
+      - ${ROOT_DATA}/data/media/movies:/mnt/movies
+      - ${ROOT_DATA}/data/media/onepace:/mnt/onepace
+      - 
+    #ports:
+    #  - 8096:8096
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    deploy:
+     resources:
+       reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+  
+  
+  
+    restart: unless-stopped
+
+  #watchstate:
+  #  image: ghcr.io/arabcoders/watchstate:latest
+  #  # To change the user/group id associated with the tool change the following line.
+  #  container_name: watchstate
+  #  environment:
+  #    - PUID=${PUID}
+  #    - PGID=${PGID}
+  #    - TZ=${TZ}
+  #  logging:
+  #    driver: json-file
+  #    options:
+  #      max-size: "${MAXLOGSIZE}"
+  #      max-file: "${MAXLOGCOUNT}"
+  #  ports:
+  #    - 9091:8080 # The port which the watchstate will listen on.
+  #  volumes:
+  #    - ${CONFIG_DIR}/watchstate:/config # The location where the watchstate will store its configuration and database.
+  #    - ${ROOT_DATA}/data:/data # The location where the watchstate will store its media information.
+  #  restart: unless-stopped
+  
+  embycreditsocr:
+    image: yock1/embycreditocr:latest
+    container_name: embycreditsocr
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    ports:
+      - 8884:8884 # The port which the embycreditsocr will listen on.
+    volumes:
+      - ${CONFIG_DIR}/embycreditsocr:/config # The location where the embycreditsocr will store its configuration and database.
+      - ${ROOT_DATA}/data:/data # The location where the embycreditsocr will store its media information.
+    restart: unless-stopped
+
+  onepacerr:
+    image: ghcr.io/eltharynd/onepacerr:latest
+    container_name: onepacerr
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+      # First Run Settings (change to true after your first scan completes)
+      - PIPELINE_SKIP_VERIFY_PRESENT_FILES=true
+      - PIPELINE_SKIP_ORGANIZE_PRESENT_FILES=false
+      - PIPELINE_SKIP_DOWNLOADS=false
+      - PIPELINE_FORCE_REDOWNLOAD=false
+      - PIPELINE_PREFER_EXTENDED=true
+      - PIPELINE_PREFER_ALTERNATE=true
+      - PIPELINE_FILTERS_INCLUDE=S03,S13,S14
+      # Emby Connection
+      - LIBRARY_MEDIA_SERVER=emby
+      - LIBRARY_SERIES_NAME=One Pace
+      - LIBRARY_USE_HARDLINKS=false
+      - EMBY_URL=http://192.168.2.47:8096
+      - EMBY_USERNAME=${EMBY_USERNAME}
+      - EMBY_PASSWORD=${EMBY_PASSWORD}
+      
+      - EMBY_LIBRARY_NAME=One Pace
+      # qBittorrent Connection (via Gluetun)
+      - TORRENT_CLIENT=qbittorrent
+      - TORRENT_URL=http://gluetun:8080
+      - TORRENT_USER=${QBIT_USER}
+      - TORRENT_PASSWORD=${QBIT_PASSWORD}
+      # Path Translators
+      - MOUNT_LIBRARY_MEDIA_SERVER=/mnt/onepace
+      - MOUNT_LIBRARY_ONEPACERR=/data/media/onepace
+      - MOUNT_DOWNLOADS_TORRENT=/data/torrents/onepacerr
+      - MOUNT_DOWNLOADS_ONEPACERR=/data/torrents/onepacerr
+      # Optional: Expose API port if you use the community UI
+      - API_PORT=3010
+    ports:
+      - 3010:3010
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ${ROOT_DATA}/data:/data
+      - ${CONFIG_DIR}/onepacerr/config:/config
+    depends_on:
+      gluetun:
+        condition: service_healthy
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    restart: unless-stopped
+
+  onepacerr-ui:
+    image: caddy:alpine
+    container_name: onepacerr-ui
+    ports:
+      - 8085:8085
+    volumes:
+      - ${CONFIG_DIR}/onepacerr/config/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ${CONFIG_DIR}/onepacerr/config/html:/usr/share/caddy:ro
+    depends_on:
+      - onepacerr
+    logging:
+      driver: json-file
+      options:
+        max-size: "${MAXLOGSIZE}"
+        max-file: "${MAXLOGCOUNT}"
+    restart: unless-stopped

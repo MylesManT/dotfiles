@@ -1,0 +1,2414 @@
+{
+  "achievements": {
+    "achievement_sets": [],
+    "achievements": null,
+    "namespace": null,
+    "platinum_rarity": null,
+    "total_achievements": null,
+    "total_product_xp": null
+  },
+  "app_name": "Chicken",
+  "app_title": "Auto Chess",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "Chicken",
+      "asset_id": "Chicken",
+      "build_version": "2.42.2",
+      "catalog_item_id": "fbd21ae74fe24bfa972828c85d43bdd1",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "update_type": "MAJOR"
+      },
+      "namespace": "37baf50c268d47779020d73143bb02b0",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi45675nukXDCYMFZoAN4ByPC9Qwua",
+    "categories": [
+      {
+        "path": "public"
+      },
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-06-06T19:14:24.054Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "AutoChess"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "37baf50c268d47779020d73143bb02b0"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "{}"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Auto Chess is a multiplayer online strategy game co-developed by Dragonest Game Co.Ltd and Drodo Studio and published by Dragonest Game Co.Ltd.",
+    "developer": "Dragonest Game",
+    "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2024-06-06T19:14:24.052Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "Weekly Pack audience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "048b58db4a7e422095d314ab96b61601",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "048b58db4a7e422095d314ab96b61601",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-15T07:47:27.122Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Weekly Pack audience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2024-06-06T19:14:24.051Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "Monthly Pack audience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "0b5f7c544bb74fc4a0123cf157701080",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "0b5f7c544bb74fc4a0123cf157701080",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:55.447Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Monthly Pack audience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2024-08-07T08:41:35.597Z",
+        "description": "Paidsign_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "08306c87ced440fe90fa32a113e2a8b4",
+        "entitlementType": "AUDIENCE",
+        "id": "08306c87ced440fe90fa32a113e2a8b4",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:56.246Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Paidsign_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2024-08-08T09:12:41.263Z",
+        "description": "PiggyBank_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "a26d522f60eb45d6933138643097f14c",
+        "entitlementType": "AUDIENCE",
+        "id": "a26d522f60eb45d6933138643097f14c",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:58.004Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "PiggyBank_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:20:43.080Z",
+        "description": "drodo_everyweek1_680_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "f22a8fcef98b48e8852f22aa8f699927",
+        "entitlementType": "AUDIENCE",
+        "id": "f22a8fcef98b48e8852f22aa8f699927",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:57.105Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyweek1_680_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:00:54.188Z",
+        "description": "drodo_everyday2_180_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "091f27da0f224b16aa09024d680afaae",
+        "entitlementType": "AUDIENCE",
+        "id": "091f27da0f224b16aa09024d680afaae",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:55.447Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyday2_180_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T11:47:23.083Z",
+        "description": "drodo_chocolate_1280_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "d59f6edca1304e039b704d04e05d5c89",
+        "entitlementType": "AUDIENCE",
+        "id": "d59f6edca1304e039b704d04e05d5c89",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:58.004Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_chocolate_1280_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T12:05:12.427Z",
+        "description": "drodo_firstcharge_60_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "8e3e7f002a094731b6b09c8ea57f6181",
+        "entitlementType": "AUDIENCE",
+        "id": "8e3e7f002a094731b6b09c8ea57f6181",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:54.644Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_firstcharge_60_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:17:48.028Z",
+        "description": "drodo_everyweek1_300_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "8be96687db7b459487e06b34092f4aac",
+        "entitlementType": "AUDIENCE",
+        "id": "8be96687db7b459487e06b34092f4aac",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:55.447Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyweek1_300_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T12:57:38.277Z",
+        "description": "drodo_everyday1_180_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "0117648d82d54dc2a78dbd9651cfc041",
+        "entitlementType": "AUDIENCE",
+        "id": "0117648d82d54dc2a78dbd9651cfc041",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:57.105Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyday1_180_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:25:40.755Z",
+        "description": "drodo_everyweek2_3280_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "6973a5e5cc054caeb72f21050f3713d8",
+        "entitlementType": "AUDIENCE",
+        "id": "6973a5e5cc054caeb72f21050f3713d8",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:56.246Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyweek2_3280_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T11:35:14.661Z",
+        "description": "drodo_chocolate_300_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "d38dd724689e4c76a6bf638b691c8450",
+        "entitlementType": "AUDIENCE",
+        "id": "d38dd724689e4c76a6bf638b691c8450",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:58.004Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_chocolate_300_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T12:51:28.411Z",
+        "description": "drodo_everyday2_60_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "d5d862e1e79b4e348931184b8b067b17",
+        "entitlementType": "AUDIENCE",
+        "id": "d5d862e1e79b4e348931184b8b067b17",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:56.246Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyday2_60_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T11:26:34.498Z",
+        "description": "drodo_chocolate_60_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "c99fba71dc3c4ff0b31312c1be660abb",
+        "entitlementType": "AUDIENCE",
+        "id": "c99fba71dc3c4ff0b31312c1be660abb",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:57.105Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_chocolate_60_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:23:11.505Z",
+        "description": "drodo_everyweek2_680_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "68e5d88c1bbe48a3b8fed21566dbc0a5",
+        "entitlementType": "AUDIENCE",
+        "id": "68e5d88c1bbe48a3b8fed21566dbc0a5",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:58.004Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyweek2_680_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:15:29.899Z",
+        "description": "drodo_everyweek2_180_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "b089f93d1b8144dd935640b26d9de1f1",
+        "entitlementType": "AUDIENCE",
+        "id": "b089f93d1b8144dd935640b26d9de1f1",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:54.644Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyweek2_180_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T12:07:26.633Z",
+        "description": "drodo_everyday1_60_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "3f38aea3e823403fafcb87806dad7a5d",
+        "entitlementType": "AUDIENCE",
+        "id": "3f38aea3e823403fafcb87806dad7a5d",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:56.246Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyday1_60_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T11:56:46.566Z",
+        "description": "drodo_chocolate_3280_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "f882905c37a54f4c8a215158a39a4100",
+        "entitlementType": "AUDIENCE",
+        "id": "f882905c37a54f4c8a215158a39a4100",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:58.831Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_chocolate_3280_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T11:59:17.652Z",
+        "description": "drodo_chocolate_6480_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "802c36bc07cb4d3cb982774feb055b8d",
+        "entitlementType": "AUDIENCE",
+        "id": "802c36bc07cb4d3cb982774feb055b8d",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:58.831Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_chocolate_6480_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:04:54.095Z",
+        "description": "drodo_everyday2_300_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "01ec86e87fe349b486b0b7b1752e559e",
+        "entitlementType": "AUDIENCE",
+        "id": "01ec86e87fe349b486b0b7b1752e559e",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:58.831Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyday2_300_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T12:55:00.590Z",
+        "description": "drodo_everyday3_60_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "76017cdc5e7e470ea1c8571785eaa4ce",
+        "entitlementType": "AUDIENCE",
+        "id": "76017cdc5e7e470ea1c8571785eaa4ce",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:57.105Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyday3_60_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:12:31.896Z",
+        "description": "drodo_everyweek1_180_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "213579c6e3a74c959e304e1ffdc6d465",
+        "entitlementType": "AUDIENCE",
+        "id": "213579c6e3a74c959e304e1ffdc6d465",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:54.644Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyweek1_180_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:07:41.547Z",
+        "description": "drodo_everyday1_680_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "37982d2902834948a9a4dba9e1bcac0e",
+        "entitlementType": "AUDIENCE",
+        "id": "37982d2902834948a9a4dba9e1bcac0e",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:58.004Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyday1_680_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-01-10T13:03:04.128Z",
+        "description": "drodo_everyday1_300_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "9ccf5cc012ec4b3da18e6cc7af4261db",
+        "entitlementType": "AUDIENCE",
+        "id": "9ccf5cc012ec4b3da18e6cc7af4261db",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:55.447Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_everyday1_300_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2024-12-25T02:53:50.327Z",
+        "description": "paidsign_second_6_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "dff6d8387f5142f783d6a12b4160da23",
+        "entitlementType": "AUDIENCE",
+        "id": "dff6d8387f5142f783d6a12b4160da23",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:56.246Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "paidsign_second_6_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-03-05T06:45:31.569Z",
+        "description": "BigDipper_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "a8ae97b5396c47af840e7615cc04e386",
+        "entitlementType": "AUDIENCE",
+        "id": "a8ae97b5396c47af840e7615cc04e386",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:54.644Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "BigDipper_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-03-05T06:59:48.203Z",
+        "description": "FundSign_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "9c1254d4251745bfbe7e23c6fb7a80dc",
+        "entitlementType": "AUDIENCE",
+        "id": "9c1254d4251745bfbe7e23c6fb7a80dc",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:58.831Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "FundSign_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-03-05T06:55:52.732Z",
+        "description": "FundFight_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "cf8b16178ef9423eb57e5e2b4578b4f1",
+        "entitlementType": "AUDIENCE",
+        "id": "cf8b16178ef9423eb57e5e2b4578b4f1",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:55.447Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "FundFight_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-03-05T06:50:05.974Z",
+        "description": "FundOpenBox_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "babe0a73eba541ecb8bddade1d286a90",
+        "entitlementType": "AUDIENCE",
+        "id": "babe0a73eba541ecb8bddade1d286a90",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:56.246Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "FundOpenBox_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-03-10T03:38:58.461Z",
+        "description": "Gold Foil Chocolate_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "271600fce5f64f3ea2b98841d52781e8",
+        "entitlementType": "AUDIENCE",
+        "id": "271600fce5f64f3ea2b98841d52781e8",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:55.447Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Gold Foil Chocolate_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-03-10T03:46:37.531Z",
+        "description": "Master\u00a0Collector_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "2b4ffed7417542b6ab88651a9754a7e5",
+        "entitlementType": "AUDIENCE",
+        "id": "2b4ffed7417542b6ab88651a9754a7e5",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:55.447Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Master\u00a0Collector_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-03-10T03:42:30.780Z",
+        "description": "Rookie\u00a0Collector_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "5c41312346ae42bc834205ec2d178976",
+        "entitlementType": "AUDIENCE",
+        "id": "5c41312346ae42bc834205ec2d178976",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:54.644Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Rookie\u00a0Collector_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-03-10T03:44:23.613Z",
+        "description": "Senior\u00a0Collector_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "cf45dd7901fd4ac19dfe3c2f67876cd2",
+        "entitlementType": "AUDIENCE",
+        "id": "cf45dd7901fd4ac19dfe3c2f67876cd2",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:54.644Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Senior\u00a0Collector_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2025-11-26T05:52:47.771Z",
+        "description": "piggybank_68_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "df2441835c1f4846962dc1922b3f5d69",
+        "entitlementType": "AUDIENCE",
+        "id": "df2441835c1f4846962dc1922b3f5d69",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-11T07:24:57.105Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "piggybank_68_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:08:10.625Z",
+        "description": "Season Pass 1_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "df35f8b54571453ea2ba7271c0a668ba",
+        "entitlementType": "AUDIENCE",
+        "id": "df35f8b54571453ea2ba7271c0a668ba",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Season Pass 1_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:14:18.991Z",
+        "description": "Stamina Super Value Pack_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "5100698b86e642c3aa2ebebab3d6ea4a",
+        "entitlementType": "AUDIENCE",
+        "id": "5100698b86e642c3aa2ebebab3d6ea4a",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Stamina Super Value Pack_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-14T07:14:08.912Z",
+        "description": "drodo_combine_tilika_1_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "29332436eaf742eeba5a873c2373febd",
+        "entitlementType": "AUDIENCE",
+        "id": "29332436eaf742eeba5a873c2373febd",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-25T03:28:28.978Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tilika_1_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-14T07:14:29.614Z",
+        "description": "drodo_combine_tilika_3_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "aac634eb40724f399bc4de4867ae5222",
+        "entitlementType": "AUDIENCE",
+        "id": "aac634eb40724f399bc4de4867ae5222",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tilika_3_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:06:15.686Z",
+        "description": "Merge Pass 4_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "d7f13d96edad47b09a0f004fcc5bc77c",
+        "entitlementType": "AUDIENCE",
+        "id": "d7f13d96edad47b09a0f004fcc5bc77c",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Merge Pass 4_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:05:43.033Z",
+        "description": "Merge Pass 1_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "79c2c164b74643cdb7b31ec27cef0501",
+        "entitlementType": "AUDIENCE",
+        "id": "79c2c164b74643cdb7b31ec27cef0501",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Merge Pass 1_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:10:56.905Z",
+        "description": "Season Pass 2_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "4d51942e065b4c26a6335f2d7f31ab8f",
+        "entitlementType": "AUDIENCE",
+        "id": "4d51942e065b4c26a6335f2d7f31ab8f",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Season Pass 2_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:14:50.631Z",
+        "description": "Stamina Special Offer 3_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "d315626ed7134589bce61cc54b855344",
+        "entitlementType": "AUDIENCE",
+        "id": "d315626ed7134589bce61cc54b855344",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Stamina Special Offer 3_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:11:06.200Z",
+        "description": "Season Pass 3_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "2d163fd9e5194a5bb47577e5cc4b9eb6",
+        "entitlementType": "AUDIENCE",
+        "id": "2d163fd9e5194a5bb47577e5cc4b9eb6",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Season Pass 3_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:06:05.333Z",
+        "description": "Merge Pass 3_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "8c034390e0fb441ba873965f4d173ba6",
+        "entitlementType": "AUDIENCE",
+        "id": "8c034390e0fb441ba873965f4d173ba6",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Merge Pass 3_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-14T07:14:19.734Z",
+        "description": "drodo_combine_tilika_2_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "1f801c09da124deeaae7fc7b79cd89a0",
+        "entitlementType": "AUDIENCE",
+        "id": "1f801c09da124deeaae7fc7b79cd89a0",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tilika_2_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:14:28.829Z",
+        "description": "Stamina Special Offer 1_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "e020511468f74a098214b8b2b93da47b",
+        "entitlementType": "AUDIENCE",
+        "id": "e020511468f74a098214b8b2b93da47b",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:30.023Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Stamina Special Offer 1_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:14:37.834Z",
+        "description": "Stamina Special Offer 2_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "61a7c10f207d40deaf1c0356cd55071e",
+        "entitlementType": "AUDIENCE",
+        "id": "61a7c10f207d40deaf1c0356cd55071e",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Stamina Special Offer 2_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-09T09:05:55.446Z",
+        "description": "Merge Pass 2_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "ca4675e575c6448abbde737b84a8b751",
+        "entitlementType": "AUDIENCE",
+        "id": "ca4675e575c6448abbde737b84a8b751",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "Merge Pass 2_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-14T07:14:39.360Z",
+        "description": "drodo_combine_tilika_4_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "b06d74d04dad4c24ac5d7a1dddb130ea",
+        "entitlementType": "AUDIENCE",
+        "id": "b06d74d04dad4c24ac5d7a1dddb130ea",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:30.023Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tilika_4_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-15T03:03:57.097Z",
+        "description": "drodo_combine_tu3_2_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "22eb31e81776441dbfa0b2a4413ec5c7",
+        "entitlementType": "AUDIENCE",
+        "id": "22eb31e81776441dbfa0b2a4413ec5c7",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tu3_2_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-15T03:04:17.333Z",
+        "description": "drodo_combine_tu2_3_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "15ca2035accb462cb1c879c75404bcdf",
+        "entitlementType": "AUDIENCE",
+        "id": "15ca2035accb462cb1c879c75404bcdf",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tu2_3_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-15T03:04:59.729Z",
+        "description": "drodo_combine_tu2_4_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "45a72c707b4941e8bbbafcbd47962773",
+        "entitlementType": "AUDIENCE",
+        "id": "45a72c707b4941e8bbbafcbd47962773",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:28.300Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tu2_4_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-15T03:04:08.526Z",
+        "description": "drodo_combine_tu1_3_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "8f44a0508cab4dca9695c812855213c2",
+        "entitlementType": "AUDIENCE",
+        "id": "8f44a0508cab4dca9695c812855213c2",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tu1_3_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-15T03:04:50.736Z",
+        "description": "drodo_combine_tu1_4_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "fa381a1995194c8db1431c0860be66b8",
+        "entitlementType": "AUDIENCE",
+        "id": "fa381a1995194c8db1431c0860be66b8",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tu1_4_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-15T03:03:46.447Z",
+        "description": "drodo_combine_tu2_2_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "e92d6243eba2464186f686a5a87c3ddb",
+        "entitlementType": "AUDIENCE",
+        "id": "e92d6243eba2464186f686a5a87c3ddb",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tu2_2_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-15T03:05:08.231Z",
+        "description": "drodo_combine_tu3_4_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "f0b19fa8cd984974b855c15ccfe06be1",
+        "entitlementType": "AUDIENCE",
+        "id": "f0b19fa8cd984974b855c15ccfe06be1",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tu3_4_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-15T03:03:36.483Z",
+        "description": "drodo_combine_tu1_2_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "26971768ba844a6fa191f819dc346085",
+        "entitlementType": "AUDIENCE",
+        "id": "26971768ba844a6fa191f819dc346085",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:29.182Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tu1_2_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      },
+      {
+        "ageGatings": {},
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2026-09-15T03:04:27.700Z",
+        "description": "drodo_combine_tu3_3_ConsumableAudience",
+        "developer": "Dragonest Game",
+        "developerId": "o-y5r3t7krqueavr2f5gk9g8g7pfmtsf",
+        "endOfSupport": false,
+        "entitlementName": "fbbb60cdc8e541a5936ad34409a0cfb7",
+        "entitlementType": "AUDIENCE",
+        "id": "fbbb60cdc8e541a5936ad34409a0cfb7",
+        "itemType": "CONSUMABLE",
+        "lastModifiedDate": "2026-09-28T03:42:30.023Z",
+        "mainGameItem": {
+          "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+          "namespace": "37baf50c268d47779020d73143bb02b0",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+            "namespace": "37baf50c268d47779020d73143bb02b0",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "37baf50c268d47779020d73143bb02b0",
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "drodo_combine_tu3_3_ConsumableAudience",
+        "unsearchable": false,
+        "useCount": 1
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "fbd21ae74fe24bfa972828c85d43bdd1",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "fbd21ae74fe24bfa972828c85d43bdd1",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Auto Chess Offer",
+        "height": 1440,
+        "md5": "543161ee0c2d5e7b391ed1882697b040",
+        "size": 1022418,
+        "type": "DieselGameBox",
+        "uploadedDate": "2026-09-18T04:10:36.184Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/a0e5531492cd4473955fe0f0c61fd477/auto-chess-1aj3e.jpg",
+        "width": 2560
+      },
+      {
+        "alt": "Download Auto Chess Offer",
+        "height": 1600,
+        "md5": "edff748f98560193a1b879567b48ef27",
+        "size": 572734,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2026-09-18T04:10:40.452Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/a0e5531492cd4473955fe0f0c61fd477/auto-chess-r07wo.jpg",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-09-23T01:29:08.098Z",
+    "mainGameItemList": [],
+    "namespace": "37baf50c268d47779020d73143bb02b0",
+    "releaseInfo": [
+      {
+        "appId": "Chicken",
+        "id": "e467684e123f4a09b97f68ff05d90fce",
+        "platform": [
+          "Win32",
+          "Windows"
+        ]
+      }
+    ],
+    "status": "ACTIVE",
+    "title": "Auto Chess",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "2bcff9c95ae646b78347e46805b79845"
+    },
+    "rev": 1
+  }
+}

@@ -1,0 +1,324 @@
+2026-11-19 00:43:38.065 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2026-11-19 00:43:38.065 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2026-11-19 00:43:38.065 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2026-11-19 00:43:38.065 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2026-11-19 00:43:38.065 [info] ConversationFeature: Waiting for copilot token or BYOK model to activate conversation feature
+2026-11-19 00:43:38.065 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-19 00:43:38.065 [info] [CopilotCLIModels] Skipping model fetch since there is no Copilot token source
+2026-11-19 00:43:38.065 [info] BYOK: registered 9 provider(s): ollama, anthropic, gemini, xai, openai, openrouter, azure, customoai, customendpoint
+2026-11-19 00:43:38.065 [info] BYOK: fetching known models list
+2026-11-19 00:43:38.065 [info] Using the Electron fetcher.
+2026-11-19 00:43:38.065 [info] activationBlocker from 'languageModelAccess' took for 117ms
+2026-11-19 00:43:38.065 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [error] [CopilotCLISDK] Failed to initialize logger: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [error] Failed to initialize Copilot CLI Session Manager: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [info] BYOK: Copilot Chat known models list fetched successfully.
+2026-11-19 00:43:38.065 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.065 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-19 00:43:38.065 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-19 00:43:38.065 [info] ConversationFeature: BYOK models available
+2026-11-19 00:43:38.065 [info] ConversationFeature: Activating contributions
+2026-11-19 00:43:38.065 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2026-11-19 00:43:38.065 [warning] Unable to fetch remote agents because user is not signed in.
+2026-11-19 00:43:38.065 [info] activationBlocker from 'conversationFeature' took for 1311ms
+2026-11-19 00:43:38.065 [info] [CopilotCLI] MCP server started. Lock file: /home/myles/.copilot/ide/9209358e-d8fe-49d3-ba96-909df89211e4.lock
+2026-11-19 00:43:38.065 [info] [CopilotCLI] Server URI: unix:/tmp/mcp-PZHfGY/mcp.sock#%2Fmcp
+2026-11-19 00:43:38.067 [warning] [LanguageModelAccess] LanguageModel/Embeddings are not available without a Copilot token source
+2026-11-19 00:43:38.072 [info] Logged in as MylesManT
+2026-11-19 00:43:38.091 [error] Failed to get all sessions: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.414 [info] Got Copilot token for MylesManT
+2026-11-19 00:43:38.414 [info] Copilot Chat: 0.66.0, VS Code: 1.138.0
+2026-11-19 00:43:38.478 [info] copilot token sku: free_limited_copilot
+2026-11-19 00:43:38.479 [info] copilot token sku: free_limited_copilot
+2026-11-19 00:43:38.480 [info] [code-referencing] Public code references are enabled.
+2026-11-19 00:43:38.480 [info] copilot token sku: free_limited_copilot
+2026-11-19 00:43:38.480 [info] [code-referencing] Public code references are enabled.
+2026-11-19 00:43:38.480 [info] copilot token sku: free_limited_copilot
+2026-11-19 00:43:38.480 [info] [code-referencing] Public code references are enabled.
+2026-11-19 00:43:38.480 [info] copilot token sku: free_limited_copilot
+2026-11-19 00:43:38.480 [info] [code-referencing] Public code references are enabled.
+2026-11-19 00:43:38.490 [info] [context keys] Setting context key: github.copilot-chat.activated
+2026-11-19 00:43:38.494 [info] AuthenticationService: firing onDidAuthenticationChange from handleAuthChangeEvent identity change. Has token: true
+2026-11-19 00:43:38.494 [info] copilot token sku: free_limited_copilot
+2026-11-19 00:43:38.503 [info] Registering default platform agent...
+2026-11-19 00:43:38.507 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2026-11-19 00:43:38.510 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2026-11-19 00:43:38.513 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.513 [error] [CopilotCLISession] Failed to load @github/copilot/sdk: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.513 [error] [CopilotCLIModels] Failed to fetch available models: Error: Cannot find module './@github/copilot/sdk'
+Require stack:
+- /usr/lib/code/node_modules.asar/x.js
+2026-11-19 00:43:38.890 [info] Fetched model metadata in 2113ms a8068fa1-ba44-4295-afff-a35e24194c83
+2026-11-19 00:43:38.989 [info] Latest entry: ccreq:latest.copilotmd
+2026-11-19 00:43:38.990 [info] ccreq:60123125.copilotmd | markdown
+2026-11-19 00:44:36.004 [info] ccreq:4d5b667e.copilotmd | markdown
+2026-11-19 00:44:36.639 [info] ccreq:8938b91b.copilotmd | markdown
+2026-11-19 00:44:36.708 [info] ccreq:c91181e1.copilotmd | markdown
+2026-11-19 00:44:36.719 [info] ccreq:a918048e.copilotmd | markdown
+2026-11-19 00:44:36.740 [info] ccreq:4826caef.copilotmd | markdown
+2026-11-19 00:44:37.021 [info] [fetchCompletions] Request fdf98670-0d38-4100-93cb-5d2637f253fe at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 267.33430200000294ms
+2026-11-19 00:44:37.084 [info] ccreq:a14a1be1.copilotmd | markdown
+2026-11-19 00:44:37.329 [info] [fetchCompletions] Request 140c4d26-bad8-46bd-a583-6ee6020d12c4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 206.9329669999861ms
+2026-11-19 00:44:37.378 [info] ccreq:9551d735.copilotmd | markdown
+2026-11-19 00:44:39.139 [info] ccreq:82111482.copilotmd | markdown
+2026-11-19 00:44:39.164 [info] ccreq:32f58291.copilotmd | markdown
+2026-11-19 00:44:39.256 [info] ccreq:ce9a8321.copilotmd | markdown
+2026-11-19 00:44:39.392 [info] [fetchCompletions] Request ccee8566-9a3f-4270-9edd-426676edcb15 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 224.0387260000134ms
+2026-11-19 00:44:39.408 [info] ccreq:02f79e10.copilotmd | markdown
+2026-11-19 00:44:39.630 [info] [fetchCompletions] Request 5e947065-d233-4f7e-9d45-230a228119a8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 215.86018299999705ms
+2026-11-19 00:44:39.674 [info] ccreq:fc103a51.copilotmd | markdown
+2026-11-19 00:44:40.621 [info] ccreq:d394abd7.copilotmd | markdown
+2026-11-19 00:44:40.642 [info] ccreq:38cb7dbc.copilotmd | markdown
+2026-11-19 00:44:40.995 [info] [fetchCompletions] Request a86564d7-a23a-4903-9172-9e607d4b7fdb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 349.8503320000018ms
+2026-11-19 00:44:41.004 [info] ccreq:53341719.copilotmd | markdown
+2026-11-19 00:44:41.290 [info] [fetchCompletions] Request 7a8c0a09-552f-498b-bcc7-0d86449de730 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 270.79239499999676ms
+2026-11-19 00:44:41.359 [info] ccreq:1d177ad2.copilotmd | markdown
+2026-11-19 00:44:41.575 [info] ccreq:344039a6.copilotmd | markdown
+2026-11-19 00:44:41.603 [info] ccreq:1f2b9949.copilotmd | markdown
+2026-11-19 00:44:42.674 [info] ccreq:49dfd8e1.copilotmd | markdown
+2026-11-19 00:44:42.701 [info] ccreq:65d6aa4e.copilotmd | markdown
+2026-11-19 00:44:42.956 [info] [fetchCompletions] Request 2bd01d53-07f7-4ee9-a224-c2c4e5d2b99c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 271.24761299999955ms
+2026-11-19 00:44:43.020 [info] ccreq:28a0ab3f.copilotmd | markdown
+2026-11-19 00:44:45.014 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:44:45.014 [info] request done: requestId: [0ca6b8fe-63a5-443c-91de-efbe8387ed56] model deployment ID: []
+2026-11-19 00:44:45.441 [info] ccreq:3efb190e.copilotmd | success | nes-callisto-003 | 639ms | [XtabProvider]
+2026-11-19 00:44:45.815 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:44:45.815 [info] request done: requestId: [87a87353-f27a-4ac0-89cd-1a3e55ef9fc5] model deployment ID: []
+2026-11-19 00:44:46.002 [info] ccreq:4683337f.copilotmd | success | copilot-suggestions-himalia-001 | 554ms | [nes.nextCursorPosition]
+2026-11-19 00:44:48.090 [info] ccreq:2714db7d.copilotmd | markdown
+2026-11-19 00:44:50.748 [info] ccreq:20481d0f.copilotmd | markdown
+2026-11-19 00:44:50.762 [info] ccreq:69146584.copilotmd | markdown
+2026-11-19 00:44:51.056 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:44:51.056 [info] request done: requestId: [36ea5453-c226-469d-b643-c26d14e78552] model deployment ID: []
+2026-11-19 00:44:51.060 [info] ccreq:8c808eda.copilotmd | success | nes-callisto-003 | 204ms | [XtabProvider]
+2026-11-19 00:44:51.398 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:44:51.399 [info] request done: requestId: [d6d7fa2e-f2ec-4d44-bd03-cfcc769405a6] model deployment ID: []
+2026-11-19 00:44:51.400 [info] ccreq:755e1dd7.copilotmd | success | copilot-suggestions-himalia-001 | 333ms | [nes.nextCursorPosition]
+2026-11-19 00:44:51.619 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:44:51.620 [info] request done: requestId: [36ea5453-c226-469d-b643-c26d14e78552] model deployment ID: []
+2026-11-19 00:44:51.623 [info] ccreq:8c483b78.copilotmd | success | nes-callisto-003 | 211ms | [XtabProvider]
+2026-11-19 00:44:53.285 [info] ccreq:e1c7fb3c.copilotmd | markdown
+2026-11-19 00:44:57.264 [info] ccreq:1d797cfe.copilotmd | markdown
+2026-11-19 00:44:57.292 [info] ccreq:577541d4.copilotmd | markdown
+2026-11-19 00:44:57.551 [info] [fetchCompletions] Request 749a4032-4bb2-4349-bd63-ca56bd9e92c5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 277.8095069999981ms
+2026-11-19 00:44:57.619 [info] ccreq:641a5587.copilotmd | markdown
+2026-11-19 00:44:57.855 [info] [fetchCompletions] Request 3ed2d0af-5b2b-4bc1-94dc-a40c3eb572c4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 214.0028869999951ms
+2026-11-19 00:44:57.904 [info] ccreq:5cbbb8ba.copilotmd | markdown
+2026-11-19 00:44:57.955 [info] ccreq:cd3eecd0.copilotmd | markdown
+2026-11-19 00:44:57.977 [info] ccreq:da9998a4.copilotmd | markdown
+2026-11-19 00:44:58.226 [info] [fetchCompletions] Request 0924b0e0-d47f-4926-bcd8-9f8cb168941b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 264.5724310000078ms
+2026-11-19 00:44:58.287 [info] ccreq:871531db.copilotmd | markdown
+2026-11-19 00:44:58.542 [info] [fetchCompletions] Request 1f1b89d6-fd90-42c0-900c-f92ee778412e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 240.07641599999624ms
+2026-11-19 00:44:58.595 [info] ccreq:99466e8e.copilotmd | markdown
+2026-11-19 00:44:59.620 [info] ccreq:2abc2ae8.copilotmd | markdown
+2026-11-19 00:44:59.642 [info] ccreq:a8d8454d.copilotmd | markdown
+2026-11-19 00:44:59.877 [info] [fetchCompletions] Request 89f8747a-3083-455d-97f2-92a1e9ea02af at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 230.57223400000657ms
+2026-11-19 00:44:59.952 [info] ccreq:0fdaf230.copilotmd | markdown
+2026-11-19 00:45:00.190 [info] [fetchCompletions] Request 3a650974-b7a8-4f10-97b0-12e677eca534 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 218.90960600000108ms
+2026-11-19 00:45:00.252 [info] ccreq:48b1fefc.copilotmd | markdown
+2026-11-19 00:45:01.062 [info] ccreq:d0b983e7.copilotmd | markdown
+2026-11-19 00:45:01.078 [info] ccreq:0fa6464c.copilotmd | markdown
+2026-11-19 00:45:01.445 [info] [fetchCompletions] Request 602e2fc2-d080-4171-b191-65552bdfcaf2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 363.9611189999996ms
+2026-11-19 00:45:01.538 [info] ccreq:ca6c4a5c.copilotmd | markdown
+2026-11-19 00:45:01.858 [info] [fetchCompletions] Request da23ca0d-a4da-4b1f-a054-b1a658c9ece2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 307.9495249999891ms
+2026-11-19 00:45:01.908 [info] ccreq:ce47021e.copilotmd | markdown
+2026-11-19 00:45:02.522 [info] ccreq:62958d57.copilotmd | markdown
+2026-11-19 00:45:03.066 [info] ccreq:16768f98.copilotmd | markdown
+2026-11-19 00:45:03.104 [info] ccreq:82d7d8ea.copilotmd | markdown
+2026-11-19 00:45:03.149 [info] ccreq:93054275.copilotmd | markdown
+2026-11-19 00:45:03.193 [info] ccreq:19edf91b.copilotmd | markdown
+2026-11-19 00:45:03.214 [info] ccreq:c2b182c8.copilotmd | markdown
+2026-11-19 00:45:03.266 [info] ccreq:5b8f05f6.copilotmd | markdown
+2026-11-19 00:45:03.304 [info] ccreq:c7bb6f5b.copilotmd | markdown
+2026-11-19 00:45:03.603 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:03.604 [info] request done: requestId: [bb6ebe46-3862-4bb3-9195-1281384abd28] model deployment ID: []
+2026-11-19 00:45:03.608 [info] ccreq:ae83cba4.copilotmd | success | nes-callisto-003 | 209ms | [XtabProvider]
+2026-11-19 00:45:03.730 [info] ccreq:e2e1c0da.copilotmd | markdown
+2026-11-19 00:45:03.885 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:03.887 [info] request done: requestId: [f99ee3fe-ae9c-483b-a0b5-e5232ceb99e6] model deployment ID: []
+2026-11-19 00:45:03.888 [info] ccreq:36bd6cd5.copilotmd | success | copilot-suggestions-himalia-001 | 276ms | [nes.nextCursorPosition]
+2026-11-19 00:45:04.094 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:04.095 [info] request done: requestId: [bb6ebe46-3862-4bb3-9195-1281384abd28] model deployment ID: []
+2026-11-19 00:45:04.099 [info] ccreq:cffd9ebe.copilotmd | success | nes-callisto-003 | 201ms | [XtabProvider]
+2026-11-19 00:45:04.236 [info] ccreq:0b95b1c3.copilotmd | markdown
+2026-11-19 00:45:04.702 [info] ccreq:206f4bcc.copilotmd | markdown
+2026-11-19 00:45:06.996 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:06.996 [info] request done: requestId: [4f7fe938-c856-4b1b-9921-cc1adcb70443] model deployment ID: []
+2026-11-19 00:45:06.998 [info] ccreq:a690f089.copilotmd | success | nes-callisto-003 | 200ms | [XtabProvider]
+2026-11-19 00:45:07.287 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:07.289 [info] request done: requestId: [d12e086a-e165-48af-aa77-896aaaaa667c] model deployment ID: []
+2026-11-19 00:45:07.290 [info] ccreq:4ab478b8.copilotmd | success | copilot-suggestions-himalia-001 | 288ms | [nes.nextCursorPosition]
+2026-11-19 00:45:07.502 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:07.503 [info] request done: requestId: [4f7fe938-c856-4b1b-9921-cc1adcb70443] model deployment ID: []
+2026-11-19 00:45:07.504 [info] ccreq:fdf64607.copilotmd | success | nes-callisto-003 | 203ms | [XtabProvider]
+2026-11-19 00:45:09.569 [info] ccreq:6600a2e0.copilotmd | markdown
+2026-11-19 00:45:09.587 [info] ccreq:bea4a19b.copilotmd | markdown
+2026-11-19 00:45:09.878 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:09.879 [info] request done: requestId: [4cac3f2d-a5bf-4fb6-93d0-4f24606162a5] model deployment ID: []
+2026-11-19 00:45:09.885 [info] ccreq:b78bc547.copilotmd | success | nes-callisto-003 | 204ms | [XtabProvider]
+2026-11-19 00:45:10.319 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:10.321 [info] request done: requestId: [fbb751c0-cf14-4ec7-aba4-2338c9c35caf] model deployment ID: []
+2026-11-19 00:45:10.324 [info] ccreq:23142c1c.copilotmd | success | copilot-suggestions-himalia-001 | 433ms | [nes.nextCursorPosition]
+2026-11-19 00:45:10.538 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:10.538 [info] request done: requestId: [4cac3f2d-a5bf-4fb6-93d0-4f24606162a5] model deployment ID: []
+2026-11-19 00:45:10.543 [info] ccreq:e869e644.copilotmd | success | nes-callisto-003 | 203ms | [XtabProvider]
+2026-11-19 00:45:10.625 [info] ccreq:fba90bf8.copilotmd | markdown
+2026-11-19 00:45:10.930 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:10.930 [info] request done: requestId: [65d9c0cb-bfeb-42cc-8d56-eb4f6ecc3d70] model deployment ID: []
+2026-11-19 00:45:10.934 [info] ccreq:f841cbf8.copilotmd | success | nes-callisto-003 | 218ms | [XtabProvider]
+2026-11-19 00:45:11.224 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:11.226 [info] request done: requestId: [d7689b06-8c8c-49f0-a409-90a24d032e3b] model deployment ID: []
+2026-11-19 00:45:11.227 [info] ccreq:a389c3c1.copilotmd | success | copilot-suggestions-himalia-001 | 288ms | [nes.nextCursorPosition]
+2026-11-19 00:45:11.441 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:11.444 [info] request done: requestId: [65d9c0cb-bfeb-42cc-8d56-eb4f6ecc3d70] model deployment ID: []
+2026-11-19 00:45:11.446 [info] ccreq:13511b56.copilotmd | success | nes-callisto-003 | 205ms | [XtabProvider]
+2026-11-19 00:45:12.710 [info] ccreq:9d8ec1a1.copilotmd | markdown
+2026-11-19 00:45:12.729 [info] ccreq:1c147e1b.copilotmd | markdown
+2026-11-19 00:45:13.041 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:13.041 [info] request done: requestId: [0768924e-d859-44fe-9427-fa3697f0c9d8] model deployment ID: []
+2026-11-19 00:45:13.045 [info] ccreq:33038245.copilotmd | success | nes-callisto-003 | 222ms | [XtabProvider]
+2026-11-19 00:45:13.364 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:13.366 [info] request done: requestId: [1a292089-4f69-4453-98be-28421d8b2608] model deployment ID: []
+2026-11-19 00:45:13.367 [info] ccreq:a03caed6.copilotmd | success | copilot-suggestions-himalia-001 | 317ms | [nes.nextCursorPosition]
+2026-11-19 00:45:13.558 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:45:13.558 [info] request done: requestId: [0768924e-d859-44fe-9427-fa3697f0c9d8] model deployment ID: []
+2026-11-19 00:45:13.560 [info] ccreq:51159f46.copilotmd | success | nes-callisto-003 | 181ms | [XtabProvider]
+2026-11-19 00:46:09.982 [info] ccreq:823c2058.copilotmd | markdown
+2026-11-19 00:46:10.003 [info] ccreq:e2390d1c.copilotmd | markdown
+2026-11-19 00:46:10.380 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:10.380 [info] request done: requestId: [58013432-3959-4fcf-9e21-262b46b9f19d] model deployment ID: []
+2026-11-19 00:46:10.616 [info] ccreq:f13962ef.copilotmd | markdown
+2026-11-19 00:46:10.631 [info] ccreq:6a4961a0.copilotmd | markdown
+2026-11-19 00:46:10.649 [info] ccreq:294ca19d.copilotmd | markdown
+2026-11-19 00:46:10.653 [info] ccreq:8f449a85.copilotmd | markdown
+2026-11-19 00:46:10.687 [info] ccreq:71b52ba3.copilotmd | markdown
+2026-11-19 00:46:10.694 [info] ccreq:a7f8c9bd.copilotmd | markdown
+2026-11-19 00:46:10.740 [info] ccreq:558cbe2a.copilotmd | markdown
+2026-11-19 00:46:10.747 [info] ccreq:a4b82a6e.copilotmd | markdown
+2026-11-19 00:46:10.807 [info] ccreq:b5e84d55.copilotmd | success | nes-callisto-003 | 716ms | [XtabProvider]
+2026-11-19 00:46:10.986 [info] ccreq:509cb825.copilotmd | markdown
+2026-11-19 00:46:10.992 [info] ccreq:075767d0.copilotmd | markdown
+2026-11-19 00:46:11.408 [info] ccreq:0d18baaa.copilotmd | markdown
+2026-11-19 00:46:11.417 [info] ccreq:ace3bd29.copilotmd | markdown
+2026-11-19 00:46:11.762 [info] ccreq:e2220c59.copilotmd | markdown
+2026-11-19 00:46:11.781 [info] ccreq:812c4971.copilotmd | markdown
+2026-11-19 00:46:12.096 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:12.097 [info] request done: requestId: [21acd4ac-8588-4577-83f4-e766fb1d6020] model deployment ID: []
+2026-11-19 00:46:12.100 [info] ccreq:f9a6e2e7.copilotmd | success | nes-callisto-003 | 227ms | [XtabProvider]
+2026-11-19 00:46:12.150 [info] ccreq:f2ef6762.copilotmd | markdown
+2026-11-19 00:46:12.157 [info] ccreq:a0de032c.copilotmd | markdown
+2026-11-19 00:46:12.402 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:12.403 [info] request done: requestId: [8a2e945a-732d-452d-9c34-416515d9e4f8] model deployment ID: []
+2026-11-19 00:46:12.583 [info] ccreq:25c68072.copilotmd | markdown
+2026-11-19 00:46:12.591 [info] ccreq:5a124c89.copilotmd | markdown
+2026-11-19 00:46:12.616 [info] ccreq:33a44846.copilotmd | success | copilot-suggestions-himalia-001 | 510ms | [nes.nextCursorPosition]
+2026-11-19 00:46:12.983 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:12.985 [info] request done: requestId: [3f06669e-0804-4016-a59c-65534dc3a106] model deployment ID: []
+2026-11-19 00:46:12.986 [info] ccreq:c81659dc.copilotmd | success | nes-callisto-003 | 267ms | [XtabProvider]
+2026-11-19 00:46:13.003 [info] ccreq:160a9e0c.copilotmd | markdown
+2026-11-19 00:46:13.010 [info] ccreq:bbdaf9e8.copilotmd | markdown
+2026-11-19 00:46:13.403 [info] ccreq:e313697c.copilotmd | markdown
+2026-11-19 00:46:13.417 [info] ccreq:d24527d4.copilotmd | markdown
+2026-11-19 00:46:13.678 [info] [fetchCompletions] Request 1fcc2b59-9480-4ccd-8342-19c41c0d217f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 258.06915299998946ms
+2026-11-19 00:46:13.701 [info] ccreq:7828caaf.copilotmd | markdown
+2026-11-19 00:46:13.987 [info] ccreq:62c2fa05.copilotmd | markdown
+2026-11-19 00:46:13.998 [info] ccreq:cee565f5.copilotmd | markdown
+2026-11-19 00:46:14.204 [info] [fetchCompletions] Request 9e2e8159-e847-4e33-9961-e328c6e73187 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 201.9666159999906ms
+2026-11-19 00:46:14.231 [info] ccreq:79c3344f.copilotmd | markdown
+2026-11-19 00:46:15.997 [info] ccreq:77507ff2.copilotmd | markdown
+2026-11-19 00:46:16.010 [info] ccreq:01a5e29d.copilotmd | markdown
+2026-11-19 00:46:16.238 [info] [fetchCompletions] Request 4ea0e48d-6f9c-489e-8442-bd797fcc54c7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 234.92200399999274ms
+2026-11-19 00:46:16.269 [info] ccreq:4809128e.copilotmd | markdown
+2026-11-19 00:46:16.660 [info] ccreq:9db60bf8.copilotmd | markdown
+2026-11-19 00:46:16.679 [info] ccreq:0267a1c3.copilotmd | markdown
+2026-11-19 00:46:16.974 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:16.974 [info] request done: requestId: [d53374b3-28a4-4ab5-a135-a09f15caa9b8] model deployment ID: []
+2026-11-19 00:46:16.977 [info] ccreq:133e8b8e.copilotmd | success | nes-callisto-003 | 204ms | [XtabProvider]
+2026-11-19 00:46:17.322 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:17.324 [info] request done: requestId: [29c6cc2e-dff2-4c83-8e5f-e3dfff6d5b59] model deployment ID: []
+2026-11-19 00:46:17.325 [info] ccreq:69b33fc5.copilotmd | success | copilot-suggestions-himalia-001 | 342ms | [nes.nextCursorPosition]
+2026-11-19 00:46:17.872 [info] ccreq:25d384e4.copilotmd | markdown
+2026-11-19 00:46:17.888 [info] ccreq:76d6e16f.copilotmd | markdown
+2026-11-19 00:46:18.180 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:18.180 [info] request done: requestId: [d4bed137-86c9-48bc-bea4-b2ab990ac2a9] model deployment ID: []
+2026-11-19 00:46:18.182 [info] ccreq:790740d6.copilotmd | success | nes-callisto-003 | 203ms | [XtabProvider]
+2026-11-19 00:46:18.340 [info] ccreq:38c63727.copilotmd | markdown
+2026-11-19 00:46:18.345 [info] ccreq:ec5f07dd.copilotmd | markdown
+2026-11-19 00:46:18.528 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:18.530 [info] request done: requestId: [7092ee5e-d61f-4ff7-8d2b-289da06cbd7a] model deployment ID: []
+2026-11-19 00:46:18.531 [info] ccreq:34504172.copilotmd | success | copilot-suggestions-himalia-001 | 344ms | [nes.nextCursorPosition]
+2026-11-19 00:46:18.786 [info] ccreq:b5072150.copilotmd | markdown
+2026-11-19 00:46:18.792 [info] ccreq:5a705112.copilotmd | markdown
+2026-11-19 00:46:18.837 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:18.837 [info] request done: requestId: [c5812093-0fcf-43be-908c-ca1969beb5b0] model deployment ID: []
+2026-11-19 00:46:18.839 [info] ccreq:3af5c492.copilotmd | success | nes-callisto-003 | 203ms | [XtabProvider]
+2026-11-19 00:46:19.140 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:19.140 [info] request done: requestId: [2789b26c-fb59-441c-8872-d86a17ccade5] model deployment ID: []
+2026-11-19 00:46:19.142 [info] ccreq:a686011b.copilotmd | success | nes-callisto-003 | 199ms | [XtabProvider]
+2026-11-19 00:46:19.450 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:19.451 [info] request done: requestId: [36e4a746-083d-445d-9e45-e3e8d4b61f57] model deployment ID: []
+2026-11-19 00:46:19.451 [info] ccreq:9bd7c422.copilotmd | success | copilot-suggestions-himalia-001 | 305ms | [nes.nextCursorPosition]
+2026-11-19 00:46:25.146 [info] ccreq:797bcdd1.copilotmd | markdown
+2026-11-19 00:46:25.164 [info] ccreq:21eea2e8.copilotmd | markdown
+2026-11-19 00:46:25.440 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:25.441 [info] request done: requestId: [10efed13-1586-4999-abaa-5f9168779da0] model deployment ID: []
+2026-11-19 00:46:25.444 [info] ccreq:ee8bc25d.copilotmd | success | nes-callisto-003 | 189ms | [XtabProvider]
+2026-11-19 00:46:25.515 [info] ccreq:337df730.copilotmd | markdown
+2026-11-19 00:46:25.521 [info] ccreq:d5be9d04.copilotmd | markdown
+2026-11-19 00:46:25.782 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:25.783 [info] request done: requestId: [b0835de2-8040-4489-ab7f-9f78f89cddd0] model deployment ID: []
+2026-11-19 00:46:25.784 [info] ccreq:b8dd2575.copilotmd | success | copilot-suggestions-himalia-001 | 336ms | [nes.nextCursorPosition]
+2026-11-19 00:46:25.897 [info] ccreq:ebd73a30.copilotmd | markdown
+2026-11-19 00:46:25.911 [info] ccreq:e30eb923.copilotmd | markdown
+2026-11-19 00:46:26.263 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:26.268 [info] request done: requestId: [a11634f0-905e-4805-987f-b78e765d98db] model deployment ID: []
+2026-11-19 00:46:26.271 [info] ccreq:2f4c9232.copilotmd | success | nes-callisto-003 | 265ms | [XtabProvider]
+2026-11-19 00:46:26.300 [info] ccreq:196ce637.copilotmd | markdown
+2026-11-19 00:46:26.309 [info] ccreq:6f1fe38d.copilotmd | markdown
+2026-11-19 00:46:26.752 [info] ccreq:5231479b.copilotmd | markdown
+2026-11-19 00:46:26.759 [info] ccreq:25d6f43c.copilotmd | markdown
+2026-11-19 00:46:31.243 [info] ccreq:9242e1ee.copilotmd | markdown
+2026-11-19 00:46:31.245 [info] ccreq:e30ebd5f.copilotmd | markdown
+2026-11-19 00:46:35.327 [info] ccreq:0f8944ac.copilotmd | markdown
+2026-11-19 00:46:35.350 [info] ccreq:0a48d9c3.copilotmd | markdown
+2026-11-19 00:46:35.640 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:35.642 [info] request done: requestId: [ac67f467-9069-4218-b377-f4ba67328f1a] model deployment ID: []
+2026-11-19 00:46:35.643 [info] ccreq:b1eee799.copilotmd | success | nes-callisto-003 | 203ms | [XtabProvider]
+2026-11-19 00:46:35.953 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:35.957 [info] request done: requestId: [f53109d2-82f9-4224-8bbf-75ba64ea408d] model deployment ID: []
+2026-11-19 00:46:35.958 [info] ccreq:71188d8f.copilotmd | success | copilot-suggestions-himalia-001 | 309ms | [nes.nextCursorPosition]
+2026-11-19 00:46:36.183 [info] message 0 returned. finish reason: [stop]
+2026-11-19 00:46:36.184 [info] request done: requestId: [ac67f467-9069-4218-b377-f4ba67328f1a] model deployment ID: []
+2026-11-19 00:46:36.186 [info] ccreq:27944bfb.copilotmd | success | nes-callisto-003 | 216ms | [XtabProvider]

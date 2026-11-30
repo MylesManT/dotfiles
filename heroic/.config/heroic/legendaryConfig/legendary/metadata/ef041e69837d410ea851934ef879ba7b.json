@@ -1,0 +1,576 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "66cgdik",
+        "isBase": true,
+        "totalAchievements": 18,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed Molten Mania with Bernard at full HP",
+          "lockedDisplayName": "Firewall",
+          "lockedIconId": "13_Firewall_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/d91c38ecd5c9279602aa95f60690cf3a",
+          "name": "bernard_01",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed Molten Mania with Bernard at full HP",
+          "unlockedDisplayName": "Firewall",
+          "unlockedIconId": "13_Firewall_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/db12d8fafc2a56bee76c53ec3b6266f1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed Old Friends with Bernard at full HP",
+          "lockedDisplayName": "Best Friends Forever",
+          "lockedIconId": "14_Best_Friends_Forever_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/844298345d1f7e1b036fff9ad9e5d8ca",
+          "name": "bernard_02",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed Old Friends with Bernard at full HP",
+          "unlockedDisplayName": "Best Friends Forever",
+          "unlockedIconId": "14_Best_Friends_Forever_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/4a90a60380d4102d9a1173887ad5d7a4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Acquired every card",
+          "lockedDisplayName": "Don't Copy That Floppy",
+          "lockedIconId": "10_Dont_Copy_That_Floppy_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/d2261f0d5f8fc30d002095e4c6a93f30",
+          "name": "cards_01",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Acquired every card",
+          "unlockedDisplayName": "Don't Copy That Floppy",
+          "unlockedIconId": "10_Dont_Copy_That_Floppy_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/8e733cf801c24640fe71f1a080d1f689"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "11_Monstruous_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/3ab5f7db1a51a3e24897c3e3d16a8077",
+          "name": "cards_02",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlocked the Monsters Deck",
+          "unlockedDisplayName": "Monstrous",
+          "unlockedIconId": "11_Monstruous_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/1226e20cd01458012a02f481be5d6141"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "12_Here_Comes_Trouble_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/adc26a7a6b0b217dabb267b6e82da411",
+          "name": "cards_03",
+          "rarity": {
+            "percent": 8
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Unlocked the Hooligans Deck",
+          "unlockedDisplayName": "Here Comes Trouble",
+          "unlockedIconId": "12_Here_Comes_Trouble_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/feab83c6ac16fba0b30fda57cb5fa56f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed Squad Attack in a single turn",
+          "lockedDisplayName": "Efficiency",
+          "lockedIconId": "18_Efficiency_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/e6ebe8a32b083453ac452efb83c5ae7e",
+          "name": "challenge_01",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed Squad Attack in a single turn",
+          "unlockedDisplayName": "Efficiency",
+          "unlockedIconId": "18_Efficiency_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/90f9f70bd42705eac6544e07a34b87ac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Conquered all Challenge Levels",
+          "lockedDisplayName": "Tactician",
+          "lockedIconId": "08_Tactician_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/9a244d487a41b2b161252fc8499325cf",
+          "name": "challenge_02",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Conquered all Challenge Levels",
+          "unlockedDisplayName": "Tactician",
+          "unlockedIconId": "08_Tactician_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/1ac02f8bd39adf00cb30684bdbd55c2c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed a level with just a Commander",
+          "lockedDisplayName": "One and Done",
+          "lockedIconId": "17_One_And_Done_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/9c8ab87f9c658ac00b86164b08061ca9",
+          "name": "commander_01",
+          "rarity": {
+            "percent": 25
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed a level with just a Commander",
+          "unlockedDisplayName": "One and Done",
+          "unlockedIconId": "17_One_And_Done_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/d4ba6ad2cfeec0e5f7db6afe6256665d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed Finals in Science Fair with a deck of 12 cards",
+          "lockedDisplayName": "Minimum Floppy",
+          "lockedIconId": "15_Minimum_Floppy_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/77243053e6528ceb6136a6c4088abfd4",
+          "name": "deck_01",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed Finals in Science Fair with a deck of 12 cards",
+          "unlockedDisplayName": "Minimum Floppy",
+          "unlockedIconId": "15_Minimum_Floppy_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/3252a9ac04eae44ea173f5a10d0c1c24"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed a level with a deck of 30 cards",
+          "lockedDisplayName": "Maximum Floppy",
+          "lockedIconId": "16_Maximum_Floppy_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/aa24d1a5b4d319e5ef02207ddd1735d4",
+          "name": "deck_02",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed a level with a deck of 30 cards",
+          "unlockedDisplayName": "Maximum Floppy",
+          "unlockedIconId": "16_Maximum_Floppy_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/d68d4df19d7c293e9d82e7c9450c7fa2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed all Objectives in the Outskirts",
+          "lockedDisplayName": "The Fun Zone",
+          "lockedIconId": "01_The_Fun_Zone_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/b39de9142112b159c9dc2e8aadaa8898",
+          "name": "levels_01",
+          "rarity": {
+            "percent": 23
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all Objectives in the Outskirts",
+          "unlockedDisplayName": "The Fun Zone",
+          "unlockedIconId": "01_The_Fun_Zone_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/36947d5fb9d5e9dfdc0d68abd815ec90"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed all Objectives in Cindercliffe",
+          "lockedDisplayName": "Hot Hot Hot",
+          "lockedIconId": "02_Hot_Hot_Hot_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/602fbd0c4e9aee50ea8318998f3d2547",
+          "name": "levels_02",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Completed all Objectives in Cindercliffe",
+          "unlockedDisplayName": "Hot Hot Hot",
+          "unlockedIconId": "02_Hot_Hot_Hot_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/793eb6a6d4844bd21c27b25d92126b56"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed all Objectives in the Science Fair",
+          "lockedDisplayName": "First Place",
+          "lockedIconId": "03_First_Place_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/2a0b591a4acf75dfd20f7fcfbd4cea44",
+          "name": "levels_03",
+          "rarity": {
+            "percent": 7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed all Objectives in the Science Fair",
+          "unlockedDisplayName": "First Place",
+          "unlockedIconId": "03_First_Place_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/efa2b220992ba6e28b593d9427feb4e0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed all Objectives in Whittlewoods",
+          "lockedDisplayName": "Fog of War",
+          "lockedIconId": "04_Fog_Of_War_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/6aa440ce30039179a7ddd7be6ffe06f3",
+          "name": "levels_04",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed all Objectives in Whittlewoods",
+          "unlockedDisplayName": "Fog of War",
+          "unlockedIconId": "04_Fog_Of_War_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/82962b351873bff19b47f5bf41edcaae"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed all Objectives in Shimmer Caverns",
+          "lockedDisplayName": "Chill Out",
+          "lockedIconId": "05_Chill_Out_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/7acdd8def31cf57c5a349b202496f537",
+          "name": "levels_05",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed all Objectives in Shimmer Caverns",
+          "unlockedDisplayName": "Chill Out",
+          "unlockedIconId": "05_Chill_Out_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/b91eebe6b823128c6560031de614c23f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Completed all Objectives in Steelshore Coast",
+          "lockedDisplayName": "Techs Mechs",
+          "lockedIconId": "06_Techs_Mechs_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/d5bc589ec09f8089ad8b7722766c1762",
+          "name": "levels_06",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Completed all Objectives in Steelshore Coast",
+          "unlockedDisplayName": "Techs Mechs",
+          "unlockedIconId": "06_Techs_Mechs_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/9abf92a9b4b5028b49fc8aca32f011a4"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "07_Lets_Get_Floppy_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/1d09497ae09bd6877bf559155a976085",
+          "name": "levels_07",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Completed all Objectives in Rowan's Keep",
+          "unlockedDisplayName": "Let's Get Floppy",
+          "unlockedIconId": "07_Lets_Get_Floppy_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/e1933da67dfca01fee8d8898da2995c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 60,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Spent 1000 BigCoin in the Workshop",
+          "lockedDisplayName": "Big Spender",
+          "lockedIconId": "09_Big_Spender_unachieved.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/e7ab3f880c1b9c59588794009f898f6d",
+          "name": "money_01",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Spent 1000 BigCoin in the Workshop",
+          "unlockedDisplayName": "Big Spender",
+          "unlockedIconId": "09_Big_Spender_achieved.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/e6d8370167ce4fe99a69d195174f6208/f7ca5706875344d8a1fe695093353fae/icons/00cc5f86e11ab97fac6dc65c5a6419a1"
+        }
+      }
+    ],
+    "namespace": "f7ca5706875344d8a1fe695093353fae",
+    "platinum_rarity": {
+      "percent": 0.7
+    },
+    "total_achievements": 18,
+    "total_product_xp": 1000
+  },
+  "app_name": "ef041e69837d410ea851934ef879ba7b",
+  "app_title": "Floppy Knights",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "ef041e69837d410ea851934ef879ba7b",
+      "asset_id": "ef041e69837d410ea851934ef879ba7b",
+      "build_version": "0016w",
+      "catalog_item_id": "8792117b4de44b098523bab9b3ff6e76",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "1323828515c6463c8d580db624748a96"
+      },
+      "namespace": "f7ca5706875344d8a1fe695093353fae",
+      "sidecar_rev": 1
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2024-04-25T17:08:14.829Z",
+    "customAttributes": {
+      "FolderName": {
+        "type": "STRING",
+        "value": "FloppyKnightsIVKNG"
+      }
+    },
+    "description": "Floppy Knights",
+    "developer": "Rose City Games",
+    "developerId": "o-q33grcu5fnu5f6ywl7st6avfuc3ry4",
+    "endOfSupport": false,
+    "entitlementName": "8792117b4de44b098523bab9b3ff6e76",
+    "entitlementType": "EXECUTABLE",
+    "id": "8792117b4de44b098523bab9b3ff6e76",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Floppy Knights Offer",
+        "height": 1440,
+        "md5": "de4e4fc9aefbb69a2804c45f21e73cfb",
+        "size": 3286652,
+        "type": "DieselGameBox",
+        "uploadedDate": "2024-04-29T21:38:48.087Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/e6d8370167ce4fe99a69d195174f6208/floppy-knights-q7ahh.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Floppy Knights Offer",
+        "height": 1600,
+        "md5": "84a770edbc18c4c04abb768a6ae4ed67",
+        "size": 1620330,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2024-04-29T21:38:45.765Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/e6d8370167ce4fe99a69d195174f6208/floppy-knights-mzrl9.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2026-01-22T20:50:05.723Z",
+    "mainGameItemList": [],
+    "namespace": "f7ca5706875344d8a1fe695093353fae",
+    "releaseInfo": [
+      {
+        "appId": "ef041e69837d410ea851934ef879ba7b",
+        "id": "b64fe91e33374a8ab836bfdb814b8703",
+        "platform": [
+          "Mac",
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Floppy Knights",
+    "unsearchable": false
+  },
+  "sidecar": {
+    "config": {
+      "deploymentId": "826bba044fe04462ba82945fcc629f5a"
+    },
+    "rev": 1
+  }
+}

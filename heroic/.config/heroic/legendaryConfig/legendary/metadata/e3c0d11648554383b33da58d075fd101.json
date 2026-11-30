@@ -1,0 +1,896 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "dcmn433",
+        "isBase": true,
+        "totalAchievements": 30,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat almost every job without dying",
+          "lockedDisplayName": "Nearly Untouchable",
+          "lockedIconId": "30_almost_unkillable2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/e65190f988f876b466cf072f1791ea04",
+          "name": "Ach_AlmostUnkillable",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Beat almost every job without dying",
+          "unlockedDisplayName": "Nearly Untouchable",
+          "unlockedIconId": "30_almost_unkillable1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/f540e170586c88fa93faad35c2cee58b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a solo match against a Bot",
+          "lockedDisplayName": "Bot Dueler",
+          "lockedIconId": "11_cpu_solo2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/433a297da2928fd02d81cafafb961375",
+          "name": "Ach_CPUSolo",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a solo match against a Bot",
+          "unlockedDisplayName": "Bot Dueler",
+          "unlockedIconId": "11_cpu_solo1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/18148a73e7e62cb7746f2130865edf21"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat a team of 3 Bots on hard",
+          "lockedDisplayName": "CPU Slayer",
+          "lockedIconId": "12_cpu_3_team2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/07a734011aad3fb97ee0a4c68e7ed2cb",
+          "name": "Ach_CPUTeam3",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Beat a team of 3 Bots on hard",
+          "unlockedDisplayName": "CPU Slayer",
+          "unlockedIconId": "12_cpu_3_team1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/ba29661dc8084f893281f7cb59a23c84"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat a team of 5 Bots on hard",
+          "lockedDisplayName": "AI Master",
+          "lockedIconId": "13_cpu_5_team2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/68f8a461bc719934b8d586d901b95402",
+          "name": "Ach_CPUTeam5",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat a team of 5 Bots on hard",
+          "unlockedDisplayName": "AI Master",
+          "unlockedIconId": "13_cpu_5_team1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/ac105c0a62fa3d497284b469b13fab9c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 100,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "5_classic2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/9371f312b10e98028a06a94b13f80214",
+          "name": "Ach_Classic",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#FFE83C",
+            "max": 200,
+            "min": 96,
+            "name": "gold"
+          },
+          "unlockedDescription": "Open the Classic glitch",
+          "unlockedDisplayName": "Glitched System",
+          "unlockedIconId": "5_classic1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/e36f4c8a9d52855afffe6675669835c6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "21_dark_lab_heist2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/4c7a1aacba2c73ee4c564e175b24c256",
+          "name": "Ach_DarkLabHeist",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Steal the Data Dog",
+          "unlockedDisplayName": "Pawed Plunder",
+          "unlockedIconId": "21_dark_lab_heist1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/8aca11f4ddd85a98c8ca8037559aeadc"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "25_earn_all_fire_medals2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/4033f1b98b174d52290b768105920738",
+          "name": "Ach_EarnAllFireMedals",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn a Fire Hack medal for every job",
+          "unlockedDisplayName": "Byte Maverick",
+          "unlockedIconId": "25_earn_all_fire_medals1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/249d5883cbe1bf8fd8ebe931bfb98f1f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn a gold coin for every job",
+          "lockedDisplayName": "Gold Hoarder",
+          "lockedIconId": "20_earn_all_gold_coins2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/49f7f15754497f82d592d191731f86e5",
+          "name": "Ach_EarnAllGoldCoins",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Earn a gold coin for every job",
+          "unlockedDisplayName": "Gold Hoarder",
+          "unlockedIconId": "20_earn_all_gold_coins1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/7181ab03a3ed141bfde74be1644e71d8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "24_earn_all_hack_medals2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/b944aaffd81ab368f3163b96235b99d5",
+          "name": "Ach_EarnAllHackMedals",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn a Hack medal for every job",
+          "unlockedDisplayName": "Complete Hack",
+          "unlockedIconId": "24_earn_all_hack_medals1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/f487687b0f5ef5a7ee4a101ad9fd2aed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn a gold coin with at least 2 players alive",
+          "lockedDisplayName": "Skilled Crew",
+          "lockedIconId": "19_earn_coop_gold_coin2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/33607cc03dc3173165f22bcf32f908f9",
+          "name": "Ach_EarnCoopGoldCoin",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn a gold coin with at least 2 players alive",
+          "unlockedDisplayName": "Skilled Crew",
+          "unlockedIconId": "19_earn_coop_gold_coin1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/068b47faa5ef7e3824019e19fdabb07f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn a gold coin",
+          "lockedDisplayName": "Professional",
+          "lockedIconId": "18_earn_gold_coin2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/da931d41a198f83bd5abb7e997a72ed8",
+          "name": "Ach_EarnGoldCoin",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn a gold coin",
+          "unlockedDisplayName": "Professional",
+          "unlockedIconId": "18_earn_gold_coin1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/878052a499b5d50930a52eef30df5a21"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill a Mega Swarm in under 35 seconds",
+          "lockedDisplayName": "Exterminator",
+          "lockedIconId": "29_fast_mega_swarm2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/b2e12ce31de4b761ec58e9f2d5a8b7b3",
+          "name": "Ach_FastMegaSwarm",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Kill a Mega Swarm in under 35 seconds",
+          "unlockedDisplayName": "Exterminator",
+          "unlockedIconId": "29_fast_mega_swarm1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/5b9aa9e367fdcac254b754d4a37b7df5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 5,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish a job in Bounty mode",
+          "lockedDisplayName": "Hired Gun",
+          "lockedIconId": "16_finish_a_job2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/0196c1ddefb9040caf94665b282f3968",
+          "name": "Ach_FinishAJob",
+          "rarity": {
+            "percent": 19
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish a job in Bounty mode",
+          "unlockedDisplayName": "Hired Gun",
+          "unlockedIconId": "16_finish_a_job1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/dc8ae2e9b25ff69f964614992d48a5b0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Earn a reward for every job",
+          "lockedDisplayName": "Bounty Ace",
+          "lockedIconId": "17_finish_all_jobs2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/64224dff33e0d213cdfdd9f91764137a",
+          "name": "Ach_FinishAllJobs",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Earn a reward for every job",
+          "unlockedDisplayName": "Bounty Ace",
+          "unlockedIconId": "17_finish_all_jobs1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/a1e520062e7f7b9e5740fdebed23f7a1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach Flare Watch",
+          "lockedDisplayName": "Hostile Outpost",
+          "lockedIconId": "2_flare2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/fa2a535e0954fee4d442914d33ae85a1",
+          "name": "Ach_Flare",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach Flare Watch",
+          "unlockedDisplayName": "Hostile Outpost",
+          "unlockedIconId": "2_flare1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/adbc6d005374ff7ce1b7711a9ce1f31d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 20,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the Gas Rigs",
+          "lockedDisplayName": "Astral Refinery",
+          "lockedIconId": "3_gas_rigs2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/6f74f6f483d7a138a1c300b8da485eae",
+          "name": "Ach_GasRigs",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the Gas Rigs",
+          "unlockedDisplayName": "Astral Refinery",
+          "unlockedIconId": "3_gas_rigs1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/8857fd379e32f0521c6252989bce37f8"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "4_graveyard2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/034787497606bd4dfb33fa5867dcfe2d",
+          "name": "Ach_Graveyard",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Reach the Graveyard",
+          "unlockedDisplayName": "Awakened Rift",
+          "unlockedIconId": "4_graveyard1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/28002b9f2fb3f4c02920eccb6d82ff7a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat Dark Lab without dying using only the Commando hack",
+          "lockedDisplayName": "Elite Commando",
+          "lockedIconId": "26_heist_commando2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/7232b1412d60b30fbb14da640e8d45ee",
+          "name": "Ach_HeistCommando",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat Dark Lab without dying using only the Commando hack",
+          "unlockedDisplayName": "Elite Commando",
+          "unlockedIconId": "26_heist_commando1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/48a3e1aed59a6ea3fd4bab8d4649feed"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 5 Pilots at once",
+          "lockedDisplayName": "Mega Kill",
+          "lockedIconId": "14_kill_5_pilots2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/8ff713f45af2724a704c48a5c68a508e",
+          "name": "Ach_Kill5Pilots",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 5 Pilots at once",
+          "unlockedDisplayName": "Mega Kill",
+          "unlockedIconId": "14_kill_5_pilots1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/fd0031cf838f1df5efe9ac2e2e27e8c5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Kill 6 Pilots at once",
+          "lockedDisplayName": "Whoops",
+          "lockedIconId": "15_kill_6_pilots2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/c0ef90504962ccca11f39f51d6953dd3",
+          "name": "Ach_Kill6Pilots",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Kill 6 Pilots at once",
+          "unlockedDisplayName": "Whoops",
+          "unlockedIconId": "15_kill_6_pilots1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/cf63530a3169a6e53fde804a0757a240"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 50,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Beat a Frontier job without damaging a plant",
+          "lockedDisplayName": "Plant Protector",
+          "lockedIconId": "28_no_plant_harmed2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/63ee0c30f7049b59af95387595c72c78",
+          "name": "Ach_NoPlantHarmed",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Beat a Frontier job without damaging a plant",
+          "unlockedDisplayName": "Plant Protector",
+          "unlockedIconId": "28_no_plant_harmed1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/5163d179f20ff17722661b36a2ca9ef6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the Gray Pilot",
+          "lockedDisplayName": "Telekinetic Predator",
+          "lockedIconId": "6_pilot_gray2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/c939087256e7d0f51be5b44e2814bcd4",
+          "name": "Ach_PilotGray",
+          "rarity": {
+            "percent": 0.6
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the Gray Pilot",
+          "unlockedDisplayName": "Telekinetic Predator",
+          "unlockedIconId": "6_pilot_gray1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/2753446640ecaf8ef41d628517f079c0"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the Orange Pilot",
+          "lockedDisplayName": "Street Legend",
+          "lockedIconId": "7_pilot_orange2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/d41c3fd9949034943279c3cfb4ac7903",
+          "name": "Ach_PilotOrange",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the Orange Pilot",
+          "unlockedDisplayName": "Street Legend",
+          "unlockedIconId": "7_pilot_orange1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/db96402975d60952009f19ae93da5cac"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the Teal Pilot",
+          "lockedDisplayName": "Dawn Warrior",
+          "lockedIconId": "8_pilot_teal2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/4d498cefc42e9c76e89c5e30e36f9364",
+          "name": "Ach_PilotTeal",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the Teal Pilot",
+          "unlockedDisplayName": "Dawn Warrior",
+          "unlockedIconId": "8_pilot_teal1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/6c74da74591034e073f3f26c9ad8f510"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock the Yellow Pilot",
+          "lockedDisplayName": "Arrogant Assassin",
+          "lockedIconId": "9_pilot_yellow2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/2b1b1f7bdc689f3cc6aa503f9f256eb9",
+          "name": "Ach_PilotYellow",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock the Yellow Pilot",
+          "unlockedDisplayName": "Arrogant Assassin",
+          "unlockedIconId": "9_pilot_yellow1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/5622ab6db6cd9be25958463000d93c9e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Run over 1000 Pilots",
+          "lockedDisplayName": "Pilot Crusher",
+          "lockedIconId": "10_run_over_pilots2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/a8328574d0f5f825b84df129bcb6f3fb",
+          "name": "Ach_RunOverPilots",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Run over 1000 Pilots",
+          "unlockedDisplayName": "Pilot Crusher",
+          "unlockedIconId": "10_run_over_pilots1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/1449b705af369359b6b1145d6a1cd285"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 10,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach the Sunken Temple",
+          "lockedDisplayName": "Protected Ruins",
+          "lockedIconId": "1_sunken2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/5d721684a8ff86115077f78621c045e7",
+          "name": "Ach_Sunken",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach the Sunken Temple",
+          "unlockedDisplayName": "Protected Ruins",
+          "unlockedIconId": "1_sunken1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/51c533f76f12c5bbf5424a862cc8755c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 25,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "",
+          "lockedDisplayName": "",
+          "lockedIconId": "23_unlock_all_hacks2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/f197d60a68afaee389072e11dc22e3b7",
+          "name": "Ach_UnlockAllHacks",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every Hack",
+          "unlockedDisplayName": "Admin Access",
+          "unlockedIconId": "23_unlock_all_hacks1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/1d85adc802dd677d85788a550f8bbe3d"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock every ship in Bounty mode",
+          "lockedDisplayName": "Full Roster",
+          "lockedIconId": "22_unlock_market_ships2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/b278579f2426f1c5a4e50a75edcfdff5",
+          "name": "Ach_UnlockMarketShips",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every ship in Bounty mode",
+          "unlockedDisplayName": "Full Roster",
+          "unlockedIconId": "22_unlock_market_ships1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/15f81f0f93c606c2dcf67b73048df840"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 75,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Survive Weapon Test for 90 seconds without killing",
+          "lockedDisplayName": "Deft Maneuvers",
+          "lockedIconId": "27_weapon_test_surivor2.png",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/978272638a6f60523c9bc769cab10bff",
+          "name": "Ach_WeaponTestSurvivor",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Survive Weapon Test for 90 seconds without killing",
+          "unlockedDisplayName": "Deft Maneuvers",
+          "unlockedIconId": "27_weapon_test_surivor1.png",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/3251b927449a471c883aab00c076d63c/4a681a809a094e2c8dcc68353c68fed6/icons/15e99afacf98701878a140d17a3cdc1c"
+        }
+      }
+    ],
+    "namespace": "4a681a809a094e2c8dcc68353c68fed6",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 30,
+    "total_product_xp": 1000
+  },
+  "app_name": "e3c0d11648554383b33da58d075fd101",
+  "app_title": "Astro Duel 2",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "e3c0d11648554383b33da58d075fd101",
+      "asset_id": "e3c0d11648554383b33da58d075fd101",
+      "build_version": "73",
+      "catalog_item_id": "59fdf842adb843c1a07d714c410e107d",
+      "label_name": "Live-Windows",
+      "metadata": {
+        "installationPoolId": "284d972fee2f491197c16c32096ff0f1"
+      },
+      "namespace": "4a681a809a094e2c8dcc68353c68fed6",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi4567JwpTWhUQFy96iuyOI6WPqjZC",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2022-05-24T13:34:45.500Z",
+    "customAttributes": {
+      "CloudIncludeList": {
+        "type": "STRING",
+        "value": "ad2_eos_save.xml"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/AstroDuel2_EOS/"
+      },
+      "CloudSaveFolder_MAC": {
+        "type": "STRING",
+        "value": "{UserLibrary}/Application Support/Astro Duel 2 EOS/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "AstroDuel2"
+      }
+    },
+    "description": "Astro Duel 2 is a sci-fi combat game combining top-down space dog fights with up-close platforming action. Whether versus or co-op, battle through space and on foot at the same time! Strike within the fully-destructible arenas or just nuke \u2018em from orbit.",
+    "developer": "Wild Rooster",
+    "developerId": "o-bkftz4vh5gcrv3aks6zkrtkulrgctm",
+    "endOfSupport": false,
+    "entitlementName": "59fdf842adb843c1a07d714c410e107d",
+    "entitlementType": "EXECUTABLE",
+    "id": "59fdf842adb843c1a07d714c410e107d",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "alt": "Astro Duel 2 Offer",
+        "height": 1440,
+        "md5": "878f1dab0304e8faa0d6454c7fe2b2d4",
+        "size": 3169923,
+        "type": "DieselGameBox",
+        "uploadedDate": "2023-12-08T21:22:38.647Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/3251b927449a471c883aab00c076d63c/astro-duel-2-1y34f.png",
+        "width": 2560
+      },
+      {
+        "alt": "Download Astro Duel 2 Offer",
+        "height": 1600,
+        "md5": "adcedda7f658a0ad2036c9eb82ba59fb",
+        "size": 1840889,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2023-12-08T21:22:40.926Z",
+        "url": "https://cdn1.epicgames.com/spt-assets/3251b927449a471c883aab00c076d63c/astro-duel-2-1hv9q.png",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2025-12-19T00:28:30.913Z",
+    "mainGameItemList": [],
+    "namespace": "4a681a809a094e2c8dcc68353c68fed6",
+    "releaseInfo": [
+      {
+        "appId": "e3c0d11648554383b33da58d075fd101",
+        "id": "55ac295675af4b9aa78f8cc7da827a54",
+        "platform": [
+          "Windows",
+          "Mac"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Astro Duel 2",
+    "unsearchable": false
+  },
+  "sidecar": null
+}

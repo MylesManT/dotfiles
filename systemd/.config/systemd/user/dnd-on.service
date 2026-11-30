@@ -1,0 +1,9 @@
+[Unit]
+Description=Enable KDE Do Not Disturb
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -c "import dbus, time; bus = dbus.SessionBus(); obj = bus.get_object('org.freedesktop.Notifications', '/org/freedesktop/Notifications'); iface = dbus.Interface(obj, 'org.freedesktop.Notifications'); iface.Inhibit('systemd-dnd', 'Scheduled Do Not Disturb', {}); time.sleep(31536000)"
+
+[Install]
+WantedBy=default.target

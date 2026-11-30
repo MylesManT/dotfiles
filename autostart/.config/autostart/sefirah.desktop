@@ -1,0 +1,20 @@
+[Desktop Entry]
+Categories=Utility;
+Comment[en_CA]=Seamless Device Linking
+Comment=Seamless Device Linking
+Exec=/home/myles/.local/bin/Sefirah-3.2.0.AppImage --start-minimized
+GenericName[en_CA]=
+GenericName=
+Icon=sefirah-3.2.0
+MimeType=
+Name[en_CA]=Sefirah
+Name=Sefirah
+Path=
+StartupNotify=true
+StartupWMClass=shrimqy.Seki-PhoneLink
+Terminal=false
+TerminalOptions=
+TryExec=/home/myles/.local/bin/Sefirah-3.2.0.AppImage
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=

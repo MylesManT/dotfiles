@@ -1,0 +1,1582 @@
+{
+  "achievements": {
+    "achievement_sets": [
+      {
+        "achievementSetId": "3dh70f3",
+        "isBase": true,
+        "totalAchievements": 52,
+        "totalXP": 1000
+      }
+    ],
+    "achievements": [
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock every aesthetic modification (module, livery, paintjob)",
+          "lockedDisplayName": "Fashion Racer",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/11aee574576b2e82599f2ff85339c62a",
+          "name": "ALLAESTHETICS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every aesthetic modification (module, livery, paintjob)",
+          "unlockedDisplayName": "Fashion Racer",
+          "unlockedIconId": "ALLAESTHETICS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/a62474ef78e1ec100face024220d7c44"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock every chassis",
+          "lockedDisplayName": "Try them all",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/2a4281e780d36835fd24229f5eb5d097",
+          "name": "ALLCHASSIS",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every chassis",
+          "unlockedDisplayName": "Try them all",
+          "unlockedIconId": "ALLCHASSIS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/f0b18e26a735a47adfe2b62e232b2046"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock every class A module",
+          "lockedDisplayName": "A-mazing!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/ccc5191ffb134e55bfb38d71b5126253",
+          "name": "ALLMODULESA",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every class A module",
+          "unlockedDisplayName": "A-mazing!",
+          "unlockedIconId": "ALLMODULESA.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/7fd9fd768aa2f34561c0a7a003678424"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock every class B module",
+          "lockedDisplayName": "B-asic!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/f175aae86959f66c0c6a60ac01ac78c3",
+          "name": "ALLMODULESB",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every class B module",
+          "unlockedDisplayName": "B-asic!",
+          "unlockedIconId": "ALLMODULESB.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/cff651ac3ceaa29b34a565a9e42efc2e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock every class S module",
+          "lockedDisplayName": "S-uper!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/d685690725aa9ff029036f1f7bf7f904",
+          "name": "ALLMODULESS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every class S module",
+          "unlockedDisplayName": "S-uper!",
+          "unlockedIconId": "ALLMODULESS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/eb73d6e2c0a642e9841e57af4c638115"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock every SIGNATURE module",
+          "lockedDisplayName": "Put a sign on it",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/116094ff86a48e6120566d07fdcdd771",
+          "name": "ALLMODULESSIGNATURE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock every SIGNATURE module",
+          "unlockedDisplayName": "Put a sign on it",
+          "unlockedIconId": "ALLMODULESSIGNATURE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/5de9b9fbf94eafdfbc06e610b1b2ba29"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an event on every Black Hole track",
+          "lockedDisplayName": "To infinity and gravity!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/e65823af7885d1215932434fdf9df2e6",
+          "name": "ALLTRACKSBLACK",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an event on every Black Hole track",
+          "unlockedDisplayName": "To infinity and gravity!",
+          "unlockedIconId": "ALLTRACKSBLACK.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/cf935a9e24a4859082c3ec9b87356674"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an event on every Cairo track",
+          "lockedDisplayName": "Walked like an Egyptian",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/6d17337a81614d41c07e5751772509ad",
+          "name": "ALLTRACKSCAIRO",
+          "rarity": {
+            "percent": 9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an event on every Cairo track",
+          "unlockedDisplayName": "Walked like an Egyptian",
+          "unlockedIconId": "ALLTRACKSCAIRO.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/46523c16865847e42d432ceef4113adf"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an event on every Cloud Ocean track",
+          "lockedDisplayName": "Over the clouds",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/005a85887b7a439cb6428e611f9d014e",
+          "name": "ALLTRACKSCLOUD",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an event on every Cloud Ocean track",
+          "unlockedDisplayName": "Over the clouds",
+          "unlockedIconId": "ALLTRACKSCLOUD.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/e2030f7979f77566971f751c8563880e"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an event on every Fuji track",
+          "lockedDisplayName": "Ride in the rising sun",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/005a85887b7a439cb6428e611f9d014e",
+          "name": "ALLTRACKSFUJI",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an event on every Fuji track",
+          "unlockedDisplayName": "Ride in the rising sun",
+          "unlockedIconId": "ALLTRACKSFUJI.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/f7112bc084a876a79f7f764d9a6258d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an event on every Genesis track",
+          "lockedDisplayName": "One giant drive for mankind",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/53148e98e9a63595463ac0b0c663b9ee",
+          "name": "ALLTRACKSGENESIS",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an event on every Genesis track",
+          "unlockedDisplayName": "One giant drive for mankind",
+          "unlockedIconId": "ALLTRACKSGENESIS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/f656bdc2a3d6f0d629e343bfd0a15ed3"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an event on every Mariana Trench track",
+          "lockedDisplayName": "Under the sea, under the sea",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/e8b5be48df3c4a4718e0315f54e62559",
+          "name": "ALLTRACKSMARIANA",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an event on every Mariana Trench track",
+          "unlockedDisplayName": "Under the sea, under the sea",
+          "unlockedIconId": "ALLTRACKSMARIANA.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/5e3f6df043d8df4f04714b8e55201984"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an event on every Mars Memorial track",
+          "lockedDisplayName": "Martian explorer",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/a1dbd5760335e5aa0b592618c1bc764f",
+          "name": "ALLTRACKSMARS",
+          "rarity": {
+            "percent": 5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an event on every Mars Memorial track",
+          "unlockedDisplayName": "Martian explorer",
+          "unlockedIconId": "ALLTRACKSMARS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/fe6acca9dddbd183c03a9a1257650b02"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an event on every Tartarus Mines track",
+          "lockedDisplayName": "To the core",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/dd3402e8c96dc3d8bac52aa4c1892c95",
+          "name": "ALLTRACKSTARTARUS",
+          "rarity": {
+            "percent": 3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an event on every Tartarus Mines track",
+          "unlockedDisplayName": "To the core",
+          "unlockedIconId": "ALLTRACKSTARTARUS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/4b45a7fd8f508eff41d2d7d40c06acd2"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete an event on every Neo Tokyo track",
+          "lockedDisplayName": "Under the neon lights",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/91f2edf153f36ad6b0eb2dcf3e8110fe",
+          "name": "ALLTRACKSTOKYO",
+          "rarity": {
+            "percent": 0.8
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete an event on every Neo Tokyo track",
+          "unlockedDisplayName": "Under the neon lights",
+          "unlockedIconId": "ALLTRACKSTOKYO.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/cc27b99e5a2b42f755bb709f9e8c8f50"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect all bonus trophies",
+          "lockedDisplayName": "I, need, more, shelves!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/3d9d5636ca2ccb941dafda0ab5dc6fc6",
+          "name": "ALLTROPHIES",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect all bonus trophies",
+          "unlockedDisplayName": "I, need, more, shelves!",
+          "unlockedIconId": "ALLTROPHIES.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/bf0368daa491f65d93ef252890e8b226"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Redout Academy subset",
+          "lockedDisplayName": "Rookie No More",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/2f5f19d0706aa1b29d6a342ad8f89385",
+          "name": "CAREERACADEMY",
+          "rarity": {
+            "percent": 44
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Redout Academy subset",
+          "unlockedDisplayName": "Rookie No More",
+          "unlockedIconId": "CAREERACADEMY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/6275e45f2de5d5d2227a2eaa34f27395"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Redout Advanced Academy subset",
+          "lockedDisplayName": "Rookie No-No More",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/1ae5fd7e73c9f31324ad89192b2a54c7",
+          "name": "CAREERADVANCED",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Redout Advanced Academy subset",
+          "unlockedDisplayName": "Rookie No-No More",
+          "unlockedIconId": "CAREERADVANCED.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/5c1a5da2874ddc616d3d70af6bc6cf44"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Advance into Class A",
+          "lockedDisplayName": "Even Faster!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/6f171d5718f575898e3feec2c15980fd",
+          "name": "CAREERCLASSA",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Advance into Class A",
+          "unlockedDisplayName": "Even Faster!",
+          "unlockedIconId": "CAREERCLASSA.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/4fa3c40ab524961a51119d52ab4eb84b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Advance into Class B",
+          "lockedDisplayName": "Enter the Speed Gauntlet",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/6ca7f1390c604323e37f0cdcf1e64917",
+          "name": "CAREERCLASSB",
+          "rarity": {
+            "percent": 37
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Advance into Class B",
+          "unlockedDisplayName": "Enter the Speed Gauntlet",
+          "unlockedIconId": "CAREERCLASSB.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/bf205b304922ce20f0f9360dd84dacca"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Advance into SRRL league",
+          "lockedDisplayName": "This is to go, even Further Beyond!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/94145a266d29dba21170b269f511f6d3",
+          "name": "CAREERCLASSMASTERS",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Advance into SRRL league",
+          "unlockedDisplayName": "This is to go, even Further Beyond!",
+          "unlockedIconId": "CAREERCLASSMASTERS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/9ca877840f9d9aef60d5e622e7507270"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Advance into Class S",
+          "lockedDisplayName": "All Power to Engines!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/b251057f61a6d5aa078d511eb969d25f",
+          "name": "CAREERCLASSS",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Advance into Class S",
+          "unlockedDisplayName": "All Power to Engines!",
+          "unlockedIconId": "CAREERCLASSS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/a66429e8e0682db0103b684d5711e6f5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the class A trials subset",
+          "lockedDisplayName": "Had to sweat a bit",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/d000da7f946d1a05cf9c60ec28bde3cd",
+          "name": "CAREERTRIALSA",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the class A trials subset",
+          "unlockedDisplayName": "Had to sweat a bit",
+          "unlockedIconId": "CAREERTRIALSA.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/acc89d77b27bf3f45332a3dc1660db4a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the class B trials subset",
+          "lockedDisplayName": "EZ game EZ life",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/252858ad39d00434ab90aedf1c7880ab",
+          "name": "CAREERTRIALSB",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the class B trials subset",
+          "unlockedDisplayName": "EZ game EZ life",
+          "unlockedIconId": "CAREERTRIALSB.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/ced8dff68877d02b9ec488c65fc37422"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the SRRL trials subset",
+          "lockedDisplayName": "Gitting Gud",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/a14221b3f85260a3492f3655b4120aa0",
+          "name": "CAREERTRIALSMASTERS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the SRRL trials subset",
+          "unlockedDisplayName": "Gitting Gud",
+          "unlockedIconId": "CAREERTRIALSMASTERS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/78cf86de19a67cda1ee3951030e9f09a"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the class S trails subset",
+          "lockedDisplayName": "[Sweats profusely]",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/34162c57cd3bdb15a91c63e0747fb0fc",
+          "name": "CAREERTRIALSS",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the class S trails subset",
+          "unlockedDisplayName": "[Sweats profusely]",
+          "unlockedIconId": "CAREERTRIALSS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/5fa59353fbb0015730eccacee9cb6c4c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 40,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete the Career",
+          "lockedDisplayName": "Redout Champion",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/a25db8d498cebbe7bc0a99b97f723340",
+          "name": "CHAMPION",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete the Career",
+          "unlockedDisplayName": "Redout Champion",
+          "unlockedIconId": "CHAMPION.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/e510d568747b373d9bb7daaa7a174b70"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete 10 races with friends",
+          "lockedDisplayName": "Everything is better with friends",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/829125b64506ac9b370bf94278370705",
+          "name": "COMPLETE10FRIENDS",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Complete 10 races with friends",
+          "unlockedDisplayName": "Everything is better with friends",
+          "unlockedIconId": "COMPLETE10FRIENDS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/3fef039fffa9e31dc7a37d20d6ff0a37"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Cross the finish line at 1500 kph (932 mph) or higher",
+          "lockedDisplayName": "Blurred photofinish",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/07dab6e61cfd30f71364a4b2f3d046c4",
+          "name": "FINISHFAST",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Cross the finish line at 1500 kph (932 mph) or higher",
+          "unlockedDisplayName": "Blurred photofinish",
+          "unlockedIconId": "FINISHFAST.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/dc22da7d33d2ffd78f20933a9d39c3f6"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Average a speed of 1234 kph (767 mph) in an event",
+          "lockedDisplayName": "Running at the speed of sound",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/c84fb7ecd3cfc30845531659346fafca",
+          "name": "FINISHSOUND",
+          "rarity": {
+            "percent": 17
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Average a speed of 1234 kph (767 mph) in an event",
+          "unlockedDisplayName": "Running at the speed of sound",
+          "unlockedIconId": "FINISHSOUND.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/595037260514c160f093a3c408726879"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Fly for 1000 km (621 miles)",
+          "lockedDisplayName": "Longshot",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/ee68d39a8ce69201f8ab7cb5db35ef8d",
+          "name": "FLYLONG",
+          "rarity": {
+            "percent": 0.9
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Fly for 1000 km (621 miles)",
+          "unlockedDisplayName": "Longshot",
+          "unlockedIconId": "FLYLONG.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/be67fabe557db843f85b78d2a1d439a1"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Reach 2500 kph (1553 mph)",
+          "lockedDisplayName": "Almost broke the game",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/6be9072d4b9c86e6150d4f99401c796f",
+          "name": "GOFAST",
+          "rarity": {
+            "percent": 1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Reach 2500 kph (1553 mph)",
+          "unlockedDisplayName": "Almost broke the game",
+          "unlockedIconId": "GOFAST.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/a7cabc56869fbeba5766a187c2afa4cd"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 80,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Complete all career events",
+          "lockedDisplayName": "Redout Grandmaster",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/291ebbbd1be54c6a7d82a47d36dae6a5",
+          "name": "GRANDMASTER",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#AFB4BD",
+            "max": 95,
+            "min": 46,
+            "name": "silver"
+          },
+          "unlockedDescription": "Complete all career events",
+          "unlockedDisplayName": "Redout Grandmaster",
+          "unlockedIconId": "GRANDMASTER.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/1b84bf73ac20abc3c5ff59ac334a15af"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enter 50 multiplayer races",
+          "lockedDisplayName": "Familiar Face",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/87540a7ad0e3737e7b18c4b34c35c1db",
+          "name": "JOIN50ONLINE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enter 50 multiplayer races",
+          "unlockedDisplayName": "Familiar Face",
+          "unlockedIconId": "JOIN50ONLINE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/2a94118552fa70659c4948821686e011"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Join a match with a friend",
+          "lockedDisplayName": "It's like a party!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/29a4af8dab6bc95eeb11a8e214a54ef3",
+          "name": "JOINONEFRIEND",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Join a match with a friend",
+          "unlockedDisplayName": "It's like a party!",
+          "unlockedIconId": "JOINONEFRIEND.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/31170e9fe3d4118a7762b9bd4579f9e9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Enter a multiplayer race",
+          "lockedDisplayName": "First step into a larger world",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/d652f122f0f48c98eca2d704328ac929",
+          "name": "JOINONEONLINE",
+          "rarity": {
+            "percent": 10
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Enter a multiplayer race",
+          "unlockedDisplayName": "First step into a larger world",
+          "unlockedIconId": "JOINONEONLINE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/dc7d4f369dec7d632286af0a9166ed0b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Finish last in a multiplayer race",
+          "lockedDisplayName": "Better luck next time",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/bff3627360ae8d38b5e12e62be6c7802",
+          "name": "LOSEONEONLINE",
+          "rarity": {
+            "percent": 4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Finish last in a multiplayer race",
+          "unlockedDisplayName": "Better luck next time",
+          "unlockedIconId": "LOSEONEONLINE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/98f25fd622afa2fa43fca5a735620d4f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock your first aesthetic module",
+          "lockedDisplayName": "I just can't choose",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/6283b31b12d380e9cb37e77787f45577",
+          "name": "ONEAESTHETIC",
+          "rarity": {
+            "percent": 37
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock your first aesthetic module",
+          "unlockedDisplayName": "I just can't choose",
+          "unlockedIconId": "ONEAESTHETIC.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/88936062b358c81cbe53243272a78007"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock your first livery",
+          "lockedDisplayName": "Suit up",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/cd3487b202b105c86434ed72fe955661",
+          "name": "ONELIVERY",
+          "rarity": {
+            "percent": 12
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock your first livery",
+          "unlockedDisplayName": "Suit up",
+          "unlockedIconId": "ONELIVERY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/c0beaf81ad208dd52cd940fb6668af76"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock your first module",
+          "lockedDisplayName": "Increasing your Power Level",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/f1b34e70a8be8580f9a876c03751b682",
+          "name": "ONEMODULE",
+          "rarity": {
+            "percent": 44
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock your first module",
+          "unlockedDisplayName": "Increasing your Power Level",
+          "unlockedIconId": "ONEMODULE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/6b1ca22c703683a8acf768788ebd710f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Unlock your first paintjob",
+          "lockedDisplayName": "It's like an haircut",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/cc09f1872a3e71c823bf155529425a0b",
+          "name": "ONEPAINT",
+          "rarity": {
+            "percent": 13
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Unlock your first paintjob",
+          "unlockedDisplayName": "It's like an haircut",
+          "unlockedIconId": "ONEPAINT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/887152d9b47ae9246f3e0f9c4380973f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Beat a dev time in any map",
+          "lockedDisplayName": "Dev, this!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/3d7e1163936fe4499af6328ac428ff7c",
+          "name": "ONEPLATINUM",
+          "rarity": {
+            "percent": 0.3
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Beat a dev time in any map",
+          "unlockedDisplayName": "Dev, this!",
+          "unlockedIconId": "ONEPLATINUM.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/447b84b3d8289c03e7d538f58900e968"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Collect your first bonus trophy",
+          "lockedDisplayName": "Put it on a shelf",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/42d35bea590ecd1cfe4df4a281b0d114",
+          "name": "ONETROPHY",
+          "rarity": {
+            "percent": 15
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Collect your first bonus trophy",
+          "unlockedDisplayName": "Put it on a shelf",
+          "unlockedIconId": "ONETROPHY.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/95fea23075b9849925614691a18dd147"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Overtake 100 human players",
+          "lockedDisplayName": "Eat dust my friend",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/b146ce8925e849c76d86fd97e7f85bbd",
+          "name": "OVERTAKE100HUMANS",
+          "rarity": {
+            "percent": 0.5
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Overtake 100 human players",
+          "unlockedDisplayName": "Eat dust my friend",
+          "unlockedIconId": "OVERTAKE100HUMANS.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/e78a23aed02a81395ea8e8b8358b5f73"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "No assists? Are you sure?",
+          "lockedDisplayName": "A Cheese Grater to the Face",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/6c053c844563c46b2c46b8d531363ce2",
+          "name": "PARMESANCHEESE",
+          "rarity": {
+            "percent": 20
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "No assists? Are you sure?",
+          "unlockedDisplayName": "A Cheese Grater to the Face",
+          "unlockedIconId": "PARMESANCHEESE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/efcd5696701feb726c94937733427b65"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 30,
+          "flavorText": "",
+          "hidden": true,
+          "isBase": true,
+          "lockedDescription": "Beat a lot of dev times",
+          "lockedDisplayName": "Better than half the studio...",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/7da44cc498c744f66db43e1f9239d4e0",
+          "name": "TENPLATINUM",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Beat a lot of dev times",
+          "unlockedDisplayName": "Better than half the studio...",
+          "unlockedIconId": "TENPLATINUM.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/8a913a85d7079d52f1e3b2ae5859fa2c"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win 50 multiplayer races",
+          "lockedDisplayName": "New pro in town!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/48dcc4b2bbaf19b1ab8f5783f6e5366e",
+          "name": "WIN50ONLINE",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win 50 multiplayer races",
+          "unlockedDisplayName": "New pro in town!",
+          "unlockedIconId": "WIN50ONLINE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/8ec009ce3f264bc91a9316f015abd6d9"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a race with a 0.01 seconds lead",
+          "lockedDisplayName": "Beat you to it!",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/03cee991483d5a42c9623b1e906ae9fa",
+          "name": "WINBEAT",
+          "rarity": {
+            "percent": 0.4
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a race with a 0.01 seconds lead",
+          "unlockedDisplayName": "Beat you to it!",
+          "unlockedIconId": "WINBEAT.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/965d79466e2e291d998125ba56232f15"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get a grandslam (pole, led every lap, fastest lap, win race)",
+          "lockedDisplayName": "Grandslam",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/ce8c2296c8723c9cc41684847c85b313",
+          "name": "WINGRANDSLAM",
+          "rarity": {
+            "percent": 0.1
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get a grandslam (pole, led every lap, fastest lap, win race)",
+          "unlockedDisplayName": "Grandslam",
+          "unlockedIconId": "WINGRANDSLAM.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/fa2e8c91d49d5866898b5642270acfb5"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a race after having qualified in last place",
+          "lockedDisplayName": "He who laughs last...",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/db0546d5b04925a4e97bf30ddcd2aa06",
+          "name": "WINLAST",
+          "rarity": {
+            "percent": 0.7
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a race after having qualified in last place",
+          "unlockedDisplayName": "He who laughs last...",
+          "unlockedIconId": "WINLAST.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/55701a7679b5ebe3238da908072e852b"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 35,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Win a multiplayer race",
+          "lockedDisplayName": "Healthy competition",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/410452ef50a705444d408377aa8283fb",
+          "name": "WINONEONLINE",
+          "rarity": {
+            "percent": 2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Win a multiplayer race",
+          "unlockedDisplayName": "Healthy competition",
+          "unlockedIconId": "WINONEONLINE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/7891a3b7aaecf2f75dc55bbf1bc06b1f"
+        }
+      },
+      {
+        "achievement": {
+          "XP": 15,
+          "flavorText": "",
+          "hidden": false,
+          "isBase": true,
+          "lockedDescription": "Get pole position in a qualifier",
+          "lockedDisplayName": "Great Start",
+          "lockedIconId": "LOCKED.jpg",
+          "lockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/bb1807705771304e213b0a11807bc657",
+          "name": "WINPOLE",
+          "rarity": {
+            "percent": 0.2
+          },
+          "tier": {
+            "hexColor": "#CA512B",
+            "max": 45,
+            "min": 0,
+            "name": "bronze"
+          },
+          "unlockedDescription": "Get pole position in a qualifier",
+          "unlockedDisplayName": "Great Start",
+          "unlockedIconId": "WINPOLE.jpg",
+          "unlockedIconLink": "https://shared-static-prod.epicgames.com/epic-achievements/17ff6d68ac4f4ca6a89728bb7d93b21c/05ae696a3c5f49af91a7433547460c21/icons/3dce584869c3f172a4991f5862097b56"
+        }
+      }
+    ],
+    "namespace": "05ae696a3c5f49af91a7433547460c21",
+    "platinum_rarity": {
+      "percent": 0.1
+    },
+    "total_achievements": 52,
+    "total_product_xp": 1000
+  },
+  "app_name": "16a37a0080e3414aafb30f1cc8390f6c",
+  "app_title": "Redout 2",
+  "asset_infos": {
+    "Windows": {
+      "app_name": "16a37a0080e3414aafb30f1cc8390f6c",
+      "asset_id": "16a37a0080e3414aafb30f1cc8390f6c",
+      "build_version": "5caea8-S-D-P",
+      "catalog_item_id": "74447f48d95a4cdbbf77ef4f248ff19c",
+      "label_name": "Live-Windows",
+      "metadata": {},
+      "namespace": "05ae696a3c5f49af91a7433547460c21",
+      "sidecar_rev": 0
+    }
+  },
+  "base_urls": [],
+  "metadata": {
+    "ageGatings": {},
+    "applicationId": "fghi45676ar6shir4Sc8hCAMtbJTZdj4",
+    "categories": [
+      {
+        "path": "games"
+      },
+      {
+        "path": "applications"
+      }
+    ],
+    "creationDate": "2021-12-10T23:57:21.400Z",
+    "customAttributes": {
+      "CanRunOffline": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CanSkipKoreanIdVerification": {
+        "type": "STRING",
+        "value": "true"
+      },
+      "CloudSaveFolder": {
+        "type": "STRING",
+        "value": "{AppData}/Redout2/Saved/SaveGames/Epic/{EpicID}/"
+      },
+      "FolderName": {
+        "type": "STRING",
+        "value": "Redout2"
+      },
+      "MonitorPresence": {
+        "type": "STRING",
+        "value": "false"
+      },
+      "PresenceId": {
+        "type": "STRING",
+        "value": "05ae696a3c5f49af91a7433547460c21"
+      },
+      "RequirementsJson": {
+        "type": "STRING",
+        "value": "[]"
+      },
+      "UseAccessControl": {
+        "type": "STRING",
+        "value": "false"
+      }
+    },
+    "description": "Redout 2",
+    "developer": "34BigThings SRL",
+    "developerId": "o-62eha3hyhu884lyt649ma5cgxxp33u",
+    "dlcItemList": [
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2022-05-02T21:00:04.080Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "monterey DLC3 audience",
+        "developer": "34BigThings SRL",
+        "developerId": "o-62eha3hyhu884lyt649ma5cgxxp33u",
+        "endOfSupport": false,
+        "entitlementName": "60e904377d854fe79997ba8283fd6a39",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "60e904377d854fe79997ba8283fd6a39",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2024-09-27T17:00:59.455Z",
+        "mainGameItem": {
+          "id": "74447f48d95a4cdbbf77ef4f248ff19c",
+          "namespace": "05ae696a3c5f49af91a7433547460c21",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "74447f48d95a4cdbbf77ef4f248ff19c",
+            "namespace": "05ae696a3c5f49af91a7433547460c21",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "05ae696a3c5f49af91a7433547460c21",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "monterey DLC3 audience",
+        "unsearchable": true
+      },
+      {
+        "ageGatings": {},
+        "applicationId": "",
+        "categories": [
+          {
+            "path": "audience"
+          },
+          {
+            "path": "public"
+          }
+        ],
+        "creationDate": "2022-05-02T21:04:37.290Z",
+        "customAttributes": {
+          "SupportedPlatforms": {
+            "type": "STRING",
+            "value": "Windows"
+          }
+        },
+        "description": "monterey DLC4 audience",
+        "developer": "34BigThings SRL",
+        "developerId": "o-62eha3hyhu884lyt649ma5cgxxp33u",
+        "endOfSupport": false,
+        "entitlementName": "5bc2d679124c4ce2895d7346bfe8f993",
+        "entitlementType": "AUDIENCE",
+        "eulaIds": [
+          "egstore"
+        ],
+        "id": "5bc2d679124c4ce2895d7346bfe8f993",
+        "itemType": "DURABLE",
+        "lastModifiedDate": "2024-09-27T17:00:59.467Z",
+        "mainGameItem": {
+          "id": "74447f48d95a4cdbbf77ef4f248ff19c",
+          "namespace": "05ae696a3c5f49af91a7433547460c21",
+          "unsearchable": false
+        },
+        "mainGameItemList": [
+          {
+            "id": "74447f48d95a4cdbbf77ef4f248ff19c",
+            "namespace": "05ae696a3c5f49af91a7433547460c21",
+            "unsearchable": false
+          }
+        ],
+        "namespace": "05ae696a3c5f49af91a7433547460c21",
+        "releaseInfo": [],
+        "requiresSecureAccount": false,
+        "status": "ACTIVE",
+        "title": "monterey DLC4 audience",
+        "unsearchable": true
+      }
+    ],
+    "endOfSupport": false,
+    "entitlementName": "74447f48d95a4cdbbf77ef4f248ff19c",
+    "entitlementType": "EXECUTABLE",
+    "eulaIds": [
+      "egstore"
+    ],
+    "id": "74447f48d95a4cdbbf77ef4f248ff19c",
+    "itemType": "DURABLE",
+    "keyImages": [
+      {
+        "height": 1440,
+        "md5": "15165db53ba987f704968f8c3e4c0f0b",
+        "size": 904714,
+        "type": "DieselGameBox",
+        "uploadedDate": "2022-06-13T11:43:42.966Z",
+        "url": "https://cdn1.epicgames.com/item/05ae696a3c5f49af91a7433547460c21/EGS_Redout2_34BigThings_S1_2560x1440-15165db53ba987f704968f8c3e4c0f0b",
+        "width": 2560
+      },
+      {
+        "height": 1600,
+        "md5": "448c323c84902f4cbc64c1db23fb17bc",
+        "size": 650437,
+        "type": "DieselGameBoxTall",
+        "uploadedDate": "2022-06-13T11:44:08.975Z",
+        "url": "https://cdn1.epicgames.com/item/05ae696a3c5f49af91a7433547460c21/EGS_Redout2_34BigThings_S2_1200x1600-448c323c84902f4cbc64c1db23fb17bc",
+        "width": 1200
+      }
+    ],
+    "lastModifiedDate": "2024-09-27T17:00:58.948Z",
+    "mainGameItemList": [],
+    "namespace": "05ae696a3c5f49af91a7433547460c21",
+    "releaseInfo": [
+      {
+        "appId": "16a37a0080e3414aafb30f1cc8390f6c",
+        "id": "c6843901734e47b98ff1b1e8d18a2964",
+        "platform": [
+          "Windows"
+        ]
+      }
+    ],
+    "requiresSecureAccount": false,
+    "status": "ACTIVE",
+    "title": "Redout 2",
+    "unsearchable": true
+  },
+  "sidecar": null
+}
