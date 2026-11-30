@@ -1,0 +1,9 @@
+#!/bin/sh
+playerctl --player=playerctld "${1:-play-pause}"
+sleep 0.1
+artist=$(playerctl --player=playerctld metadata artist 2>/dev/null)
+title=$(playerctl --player=playerctld metadata title 2>/dev/null)
+status=$(playerctl --player=playerctld status 2>/dev/null)
+icon="media-playback-start-symbolic"
+[ "$status" = "Paused" ] && icon="media-playback-pause-symbolic"
+swayosd-client --custom-message "${artist:+$artist - }$title" --custom-icon "$icon"
